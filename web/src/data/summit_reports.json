@@ -214,8 +214,8 @@
     "kind": "press",
     "url": "https://www.m9.news/politics/nara-lokesh-105634-crore-investments-cii-summit/",
     "speaker": {
-     "en": "The Telugu Desam Party's announcement, as the report says",
-     "te": "తెలుగుదేశం పార్టీ ప్రకటన, నివేదిక చెప్పినట్లు"
+     "en": "A party announcement, as the report says",
+     "te": "ఒక పార్టీ ప్రకటన, నివేదిక చెప్పినట్లు"
     },
     "quote": "According to the TDP's announcement, 24 companies signed Memorandums of Understanding (MoUs)"
    },
@@ -735,8 +735,8 @@
     "mous": 24,
     "jobs": 75055,
     "words": {
-     "en": "24 companies, ₹1,05,634 crore, 75,055 jobs, from the Telugu Desam Party's announcement",
-     "te": "24 కంపెనీలు, ₹1,05,634 కోట్లు, 75,055 ఉద్యోగాలు; తెలుగుదేశం పార్టీ ప్రకటన నుంచి"
+     "en": "24 companies, ₹1,05,634 crore, 75,055 jobs, from a party announcement that M9 News printed",
+     "te": "24 కంపెనీలు, ₹1,05,634 కోట్లు, 75,055 ఉద్యోగాలు; ఎం9 న్యూస్ ప్రచురించిన ఒక పార్టీ ప్రకటన నుంచి"
     }
    },
    {
@@ -863,8 +863,8 @@
      "te": "రెండో రోజు మాత్రమే, నవంబర్ 13"
     },
     "note": {
-     "en": "The reports describe two different sets. Outlook and UNI: 11 MoUs signed before the Chief Minister, plus one government order. M9 News, ETV Bharat Telugu and Business Standard: 24 companies that signed before minister Nara Lokesh; M9 lists all 24, from the Telugu Desam Party's announcement. No report says whether the two sets overlap. Separately, the tourism minister announced 10 MoUs and 2 orders worth ₹1,196 crore (Deccan Chronicle).",
-     "te": "నివేదికలు రెండు వేర్వేరు జాబితాలను చెబుతున్నాయి. అవుట్‌లుక్, యూఎన్ఐ: ముఖ్యమంత్రి సమక్షంలో 11 ఎంఓయూలు, ఒక ప్రభుత్వ ఉత్తర్వు. ఎం9 న్యూస్, ఈటీవీ భారత్ తెలుగు, బిజినెస్ స్టాండర్డ్: మంత్రి నారా లోకేష్ సమక్షంలో 24 కంపెనీలు; ఎం9 తెలుగుదేశం పార్టీ ప్రకటన నుంచి 24 పేర్లనూ ఇచ్చింది. రెండు జాబితాల్లో ఒకటే ఒప్పందాలు ఉన్నాయో లేదో ఏ నివేదికా చెప్పలేదు. విడిగా, పర్యాటక మంత్రి ₹1,196 కోట్ల 10 ఎంఓయూలు, 2 ఉత్తర్వులు ప్రకటించారు (డెక్కన్ క్రానికల్)."
+     "en": "The reports describe two different sets. Outlook and UNI: 11 MoUs signed before the Chief Minister, plus one government order. M9 News, ETV Bharat Telugu and Business Standard: 24 companies that signed before a state minister; M9 lists all 24, from a party announcement. No report says whether the two sets overlap. Separately, the tourism minister announced 10 MoUs and 2 orders worth ₹1,196 crore (Deccan Chronicle).",
+     "te": "నివేదికలు రెండు వేర్వేరు జాబితాలను చెబుతున్నాయి. అవుట్‌లుక్, యూఎన్ఐ: ముఖ్యమంత్రి సమక్షంలో 11 ఎంఓయూలు, ఒక ప్రభుత్వ ఉత్తర్వు. ఎం9 న్యూస్, ఈటీవీ భారత్ తెలుగు, బిజినెస్ స్టాండర్డ్: ఒక రాష్ట్ర మంత్రి సమక్షంలో 24 కంపెనీలు; ఎం9 ఒక పార్టీ ప్రకటన నుంచి 24 పేర్లనూ ఇచ్చింది. రెండు జాబితాల్లో ఒకటే ఒప్పందాలు ఉన్నాయో లేదో ఏ నివేదికా చెప్పలేదు. విడిగా, పర్యాటక మంత్రి ₹1,196 కోట్ల 10 ఎంఓయూలు, 2 ఉత్తర్వులు ప్రకటించారు (డెక్కన్ క్రానికల్)."
     }
    },
    {
@@ -2876,6 +2876,21 @@
    "note": {
     "en": "The two do not count the same things: the figure before includes government orders, the figure after counts MoUs only. No report explains the change, so we do not work out a gap.",
     "te": "రెండూ ఒకే వాటిని లెక్కించవు: ముందటి అంకెలో ప్రభుత్వ ఉత్తర్వులూ ఉన్నాయి, తర్వాతి అంకె ఎంఓయూలనే లెక్కిస్తుంది. మార్పును ఏ నివేదికా వివరించలేదు, అందుకే తేడాను లెక్కించలేదు."
+   },
+   "framing": {
+    "label": {
+     "en": "How the government presents it",
+     "te": "ప్రభుత్వం చూపే తీరు"
+    },
+    "lead": {
+     "en": "The government counts the summit as part of a longer run of proposals since June 2024:",
+     "te": "ప్రభుత్వం ఈ సదస్సును 2024 జూన్ నుంచి వచ్చిన ప్రతిపాదనల వరుసలో భాగంగా లెక్కిస్తుంది:"
+    },
+    "pipeline": "proposed",
+    "note": {
+     "en": "This counts proposals since June 2024, this summit's included. It is not a figure for the summit alone, so we do not set it against the two figures above.",
+     "te": "ఇది 2024 జూన్ నుంచి వచ్చిన ప్రతిపాదనల లెక్క, ఈ సదస్సువీ కలిపి. ఇది ఒక్క సదస్సు అంకె కాదు, అందుకే పై రెండు అంకెలతో పోల్చలేదు."
+    }
    }
   },
   "kpis": [

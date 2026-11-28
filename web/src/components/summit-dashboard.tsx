@@ -56,6 +56,7 @@ export function SummitDashboard({ x, w, others }: { x: SummitReport; w: W; other
         </div>
         {x.finding ? <h2 className="mt-2 text-[24px] font-semibold leading-[1.2] tracking-tight [text-wrap:balance] md:text-[34px]">{pick(x.finding.title)}</h2> : null}
         <p className="mt-2 text-[14px] text-muted-foreground">{tr(`Every figure is a newspaper report, named beside it. Checked ${when(x.checked)}. Promises, not money spent.`, `ప్రతి అంకె వార్తా నివేదికదే, పక్కనే పేరుతో. ${when(x.checked)}న సరిచూశాం. హామీలు, ఖర్చు చేసిన డబ్బు కాదు.`)}</p>
+        <Framing x={x} w={w} />
       </div>
 
       {/* The summary tiles: four printed figures, each with the figure it should be read against, and two counts of our records. */}
@@ -97,6 +98,30 @@ export function SummitDashboard({ x, w, others }: { x: SummitReport; w: W; other
       </div>
 
       <Scorecard x={x} w={w} others={others} />
+    </div>
+  )
+}
+
+/* ------------------------------------------------------------------ the government's own framing */
+/** The government's longer count, beside the headline, so a reader sees both readings: what this summit announced,
+ *  and how the government presents it. Its figures are the pipeline stage's readings as printed, each with its source. */
+function Framing({ x, w }: { x: SummitReport; w: W }) {
+  const { pick, by } = w
+  const fr = x.finding?.framing
+  const stage = fr ? x.pipeline.find((p) => p.id === fr.pipeline) : undefined
+  if (!fr || !stage) return null
+  return (
+    <div className="mt-4 rounded-2xl border border-border bg-card p-4 md:p-5">
+      <div className="text-[12px] font-semibold uppercase tracking-[0.1em] text-muted-foreground">{pick(fr.label)}</div>
+      <p className="mt-1.5 text-[15px] leading-relaxed">{pick(fr.lead)}</p>
+      <ul className="mt-2 space-y-1.5">
+        {stage.readings.map((r) => (
+          <li key={r.report} className="text-[14.5px] leading-snug">
+            <b className="tnum">{pick(r.words)}</b> <span className="text-[12.5px] text-muted-foreground">{by(r.report)}</span>
+          </li>
+        ))}
+      </ul>
+      <p className="mt-2 text-[13px] leading-relaxed text-muted-foreground">{pick(fr.note)}</p>
     </div>
   )
 }

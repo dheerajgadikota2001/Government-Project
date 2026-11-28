@@ -278,7 +278,9 @@ export type SummitReport = {
   /** Sources we tried and could not read, said on the page so a reader knows what is missing. */
   not_read?: Bi[]
   /** The report's headline finding: two printed figures side by side, never a gap worked out by us. */
-  finding?: { title: Bi; note: Bi; before: FindingSide; after: FindingSide }
+  /** framing: the government's own, longer count (a pipeline stage's printed readings), shown beside the finding so
+   *  both readings are visible. It is never set against the two figures: it counts more than this summit. */
+  finding?: { title: Bi; note: Bi; before: FindingSide; after: FindingSide; framing?: { label: Bi; lead: Bi; pipeline: string; note: Bi } }
   /** The dashboard's summary tiles: each shows one printed figure (its amount, or its jobs) and the figure to read it against. */
   kpis?: { id: string; report: string; group: string; field: 'crore' | 'jobs'; label: Bi; compare?: { report: string; group: string; field: 'crore' | 'jobs'; label: Bi } }[]
   /** A sector split as one report prints it. Two splits are never compared row by row: each groups sectors its own way. */

@@ -27,7 +27,8 @@
     "test:crawlable": "node scripts/test_crawlable.mjs",
     "test:hosting": "node scripts/test_hosting.mjs",
     "test:ai": "node scripts/test_ai_readable.mjs",
-    "test:summits": "node scripts/test_summit_reports.mjs"
+    "test:summits": "node scripts/test_summit_reports.mjs",
+    "test:neutrality": "node scripts/test_neutrality.mjs"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.11",

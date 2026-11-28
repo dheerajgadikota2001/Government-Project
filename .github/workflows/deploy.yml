@@ -185,6 +185,10 @@ jobs:
         working-directory: web
         run: npm run test:summits
 
+      - name: Neutral wording on every page
+        working-directory: web
+        run: npm run test:neutrality
+
       # The API client's promises: a read tried twice, a write once, no old
       # copy kept for the community board, every page of a long list read.
       - name: Test the API client

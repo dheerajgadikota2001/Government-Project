@@ -169,6 +169,18 @@ for (const key of keys) {
       bi(`${key} finding ${side} label`, s.label); bi(`${key} finding ${side} sub`, s.sub)
       for (const n of (s.sub.en.match(/\d[\d,]*/g) ?? [])) if (!f.words.en.includes(n)) fail(`${key} finding ${side}: ${n} is not in the figure's words`)
     }
+    // The government's own framing must stand beside the finding, so both readings are visible, and its figures
+    // must come from a pipeline stage's printed readings, each with a report that exists. It prints no amount of
+    // its own: an amount typed into its words could drift from the readings it shows.
+    const fr = fd.framing
+    if (!fr) fail(`${key} finding: the government's own framing is missing; both readings must be shown`)
+    else {
+      bi(`${key} framing label`, fr.label); bi(`${key} framing lead`, fr.lead, { sameDigits: true }); bi(`${key} framing note`, fr.note, { sameDigits: true })
+      const st = x.pipeline.find((p) => p.id === fr.pipeline)
+      if (!st || !st.readings.length) fail(`${key} framing: pipeline stage ${fr.pipeline} has no printed readings`)
+      else for (const r of st.readings) if (!x.reports.some((rp) => rp.id === r.report)) fail(`${key} framing: reading names report ${r.report}, which does not exist`)
+      for (const t of [fr.lead.en, fr.note.en]) if (/₹|crore|lakh/.test(t)) fail(`${key} framing: lead and note print no amount; the readings carry the figures`)
+    }
   }
   const names = x.companies.map((c) => `${c.name}|${c.day}`)
   if (new Set(names).size !== names.length) fail(`${key}: one company is listed twice on the same day`)
