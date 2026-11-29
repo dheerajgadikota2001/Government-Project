@@ -40,7 +40,7 @@ from sqlalchemy import select
 from app.scrapers.base import BaseScraper, ScrapeIncomplete
 from app.scrapers.sanity import FieldRule, SanityAbort, SanitySpec
 from app.database import get_db_context
-from app.models.document import Document, DocumentType
+from app.models.document import Document, DocumentTranslationStatus, DocumentType
 from app.utils.logger import logger
 
 DOC_EXTENSIONS = (".pdf", ".xls", ".xlsx", ".doc", ".docx")
@@ -54,11 +54,74 @@ STUB_TEXT = {
     # Economic Report — were saved titled "Download the file".
     "download the file", "download file", "download here", "view details",
     "read the report", "download report", "know more",
+    # APSDPS after its November 2026 rebuild: "Open PDF ↗". The arrow is stripped by is_stub before matching.
+    "open pdf", "open file", "view file",
 }
+
+# Short words the file-name fallback keeps in capitals ("ap-drone-policy" reads "AP Drone Policy").
+_UPPER = {"ap", "it", "ms", "gcc", "msme", "edp", "ppp", "gst", "sdg", "go", "eoi"}
+
+
+def is_stub(text: str) -> bool:
+    """True when link text tells a reader nothing: a "Download"/"Open PDF ↗" stub, or almost nothing at all."""
+    clean = squash(re.sub(r"[^\w\s]", " ", (text or "").lower()))
+    return len(clean) <= 3 or clean in STUB_TEXT
 
 
 def squash(text: str) -> str:
     return re.sub(r"\s+", " ", text or "").strip()
+
+
+def file_key(url: str) -> str:
+    """The file's name with case, spaces and punctuation taken out, and no extension.
+
+    When a portal is rebuilt it often moves every file to a new folder and renames it to a web-safe form:
+    APSDPS, November 2026, moved "Policies/AP Drone Policy 2024-29 - 2024INFRA_33986_MS18.pdf" to
+    "assets/documents/policies-20261004/ap-drone-policy-2024-29-2024infra-33986-ms18.pdf". Both reduce to
+    "apdronepolicy2024292024infra33986ms18". The folder is ignored on purpose: it is what moved.
+    """
+    name = unquote(urlparse(url).path).rsplit("/", 1)[-1]
+    name = re.sub(r"\.[a-z0-9]{2,5}$", "", name, flags=re.I)
+    return re.sub(r"[^a-z0-9]", "", name.lower())
+
+
+def plan_relinks(existing: dict[int, str], entries: list[dict]) -> tuple[dict[int, dict], list[dict], list[int]]:
+    """Match links that are new by address to documents we already hold, by file name.
+
+    existing is {document id: its stored address} for this portal; entries are this run's links.
+    Returns (moves, fresh, gone):
+      moves  {document id: the entry it moved to}. The document keeps its id, title and translation, so its
+             page and every link to it stay; only the address changes.
+      fresh  entries that are new documents.
+      gone   ids of documents whose address is not on the site any more and that nothing matched. They are
+             reported, never deleted: a file that left the index can still be the paper a page cites.
+
+    A move needs a match that is certain: one stored document and one new link with the same file key, the
+    stored address no longer listed, and a key long enough to mean something. Anything less is treated as a
+    new document. A duplicate costs a reader one extra row; a wrong move would point a document at another
+    paper.
+    """
+    listed = {e["url"] for e in entries}
+    held = set(existing.values())
+    unmatched = [e for e in entries if e["url"] not in held]
+    gone_ids = [i for i, u in existing.items() if u not in listed]
+
+    by_key_old: dict[str, list[int]] = {}
+    for i in gone_ids:
+        by_key_old.setdefault(file_key(existing[i]), []).append(i)
+    by_key_new: dict[str, list[dict]] = {}
+    for e in unmatched:
+        by_key_new.setdefault(file_key(e["url"]), []).append(e)
+
+    moves: dict[int, dict] = {}
+    for key, olds in by_key_old.items():
+        news = by_key_new.get(key, [])
+        if len(key) >= 8 and len(olds) == 1 and len(news) == 1:
+            moves[olds[0]] = news[0]
+    moved_urls = {e["url"] for e in moves.values()}
+    fresh = [e for e in unmatched if e["url"] not in moved_urls]
+    gone = [i for i in gone_ids if i not in moves]
+    return moves, fresh, gone
 
 
 class PdfIndexScraper(BaseScraper):
@@ -191,13 +254,17 @@ class PdfIndexScraper(BaseScraper):
 
     def _title(self, anchor_text: str, url: str) -> str:
         clean = squash(anchor_text)
-        if clean and len(clean) > 3 and clean.lower().strip(" .:-") not in STUB_TEXT:
+        if not is_stub(clean):
             return clean[:500]
         # Fall back to the file name: "Educational%20Statistics%202022-23.pdf"
         name = unquote(urlparse(url).path.rsplit("/", 1)[-1])
         name = re.sub(r"\.(pdf|xlsx?|docx?)$", "", name, flags=re.I)
-        name = re.sub(r"[_\-]+", " ", name)
-        return squash(name)[:500] or "Untitled document"
+        # Separators become spaces, except a dash between digits: "2023-24" is a financial year, not two words.
+        name = squash(re.sub(r"(?<!\d)[_\-]+|[_\-]+(?!\d)", " ", name))
+        if name and name == name.lower():
+            # A web-safe name ("socio-economic-survey-2023-24") is all lower case; give it a reader's capitals.
+            name = " ".join(w.upper() if w in _UPPER else w[:1].upper() + w[1:] for w in name.split(" "))
+        return name[:500] or "Untitled document"
 
     def _year(self, title: str, url: str) -> Optional[int]:
         """
@@ -250,8 +317,45 @@ class PdfIndexScraper(BaseScraper):
         saved = 0
         now = datetime.now(timezone.utc)
         async with get_db_context() as db:
-            for e in entries:
+            # Documents this portal already holds, so a file that moved is relinked, not added twice.
+            held = (await db.execute(
+                select(Document.id, Document.source_url, Document.title).where(Document.source_portal == self.PUBLIC_NAME)
+            )).all()
+            moves, fresh, gone = plan_relinks({i: u for i, u, _ in held if u}, entries)
+            for doc_id, e in moves.items():
+                doc = await db.get(Document, doc_id)
+                logger.info(f"[{self.PUBLIC_NAME}] moved: {doc.source_url} -> {e['url']}")
+                doc.source_url = e["url"]
+                doc.source_page_url = e["page_url"]
+                doc.source_page_title = e["page_title"][:500] if e.get("page_title") else doc.source_page_title
+                doc.last_scraped_at = now
+            if moves:
+                self.note(f"{len(moves)} document(s) moved to a new address on the portal and were relinked")
+            # A document saved under a stub title ("Open PDF ↗") gets the title this run reads for it. Its Telugu
+            # title was made from the stub, so it is cleared and the document goes back in the translation queue.
+            by_url = {e["url"]: e for e in entries}
+            target = {u: i for i, u, _ in held if u in by_url}
+            target.update({e["url"]: i for i, e in moves.items()})
+            url_of = {i: u for u, i in target.items()}
+            retitled = 0
+            for i, _, title in held:
+                url = url_of.get(i)
+                if url is None or not is_stub(title) or is_stub(by_url[url]["title"]):
+                    continue
+                doc = await db.get(Document, i)
+                logger.info(f"[{self.PUBLIC_NAME}] retitled #{i}: {title!r} -> {by_url[url]['title']!r}")
+                doc.title = by_url[url]["title"]
+                doc.title_telugu = None
+                doc.translation_status = DocumentTranslationStatus.PENDING
+                retitled += 1
+            if retitled:
+                self.note(f"{retitled} document(s) saved under a stub title were given their real title")
+            if gone:
+                # A log line, not a note: the same papers would otherwise be reported in every morning's email.
+                logger.info(f"[{self.PUBLIC_NAME}] {len(gone)} document(s) we hold are no longer listed; kept")
+            for e in fresh:
                 try:
+                    # The address check stays: an address held under another portal name is still the same file.
                     dupe = await db.execute(
                         select(Document).where(Document.source_url == e["url"])
                     )

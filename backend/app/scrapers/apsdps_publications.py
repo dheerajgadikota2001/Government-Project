@@ -9,8 +9,8 @@ When a claim cites "state figures", these are the volumes it is citing,
 and until now the platform had none of them.
 
 WHAT THE PAGE IS
-A static site (~170 KB) with a "Recent Documents" block on the home page and
-two index pages, publications.html and essay-reports.html. Recent items at
+A static site. Since its November 2026 rebuild the files are listed on two
+pages, publications.html and policies.html (see INDEX_PAGES). Recent items at
 time of writing: AP Monthly Economic Report July 2026, AP Population
 Management 2026, Swarna Andhra @2047.
 
@@ -34,10 +34,14 @@ class APSDPSPublicationsScraper(PdfIndexScraper):
     PUBLIC_NAME = "AP Economics & Statistics — publications"
     DEPARTMENT = "Directorate of Economics and Statistics"
     DOC_TYPE = DocumentType.ANNUAL_REPORT
+    # The site was rebuilt in November 2026. essay-reports.html is gone (404) and no page links to it; the home
+    # page lists no files; the policies moved to a page of their own. scripts/probe_portal.py, run from Cloud
+    # Run on 28 Nov 2026 across 23 pages, found document links on exactly these two: 11 and 20.
+    # Every file also moved to /assets/documents/...; pdf_index.plan_relinks carries the documents we hold to
+    # their new addresses instead of adding them again.
     INDEX_PAGES = (
-        f"{BASE}/",
         f"{BASE}/publications.html",
-        f"{BASE}/essay-reports.html",
+        f"{BASE}/policies.html",
     )
 
     def classify(self, entry: dict) -> DocumentType:
