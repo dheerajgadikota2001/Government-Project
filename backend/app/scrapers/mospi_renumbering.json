@@ -1,5 +1,5 @@
 {
- "_about": "Which pre-PAIMANA project code (June 2025 flash report and earlier) each PAIMANA code (July 2026 flash report onward) replaced, for the Andhra Pradesh rows. PAIMANA renumbered every project and prints the old code as '-'. 'matched' pairs were found by app/scrapers/mospi_match.py on the evidence quoted; 'reviewed' pairs were checked by hand against both reports. scripts/mospi_renumbering.py check verifies every pair against the fixtures in tests/fixtures. Add a pair only with the evidence that justifies it. From the September 2026 report on, a pair may name a code that first appears in a later PAIMANA edition: MoSPI relisted projects it had dropped from July and August under new codes. 'distinct' lists new rows a person has confirmed are NOT an older tracked project, so the importer's twin check stops holding them.",
+ "_about": "Which pre-PAIMANA project code (June 2025 flash report and earlier) each PAIMANA code (July 2026 flash report onward) replaced, for the Andhra Pradesh rows. PAIMANA renumbered every project and prints the old code as '-'. 'matched' pairs were found by app/scrapers/mospi_match.py on the evidence quoted; 'reviewed' pairs were checked by hand against both reports. 'printed' pairs are MoSPI's own link: the February to May 2026 reports print each row's old code beside its PAIMANA code. scripts/mospi_renumbering.py check verifies every pair against the fixtures in tests/fixtures. Add a pair only with the evidence that justifies it. From the September 2026 report on, a pair may name a code that first appears in a later PAIMANA edition: MoSPI relisted projects it had dropped from July and August under new codes. 'distinct' lists new rows a person has confirmed are NOT an older tracked project, so the importer's twin check stops holding them.",
  "old_edition": "MoSPI flash report, June 2025 (FR_JUNE_2025.pdf)",
  "new_edition": "MoSPI flash report, July 2026 (FlashReport_July_2026_.pdf)",
  "pairs": [
@@ -454,10 +454,189 @@
    "evidence": "same third line between Vijayawada and Gudur; original cost 6,654.00 matches; railways both. Approval months differ as printed (04/2015, 09/2016)",
    "title": "Vijayawada-Gudur - 3rd line 287.67 km",
    "edition": "September 2026"
+  },
+  {
+   "new": "611967",
+   "old": "N18000380",
+   "how": "printed",
+   "evidence": "MoSPI's February to May 2026 flash reports print N18000380 as this row's old code; original cost printed 1,249.00 in June 2025 and 1,248.69 in February 2026; progress 67.5% in June 2025, 96.0% in February 2026",
+   "title": "Transmission Scheme for Solar Energy Zone in Ananthpuram 2500MW and Kurnool 1000MW",
+   "edition": "February 2026"
+  },
+  {
+   "new": "612856",
+   "old": "N18000395",
+   "how": "printed",
+   "evidence": "MoSPI's February to May 2026 flash reports print N18000395 as this row's old code; original cost printed 164.00 in June 2025 and 163.61 in February 2026; progress 33.0% in June 2025, 91.0% in February 2026",
+   "title": "Augmentation of 1x1500 MVA 3rd 765/400 kV transformation capacity at Kurnool New Substation",
+   "edition": "February 2026"
+  },
+  {
+   "new": "616235",
+   "old": "N16000538",
+   "how": "printed",
+   "evidence": "MoSPI's February to May 2026 flash reports print N16000538 as this row's old code; original cost 240.00 in both; progress 42.8% in June 2025, 95.0% in February 2026",
+   "title": "Construction of Aviation Fuel farm Facilities at Bhogapuram Airport",
+   "edition": "February 2026",
+   "sector_note": "June 2025 files it under Petroleum, the PAIMANA reports under Energy Storage. MoSPI prints the two codes together, so the sector is MoSPI's relabelling, not a second work."
+  },
+  {
+   "new": "709766",
+   "old": "N16000485",
+   "how": "printed",
+   "evidence": "MoSPI's February to May 2026 flash reports print N16000485 as this row's old code; original cost 1,420.00 in both; progress 6.2% in June 2025, 6.0% in February 2026",
+   "title": "City Gas Distribution Project at Kurnool, Guntur & Prakasam Districts",
+   "edition": "February 2026"
+  },
+  {
+   "new": "617907",
+   "old": "N24001953",
+   "how": "printed",
+   "evidence": "MoSPI's February to May 2026 flash reports print N24001953 as this row's old code; original cost printed 388.71 in June 2025 and 436.09 in February 2026; progress 89.6% in June 2025, 89.0% in February 2026",
+   "title": "Rehabilitation and Up-gradation from Km 170700 Bhadrachalam to Km 234567 Konta on NH-30 to Two lane with Paved Shoulder in the State of Andra Pradesh on EPC mode.",
+   "edition": "February 2026"
+  },
+  {
+   "new": "617949",
+   "old": "N24002145",
+   "how": "printed",
+   "evidence": "MoSPI's February to May 2026 flash reports print N24002145 as this row's old code; original cost 159.66 in both; progress 63.5% in June 2025, 69.0% in February 2026",
+   "title": "Tadipatri Bypass Km 0000 to Km 6285 of 4-Lane on NH-67 in Anantapuramu district of AP state under NHO on EPC Mode under Annual Plan 2022-23",
+   "edition": "February 2026"
+  },
+  {
+   "new": "618062",
+   "old": "N24002147",
+   "how": "printed",
+   "evidence": "MoSPI's February to May 2026 flash reports print N24002147 as this row's old code; original cost 244.83 in both; progress not printed in June 2025, 84.0% in February 2026",
+   "title": "Dornala to Kunta Junction from Design Chainage Km 244000 to 267990 section of NH-765 Package-2",
+   "edition": "February 2026"
+  },
+  {
+   "new": "618191",
+   "old": "N24001951",
+   "how": "printed",
+   "evidence": "MoSPI's February to May 2026 flash reports print N24001951 as this row's old code; original cost 403.22 in both; progress 98.82% in June 2025, 98.0% in February 2026",
+   "title": "Rehabilitation and upgradation of NH-167AD from Macherla to Dachepalli via Paluvai Junction, Rentachinthala, Gurazala from Km.0.000 to 43.659 to two lane with paved shoulders in the state of Andhra Pradesh job-729",
+   "edition": "February 2026"
+  },
+  {
+   "new": "618192",
+   "old": "N24001942",
+   "how": "printed",
+   "evidence": "MoSPI's February to May 2026 flash reports print N24001942 as this row's old code; original cost 423.67 in both; progress 83.59% in June 2025, 81.0% in February 2026",
+   "title": "Duttalur at NH-565 Junction to Kavali Joining on NH-16 Chainage Km. 36/400 to Km. 107/224 excluding the stretch from Km 101.880 to 105.300 67.404 Km of NH-167BG from in the State of Andhra Pradesh on EPC mode",
+   "edition": "February 2026"
+  },
+  {
+   "new": "618237",
+   "old": "N24000969",
+   "how": "printed",
+   "evidence": "MoSPI's February to May 2026 flash reports print N24000969 as this row's old code; original cost 263.45 in both; progress 85.0% in June 2025, 98.0% in February 2026",
+   "title": "Rehabilitation and Up-gradation of Pasarlapudi to Dhindi section from Km 105/170 to Km 126/510 of NH -214 New NH -216 to two lane with paved shoulder in the state of Andhra Pradesh under NHDP-IV",
+   "edition": "February 2026"
+  },
+  {
+   "new": "618258",
+   "old": "N24001956",
+   "how": "printed",
+   "evidence": "MoSPI's February to May 2026 flash reports print N24001956 as this row's old code; original cost 296.66 in both; progress 87.49% in June 2025, 91.0% in February 2026",
+   "title": "Two laning with paved shoulders of Gondiguda to Araku uptoBhallaguda section of NH 516E",
+   "edition": "February 2026"
+  },
+  {
+   "new": "618259",
+   "old": "N24001386",
+   "how": "printed",
+   "evidence": "MoSPI's February to May 2026 flash reports print N24001386 as this row's old code; original cost 222.61 in both; progress 95.0% in June 2025, 100.0% in February 2026",
+   "title": "Two laning with paved shoulders of Paderu to GundigudaSection of NH 516E",
+   "edition": "February 2026"
+  },
+  {
+   "new": "618527",
+   "old": "N24001301",
+   "how": "printed",
+   "evidence": "MoSPI's February to May 2026 flash reports print N24001301 as this row's old code; original cost printed 1,601.10 in June 2025 and 1,194.57 in February 2026; progress 92.34% in June 2025, 98.0% in February 2026",
+   "title": "Six Laning of Vijayawada Bypass from Gollapudi to Chinnakakani in Vijayawada - Gundugolanu Section from km. 30.00 to km. 47.881 Pkg-IV",
+   "edition": "February 2026"
+  },
+  {
+   "new": "618748",
+   "old": "N24001476",
+   "how": "printed",
+   "evidence": "MoSPI's February to May 2026 flash reports print N24001476 as this row's old code; original cost printed 517.05 in June 2025 and 569.37 in February 2026; progress 94.5% in June 2025, 100.0% in February 2026",
+   "title": "Khammam-Devarapalle Pkg IV [4L Access Controlled Greenfield from Recherla village to Gurvaygudem village Design Chainage 105236 to 132664]",
+   "edition": "February 2026"
+  },
+  {
+   "new": "618749",
+   "old": "N24001477",
+   "how": "printed",
+   "evidence": "MoSPI's February to May 2026 flash reports print N24001477 as this row's old code; original cost printed 622.00 in June 2025 and 711.94 in February 2026; progress 75.96% in June 2025, 96.0% in February 2026",
+   "title": "Khammam-Devarapalle Pkg V [4L Access Controlled Greenfield from Gurvaygudem village to Devarapalle village Design Chainage 132664 to 162126",
+   "edition": "February 2026"
+  },
+  {
+   "new": "618919",
+   "old": "N24001984",
+   "how": "printed",
+   "evidence": "MoSPI's February to May 2026 flash reports print N24001984 as this row's old code; original cost 887.28 in both; progress 89.2% in June 2025, 99.0% in February 2026",
+   "title": "4L PS from Mandlem Existing Km. 38.000/Design Km.30.600 to Atmakur Existing Km.73.000/Design Km 66.115 of NH340C Package2",
+   "edition": "February 2026"
+  },
+  {
+   "new": "618771",
+   "old": "N24001820",
+   "how": "printed",
+   "evidence": "MoSPI's February to May 2026 flash reports print N24001820 as this row's old code; original cost printed 1,484.83 in June 2025 and 1,924.75 in February 2026; progress 93.29% in June 2025, 99.0% in February 2026",
+   "title": "6L of Varadharajula to Kumarajapet from km 0.000 to km 43.800 of NH-716B Pkg-I",
+   "edition": "February 2026"
+  },
+  {
+   "new": "618145",
+   "old": "N24001954",
+   "how": "matched",
+   "evidence": "approved 03/2022; original cost 568.12 matches; name 64% shared (Rampachodavaram to Koyyuru, NH-516E, km 43.700 to 113.820); MoSPI prints N24001263 as the old code, a code no report since June 2025 carries for any Andhra Pradesh row",
+   "title": "Widening to two lane with paved shoulder of Rampachodavaram - Koyyuru section of NH 516E from Km 43700 to Km 113820 in the State of Andhra Pradesh on EPC mode Job No. 737",
+   "edition": "February 2026"
+  },
+  {
+   "new": "618161",
+   "old": "N24001959",
+   "how": "matched",
+   "evidence": "approved 03/2022; original cost 839.98 matches; name 76% shared (B.Kothapalli junction to Gorantla, km 56.400 to 120.300, NH-716G); MoSPI prints N24001416 as the old code, a code no report since June 2025 carries for any Andhra Pradesh row",
+   "title": "Widening and Reconstruction of existing road to four lane from Km.56400 to Km 120300 i.e. from B.Kothapalli Junction to Gorantla excluding Kadiri Bypass from Km 70200 to Km 77105 of NH 716G in the State of Andhra Pradesh on EPC mode Job no. 742",
+   "edition": "February 2026"
+  },
+  {
+   "new": "701341",
+   "old": "N16000499",
+   "how": "matched",
+   "evidence": "approved 09/2019; original cost 1,932.00 matches; name 85% shared",
+   "title": "Multi-product Pipeline from Krishnapatnam Coastal Installation to the proposed Installation at Hyderabad [Malkapur]",
+   "edition": "July 2025"
+  },
+  {
+   "new": "705789",
+   "old": "N22000555",
+   "how": "matched",
+   "evidence": "original cost 307.66 equals the revised cost June 2025 printed (original 294.67 then); the one Penukonda-Dharmavaram doubling, 41.5 km in both; railways both; progress 60% then 60%",
+   "title": "Penukonda - Dharmavaram Doubling Project [41.5 Km]",
+   "edition": "July 2025"
+  },
+  {
+   "new": "709761",
+   "old": "N16000535",
+   "how": "matched",
+   "evidence": "approved 07/2024; original cost 193.00 matches; name 72% shared; progress 23% then 23%",
+   "title": "HP Trijet Unit in Visakh Refinery",
+   "edition": "July 2025"
   }
  ],
  "later_editions": [
-  "MoSPI flash report, September 2026 (Final_FlashReport_September_2026_(1).pdf)"
+  "MoSPI flash report, September 2026 (Final_FlashReport_September_2026_(1).pdf)",
+  "MoSPI flash report, February 2026 (FlashReport_February_2026.pdf)",
+  "MoSPI flash report, July 2025 (FlashReport_July_2025.pdf)"
  ],
  "distinct": []
 }

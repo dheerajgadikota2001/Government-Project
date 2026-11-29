@@ -27,7 +27,8 @@ pairs the matcher accepts with the evidence for each, the new rows nobody
 claims with their two nearest old rows, and the old rows nobody claims with
 their nearest free new row. `check` verifies every pair in the map against
 the fixtures: both codes exist, no code is used twice, the sectors agree,
-and every pair states its evidence.
+every pair states its evidence, and a pair marked "printed" names the old
+code MoSPI itself printed beside the new one.
 """
 
 import argparse
@@ -46,8 +47,12 @@ from app.scrapers.mospi_projects import (  # noqa: E402
 FIXTURES = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tests", "fixtures")
 OLD_FIXTURE = os.path.join(FIXTURES, "mospi_ap_rows_june2025.json")
 NEW_FIXTURE = os.path.join(FIXTURES, "mospi_ap_rows_july2026.json")
-# Later PAIMANA editions whose rows a pair may name: MoSPI relists dropped projects under new codes.
-LATER_FIXTURES = [os.path.join(FIXTURES, "mospi_ap_rows_sept2026.json")]
+# Other PAIMANA editions whose rows a pair may name. MoSPI relists dropped projects under new codes
+# (September 2026). And works that finished or left the list before July 2026 carry PAIMANA codes that
+# only the July 2025 to June 2026 reports print: February 2026 is the edition that also prints each
+# row's old code beside it, and July 2025 holds the few that were gone by then.
+LATER_FIXTURES = [os.path.join(FIXTURES, name) for name in (
+    "mospi_ap_rows_sept2026.json", "mospi_ap_rows_feb2026.json", "mospi_ap_rows_july2025.json")]
 
 
 def new_rows_for_check(first: str = NEW_FIXTURE) -> list[dict]:
@@ -94,6 +99,9 @@ def rows_from_pdf(path: str, layout: str) -> list[dict]:
                 "ptype": sector_type(r["sector"]).value,
                 "approval": _iso(r["approval"]), "cost_original": r["cost_original"],
                 "cost_revised": r["cost"], "progress": r["progress"],
+                # February to May 2026 print the pre-PAIMANA code under the new one. Kept so a
+                # "printed" pair can be checked against MoSPI's own words.
+                "legacy_code": r.get("legacy_code"),
             })
     return out
 
@@ -164,8 +172,8 @@ def check(old_rows: list[dict], new_rows: list[dict], path: str = RENUMBERING_FI
     seen_old: set[str] = set()
     for p in doc["pairs"]:
         tag = f"{p.get('new')} <- {p.get('old')}"
-        if p.get("how") not in ("matched", "reviewed"):
-            problems.append(f"{tag}: 'how' must be matched or reviewed")
+        if p.get("how") not in ("matched", "reviewed", "printed"):
+            problems.append(f"{tag}: 'how' must be matched, reviewed or printed")
         if not (p.get("evidence") or "").strip():
             problems.append(f"{tag}: no evidence stated")
         if p["new"] in seen_new or p["old"] in seen_old:
@@ -176,7 +184,16 @@ def check(old_rows: list[dict], new_rows: list[dict], path: str = RENUMBERING_FI
             problems.append(f"{tag}: new code is not in the new edition's Andhra Pradesh rows")
         if p["old"] not in old:
             problems.append(f"{tag}: old code is not in the old edition's Andhra Pradesh rows")
-        if p["new"] in new and p["old"] in old and new[p["new"]]["ptype"] != old[p["old"]]["ptype"]:
+        # "printed" means MoSPI itself printed the old code beside the new one. Then the fixture must say so:
+        # a pair cannot claim MoSPI's authority for a link MoSPI did not print.
+        if p.get("how") == "printed" and p["new"] in new and new[p["new"]].get("legacy_code") != p["old"]:
+            problems.append(f"{tag}: marked printed, but the fixture row prints old code "
+                            f"{new[p['new']].get('legacy_code') or 'none'}")
+        # A sector difference sinks any pair the matcher or a person proposed. Only MoSPI's own printed link
+        # may cross sectors, and then the pair must say why (MoSPI relabelled the sector, not the work).
+        sector_explained = p.get("how") == "printed" and (p.get("sector_note") or "").strip()
+        if (p["new"] in new and p["old"] in old and new[p["new"]]["ptype"] != old[p["old"]]["ptype"]
+                and not sector_explained):
             problems.append(f"{tag}: sectors differ ({new[p['new']]['ptype']} vs {old[p['old']]['ptype']})")
     return problems
 

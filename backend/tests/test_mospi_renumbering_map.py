@@ -119,3 +119,62 @@ def test_a_row_unlisted_for_months_carries_one_sentence_for_the_newest_edition()
     d = with_absent_note("Tracked in June 2025. " + absent_note("MoSPI flash report, July 2026"),
                          "MoSPI flash report, August 2026")
     assert d == "Tracked in June 2025. Not listed among ongoing projects in the MoSPI flash report, August 2026."
+
+
+# "printed" pairs: MoSPI's own link between the codes (15 Nov 2026)
+#
+# The February to May 2026 reports print each row's pre-PAIMANA code under its PAIMANA code. Works that
+# finished before July 2026 (the Bhogapuram fuel farm, the Dornala to Kunta Junction road, 15 more) are
+# printed WITHOUT the old code in every other edition, so their readings for July 2025 to January 2026
+# and June 2026 joined nothing. A pair marked "printed" claims MoSPI's authority, so the check holds it to
+# exactly what MoSPI printed.
+
+def _map(tmp_path, *pairs):
+    path = tmp_path / "map.json"
+    path.write_text(json.dumps({"pairs": list(pairs)}), encoding="utf-8")
+    return str(path)
+
+
+def _old(code, ptype="roads"):
+    return {"code": code, "ptype": ptype}
+
+
+def _new(code, legacy, ptype="roads"):
+    return {"code": code, "legacy_code": legacy, "ptype": ptype}
+
+
+def test_a_printed_pair_must_name_the_old_code_mospi_printed(tmp_path):
+    path = _map(tmp_path, {"new": "618062", "old": "N24002140", "how": "printed", "evidence": "x"})
+    problems = check([_old("N24002140"), _old("N24002147")], [_new("618062", "N24002147")], path)
+    assert problems and "prints old code N24002147" in problems[0]
+    path = _map(tmp_path, {"new": "618062", "old": "N24002147", "how": "printed", "evidence": "x"})
+    assert check([_old("N24002147")], [_new("618062", "N24002147")], path) == []
+
+
+def test_only_a_printed_pair_with_a_note_may_cross_sectors(tmp_path):
+    old, new = [_old("N16000538", "industrial")], [_new("616235", "N16000538", "infrastructure")]
+    for pair, ok in (
+        ({"how": "printed"}, False),                                   # printed, but no reason given
+        ({"how": "matched", "sector_note": "relabelled"}, False),      # a note cannot rescue a guess
+        ({"how": "printed", "sector_note": "MoSPI relabelled the sector"}, True),
+    ):
+        path = _map(tmp_path, {"new": "616235", "old": "N16000538", "evidence": "x", **pair})
+        assert (check(old, new, path) == []) is ok, pair
+
+
+def test_every_printed_pair_in_the_map_is_in_the_february_report():
+    feb = {r["code"]: r for r in rows("mospi_ap_rows_feb2026.json")}
+    doc = json.loads(Path(__file__).resolve().parent.parent.joinpath(
+        "app", "scrapers", "mospi_renumbering.json").read_text(encoding="utf-8"))
+    printed = [p for p in doc["pairs"] if p["how"] == "printed"]
+    assert len(printed) == 17
+    for p in printed:
+        assert feb[p["new"]]["legacy_code"] == p["old"], p["new"]
+
+
+def test_the_history_import_now_joins_works_that_finished_before_july_2026():
+    from scripts.import_mospi_history import codes_for
+    # Dornala to Kunta Junction (#601): the December 2025 report prints 618062 with no old code.
+    assert "N24002147" in codes_for({"code": "618062", "legacy_code": None})
+    # Rampachodavaram to Koyyuru (#571): matched on cost to the paisa; MoSPI prints an older code.
+    assert "N24001954" in codes_for({"code": "618145", "legacy_code": "N24001263"})
