@@ -273,7 +273,10 @@ export type SummitReport = {
     /** one: no other report prints it. agree: other reports print the same amount. differ: they print a different amount or place. */
     check: 'one' | 'agree' | 'differ'
     /** One of eight groups for colour and filtering on the dashboard; 'other' when the report names none that fits. */
-    sector: string }[]
+    sector: string
+    /** The same company's dated steps outside the summit (investment board, Cabinet), each as one report printed it,
+     *  oldest first. side says whether it fell before or after the summit; the test checks it against the dates. */
+    steps?: { date: string; stage: 'sipb' | 'cabinet'; side: 'before' | 'after'; report: string; words: Bi }[] }[]
   companies_notes?: Bi[]
   /** Sources we tried and could not read, said on the page so a reader knows what is missing. */
   not_read?: Bi[]

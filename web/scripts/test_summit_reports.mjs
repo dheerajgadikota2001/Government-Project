@@ -148,6 +148,29 @@ for (const key of keys) {
     if (!['one', 'agree', 'differ'].includes(c.check)) fail(`${key}/${c.name}: check must be one, agree or differ`)
     if ((c.check === 'one') !== !(c.others ?? []).length) fail(`${key}/${c.name}: check "${c.check}" does not fit ${(c.others ?? []).length} other readings`)
   }
+  // A company's steps outside the summit (investment board, Cabinet): each names a report that exists, is dated on or
+  // before the check, sits on the right side of the summit's own dates, and runs oldest first. The side is checked,
+  // not trusted: on 1 Dec 2026 a Cabinet approval first planned as a "later step" turned out to be three days before
+  // the summit. A step that prints an amount must print it the way its words do in both languages.
+  const SUMMIT = JSON.parse(readFileSync(join(web, 'src/data/investments.json'), 'utf8')).summits.find((s) => s.key === key)
+  for (const c of x.companies) {
+    const steps = c.steps ?? []
+    steps.forEach((s, i) => {
+      const at = `${key}/${c.name} step ${s.date}`
+      if (!R.has(s.report)) fail(`${at}: names report ${s.report}, which is not in the list`)
+      if (!['sipb', 'cabinet'].includes(s.stage)) fail(`${at}: stage must be sipb or cabinet`)
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(s.date) || s.date > x.checked) fail(`${at}: date is not a day on or before the check (${x.checked})`)
+      const rep = R.get(s.report)
+      if (rep?.date && s.date > rep.date) fail(`${at}: the step is dated after the report that prints it (${rep.date})`)
+      if (!SUMMIT) fail(`${key}: no summit dates in investments.json to place the steps against`)
+      else {
+        const side = s.date < SUMMIT.start_date ? 'before' : s.date > SUMMIT.end_date ? 'after' : 'during'
+        if (side !== s.side) fail(`${at}: marked ${s.side}, but the summit ran ${SUMMIT.start_date} to ${SUMMIT.end_date}, so it is ${side}`)
+      }
+      if (i && steps[i - 1].date > s.date) fail(`${key}/${c.name}: steps are not oldest first`)
+      bi(`${at} words`, s.words)
+    })
+  }
   const SECT = ['manufacturing', 'energy', 'digital', 'vehicles', 'chemicals', 'food', 'defence', 'other']
   for (const c of x.companies) if (!SECT.includes(c.sector)) fail(`${key}/${c.name}: sector ${c.sector} is not one of the eight`)
   for (const sc of x.sectors ?? []) for (const r of sc.rows) if (!SECT.includes(r.sector)) fail(`${key}/sectors/${sc.id}/${r.name.en}: sector ${r.sector} is not one of the eight`)

@@ -38,6 +38,15 @@ def dump(name, obj):
     if moved:
         text = text.replace(CAG_OLD, CAG_NEW)
         print(f'{name}: {moved} CAG file address(es) moved to the current file store')
+    # APSDPS rebuilt its site in November 2026 and every file moved to /assets/documents/. The old
+    # addresses answer 404. The register may still list them: papers no longer on the site are kept,
+    # never deleted. Any other file holding one means a seed was not updated, and on 1 Dec 2026 that is
+    # exactly how a dead Socio Economic Survey link came back. Stop here instead of shipping it.
+    if name != 'register_papers':
+        dead = re.findall(r'https://apsdps\.ap\.gov\.in/(?:publications|Policies)/[^"]*', text)
+        if dead:
+            sys.exit(f'{name}: {len(dead)} old APSDPS address(es), first {dead[0]}. '
+                     'Fix the seed in backend/seed to the /assets/documents/ address and redeploy the API.')
     with open(f'{OUT}/{name}.json', 'w', encoding='utf-8') as f:
         f.write(text)
     print(name, os.path.getsize(f'{OUT}/{name}.json') // 1024, 'KB')
@@ -240,9 +249,13 @@ water = {
     ],
 }
 
-# Newspaper reports, read on 17 October 2026. Summaries are ours, in plain words.
-# Their figures are claims: they never feed a government figure.
+# Newspaper reports, the first ten read on 17 October 2026 and p11 on 1 December 2026. Summaries are ours, in
+# plain words. Their figures are claims: they never feed a government figure. Newest first.
 press = [
+    {'id': 'p11', 'paper': 'M9 News', 'date': '2026-11-22',
+     'url': 'https://www.m9.news/politics/polavaram-project-june-2027-completion/',
+     'summary': 'Gap-1 of the main dam is 584 metres long, with about 6 of 12.83 lakh cubic metres of work left; Gap-2 is nearly 1.7 km long, with nearly 33 of 61.52 lakh cubic metres left, the site reports. The Gap-2 clay reach designs have in-principle approval, and final clearance from the Central Water Commission was expected by the end of November. We found no report of that clearance by 1 December.',
+     'figures': [{'kind': 'deadline', 'label': 'First phase, dedicated to the nation', 'target': '2027-06', 'prec': 'month'}]},
     {'id': 'p1', 'paper': 'Swarajya', 'date': '2026-10-15',
      'url': 'https://swarajyamag.com/news-brief/andhra-pradeshs-polavaram-project-crosses-90-per-cent-physical-progress-major-works-targeted-for-june-2027-completion',
      'summary': 'A presentation for a 12 October review at the Union Jal Shakti Ministry put physical progress at 90.1% for September 2026, land acquisition at 95.6% and resettlement at 51.9%, the magazine reports, citing The New Indian Express.',
@@ -322,6 +335,7 @@ POL_TE = {
     # newspaper figures
     'Physical progress, September 2026': 'భౌతిక పురోగతి, 2026 సెప్టెంబర్',
     'Gap II embankments': 'గ్యాప్ II కట్టలు',
+    'First phase, dedicated to the nation': 'మొదటి దశ, జాతికి అంకితం',
     'Works complete, as the Chief Minister put it in July 2026': 'పూర్తయిన పనులు, 2026 జూలైలో ముఖ్యమంత్రి చెప్పినట్లు',
     'Completion': 'పూర్తి',
     'Dam, earliest date given': 'డ్యామ్, చెప్పిన తొలి తేదీ',
@@ -332,6 +346,7 @@ POL_TE = {
     'Complete, as reported in November 2019': 'పూర్తయినది, 2019 నవంబర్‌లో రాసినట్లు',
 }
 PRESS_TE = {
+    'p11': 'ప్రధాన డ్యామ్ గ్యాప్-1 పొడవు 584 మీటర్లు; 12.83 లక్షల క్యూబిక్ మీటర్ల పనిలో సుమారు 6 మిగిలి ఉంది. గ్యాప్-2 పొడవు దాదాపు 1.7 కి.మీ.; 61.52 లక్షల క్యూబిక్ మీటర్లలో దాదాపు 33 మిగిలి ఉంది అని ఆ సైట్ రాసింది. గ్యాప్-2 క్లే రీచ్ డిజైన్లకు సూత్రప్రాయ ఆమోదం వచ్చింది; కేంద్ర జల సంఘం తుది అనుమతి నవంబర్ చివరికి వస్తుందని ఆశించారు. డిసెంబర్ 1 నాటికి ఆ అనుమతి వచ్చినట్లు ఏ నివేదికా మాకు కనిపించలేదు.',
     'p1': 'కేంద్ర జలశక్తి మంత్రిత్వ శాఖలో అక్టోబర్ 12 సమీక్ష కోసం చేసిన ప్రెజెంటేషన్, 2026 సెప్టెంబర్ నాటికి భౌతిక పురోగతి 90.1%, భూసేకరణ 95.6%, పునరావాసం 51.9% అని చూపిందని ఆ పత్రిక రాసింది. ది న్యూ ఇండియన్ ఎక్స్‌ప్రెస్‌ను ఆధారంగా పేర్కొంది.',
     'p2': 'నలుగురు అంతర్జాతీయ నిపుణులు ఎర్త్ కమ్ రాక్ ఫిల్ (మట్టి, రాళ్ల) డ్యామ్ పనులను పరిశీలించారని పత్రిక రాసింది. అక్టోబర్ 17 వరకు వారు పనులను పర్యవేక్షించాల్సి ఉంది.',
     'p3': 'పోలవరం ప్రాజెక్టు అథారిటీ బృందం ఎర్త్ కమ్ రాక్ ఫిల్ డ్యామ్‌లోని రెండు గ్యాప్‌లను పరిశీలించి, పనులు వేగవంతం చేయాలని కోరిందని పత్రిక రాసింది.',
@@ -380,7 +395,7 @@ polavaram = {
     'money': money,
     'water': water,
     'press': press,
-    'press_read_on': '2026-10-17',
+    'press_read_on': '2026-12-01',
 }
 dump('polavaram', polavaram)
 

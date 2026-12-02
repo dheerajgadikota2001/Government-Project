@@ -221,6 +221,28 @@ const CHECK = {
   one: { en: 'One paper', te: 'ఒకే పత్రిక', sym: '1', cls: 'border-dashed border-foreground/30 text-muted-foreground' },
 } as const
 
+/** A company's dated steps outside the summit, oldest first, always visible: an approval is the point where a
+ *  promise moves towards a factory, so it must not hide behind a tap. Each step names the paper that printed it. */
+const STAGE = {
+  sipb: { en: 'Investment board', te: 'పెట్టుబడుల మండలి' },
+  cabinet: { en: 'State Cabinet', te: 'రాష్ట్ర మంత్రివర్గం' },
+} as const
+function Steps({ steps, w }: { steps: NonNullable<Co['steps']>; w: W }) {
+  const { te, tr, pick, when, by } = w
+  return (
+    <ul className="mt-1.5 space-y-1 pl-[18px]" aria-label={tr('Other steps reported', 'నివేదికల్లో ఇతర దశలు')}>
+      {steps.map((s) => (
+        <li key={`${s.date}-${s.stage}`} className="text-[12.5px] leading-snug">
+          <span className="mr-1.5 inline-block rounded-full border border-border px-2 py-px text-[11.5px] font-semibold text-foreground/80">
+            {s.side === 'before' ? tr('Before the summit', 'సదస్సుకు ముందు') : tr('After the summit', 'సదస్సు తర్వాత')}
+          </span>
+          <b>{te ? STAGE[s.stage].te : STAGE[s.stage].en}, {when(s.date)}</b>: <span className="tnum">{pick(s.words)}</span> <span className="text-muted-foreground">· {by(s.report)}</span>
+        </li>
+      ))}
+    </ul>
+  )
+}
+
 function Scorecard({ x, w, others }: { x: SummitReport; w: W; others: (c: Co) => React.ReactNode }) {
   const { te, tr, pick, money, by } = w
   const [sector, setSector] = React.useState<Sector | 'all'>('all')
@@ -258,6 +280,7 @@ function Scorecard({ x, w, others }: { x: SummitReport; w: W; others: (c: Co) =>
               <div className="min-w-0">
                 <div className="flex items-center gap-2 text-[15px] font-semibold leading-snug"><Dot s={c.sector} /><span lang="en">{c.name}</span></div>
                 <div className="pl-[18px] text-[12.5px] leading-snug text-muted-foreground">{pick(c.what)}{c.place ? <> · <span lang="en">{c.place}</span></> : null}{c.day ? <> · {tr(`Day ${c.day}`, c.day === 1 ? 'మొదటి రోజు' : 'రెండో రోజు')}</> : null} · {by(c.report)}</div>
+                {c.steps?.length ? <Steps steps={c.steps} w={w} /> : null}
               </div>
               <div className="min-w-0">
                 <div className="flex items-baseline justify-between gap-3"><b className="text-[16px] tnum" lang={te ? 'te' : undefined}>{money(c.crore)}</b>{c.jobs ? <span className="text-[12.5px] text-muted-foreground tnum">{tr(`${num(c.jobs, 0)} jobs`, `${num(c.jobs, 0)} ఉద్యోగాలు`)}</span> : null}</div>

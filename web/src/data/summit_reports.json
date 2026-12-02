@@ -1,7 +1,7 @@
 {
  "_about": "What was reported about one investment summit, report by report, before the state publishes its own paper. Every figure here is copied as printed, with the report, its date, who it names as the speaker, and a short quote. Nothing is added up or worked out. scripts/test_summit_reports.mjs holds every entry to these rules. When the state publishes its own total, the summit's own record (backend/seed/summits_seed.json) changes to it and this file stays as the record of what was reported first.",
  "ps2026": {
-  "checked": "2026-11-24",
+  "checked": "2026-12-01",
   "headline": {
    "en": "The Chief Minister told reporters that 109 MoUs worth ₹9,02,434 crore were signed at the summit on 12 and 13 November. With 194 MoUs from regional meetings in October, he put the total at 303 MoUs worth ₹9,88,957 crore. These are promises, not money spent, and no state paper has published them yet.",
    "te": "నవంబర్ 12, 13 తేదీల్లో జరిగిన సదస్సులో ₹9,02,434 కోట్ల విలువైన 109 ఎంఓయూలు జరిగాయని ముఖ్యమంత్రి విలేకరులకు చెప్పారు. అక్టోబర్‌లో జరిగిన ప్రాంతీయ సమావేశాల 194 ఎంఓయూలతో కలిపి మొత్తం 303 ఎంఓయూలు, ₹9,88,957 కోట్లు అని ఆయన చెప్పారు. ఇవి హామీలు, ఖర్చు చేసిన డబ్బు కాదు. ఏ రాష్ట్ర పత్రంలోనూ ఇవి ఇంకా ప్రచురించలేదు."
@@ -391,6 +391,110 @@
      "te": "రెండో రోజు పర్యాటక మంత్రి"
     },
     "quote": "secured tourism investment commitments worth ₹1,196 crore through 10 memoranda"
+   },
+   {
+    "id": "hans_pre",
+    "outlet": "The Hans India",
+    "byline": "K Varaprasada Rao",
+    "date": "2026-11-13",
+    "kind": "press",
+    "url": "https://www.thehansindia.com/news/cities/visakhapatnam/cm-naidu-bats-for-law-to-protect-investors-1141598",
+    "speaker": {
+     "en": "The Chief Minister, in a presentation at the summit",
+     "te": "సదస్సులో ముఖ్యమంత్రి ఇచ్చిన ప్రజెంటేషన్"
+    },
+    "quote": "Ahead of the summit, the state had received 714 project proposals involving Rs 22.60 lakh crore investments."
+   },
+   {
+    "id": "dc_pipe",
+    "outlet": "Deccan Chronicle",
+    "byline": "Aruna",
+    "date": "2026-11-12",
+    "kind": "press",
+    "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cii-summit-ap-investments-to-touch-3249-lakh-crore-investor-protection-law-planned-2003886",
+    "speaker": {
+     "en": "The reporter, on the Chief Minister's figures at the summit",
+     "te": "సదస్సులో ముఖ్యమంత్రి అంకెలపై విలేకరి"
+    },
+    "quote": "Andhra Pradesh's investment pipeline is set to touch ₹32.49 lakh crore"
+   },
+   {
+    "id": "dc_pre",
+    "outlet": "Deccan Chronicle (PTI)",
+    "byline": "PTI",
+    "date": "2026-11-11",
+    "kind": "press",
+    "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cii-partnership-summit-to-kick-off-in-andhra-on-nov-12-2003436",
+    "speaker": {
+     "en": "The state government, before the summit, in a PTI report",
+     "te": "సదస్సుకు ముందు రాష్ట్ర ప్రభుత్వం; పీటీఐ నివేదిక"
+    },
+    "quote": "The government said 272 projects worth Rs 6 lakh crore had commenced operations"
+   },
+   {
+    "id": "hans_n30",
+    "outlet": "The Hans India",
+    "byline": "K Varaprasada Rao",
+    "date": "2026-11-30",
+    "kind": "press",
+    "url": "https://www.thehansindia.com/news/cities/amaravati/rs-3249l-cr-bet-post-cii-partnership-summit-2026-naidu-with-a-fire-in-the-belly-nudges-ap-towards-an-industrial-revolution-1147012",
+    "speaker": {
+     "en": "The reporter, citing a government project status assessment",
+     "te": "ప్రభుత్వ ప్రాజెక్టు స్థితి అంచనాను ఉటంకిస్తూ విలేకరి"
+    },
+    "quote": "the state has received investment proposals worth Rs 32.49 lakh crore across 714 projects since June 2024"
+   },
+   {
+    "id": "ent",
+    "outlet": "Entrepreneur India",
+    "byline": "Entrepreneur Staff",
+    "date": "2026-11-12",
+    "kind": "press",
+    "url": "https://india.entrepreneur.com/business-news/kia-india-to-invest-usd-2-bn-in-second-plant-in-ap",
+    "speaker": {
+     "en": "The reporter, on Kia India's announcement",
+     "te": "కియా ఇండియా ప్రకటనపై విలేకరి"
+    },
+    "quote": "Our second manufacturing plant marks a significant new chapter, strengthening our ability"
+   },
+   {
+    "id": "hans_sipb",
+    "outlet": "The Hans India",
+    "byline": "K Varaprasada Rao",
+    "date": "2026-11-25",
+    "kind": "press",
+    "url": "https://www.thehansindia.com/news/cities/amaravati/sipb-okays-rs-88392-cr-investment-proposals-1145476",
+    "speaker": {
+     "en": "The reporter, on the State Investment Promotion Board meeting of 24 November",
+     "te": "నవంబర్ 24 రాష్ట్ర పెట్టుబడుల ప్రోత్సాహక మండలి సమావేశంపై విలేకరి"
+    },
+    "quote": "Kia India has proposed an investment of Rs 19,000 crore in Sri Sathya Sai district, with 12,000 jobs."
+   },
+   {
+    "id": "etv_cab",
+    "outlet": "ETV Bharat",
+    "byline": "ETV Bharat English Team",
+    "date": "2026-11-28",
+    "kind": "press",
+    "url": "https://www.etvbharat.com/en/business/andhra-cabinet-clears-jsw-infra-to-operate-ramayapatnam-port-approves-kia-adani-investments-enn26112802079",
+    "speaker": {
+     "en": "The reporter, on the Cabinet meeting of Friday 27 November",
+     "te": "శుక్రవారం నవంబర్ 27 మంత్రివర్గ సమావేశంపై విలేకరి"
+    },
+    "quote": "The project is estimated to bring in investments totaling Rs 19,000 crore"
+   },
+   {
+    "id": "dc_cab",
+    "outlet": "Deccan Chronicle",
+    "byline": "MD Ilyas",
+    "date": "2026-11-10",
+    "kind": "press",
+    "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cabinet-clears-over-30-agenda-items-2003293",
+    "speaker": {
+     "en": "The reporter, on the Cabinet meeting of Tuesday 10 November",
+     "te": "మంగళవారం నవంబర్ 10 మంత్రివర్గ సమావేశంపై విలేకరి"
+    },
+    "quote": "M/s Epack Data Centre Solutions Pvt Ltd secured the approval to set up a manufacturing unit"
    }
   ],
   "figures": [
@@ -1012,10 +1116,39 @@
        "en": "₹19,000 crore, 12,000 jobs, Penukonda, which it places in Anantapur district",
        "te": "₹19,000 కోట్లు, 12,000 ఉద్యోగాలు, పెనుకొండ; అనంతపురం జిల్లాలో అని పేర్కొంది"
       }
+     },
+     {
+      "report": "ent",
+      "words": {
+       "en": "USD 2 billion with its supplier partners, about 12,000 direct and indirect jobs, 2 lakh vehicles a year",
+       "te": "సరఫరా భాగస్వాములతో 2 బిలియన్ డాలర్లు, సుమారు 12,000 ప్రత్యక్ష, పరోక్ష ఉద్యోగాలు, ఏడాదికి 2 లక్షల వాహనాలు"
+      }
      }
     ],
     "check": "differ",
-    "sector": "vehicles"
+    "sector": "vehicles",
+    "steps": [
+     {
+      "date": "2026-11-24",
+      "stage": "sipb",
+      "side": "after",
+      "report": "hans_sipb",
+      "words": {
+       "en": "24th meeting: ₹19,000 crore, 12,000 jobs, Sri Sathya Sai district",
+       "te": "24వ సమావేశం: ₹19,000 కోట్లు, 12,000 ఉద్యోగాలు, శ్రీ సత్యసాయి జిల్లా"
+      }
+     },
+     {
+      "date": "2026-11-27",
+      "stage": "cabinet",
+      "side": "after",
+      "report": "etv_cab",
+      "words": {
+       "en": "approved the MoU and a second plant at Erramanchi, Penukonda mandal: ₹19,000 crore, 12,000 jobs",
+       "te": "ఎంఓయూకి, పెనుకొండ మండలం ఎర్రమంచిలో రెండో ప్లాంట్‌కు ఆమోదం: ₹19,000 కోట్లు, 12,000 ఉద్యోగాలు"
+      }
+     }
+    ]
    },
    {
     "name": "Rashmi Metallurgical Industry",
@@ -1681,14 +1814,26 @@
     "place": null,
     "district": null,
     "what": {
-     "en": "Data centre",
-     "te": "డేటా సెంటర్"
+     "en": "Parts for data centres (a factory, not a data centre)",
+     "te": "డేటా సెంటర్ల విడిభాగాలు (తయారీ యూనిట్, డేటా సెంటర్ కాదు)"
     },
     "day": 2,
     "report": "m9",
     "others": [],
     "check": "one",
-    "sector": "digital"
+    "sector": "digital",
+    "steps": [
+     {
+      "date": "2026-11-10",
+      "stage": "cabinet",
+      "side": "before",
+      "report": "dc_cab",
+      "words": {
+       "en": "approved a unit making modular parts for data centres at Rambilli, Anakapalli district: ₹570.20 crore, 2,565 jobs",
+       "te": "అనకాపల్లి జిల్లా రాంబిల్లిలో డేటా సెంటర్ల మాడ్యులర్ విడిభాగాల యూనిట్‌కు ఆమోదం: ₹570.20 కోట్లు, 2,565 ఉద్యోగాలు"
+      }
+     }
+    ]
    },
    {
     "name": "Bellatrix Aerospace",
@@ -1983,6 +2128,18 @@
      {
       "crore": 2260000,
       "amount": {
+       "en": "₹22.60 lakh crore",
+       "te": "₹22.60 లక్షల కోట్లు"
+      },
+      "report": "hans_pre",
+      "words": {
+       "en": "714 project proposals, ₹22.60 lakh crore, \"ahead of the summit\"",
+       "te": "714 ప్రాజెక్టు ప్రతిపాదనలు, ₹22.60 లక్షల కోట్లు, \"సదస్సుకు ముందు\""
+      }
+     },
+     {
+      "crore": 2260000,
+      "amount": {
        "en": "₹22.6 lakh crore",
        "te": "₹22.6 లక్షల కోట్లు"
       },
@@ -2077,11 +2234,36 @@
    {
     "id": "producing",
     "label": {
-     "en": "Producing, with people at work",
-     "te": "ఉత్పత్తి మొదలై, ఉద్యోగులు పనిలో ఉన్నవి"
+     "en": "Started operations",
+     "te": "కార్యకలాపాలు మొదలైనవి"
     },
-    "projects": null,
-    "readings": []
+    "projects": 272,
+    "readings": [
+     {
+      "crore": 600000,
+      "amount": {
+       "en": "₹6 lakh crore",
+       "te": "₹6 లక్షల కోట్లు"
+      },
+      "report": "dc_pre",
+      "words": {
+       "en": "272 projects \"had commenced operations\", ₹6 lakh crore, the government said before the summit",
+       "te": "272 ప్రాజెక్టులు \"కార్యకలాపాలు మొదలుపెట్టాయి\", ₹6 లక్షల కోట్లు అని సదస్సుకు ముందు ప్రభుత్వం చెప్పింది"
+      }
+     },
+     {
+      "crore": 600000,
+      "amount": {
+       "en": "about ₹6 lakh crore",
+       "te": "సుమారు ₹6 లక్షల కోట్లు"
+      },
+      "report": "hans_n30",
+      "words": {
+       "en": "272 projects \"operational\", about ₹6 lakh crore",
+       "te": "272 ప్రాజెక్టులు \"పనిచేస్తున్నాయి\", సుమారు ₹6 లక్షల కోట్లు"
+      }
+     }
+    ]
    }
   ],
   "pipeline_notes": [
@@ -2092,6 +2274,10 @@
    {
     "en": "\"Grounded\" has meant different things in different state papers over the years. The reports do not say which meaning these figures use.",
     "te": "\"గ్రౌండెడ్\" అనే మాటకు రాష్ట్ర పత్రాల్లో ఏళ్లుగా వేర్వేరు అర్థాలు ఉన్నాయి. ఈ అంకెలు ఏ అర్థంలో ఉన్నాయో నివేదికలు చెప్పలేదు."
+   },
+   {
+    "en": "The Hans India of 30 November credits its stage figures to the state government's \"November 2026 project status assessment\". We could not find that paper on any government website. The figure for projects that started operations was first given by the government before the summit.",
+    "te": "నవంబర్ 30 నాటి ద హన్స్ ఇండియా తన దశల అంకెలను రాష్ట్ర ప్రభుత్వ \"2026 నవంబర్ ప్రాజెక్టు స్థితి అంచనా\"కు ఆపాదించింది. ఆ పత్రం ఏ ప్రభుత్వ వెబ్‌సైట్‌లోనూ మాకు దొరకలేదు. కార్యకలాపాలు మొదలైన ప్రాజెక్టుల అంకెను ప్రభుత్వం మొదట సదస్సుకు ముందే ఇచ్చింది."
    }
   ],
   "watch": [
@@ -2109,8 +2295,8 @@
    }
   ],
   "official_check": {
-   "en": "Checked on 24 November 2026: the two Press Information Bureau releases from the summit (12 and 13 November) give no summit total, no state paper with the total or a list of the MoUs has been found, and the state economic development board's website, which opened on 24 November, lists nothing newer than 2017. Every summit figure on this page is therefore a news report, and is marked so.",
-   "te": "2026 నవంబర్ 24న సరిచూశాం: సదస్సు నుంచి వచ్చిన రెండు ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో ప్రకటనలు (నవంబర్ 12, 13) సదస్సు మొత్తం ఇవ్వలేదు; మొత్తం గానీ ఎంఓయూల జాబితా గానీ ఉన్న రాష్ట్ర పత్రం దొరకలేదు; రాష్ట్ర ఆర్థికాభివృద్ధి బోర్డు వెబ్‌సైట్ నవంబర్ 24న తెరుచుకుంది, కానీ 2017 తర్వాతి ఏదీ అందులో లేదు. అందుకే ఈ పేజీలోని సదస్సు అంకెలన్నీ వార్తా నివేదికలవి, అలాగే గుర్తించాం."
+   "en": "Checked on 1 December 2026: the two Press Information Bureau releases from the summit (12 and 13 November) give no summit total, and no state paper with the total, a list of the MoUs, or the decisions of the investment board (24 November) or the Cabinet (10 and 27 November) has been found. The Hans India of 25 November says the government did not release the board's decisions because the election code for local body polls is in force. Every summit figure on this page is therefore a news report, and is marked so.",
+   "te": "2026 డిసెంబర్ 1న సరిచూశాం: సదస్సు నుంచి వచ్చిన రెండు ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో ప్రకటనలు (నవంబర్ 12, 13) సదస్సు మొత్తం ఇవ్వలేదు; మొత్తం, ఎంఓయూల జాబితా, పెట్టుబడుల మండలి (నవంబర్ 24) లేదా మంత్రివర్గం (నవంబర్ 10, 27) నిర్ణయాలు ఉన్న రాష్ట్ర పత్రం దొరకలేదు. స్థానిక సంస్థల ఎన్నికల నియమావళి అమల్లో ఉన్నందున మండలి నిర్ణయాలను ప్రభుత్వం విడుదల చేయలేదని నవంబర్ 25 నాటి ద హన్స్ ఇండియా పేర్కొంది. అందుకే ఈ పేజీలోని సదస్సు అంకెలన్నీ వార్తా నివేదికలవి, అలాగే గుర్తించాం."
   },
   "sectors": [
    {
@@ -2539,11 +2725,18 @@
        "en": "₹19,000 crore",
        "te": "₹19,000 కోట్లు"
       }
+     },
+     {
+      "report": "ent",
+      "words": {
+       "en": "USD 2 billion, by Kia and its supplier partners together",
+       "te": "కియా, దాని సరఫరా భాగస్వాములు కలిసి 2 బిలియన్ డాలర్లు"
+      }
      }
     ],
     "note": {
-     "en": "Every report gives 12,000 jobs and 2 lakh more vehicles a year. Yo! Vizag names Anantapur district; Penukonda has been in Sri Sathya Sai district since April 2022, when that district was formed from Anantapur.",
-     "te": "ప్రతి నివేదికా 12,000 ఉద్యోగాలు, ఏడాదికి 2 లక్షల వాహనాలు అదనం అని చెప్పింది. యో! వైజాగ్ అనంతపురం జిల్లా అంది; 2022 ఏప్రిల్‌లో అనంతపురం నుంచి శ్రీ సత్యసాయి జిల్లా ఏర్పడినప్పటి నుంచి పెనుకొండ ఆ జిల్లాలో ఉంది."
+     "en": "Every report gives 12,000 jobs and 2 lakh more vehicles a year. Yo! Vizag names Anantapur district; Penukonda has been in Sri Sathya Sai district since April 2022, when that district was formed from Anantapur. Entrepreneur India gives the figure in dollars and calls the 12,000 jobs direct and indirect. After the summit, the investment board and the Cabinet used ₹19,000 crore (see the company's other steps).",
+     "te": "ప్రతి నివేదికా 12,000 ఉద్యోగాలు, ఏడాదికి 2 లక్షల వాహనాలు అదనం అని చెప్పింది. యో! వైజాగ్ అనంతపురం జిల్లా అంది; 2022 ఏప్రిల్‌లో అనంతపురం నుంచి శ్రీ సత్యసాయి జిల్లా ఏర్పడినప్పటి నుంచి పెనుకొండ ఆ జిల్లాలో ఉంది. ఎంటర్‌ప్రెన్యూర్ ఇండియా అంకెను డాలర్లలో ఇచ్చింది, 12,000 ఉద్యోగాలను ప్రత్యక్ష, పరోక్ష ఉద్యోగాలు అంది. సదస్సు తర్వాత పెట్టుబడుల మండలి, మంత్రివర్గం ₹19,000 కోట్లు అన్నాయి (కంపెనీ ఇతర దశలు చూడండి)."
     }
    },
    {
@@ -2824,6 +3017,47 @@
      "en": "One report prints two amounts for the same MoU and does not say why. We show both.",
      "te": "ఒకే నివేదిక ఒకే ఎంఓయూకు రెండు మొత్తాలు ముద్రించింది, ఎందుకో చెప్పలేదు. రెండూ చూపుతున్నాం."
     }
+   },
+   {
+    "id": "since_june",
+    "subject": {
+     "en": "What the count since June 2024 includes",
+     "te": "2024 జూన్ నుంచి లెక్కలో ఏమున్నాయి"
+    },
+    "readings": [
+     {
+      "report": "hans_pre",
+      "words": {
+       "en": "714 proposals, ₹22.60 lakh crore, \"ahead of the summit\"; with the summit, cumulative proposals \"to Rs 32.49 lakh crore\"",
+       "te": "714 ప్రతిపాదనలు, ₹22.60 లక్షల కోట్లు, \"సదస్సుకు ముందు\"; సదస్సుతో కలిపి మొత్తం ప్రతిపాదనలు \"₹32.49 లక్షల కోట్లకు\""
+      }
+     },
+     {
+      "report": "dc_pipe",
+      "words": {
+       "en": "₹22.60 lakh crore of proposals since June 2024; with this summit's 303 MoUs the pipeline is \"set to touch ₹32.49 lakh crore\"",
+       "te": "2024 జూన్ నుంచి ₹22.60 లక్షల కోట్ల ప్రతిపాదనలు; ఈ సదస్సు 303 ఎంఓయూలతో \"₹32.49 లక్షల కోట్లకు చేరనుంది\""
+      }
+     },
+     {
+      "report": "tt",
+      "words": {
+       "en": "cumulative investment intent since June 2024 \"has increased to Rs 32.49 lakh crore\"",
+       "te": "2024 జూన్ నుంచి మొత్తం పెట్టుబడి ఆసక్తి \"₹32.49 లక్షల కోట్లకు పెరిగింది\""
+      }
+     },
+     {
+      "report": "hans_n30",
+      "words": {
+       "en": "\"Rs 32.49 lakh crore across 714 projects since June 2024\"",
+       "te": "\"2024 జూన్ నుంచి 714 ప్రాజెక్టుల్లో ₹32.49 లక్షల కోట్లు\""
+      }
+     }
+    ],
+    "note": {
+     "en": "The Hans India of 13 November gives 714 proposals and ₹22.60 lakh crore for the count before the summit. Three reports from the summit days give ₹32.49 lakh crore once this summit's MoUs are included. The same paper's edition of 30 November prints ₹32.49 lakh crore against the 714 projects.",
+     "te": "సదస్సుకు ముందటి లెక్కకు నవంబర్ 13 నాటి ద హన్స్ ఇండియా 714 ప్రతిపాదనలు, ₹22.60 లక్షల కోట్లు అని ఇచ్చింది. ఈ సదస్సు ఎంఓయూలను కలిపితే ₹32.49 లక్షల కోట్లు అని సదస్సు రోజుల మూడు నివేదికలు ఇచ్చాయి. అదే పత్రిక నవంబర్ 30 సంచిక ₹32.49 లక్షల కోట్లను 714 ప్రాజెక్టులకు జత చేసి ముద్రించింది."
+    }
    }
   ],
   "not_read": [
@@ -2888,8 +3122,8 @@
     },
     "pipeline": "proposed",
     "note": {
-     "en": "This counts proposals since June 2024, this summit's included. It is not a figure for the summit alone, so we do not set it against the two figures above.",
-     "te": "ఇది 2024 జూన్ నుంచి వచ్చిన ప్రతిపాదనల లెక్క, ఈ సదస్సువీ కలిపి. ఇది ఒక్క సదస్సు అంకె కాదు, అందుకే పై రెండు అంకెలతో పోల్చలేదు."
+     "en": "This counts proposals made since June 2024, before this summit began. It is not a figure for the summit, so we do not set it against the two figures above. The larger count that adds this summit's MoUs is under \"Where the newspapers disagree\".",
+     "te": "ఇది 2024 జూన్ నుంచి, ఈ సదస్సు మొదలవక ముందు వచ్చిన ప్రతిపాదనల లెక్క. ఇది సదస్సు అంకె కాదు, అందుకే పై రెండు అంకెలతో పోల్చలేదు. ఈ సదస్సు ఎంఓయూలను కూడా కలిపిన పెద్ద లెక్క \"పత్రికలు ఎక్కడ విభేదించాయి\" విభాగంలో ఉంది."
     }
    }
   },

@@ -354,8 +354,8 @@ function Heard() {
   const { te, tr, day } = useWords()
   return (
     <Section eyebrow={tr('Figures you may hear', 'మీరు వినే అంకెలు')} title={te ? <Te>పత్రికలు ఏం రాశాయి</Te> : 'What newspapers have reported'} te={te ? undefined : 'పత్రికలు చెప్పినవి'}
-      lede={tr(<>Newspaper reports, read on {dateLong(pol.press_read_on)}. Each is a claim, not a record: compare it with the government papers above. The summaries are ours, in plain words.</>,
-        <>{dateTe(pol.press_read_on)}న చదివిన పత్రికల వార్తలు. ప్రతిదీ ఒక మాట మాత్రమే, రికార్డు కాదు: పై ప్రభుత్వ పత్రాలతో పోల్చి చూడండి. సారాంశాలు మావి, సులువైన మాటల్లో.</>)}>
+      lede={tr(<>Newspaper reports; the newest was read on {dateLong(pol.press_read_on)}. Each is a claim, not a record: compare it with the government papers above. The summaries are ours, in plain words.</>,
+        <>పత్రికల వార్తలు; తాజాది {dateTe(pol.press_read_on)}న చదివాం. ప్రతిదీ ఒక మాట మాత్రమే, రికార్డు కాదు: పై ప్రభుత్వ పత్రాలతో పోల్చి చూడండి. సారాంశాలు మావి, సులువైన మాటల్లో.</>)}>
       <div className="grid gap-4 md:grid-cols-2">
         {pol.press.map((n: any) => (
           <article key={n.id} className="flex flex-col rounded-xl border border-dashed border-foreground/30 bg-card p-5">
