@@ -325,6 +325,7 @@ function Footer() {
         <div className="mx-auto flex max-w-[1240px] flex-wrap items-center justify-between gap-x-6 gap-y-1.5 py-4 text-[13px] text-muted-foreground" style={gutter}>
           <span>{tr('AP Fact Check by Dheeco', 'AP Fact Check, Dheeco రూపొందించింది')}</span>
           <a href="https://dheeco.com" target="_blank" rel="noopener noreferrer" className="font-medium text-foreground/80 underline underline-offset-4 hover:text-foreground">{tr('Visit dheeco.com', 'dheeco.com చూడండి')}</a>
+          <a href="https://strata.dheeco.com" target="_blank" rel="noopener noreferrer" className="font-medium text-foreground/80 underline underline-offset-4 hover:text-foreground">{tr('Also by Dheeco: Strata, AI news', 'Dheeco నుండి మరొకటి: Strata, AI వార్తలు')}</a>
         </div>
       </div>
     </footer>

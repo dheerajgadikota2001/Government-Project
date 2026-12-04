@@ -227,7 +227,7 @@ function body(p, lang) {
       <p class="pre-lede">${esc(p.description[lang])}</p>
       ${p.lines.length ? `<ul>${p.lines.map((l) => line(l, lang)).join('')}</ul>` : ''}
       <p class="pre-note" data-nosnippet>${p.note ? esc(p.note[lang]) : lang === 'te' ? 'ఇక్కడ ప్రతి అంకె ప్రభుత్వ పత్రం నుంచే, ఆ పత్రానికి లింకుతో.' : 'Every number here is from a government paper, with the paper linked.'}</p>
-      <nav class="pre-nav">${nav} · <a href="https://dheeco.com/">${lang === 'te' ? 'AP Fact Check, Dheeco రూపొందించింది' : 'AP Fact Check by Dheeco'}</a></nav>
+      <nav class="pre-nav">${nav} · <a href="https://dheeco.com/">${lang === 'te' ? 'AP Fact Check, Dheeco రూపొందించింది' : 'AP Fact Check by Dheeco'}</a> · <a href="https://strata.dheeco.com/">${lang === 'te' ? 'Dheeco నుండి మరొకటి: Strata, AI వార్తలు' : 'Also by Dheeco: Strata, AI news'}</a></nav>
     </main>`
 }
 
