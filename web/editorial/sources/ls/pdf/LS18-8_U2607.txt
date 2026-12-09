@@ -1,0 +1,348 @@
+source: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2607_H9nbV6.pdf?source=lsapps
+read: 2026-12-09 by scripts/fetch_quote_sources.py, pdftotext -raw, pdftotext -layout
+
+===== pdftotext -raw =====
+GOVERNMENT OF INDIA
+MINISTRY OF FISHERIES, ANIMAL HUSBANDRY AND DAIRYING
+DEPARTMENT OF FISHERIES
+LOK SABHA
+UNSTARRED QUESTION NO. 2607
+ANSWERED ON 04/08/2026
+FISHING HARBOUR DEVELOPMENT
+2607. SHRI P V MIDHUN REDDY:
+Will the Minister of FISHERIES, ANIMAL HUSBANDRY AND DAIRYING be pleased to state:
+(a) the current physical progress and status of the five fishing harbour projects sanctioned under the
+Sagarmala programme, specifically Juvvaladinne, Uppada, Nizampatnam and Machilipatnam in
+Andhra Pradesh;
+(b) the status of Phase-2 projects at Budigatlapalem, Pudimadaka and Kothapatnam in Andhra
+Pradesh;
+(c) the current status of fishing harbour and fish landing centre projects in Andhra Pradesh;
+(d) the Central assistance sanctioned and released under PMMSY and the status of the remaining
+proposed projects; and
+(e) the operational status of the Visakhapatnam fishing harbour upgrade, including the current vessel
+handling capacity, number of active beneficiaries and the commissioning status of international-
+standard landing and auctioning facilities?
+ANSWER
+THE MINISTER OF FISHERIES, ANIMAL HUSBANDRY AND DAIRYING
+(SHRI RAJIV RANJAN SINGH ALIAS LALAN SINGH)
+(a) to (e) The Department of Fisheries, Government of India has approved fisheries projects at a total
+cost of Rs 2328.89 Crore in State of Andhra Pradesh under Central Sponsored Scheme Component of
+Pradhan Mantri Matsya Sampada Yojana (PMMSY) with central share of Rs 681.38 Crore and an
+amount of Rs 462.56 crore has already been released to the Government of Andhra Pradesh under the
+PMMSY. The approved projects include 4 project of development of fishing harbours namely at
+Pudimadaka, Budgatlapalem, Kothapathnam and Kakinada, 1 project of modernization of
+Visakhapatnam fishing harbour and 6 projects of development of fish landing centres namely at
+Rajayyapeta, Chintapalli, Dhondawaka, Rayadaruvu, Bheemili and Uppalanka approved at a total cost
+of Rs 1515.14 Crore in Andhra Pradesh under the Pradhan Mantri Matsya Sampada Yojana.
+The Department of Fisheries, Ministry of Fisheries, Animal Husbandry and Dairying has approved the
+proposal of the Government of Andhra Pradesh in March 2020 for the construction of a fishing
+harbour at Juvvaladinne in SPSR Nellore District of Andhra Pradesh at an estimated cost of Rs. 288.80
+crore with central share of Rs 138.29 Crore under the Centrally Sponsored Scheme (CSS) on Blue
+Revolution: Integrated Development and Management of Fisheries. The project was approved in
+convergence with the Sagarmala Scheme of Ministry of Ports, Shipping and Waterways (MoPSW)
+with equal sharing of the centre share. The Government of Andhra Pradesh has reported that the
+physical progress of project about 97.98% has been achieved and finishing works are in progress.
+The Department of Fisheries, Government of India has approved the proposals of the Government of
+Andhra Pradesh under Fisheries and Aquaculture Infrastructure Development Fund (FIDF) scheme in
+March 2020 for the Construction of 3 Fishing harbours at Uppada at an estimated cost of Rs 289.4
+Crores, Nizampatnam at an estimated cost of Rs 340.78 Crores and Machilipattinam at an estimated
+cost of Rs 252 Crores.
+The details of sanctioned cost with current status of various fishing harbour and fish landing centre
+project approved under the PMMSY and FIDF are furnished at Annexure-I.
+The Department of Fisheries, Government of India has approved the project of “Modernization and
+Upgradation of Visakhapatnam Fishing Harbour” at a cost of Rs 178.51 Crore under central sector
+component of the PMMSY in convergence with Sagarmala Scheme of Ministry of Ports, Shipping and
+Waterways (MoPSW). The project is implemented by Visakhapatnam Port Authority and it is reported
+that about 53.75% progress is achieved and that the project is scheduled to be completed by
+31.03.2027. The existing vessel handling capacity of the fishing harbour is 400 mechanized fishing
+vessels. Upon completion, the modernization project is expected to directly and indirectly benefit
+around 10,000 fishermen by providing improved fish landing, handling, auctioning and post-harvest
+infrastructure.
+The remaining proposal of Government of Andhra Pradesh for Development of Smart and Integrated
+Fishing Harbour at Kakinada in Andhra Pradesh was approved by Department of Fisheries,
+Government of India in June, 2026 at an estimated cost of Rs 72.42 Crore under the PMMSY.
+*****
+Annexure-I
+Statement referred to in reply to part (a) to (e) of the Lok Sabha Unstarred Question No. 2607
+for answer on 04.08.2026 put in by Shri P V Midhun Reddy, Hon’ble Member of Parliament,
+Lok Sabha regarding “Fishing Harbour Development” : Details of sanctioned cost with current
+status of various fishing harbour and fish landing centre project approved under PMMSY and
+FIDF:
+Sl.
+No.
+Name of Project Scheme Project
+Cost (Rs in
+Crore)
+Year of
+Approval
+Status
+1. Development of
+Pudimadaka Fishing
+Harbour
+PMMSY 387 2022-23 Work is under formulation
+stage by State Government. It is
+reported that the Government of
+Andhra Pradesh is exploring the
+possibility of Development of
+Pudimadaka Fishing Harbour
+along with coastal cargo berth
+in Anakapalli District on
+Public-Private Partnership
+Mode.
+2. Development of
+Budugatlapalem
+Fishing Harbour
+PMMSY 386.2 2022-23 The estimates of
+Budugatlapalem Fishing
+Harbour are under revision by
+State Government as per new
+Schedule of Rates (SoR) 2026–
+27.
+3. Development of
+Kothapatnam
+Fishing Harbour
+PMMSY 364 2022-23 The estimates of Kothapatnam
+Fishing Harbour are under
+revision by State Government
+as per new Schedule of Rates
+(SoR) 2026–27.
+4. Development of
+Smart and
+Integrated Fishing
+Harbour at
+Kakinada
+PMMSY 72.42 2026-27 Work is in pre-tendering stage.
+5. Modernization and
+up-gradation of
+Vishakapatnam
+Fishing Harbour
+PMMSY 178.51 2021-22 Physical Progress of work is
+53.75%.
+6. Development of
+Rajayyapeta Fish
+Landing Centre
+PMMSY 24.77 2021-22 Work awarded to agency and is
+in progress.
+7. Development of
+Chintapalli Fish
+Landing Centre.
+PMMSY 23.74 2021-22 Work awarded to agency and is
+in progress.
+8. Development of
+Dhondawaka Fish
+Landing Centre.
+PMMSY 23.90 2022-23 Work awarded to agency and is
+in progress.
+9. Development of
+Rayadaruvu Fish
+PMMSY 23.90 2022-23 The estimates of works are
+under revision by State
+Sl.
+No.
+Name of Project Scheme Project
+Cost (Rs in
+Crore)
+Year of
+Approval
+Status
+Landing Centre. Government as per new
+Schedule of Rates (SoR) 2026–
+27.
+10. Development of
+Bheemili Fish
+Landing Centre.
+PMMSY 24.86 2021-22 The estimates of works are
+under revision by State
+Government as per new
+Schedule of Rates (SoR) 2026–
+27.
+11. Development of
+Uppalanka Fish
+Landing Centre.
+PMMSY 5.74 2022-23 The estimates of works are
+under revision by State
+Government as per new
+Schedule of Rates (SoR) 2026–
+27.
+12. Construction of
+Fishing harbour at
+Uppada.
+FIDF 289.40 2019-20 Physical Progress of work is
+86.09%.
+13. Construction of
+Fishing harbour at
+Nizampatnam.
+FIDF 340.78 2019-20 Physical Progress of work is
+81.61%.
+14. Construction of
+Fishing harbour at
+Machilipattinam
+FIDF 252.00 2019-20 Physical Progress of work is
+71.96%.
+15. Construction of
+Fishing harbour at
+Vodarevu.
+FIDF 409.22 2019-20 Work under formulation stage
+by State Government.
+*******
+
+===== pdftotext -layout =====
+                               GOVERNMENT OF INDIA
+              MINISTRY OF FISHERIES, ANIMAL HUSBANDRY AND DAIRYING
+                             DEPARTMENT OF FISHERIES
+
+                                        LOK SABHA
+                                UNSTARRED QUESTION NO. 2607
+                                   ANSWERED ON 04/08/2026
+
+                              FISHING HARBOUR DEVELOPMENT
+
+2607. SHRI P V MIDHUN REDDY:
+
+Will the Minister of FISHERIES, ANIMAL HUSBANDRY AND DAIRYING be pleased to state:
+
+(a) the current physical progress and status of the five fishing harbour projects sanctioned under the
+Sagarmala programme, specifically Juvvaladinne, Uppada, Nizampatnam and Machilipatnam in
+Andhra Pradesh;
+(b) the status of Phase-2 projects at Budigatlapalem, Pudimadaka and Kothapatnam in Andhra
+Pradesh;
+(c) the current status of fishing harbour and fish landing centre projects in Andhra Pradesh;
+(d) the Central assistance sanctioned and released under PMMSY and the status of the remaining
+proposed projects; and
+(e) the operational status of the Visakhapatnam fishing harbour upgrade, including the current vessel
+handling capacity, number of active beneficiaries and the commissioning status of international-
+standard landing and auctioning facilities?
+
+
+                                               ANSWER
+
+THE MINISTER OF FISHERIES, ANIMAL HUSBANDRY AND DAIRYING
+(SHRI RAJIV RANJAN SINGH ALIAS LALAN SINGH)
+
+(a) to (e) The Department of Fisheries, Government of India has approved fisheries projects at a total
+cost of Rs 2328.89 Crore in State of Andhra Pradesh under Central Sponsored Scheme Component of
+Pradhan Mantri Matsya Sampada Yojana (PMMSY) with central share of Rs 681.38 Crore and an
+amount of Rs 462.56 crore has already been released to the Government of Andhra Pradesh under the
+PMMSY. The approved projects include 4 project of development of fishing harbours namely at
+Pudimadaka, Budgatlapalem, Kothapathnam and Kakinada, 1 project of modernization of
+Visakhapatnam fishing harbour and 6 projects of development of fish landing centres namely at
+Rajayyapeta, Chintapalli, Dhondawaka, Rayadaruvu, Bheemili and Uppalanka approved at a total cost
+of Rs 1515.14 Crore in Andhra Pradesh under the Pradhan Mantri Matsya Sampada Yojana.
+The Department of Fisheries, Ministry of Fisheries, Animal Husbandry and Dairying has approved the
+proposal of the Government of Andhra Pradesh in March 2020 for the construction of a fishing
+harbour at Juvvaladinne in SPSR Nellore District of Andhra Pradesh at an estimated cost of Rs. 288.80
+crore with central share of Rs 138.29 Crore under the Centrally Sponsored Scheme (CSS) on Blue
+Revolution: Integrated Development and Management of Fisheries. The project was approved in
+convergence with the Sagarmala Scheme of Ministry of Ports, Shipping and Waterways (MoPSW)
+with equal sharing of the centre share. The Government of Andhra Pradesh has reported that the
+physical progress of project about 97.98% has been achieved and finishing works are in progress.
+
+
+The Department of Fisheries, Government of India has approved the proposals of the Government of
+Andhra Pradesh under Fisheries and Aquaculture Infrastructure Development Fund (FIDF) scheme in
+March 2020 for the Construction of 3 Fishing harbours at Uppada at an estimated cost of Rs 289.4
+Crores, Nizampatnam at an estimated cost of Rs 340.78 Crores and Machilipattinam at an estimated
+cost of Rs 252 Crores.
+The details of sanctioned cost with current status of various fishing harbour and fish landing centre
+project approved under the PMMSY and FIDF are furnished at Annexure-I.
+
+
+The Department of Fisheries, Government of India has approved the project of “Modernization and
+Upgradation of Visakhapatnam Fishing Harbour” at a cost of Rs 178.51 Crore under central sector
+component of the PMMSY in convergence with Sagarmala Scheme of Ministry of Ports, Shipping and
+Waterways (MoPSW). The project is implemented by Visakhapatnam Port Authority and it is reported
+that about 53.75% progress is achieved and that the project is scheduled to be completed by
+31.03.2027. The existing vessel handling capacity of the fishing harbour is 400 mechanized fishing
+vessels. Upon completion, the modernization project is expected to directly and indirectly benefit
+around 10,000 fishermen by providing improved fish landing, handling, auctioning and post-harvest
+infrastructure.
+
+
+The remaining proposal of Government of Andhra Pradesh for Development of Smart and Integrated
+Fishing Harbour at Kakinada in Andhra Pradesh was approved by Department of Fisheries,
+Government of India in June, 2026 at an estimated cost of Rs 72.42 Crore under the PMMSY.
+
+
+                                                   *****
+                                                                                    Annexure-I
+
+Statement referred to in reply to part (a) to (e) of the Lok Sabha Unstarred Question No. 2607
+for answer on 04.08.2026 put in by Shri P V Midhun Reddy, Hon’ble Member of Parliament,
+Lok Sabha regarding “Fishing Harbour Development” : Details of sanctioned cost with current
+status of various fishing harbour and fish landing centre project approved under PMMSY and
+FIDF:
+Sl.   Name of Project         Scheme   Project       Year of    Status
+No.                                    Cost (Rs in   Approval
+                                       Crore)
+1.    Development     of PMMSY             387       2022-23    Work is under formulation
+      Pudimadaka Fishing                                        stage by State Government. It is
+      Harbour                                                   reported that the Government of
+                                                                Andhra Pradesh is exploring the
+                                                                possibility of Development of
+                                                                Pudimadaka Fishing Harbour
+                                                                along with coastal cargo berth
+                                                                in Anakapalli District on
+                                                                Public-Private       Partnership
+                                                                Mode.
+2.    Development     of PMMSY            386.2      2022-23    The          estimates        of
+      Budugatlapalem                                            Budugatlapalem           Fishing
+      Fishing Harbour                                           Harbour are under revision by
+                                                                State Government as per new
+                                                                Schedule of Rates (SoR) 2026–
+                                                                27.
+3.    Development     of PMMSY             364       2022-23    The estimates of Kothapatnam
+      Kothapatnam                                               Fishing Harbour are under
+      Fishing Harbour                                           revision by State Government
+                                                                as per new Schedule of Rates
+                                                                (SoR) 2026–27.
+4.    Development       of    PMMSY       72.42      2026-27    Work is in pre-tendering stage.
+      Smart            and
+      Integrated Fishing
+      Harbour            at
+      Kakinada
+5.    Modernization and       PMMSY      178.51      2021-22    Physical Progress of work is
+      up-gradation      of                                      53.75%.
+      Vishakapatnam
+      Fishing Harbour
+6.    Development       of    PMMSY       24.77      2021-22    Work awarded to agency and is
+      Rajayyapeta     Fish                                      in progress.
+      Landing Centre
+7.    Development       of    PMMSY       23.74      2021-22    Work awarded to agency and is
+      Chintapalli     Fish                                      in progress.
+      Landing Centre.
+8.    Development       of    PMMSY       23.90      2022-23    Work awarded to agency and is
+      Dhondawaka Fish                                           in progress.
+      Landing Centre.
+9.    Development       of    PMMSY       23.90      2022-23    The estimates of works are
+      Rayadaruvu      Fish                                      under revision by State
+Sl.   Name of Project      Scheme   Project        Year of    Status
+No.                                 Cost (Rs in    Approval
+                                    Crore)
+      Landing Centre.                                         Government as per new
+                                                              Schedule of Rates (SoR) 2026–
+                                                              27.
+10.   Development       of PMMSY       24.86       2021-22    The estimates of works are
+      Bheemili        Fish                                    under revision by State
+      Landing Centre.                                         Government as per new
+                                                              Schedule of Rates (SoR) 2026–
+                                                              27.
+11.   Development       of PMMSY       5.74        2022-23    The estimates of works are
+      Uppalanka       Fish                                    under revision by State
+      Landing Centre.                                         Government as per new
+                                                              Schedule of Rates (SoR) 2026–
+                                                              27.
+12.   Construction    of   FIDF       289.40       2019-20    Physical Progress of work is
+      Fishing harbour at                                      86.09%.
+      Uppada.
+13.   Construction    of   FIDF       340.78       2019-20    Physical Progress of work is
+      Fishing harbour at                                      81.61%.
+      Nizampatnam.
+14.   Construction    of   FIDF       252.00       2019-20    Physical Progress of work is
+      Fishing harbour at                                      71.96%.
+      Machilipattinam
+15.   Construction    of   FIDF       409.22       2019-20    Work under formulation stage
+      Fishing harbour at                                      by State Government.
+      Vodarevu.
+
+                                               *******
+

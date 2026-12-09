@@ -3,8 +3,14 @@
 A lead story is written by a person (or drafted by an agent and read by a person), so this
 script does not judge the writing. It checks the things a reader must be able to trust:
 
-1. Every story points at an item we actually gathered for that district (its url).
-2. The quote is really in that item's text, or in the raw official file named by quote_file.
+1. Every story points at an item we actually gathered for that district (its url), in
+   ../backend/seed/district_happenings_seed.json.
+2. The quote is really in that item's text, or in the official text named by quote_file, kept
+   under editorial/sources/ (scripts/fetch_quote_sources.py). The 25 October stories whose
+   source is a PIB release are the one exception: PIB now refuses automated reads, so their
+   text could not be kept. They passed this same check at the 22 October build, against the
+   gathering's copy of the release, and editorial/verified_before.json records each quote's
+   fingerprint. A story listed there passes only while its url and quote are unchanged.
 3. Every number in the headline, body and meaning lines appears in the quote, the item title
    or the item date. No number of our own making gets through: no sums, differences, shares.
 4. No party names, no politicians' names, no em dash, en dash or double dash.
@@ -13,6 +19,7 @@ script does not judge the writing. It checks the things a reader must be able to
 Usage: python3 scripts/check_editorial.py [slug ...]   (no slug: every file in editorial/)
 Exit code 1 when any story fails, so the build can refuse to run on a bad file.
 """
+import hashlib
 import json
 import os
 import re
@@ -22,10 +29,12 @@ from pathlib import Path
 SITE = Path(__file__).resolve().parent.parent
 ED = SITE / 'editorial'
 POOL = ED / 'pool'
-# The gathered sweep is not in git (it holds raw PDFs). Point AP_GATHER at an unpacked copy.
+SOURCES = ED / 'sources'
+BEFORE = ED / 'verified_before.json'
+SEED = SITE.parent / 'backend' / 'seed' / 'district_happenings_seed.json'
+# The October gathering's raw folder, if an unpacked copy is on disk. Read only as a last resort.
 GATHER = Path(os.environ.get('AP_GATHER', SITE.parent / 'gather/district_happenings'))
 RAW = GATHER / 'raw'
-ITEMS = GATHER / 'items.json'
 
 TEXT_FIELDS = ('head_en', 'head_te', 'en', 'te', 'mean_en', 'mean_te', 'kicker_en', 'kicker_te')
 REQUIRED = ('id', 'kicker_en', 'kicker_te', 'head_en', 'head_te', 'en', 'te', 'date', 'source_en', 'source_te', 'url', 'quote')
@@ -62,7 +71,20 @@ def nums(s: str) -> set[str]:
     return out
 
 
-def check(slug: str, by_url: dict) -> tuple[list[str], list[str]]:
+def quote_sha(url: str, quote: str) -> str:
+    return hashlib.sha256(f'{url}\n{norm(quote)}'.encode()).hexdigest()
+
+
+def source_text(quote_file: str) -> str | None:
+    """The kept official text a quote_file names, or the October raw copy if one is on disk."""
+    for base in (SOURCES, RAW):
+        qf = (base / quote_file).resolve()
+        if str(qf).startswith(str(base.resolve())) and qf.is_file():
+            return qf.read_text(errors='ignore')
+    return None
+
+
+def check(slug: str, by_url: dict, before: dict) -> tuple[list[str], list[str]]:
     errs, warns = [], []
     f = ED / f'{slug}.json'
     if not f.exists():
@@ -88,16 +110,19 @@ def check(slug: str, by_url: dict) -> tuple[list[str], list[str]]:
         if not srcs:
             errs.append(f'{tag}: url is not an item gathered for {district}')
             continue
-        hay = ' '.join(norm(x.get('title', '') + ' ' + (x.get('summary') or '')) for x in srcs)
-        if st.get('quote_file'):
-            qf = (RAW / st['quote_file']).resolve()
-            if not str(qf).startswith(str(RAW.resolve())) or not qf.exists():
-                errs.append(f'{tag}: quote_file {st["quote_file"]!r} not found under raw/')
-            else:
-                hay += ' ' + norm(qf.read_text(errors='ignore'))
+        hay = ' '.join(norm(x.get('title', '') + ' ' + (x.get('summary') or '') + ' '
+                            + ((x.get('meta') or {}).get('listing_description') or '')) for x in srcs)
         q = st.get('quote', '')
+        if norm(q) not in hay and st.get('quote_file'):
+            text = source_text(st['quote_file'])
+            if text is not None:
+                hay += ' ' + norm(text)
         if norm(q) not in hay:
-            errs.append(f'{tag}: quote not found in the item text or quote_file')
+            kept = before.get(tag)
+            if kept and kept == quote_sha(st.get('url', ''), q):
+                warns.append(f'{tag}: quote checked at the 22 October 2026 build; its PIB source cannot be read again now')
+            else:
+                errs.append(f'{tag}: quote not found in the item text or in editorial/sources/{st.get("quote_file") or ""}')
         allowed = nums(q) | nums(st.get('date', ''))
         for x in srcs:
             allowed |= nums(x.get('title', '')) | nums(x.get('date', ''))
@@ -124,14 +149,16 @@ def check(slug: str, by_url: dict) -> tuple[list[str], list[str]]:
 
 
 def main() -> int:
-    items = json.loads(ITEMS.read_text())
+    items = json.loads(SEED.read_text(encoding='utf-8'))['rows']
     by_url: dict = {}
     for i in items:
         by_url.setdefault((i['district'], i['url']), []).append(i)
-    slugs = sys.argv[1:] or sorted(p.stem for p in ED.glob('*.json'))
+    before = json.loads(BEFORE.read_text())['quotes'] if BEFORE.exists() else {}
+    # Every district has a pool file; editorial/ also holds standard.json and verified_before.json.
+    slugs = sys.argv[1:] or sorted(p.stem for p in POOL.glob('*.json'))
     bad = 0
     for s in slugs:
-        e, w = check(s, by_url)
+        e, w = check(s, by_url, before)
         for x in w:
             print('warn ', x)
         for x in e:

@@ -388,6 +388,7 @@ type Happen = {
   feed: { jobs: (HRow & { posts: { label: string; value: number }[] })[]; lists: HRow[]; tenders: HRow[]; announcements: HRow[]; press: HRow[]; events: HRow[]; pib: (HRow & { ministry?: string | null })[]; parliament: (HRow & { starred: boolean; no: string; subject: string })[] }
   counts: { site: number; parliament: number; pib: number }
   host: string; none_reason_en?: string | null; none_reason_te?: string | null
+  reads: { site_en: string; site_te: string; pib_en: string; pib_te: string; site_why_en?: string; site_why_te?: string; pib_why_en?: string; pib_why_te?: string }
 }
 const HAPPEN: Record<string, Happen | null> = Object.fromEntries(await Promise.all(districts.map(async (d) =>
   [d.slug, await import(`../data/happenings/${d.slug}.json`).then((m) => m.default as Happen, () => null)] as const)))
@@ -407,6 +408,7 @@ function paperSections(d: (typeof districts)[number]): Section[] {
   const h = HAPPEN[d.slug]
   if (!h) return []
   const f = h.feed
+  const rd = h.reads
   const std = [h.standard.houses, h.standard.health, h.standard.intern].filter(Boolean)
   const out: Section[] = [{
     heading: { en: 'What is happening in our district', te: 'మన జిల్లాలో జరుగుతున్నవి' },
@@ -417,17 +419,22 @@ function paperSections(d: (typeof districts)[number]): Section[] {
   out.push({
     heading: { en: 'Collectorate notices: jobs, tenders', te: 'కలెక్టరేట్ నోటీసులు: ఉద్యోగాలు, టెండర్లు' },
     lede: site === 0
-      ? { en: `From ${HW.from_en} to ${HW.to_en}, the ${d.name} collectorate website posted no new notice.`, te: `${HW.from_te} నుంచి ${HW.to_te} వరకు ${d.te} కలెక్టరేట్ వెబ్‌సైట్‌లో కొత్త నోటీసు ఏదీ రాలేదు.` }
-      : { en: `From ${HW.from_en} to ${HW.to_en}, the ${d.name} collectorate website posted ${site} notices.${f.press.length ? '' : ' It posted no press release in this period.'} Titles are shown exactly as the office printed them.`,
-          te: `${HW.from_te} నుంచి ${HW.to_te} వరకు ${d.te} కలెక్టరేట్ వెబ్‌సైట్‌లో ${site} నోటీసులు వచ్చాయి.${f.press.length ? '' : ' ఈ కాలంలో పత్రికా ప్రకటన ఒక్కటీ లేదు.'} శీర్షికలు కార్యాలయం ముద్రించినట్టే (చాలావరకు ఆంగ్లంలో) ఉంచాం.` },
+      ? { en: `From ${HW.from_en} to ${rd.site_en}, the ${d.name} collectorate website posted no new notice.`, te: `${HW.from_te} నుంచి ${rd.site_te} వరకు ${d.te} కలెక్టరేట్ వెబ్‌సైట్‌లో కొత్త నోటీసు ఏదీ రాలేదు.` }
+      : { en: `From ${HW.from_en} to ${rd.site_en}, the ${d.name} collectorate website posted ${site} notices.${f.press.length ? '' : ' It posted no press release in this period.'} Titles are shown exactly as the office printed them.`,
+          te: `${HW.from_te} నుంచి ${rd.site_te} వరకు ${d.te} కలెక్టరేట్ వెబ్‌సైట్‌లో ${site} నోటీసులు వచ్చాయి.${f.press.length ? '' : ' ఈ కాలంలో పత్రికా ప్రకటన ఒక్కటీ లేదు.'} శీర్షికలు కార్యాలయం ముద్రించినట్టే (చాలావరకు ఆంగ్లంలో) ఉంచాం.` },
     lines: [{ text: same(h.host), href: `https://${h.host}`, external: true }],
+    note: { en: `Read on ${rd.site_en}.${rd.site_why_en ? ` Since then ${rd.site_why_en}.` : ''}`, te: `${rd.site_te}న చదివాం.${rd.site_why_te ? ` ఆ తర్వాత ${rd.site_why_te}.` : ''}` },
   })
+  // The page opens the newest SHOWN of each list and folds the rest behind "Show all" (Paper.tsx Collapse). The plain
+  // HTML prints the same rows, so it never says more than the page shows (test_never_blank); a busy collectorate
+  // (West Godavari posted 100 press releases in seven weeks) would otherwise outweigh the page itself.
+  const SHOWN = 5
   const notices = [
-    ...f.press.map((r) => rowLine(r, ' (press release)')),
-    ...f.jobs.map((r) => rowLine(r, r.posts.length ? ` (${r.posts.map((p) => `${p.label}: ${p.value} posts`).join(', ')})` : ' (job notification)')),
-    ...f.tenders.map((r) => rowLine(r, ' (tender)')),
-    ...f.announcements.map((r) => rowLine(r, ' (announcement)')),
-    ...f.events.map((r) => rowLine(r, ' (event)')),
+    ...f.press.slice(0, SHOWN).map((r) => rowLine(r, ' (press release)')),
+    ...f.jobs.slice(0, SHOWN).map((r) => rowLine(r, r.posts.length ? ` (${r.posts.map((p) => `${p.label}: ${p.value} posts`).join(', ')})` : ' (job notification)')),
+    ...f.tenders.slice(0, SHOWN).map((r) => rowLine(r, ' (tender)')),
+    ...f.announcements.slice(0, SHOWN).map((r) => rowLine(r, ' (announcement)')),
+    ...f.events.slice(0, SHOWN).map((r) => rowLine(r, ' (event)')),
   ]
   // Merit and selection lists are counted and the newest linked on the collectorate site, never listed: they carry names.
   if (f.lists?.length) notices.push({ text: same(`${f.lists.length} merit and selection lists were published. They carry people's names, so we do not show them here. The newest is dated ${paperDay(f.lists[0].date).en}.`), href: f.lists[0].url, external: true })
@@ -435,13 +442,13 @@ function paperSections(d: (typeof districts)[number]): Section[] {
   out.push({
     heading: { en: 'Parliament and the Centre on our district', te: 'పార్లమెంటు, కేంద్రం మాటల్లో మన జిల్లా' },
     lede: {
-      en: `In the Lok Sabha session from 20 July to 12 August 2026, ${h.counts.parliament} answers named ${d.name}. ${f.pib.length} Press Information Bureau releases named the district. We do not print the names of the members who asked.`,
-      te: `20 జూలై నుంచి 12 ఆగస్టు 2026 వరకు జరిగిన లోక్‌సభ సమావేశాల్లో ${h.counts.parliament} జవాబుల్లో ${d.te} పేరు వచ్చింది. ${f.pib.length} కేంద్ర ప్రభుత్వ (PIB) ప్రకటనల్లో మన జిల్లా పేరు ఉంది. ప్రశ్న అడిగిన సభ్యుల పేర్లు ఇక్కడ వేయడం లేదు.`,
+      en: `In the Lok Sabha session from 20 July to 12 August 2026, ${h.counts.parliament} answers named ${d.name}. ${f.pib.length} Press Information Bureau releases named the district (PIB read on ${rd.pib_en}${rd.pib_why_en ? `; since then ${rd.pib_why_en}` : ''}). We do not print the names of the members who asked.`,
+      te: `20 జూలై నుంచి 12 ఆగస్టు 2026 వరకు జరిగిన లోక్‌సభ సమావేశాల్లో ${h.counts.parliament} జవాబుల్లో ${d.te} పేరు వచ్చింది. ${f.pib.length} కేంద్ర ప్రభుత్వ (PIB) ప్రకటనల్లో మన జిల్లా పేరు ఉంది (PIB ${rd.pib_te}న చదివాం${rd.pib_why_te ? `; ఆ తర్వాత ${rd.pib_why_te}` : ''}). ప్రశ్న అడిగిన సభ్యుల పేర్లు ఇక్కడ వేయడం లేదు.`,
     },
   })
   const centre = [
-    ...f.parliament.map((r): Line => ({ text: same(`${paperDay(r.date).en}: ${r.subject} (Lok Sabha, ${r.starred ? 'starred' : 'unstarred'} question ${r.no})`), href: r.url, external: true })),
-    ...f.pib.map((r) => rowLine(r, ` (Press Information Bureau${r.ministry ? `, ${r.ministry}` : ''})`)),
+    ...f.parliament.slice(0, 6).map((r): Line => ({ text: same(`${paperDay(r.date).en}: ${r.subject} (Lok Sabha, ${r.starred ? 'starred' : 'unstarred'} question ${r.no})`), href: r.url, external: true })),
+    ...f.pib.slice(0, SHOWN).map((r) => rowLine(r, ` (Press Information Bureau${r.ministry ? `, ${r.ministry}` : ''})`)),
   ]
   if (centre.length) out.push({ heading: { en: `Lok Sabha answers and central releases that name ${d.name}`, te: '' }, only: 'en', lines: centre })
   return out
@@ -452,18 +459,33 @@ function paperSections(d: (typeof districts)[number]): Section[] {
 // headlines linking to their district paper, where each is printed in full. That keeps the first paint light on a slow
 // phone, and each report's full text in one place for a crawler.
 type NewsItem = HLead & { id: string; d: string[] }
-const NEWS_DATA = newsRaw as unknown as { items: NewsItem[] }
+type NewsNotice = { date: string; title: string; url: string; kind: 'press' | 'job' | 'tender' | 'announcement' | 'event'; d: string[] }
+const NEWS_DATA = newsRaw as unknown as { items: NewsItem[]; latest: NewsNotice[] }
 const NEWS_FULL = 30
+const NOTICES_OPEN = 6 // News.tsx NOTICES_OPEN
+const NOTICE_KIND = { press: ['press release', 'పత్రికా ప్రకటన'], job: ['jobs', 'ఉద్యోగాలు'], tender: ['tender', 'టెండర్'], announcement: ['announcement', 'ప్రకటన'], event: ['event', 'కార్యక్రమం'] } as const
 function newsSections(): Section[] {
   const placeOf = (it: NewsItem): Bi => {
     const ds = it.d.map((s) => districts.find((x) => x.slug === s)).filter((x): x is (typeof districts)[number] => !!x)
     return { en: ds.map((x) => `${x.name} district`).join(', '), te: ds.map((x) => `${x.te} జిల్లా`).join(', ') }
   }
   const full = NEWS_DATA.items.slice(0, NEWS_FULL), rest = NEWS_DATA.items.slice(NEWS_FULL)
-  const out: Section[] = [{
+  const out: Section[] = []
+  // News.tsx shows the newest collectorate notices first and opens the newest NOTICES_OPEN; the plain HTML prints the
+  // same ones, so it never says more than the page shows (test_never_blank). Every notice is on its district paper too.
+  if (NEWS_DATA.latest?.length) out.push({
+    heading: { en: 'Newest notices from collectorate websites', te: 'కలెక్టరేట్ వెబ్‌సైట్లలో తాజా నోటీసులు' },
+    lede: { en: 'Titles exactly as the office printed them. Each opens on the official site.', te: 'శీర్షికలు కార్యాలయం ముద్రించినట్టే ఉంచాం. ప్రతిదీ అధికారిక సైట్‌లో తెరుచుకుంటుంది.' },
+    lines: NEWS_DATA.latest.slice(0, NOTICES_OPEN).map((n): Line => {
+      const ds = n.d.map((s) => districts.find((x) => x.slug === s)).filter((x): x is (typeof districts)[number] => !!x)
+      const dd = paperDay(n.date), [ken, kte] = NOTICE_KIND[n.kind]
+      return { text: { en: `${dd.en}, ${ds.map((x) => x.name).join(', ')} (${ken}): ${n.title}`, te: `${dd.te}, ${ds.map((x) => x.te).join(', ')} (${kte}): ${n.title}` }, href: n.url, external: true }
+    }),
+  })
+  out.push({
     heading: { en: 'The newest items', te: 'తాజా అంశాలు' },
     stories: full.map((it) => { const st = leadStory(it), pl = placeOf(it); return { ...st, kicker: { en: `${st.kicker!.en} · ${pl.en}`, te: `${st.kicker!.te} · ${pl.te}` } } }),
-  }]
+  })
   if (rest.length) out.push({
     heading: { en: 'Earlier items', te: 'ఇంతకు ముందు అంశాలు' },
     lede: { en: 'Each is also printed in full on its district paper.', te: 'ప్రతిదీ దాని జిల్లా పత్రికలోనూ పూర్తిగా ఉంది.' },

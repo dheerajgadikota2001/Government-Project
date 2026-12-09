@@ -176,3 +176,44 @@ Some sources publish in ways a machine cannot read reliably. The MoSPI monthly
 archive is behind a browser check, and the Socio-Economic Survey annexures are
 transcribed by hand. Those stay manual, and the updates page says so in its own
 section rather than letting a reader assume full coverage.
+
+## The district papers and /news (static site)
+
+The Cloud Run job above fills the database. The district papers and the /news page are
+static pages built from files in git, so they move only when those files are refreshed
+and the site is rebuilt. Until 10 December 2026 nothing did that, and the papers sat at
+21 October for seven weeks.
+
+Run this once a week, from `backend/` and then `web/`. Every step refuses to write when
+its checks fail, and says why.
+
+```powershell
+cd backend
+python scripts/refresh_district_happenings.py --save reads.json   # read all 28 sites and PIB, report, write nothing
+python scripts/refresh_district_happenings.py --from reads.json --write
+python scripts/refresh_reservoirs_today.py --write                  # reservoir readings, read twice and checked
+cd ..\web
+python scripts/build_district_editions.py                          # edition number and date move with the refresh
+python scripts/build_district_happenings.py                        # runs the quote check first
+npm run build
+```
+
+| Step | What it checks | When it stops |
+|---|---|---|
+| refresh_district_happenings.py | Same prepare() as the scrapers: 28 districts, voter rolls refused, personal lists cut to title and link. A notice already stored is never changed. | A site that reads empty where notices are known, a date ahead of today, or a third of the sites down. A district that could not be read keeps its old date and is read in full next time. |
+| refresh_reservoirs_today.py | Two reads compared field by field; storage against the map endpoint within 0.005 TMC. | Any difference, fewer than 120 reservoirs, or more than five reservoirs gone. |
+| build_district_happenings.py | scripts/check_editorial.py: every story's quote is in its official text (kept under web/editorial/sources/), every number is in the quote or title. | Any story that fails. |
+
+What each paper says about freshness comes from the store itself: the collectorate site's
+last read date, PIB's, and the reason when one is behind. A source that is refused is
+shown as refused, never filled from elsewhere.
+
+Known on 10 December 2026:
+- PIB answers every automated reader with HTTP 403 (cloud and PC alike). PIB items stay at
+  21 October and the papers say so. Not routed around.
+- guntur.ap.gov.in serves an expired certificate. Guntur stays at 21 October and its
+  paper says so. TLS is never relaxed.
+- New lead stories are written by hand from the new press releases, then pass the quote
+  check. The newest-notices list on /news moves with every refresh on its own.
+- Lok Sabha answers come once per session (import_lok_sabha_session.py). The winter
+  session sits from 21 to 30 December 2026.

@@ -27,4 +27,15 @@ TE = {
     'Tandava': 'తాండవ', 'Thatipudi': 'తాటిపూడి', 'Thotapalli Barrage': 'తోటపల్లి బ్యారేజీ', 'Upper Pennar': 'ఎగువ పెన్నార్',
     'Varaha': 'వరాహ', 'Veligallu': 'వెలిగల్లు', 'Velogodu Balancing': 'వెలుగోడు బ్యాలెన్సింగ్', 'Vengalraya Sagaram': 'వెంగళరాయ సాగరం',
     'Yeleru': 'ఏలేరు', 'Yerrakalva': 'ఎర్రకాల్వ',
+    'Gambhiramgedda': 'గంభీరంగెడ్డ', 'Gogarbham': 'గోగర్భం', 'Gomukhi': 'గోముఖి', 'Papavinasanam': 'పాపవినాశనం',
+    'Pula Subbaiah Veligonda': 'పూల సుబ్బయ్య వెలిగొండ',
+}
+
+# Dams that APWRIMS files under an AP district but that stand in Odisha: joint Andhra Pradesh and
+# Odisha projects on the Sileru and Machkund rivers. APWRIMS began serving them under Alluri
+# Sitharama Raju in November 2026. A district paper that says "our reservoirs" leaves them out;
+# the water page, which shows APWRIMS's list as served, keeps them.
+NOT_IN_AP = {
+    'Balemala': 'Balimela dam, in Odisha (Sileru river, a joint Andhra Pradesh and Odisha project)',
+    'Jalaput': 'Jalaput dam, in Odisha (Machkund river, a joint Andhra Pradesh and Odisha project)',
 }

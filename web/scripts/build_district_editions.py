@@ -14,10 +14,11 @@ Rules kept:
   were cut from, and the sentence says so.
 - Every edition is a DRAFT until Dheeraj approves it.
 """
+import datetime
 import json
 from pathlib import Path
 
-from reservoir_names import EN as RES_EN, TE as RES_TE
+from reservoir_names import EN as RES_EN, NOT_IN_AP, TE as RES_TE
 
 HERE = Path(__file__).resolve().parent
 SITE = HERE.parent
@@ -120,14 +121,20 @@ def main():
     water, taps, econ = load('water'), load('homes_taps'), load('district_economy')
     items = {d: [] for d in D28}
 
-    # 1. Reservoirs in the district, today (APWRIMS). Largest three by design capacity.
+    # 1. Reservoirs in the district on the day of the latest reading (APWRIMS). Largest three by
+    # design capacity. The paper is a static page read for days after it is built, so every line
+    # names the reading's own date; nothing here says "today".
     res = series(water, 'reservoir_storage_today')
+    newest = max(p['as_on'][:10] for p in res['points'] if p.get('as_on') and p.get('category_as_served') != 'outside_ap')
+    oldest_ok = (datetime.date.fromisoformat(newest) - datetime.timedelta(days=3)).isoformat()
     per = {}
     for p in res['points']:
-        # Only AP reservoirs with a reading from the last three days; an older reading is not 'today'.
+        # Only AP reservoirs read within three days of the newest reading; an older one is left out.
         if p.get('category_as_served') == 'outside_ap' or not p.get('district') or p.get('value') is None:
             continue
-        if not p.get('as_on') or p['as_on'][:10] < '2026-10-18':
+        if p['name'] in NOT_IN_AP:
+            continue
+        if not p.get('as_on') or p['as_on'][:10] < oldest_ok:
             continue
         d = canon(p['district'])
         if d:
@@ -149,28 +156,29 @@ def main():
                 more += p['value'] > last
             pct_en = f" The Water Resources Department shows it {round(pct)}% full." if pct is not None else ''
             pct_te = f" జల వనరుల శాఖ లెక్కన ఇది {round(pct)}% నిండింది." if pct is not None else ''
-            last_en = f" On this day last year it held {tmc(last)} TMC." if last is not None else ''
-            last_te = f" పోయిన ఏడాది ఇదే రోజు {tmc(last)} టీఎంసీలు ఉండేవి." if last is not None else ''
+            last_en = f" On the same date last year it held {tmc(last)} TMC." if last is not None else ''
+            last_te = f" పోయిన ఏడాది ఇదే తేదీన {tmc(last)} టీఎంసీలు ఉండేవి." if last is not None else ''
+            on_en, on_te = date_words(p['as_on'])
             lines.append({
                 'name': name, 'name_te': name_te, 'served_as': p['name'], 'storage': p['value'], 'capacity': cap,
                 'last_year': last, 'pct_served': pct, 'read_at': p['as_on'],
-                'en': (f"{name} holds no water today (0 TMC), out of {tmc(cap)} TMC when full.{last_en}" if p['value'] == 0
-                       else f"{name} holds {tmc(p['value'])} TMC today, out of {tmc(cap)} TMC when full.{pct_en}{last_en}"),
-                'te': (f"{te_in(name_te)} ఈ రోజు నీరు లేదు (0 టీఎంసీ). పూర్తిగా నిండితే {tmc(cap)} టీఎంసీలు పడతాయి.{last_te}" if p['value'] == 0
-                       else f"{te_in(name_te)} ఈ రోజు {tmc(p['value'])} టీఎంసీల నీరు ఉంది. పూర్తిగా నిండితే {tmc(cap)} టీఎంసీలు పడతాయి.{pct_te}{last_te}"),
+                'en': (f"On {on_en}, {name} held no water (0 TMC), out of {tmc(cap)} TMC when full.{last_en}" if p['value'] == 0
+                       else f"On {on_en}, {name} held {tmc(p['value'])} TMC, out of {tmc(cap)} TMC when full.{pct_en}{last_en}"),
+                'te': (f"{on_te}న {te_in(name_te)} నీరు లేదు (0 టీఎంసీ). పూర్తిగా నిండితే {tmc(cap)} టీఎంసీలు పడతాయి.{last_te}" if p['value'] == 0
+                       else f"{on_te}న {te_in(name_te)} {tmc(p['value'])} టీఎంసీల నీరు ఉంది. పూర్తిగా నిండితే {tmc(cap)} టీఎంసీలు పడతాయి.{pct_te}{last_te}"),
             })
         if less and not more:
             head_en, head_te = 'Less water in our reservoirs than a year ago', 'మన జలాశయాల్లో పోయిన ఏడాది కంటే తక్కువ నీరు'
         elif more and not less:
             head_en, head_te = 'More water in our reservoirs than a year ago', 'మన జలాశయాల్లో పోయిన ఏడాది కంటే ఎక్కువ నీరు'
         else:
-            head_en, head_te = 'How much water our reservoirs hold today', 'మన జలాశయాల్లో ఈ రోజు ఎంత నీరు ఉంది'
+            head_en, head_te = 'How much water our reservoirs hold', 'మన జలాశయాల్లో ఎంత నీరు ఉంది'
         when_en, when_te = date_words(ps[0]['as_on'])
         items[d].append({
             'kind': 'reservoir', 'live': True, 'head_en': head_en, 'head_te': head_te,
             'lines': lines, 'more': max(0, len(ps) - 3),
-            'mean_en': 'Water for the rabi crop and for drinking is released from these reservoirs, so their level today shapes the months ahead.',
-            'mean_te': 'రబీ పంటలకు సాగునీరు, ఊళ్లకు తాగునీరు ఈ జలాశయాల నుంచే విడుదల చేస్తారు. ఈ రోజు ఎంత నీరు ఉందో, రాబోయే నెలలు ఎలా గడుస్తాయో దాదాపు అదే చెబుతుంది.',
+            'mean_en': 'Water for the rabi crop and for drinking is released from these reservoirs, so how much they hold shapes the months ahead.',
+            'mean_te': 'రబీ పంటలకు సాగునీరు, ఊళ్లకు తాగునీరు ఈ జలాశయాల నుంచే విడుదల చేస్తారు. వాటిలో ఎంత నీరు ఉందో, రాబోయే నెలలు ఎలా గడుస్తాయో దాదాపు అదే చెబుతుంది.',
             'note_en': 'TMC means a thousand million cubic feet, the unit the Water Resources Department uses. Figures are rounded to two decimals; the exact reading is on the source.',
             'note_te': 'టీఎంసీ అంటే వంద కోట్ల ఘనపుటడుగులు; జల వనరుల శాఖ వాడే కొలమానం. అంకెలను రెండు దశాంశాలకు కుదించాం; పూర్తి రీడింగ్ మూలంలో ఉంది.',
             'source': src_line(water, res['points'][0]['source']) | {'label_en': 'Water Resources Department, AP (APWRIMS), reservoir readings', 'label_te': 'జల వనరుల శాఖ, ఆంధ్రప్రదేశ్ (APWRIMS), జలాశయాల రీడింగ్','as_on_en': when_en, 'as_on_te': when_te},
@@ -281,9 +289,12 @@ def main():
             'source': src_line(econ, gp['source'], gp.get('page_or_table')) | {'label_en': 'District Domestic Product 2024-25, Directorate of Economics and Statistics, AP', 'label_te': 'జిల్లా దేశీయ ఉత్పత్తి 2024-25, అర్థ గణాంక శాఖ, ఆంధ్రప్రదేశ్','as_on_en': '2024-25', 'as_on_te': '2024-25'},
         })
 
+    # One edition per refresh of the district store: edition 1 was the October gathering, and
+    # each refresh_district_happenings.py run that read every site adds one.
+    store = json.loads((SITE.parent / 'backend/seed/district_happenings_seed.json').read_text(encoding='utf-8'))
     out = {
         'name_te': 'మన జిల్లా పత్రిక', 'name_en': 'Our District Paper',
-        'edition': 1, 'date': '2026-10-21', 'status': 'draft',
+        'edition': 1 + len(store.get('refreshes') or []), 'date': store['window']['to'], 'status': 'draft',
         'districts': items,
     }
     dest = SITE / 'src/data/editions.json'

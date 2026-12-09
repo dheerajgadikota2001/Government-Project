@@ -98,7 +98,7 @@ function Story({ it, idx, te, speaking, onListen, extra }: { it: Item; idx: numb
         <span className="mt-1 inline-flex size-10 shrink-0 items-center justify-center rounded-full bg-[color-mix(in_oklab,var(--chart-1)_12%,transparent)] text-[var(--chart-1)]"><Icon className="size-5" /></span>
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-2 text-[12.5px] text-muted-foreground">
-            {it.live ? <span className="rounded-full bg-emerald-600/10 px-2 py-0.5 font-medium text-emerald-700 dark:text-emerald-400">{tr('Live reading', 'తాజా రీడింగ్')}</span> : null}
+            {it.live ? <span className="rounded-full bg-emerald-600/10 px-2 py-0.5 font-medium text-emerald-700 dark:text-emerald-400">{tr('Daily reading', 'రోజువారీ రీడింగ్')}</span> : null}
             <span lang={te ? 'te' : undefined}>{te ? it.source.as_on_te : it.source.as_on_en}</span>
           </div>
           <h2 className="mt-1 text-[22px] font-semibold leading-snug [text-wrap:balance] md:text-[26px]" lang={te ? 'te' : undefined}>{te ? it.head_te : it.head_en}</h2>
@@ -190,7 +190,11 @@ type Happen = {
   feed: { jobs: Job[]; tenders: Row[]; announcements: Row[]; press: Row[]; events: Row[]; lists: Row[]; pib: Pib[]; parliament: Ans[] }
   counts: { site: number; pib: number; parliament: number; lists: number }
   thin: boolean; none_reason_en?: string | null; none_reason_te?: string | null; host: string
+  reads: Reads
 }
+// When the collectorate site and PIB were last read in full, and why not since when one is behind
+// (scripts/build_district_happenings.py last_reads). Every date a reader sees on this page comes from here.
+type Reads = { site: string; site_en: string; site_te: string; pib: string; pib_en: string; pib_te: string; site_why_en?: string; site_why_te?: string; pib_why_en?: string; pib_why_te?: string }
 const HIDX = hIndex as unknown as { window: { from_en: string; to_en: string; from_te: string; to_te: string }; ban: { from: string; memo: string } }
 const LOADERS = import.meta.glob<{ default: Happen }>(['../data/happenings/*.json', '!../data/happenings/index.json'])
 
@@ -273,10 +277,10 @@ function Notices({ h, d, te }: { h: Happen; d: { name: string; te: string }; te:
     <section className="mt-4">
       <p className="text-[16.5px] leading-relaxed" lang={L}>
         {h.counts.site === 0
-          ? (te ? `${HIDX.window.from_te} నుంచి ${HIDX.window.to_te} వరకు ${d.te} కలెక్టరేట్ వెబ్‌సైట్‌లో కొత్త నోటీసు ఏదీ రాలేదు.` : `From ${HIDX.window.from_en} to ${HIDX.window.to_en}, the ${d.name} collectorate website posted no new notice.`)
+          ? (te ? `${HIDX.window.from_te} నుంచి ${h.reads.site_te} వరకు ${d.te} కలెక్టరేట్ వెబ్‌సైట్‌లో కొత్త నోటీసు ఏదీ రాలేదు.` : `From ${HIDX.window.from_en} to ${h.reads.site_en}, the ${d.name} collectorate website posted no new notice.`)
           : te
-            ? `${HIDX.window.from_te} నుంచి ${HIDX.window.to_te} వరకు ${d.te} కలెక్టరేట్ వెబ్‌సైట్‌లో ${h.counts.site} నోటీసులు వచ్చాయి.${f.press.length ? '' : ' ఈ కాలంలో పత్రికా ప్రకటన ఒక్కటీ లేదు.'}`
-            : `From ${HIDX.window.from_en} to ${HIDX.window.to_en}, the ${d.name} collectorate website posted ${h.counts.site} notices.${f.press.length ? '' : ' It posted no press release in this period.'}`}
+            ? `${HIDX.window.from_te} నుంచి ${h.reads.site_te} వరకు ${d.te} కలెక్టరేట్ వెబ్‌సైట్‌లో ${h.counts.site} నోటీసులు వచ్చాయి.${f.press.length ? '' : ' ఈ కాలంలో పత్రికా ప్రకటన ఒక్కటీ లేదు.'}`
+            : `From ${HIDX.window.from_en} to ${h.reads.site_en}, the ${d.name} collectorate website posted ${h.counts.site} notices.${f.press.length ? '' : ' It posted no press release in this period.'}`}
       </p>
       {h.counts.site ? <p className="mt-1 text-[13px] text-muted-foreground" lang={L}>{tr('Titles are shown exactly as the office printed them.', 'శీర్షికలు కార్యాలయం ముద్రించినట్టే (చాలావరకు ఆంగ్లంలో) ఉంచాం.')}</p> : null}
 
@@ -316,7 +320,7 @@ function Notices({ h, d, te }: { h: Happen; d: { name: string; te: string }; te:
       {f.announcements.length ? <><SubHead en="Announcements" te="ప్రకటనలు" n={f.announcements.length} /><Collapse rows={f.announcements} render={(r, i) => <NoticeRow key={i} r={r} te={te} />} /></> : null}
       {f.events.length ? <><SubHead en="Events" te="కార్యక్రమాలు" n={f.events.length} /><Collapse rows={f.events} render={(r, i) => <NoticeRow key={i} r={r} te={te} />} /></> : null}
 
-      <p className="mt-3 text-[12.5px] text-muted-foreground">{tr('Source', 'మూలం')}: <a href={site} target="_blank" rel="noreferrer" className="underline underline-offset-4">{site.replace('https://', '')}</a>{tr(', read on 21 October 2026', ', 21 అక్టోబర్ 2026న చదివాం')}</p>
+      <p className="mt-3 text-[12.5px] text-muted-foreground" lang={L}>{tr('Source', 'మూలం')}: <a href={site} target="_blank" rel="noreferrer" className="underline underline-offset-4" lang="en">{site.replace('https://', '')}</a>{te ? `, ${h.reads.site_te}న చదివాం.` : `, read on ${h.reads.site_en}.`}{h.reads.site_why_en ? (te ? ` ఆ తర్వాత ${h.reads.site_why_te}.` : ` Since then ${h.reads.site_why_en}.`) : null}</p>
     </section>
   )
 }
@@ -349,7 +353,7 @@ function Parliament({ h, d, te }: { h: Happen; d: { name: string; te: string }; 
           <Collapse rows={f.pib} render={(r, i) => (
             <NoticeRow key={i} r={r} te={te} extra={<span className="block text-[12px] text-muted-foreground" lang="en">{[r.ministry, r.places.length ? `names ${r.places.join(', ')}` : null].filter(Boolean).join(' · ')}</span>} />
           )} />
-          <p className="mt-2 text-[12.5px] text-muted-foreground" lang={L}>{tr('Press Information Bureau. A release that lists many towns may only name our district once.', 'పత్రికా సమాచార కార్యాలయం (PIB). చాలా ఊళ్ల పేర్లు ఉన్న ప్రకటనలో మన జిల్లా పేరు ఒక్కసారే ఉండవచ్చు.')}</p>
+          <p className="mt-2 text-[12.5px] text-muted-foreground" lang={L}>{tr('Press Information Bureau. A release that lists many towns may only name our district once.', 'పత్రికా సమాచార కార్యాలయం (PIB). చాలా ఊళ్ల పేర్లు ఉన్న ప్రకటనలో మన జిల్లా పేరు ఒక్కసారే ఉండవచ్చు.')}{' '}{te ? `${h.reads.pib_te}న చదివాం.` : `Read on ${h.reads.pib_en}.`}{h.reads.pib_why_en ? (te ? ` ఆ తర్వాత ${h.reads.pib_why_te}.` : ` Since then ${h.reads.pib_why_en}.`) : null}</p>
         </>
       ) : null}
     </section>

@@ -1,0 +1,2335 @@
+{
+ "about": "The parts of each district paper that change only when Parliament sits: four Lok Sabha tables that print a row for every district (rural houses, village health centres, tap connections, company internships), read from the Monsoon 2026 answers by scripts/build_district_happenings.py on 22 October 2026, each table's rows checked against its printed Total. Kept here because the answer texts the build read are no longer on disk; when they are (AP_GATHER), the build reads them again and refuses to run unless they give exactly these values.",
+ "session": {
+  "from": "2026-07-20",
+  "to": "2026-08-12"
+ },
+ "hosts": {
+  "Alluri Sitharama Raju": "allurisitharamaraju.ap.gov.in",
+  "Anakapalli": "anakapalli.ap.gov.in",
+  "Ananthapuramu": "ananthapuramu.ap.gov.in",
+  "Annamayya": "annamayya.ap.gov.in",
+  "Bapatla": "bapatla.ap.gov.in",
+  "Chittoor": "chittoor.ap.gov.in",
+  "Dr. B.R. Ambedkar Konaseema": "konaseema.ap.gov.in",
+  "East Godavari": "eastgodavari.ap.gov.in",
+  "Eluru": "eluru.ap.gov.in",
+  "Guntur": "guntur.ap.gov.in",
+  "Kakinada": "kakinada.ap.gov.in",
+  "Krishna": "krishna.ap.gov.in",
+  "Kurnool": "kurnool.ap.gov.in",
+  "Markapuram": "markapuram.ap.gov.in",
+  "Nandyal": "nandyal.ap.gov.in",
+  "NTR": "ntr.ap.gov.in",
+  "Palnadu": "palnadu.ap.gov.in",
+  "Parvathipuram Manyam": "parvathipurammanyam.ap.gov.in",
+  "Polavaram": "polavaram.ap.gov.in",
+  "Prakasam": "prakasam.ap.gov.in",
+  "Sri Potti Sriramulu Nellore": "spsnellore.ap.gov.in",
+  "Sri Sathya Sai": "srisathyasai.ap.gov.in",
+  "Srikakulam": "srikakulam.ap.gov.in",
+  "Tirupati": "tirupati.ap.gov.in",
+  "Visakhapatnam": "visakhapatnam.ap.gov.in",
+  "Vizianagaram": "vizianagaram.ap.gov.in",
+  "West Godavari": "westgodavari.ap.gov.in",
+  "YSR Kadapa": "kadapa.ap.gov.in"
+ },
+ "districts": {
+  "Alluri Sitharama Raju": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "14,368 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 14,368 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 14,368 houses were sanctioned in our district from 1 April 2016. Of these, 4,367 are completed and 4,367 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 14,368 ఇళ్లు మంజూరయ్యాయి. వీటిలో 4,367 పూర్తయ్యాయి; 4,367 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "360 village health centres are working",
+    "head_te": "360 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "360 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 360 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 290912,
+    "with_tap": 180917,
+    "yet": 109995,
+    "reads": "Alluri Sitharama Raju",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 55 offers, 17 accepted, 3 joined. Round II: 101 offers, 18 accepted, 1 joined. Round III (still going on, as on 15 July 2026): 7 offers, 2 accepted, 0 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 55 ఆఫర్లు, 17 మంది ఒప్పుకున్నారు, 3 మంది చేరారు. విడత 2: 101 ఆఫర్లు, 18 మంది ఒప్పుకున్నారు, 1 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 7 ఆఫర్లు, 2 మంది ఒప్పుకున్నారు, 0 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 55,
+      "accepted": 17,
+      "joined": 3,
+      "reads": "Alluri Sitharama Raju",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 101,
+      "accepted": 18,
+      "joined": 1,
+      "reads": "Alluri Sitharama Raju",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 7,
+      "accepted": 2,
+      "joined": 0,
+      "reads": "Alluri Sitharama Raju",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "Anakapalli": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "8,750 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 8,750 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 8,750 houses were sanctioned in our district from 1 April 2016. Of these, 4,765 are completed and 4,765 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 8,750 ఇళ్లు మంజూరయ్యాయి. వీటిలో 4,765 పూర్తయ్యాయి; 4,765 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "484 village health centres are working",
+    "head_te": "484 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "484 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 484 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 417489,
+    "with_tap": 302975,
+    "yet": 114514,
+    "reads": "Anakapalli",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 353 offers, 124 accepted, 32 joined. Round II: 472 offers, 128 accepted, 29 joined. Round III (still going on, as on 15 July 2026): 61 offers, 37 accepted, 23 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 353 ఆఫర్లు, 124 మంది ఒప్పుకున్నారు, 32 మంది చేరారు. విడత 2: 472 ఆఫర్లు, 128 మంది ఒప్పుకున్నారు, 29 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 61 ఆఫర్లు, 37 మంది ఒప్పుకున్నారు, 23 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 353,
+      "accepted": 124,
+      "joined": 32,
+      "reads": "Anakapalli",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 472,
+      "accepted": 128,
+      "joined": 29,
+      "reads": "Anakapalli",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 61,
+      "accepted": 37,
+      "joined": 23,
+      "reads": "Anakapalli",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "Ananthapuramu": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "6,192 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 6,192 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 6,192 houses were sanctioned in our district from 1 April 2016. Of these, 2,580 are completed and 2,580 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 6,192 ఇళ్లు మంజూరయ్యాయి. వీటిలో 2,580 పూర్తయ్యాయి; 2,580 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "505 village health centres are working",
+    "head_te": "505 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "505 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 505 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 434468,
+    "with_tap": 362416,
+    "yet": 72052,
+    "reads": "Ananthapuramu",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 330 offers, 111 accepted, 22 joined. Round II: 397 offers, 116 accepted, 27 joined. Round III (still going on, as on 15 July 2026): 84 offers, 47 accepted, 34 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 330 ఆఫర్లు, 111 మంది ఒప్పుకున్నారు, 22 మంది చేరారు. విడత 2: 397 ఆఫర్లు, 116 మంది ఒప్పుకున్నారు, 27 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 84 ఆఫర్లు, 47 మంది ఒప్పుకున్నారు, 34 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 330,
+      "accepted": 111,
+      "joined": 22,
+      "reads": "Ananthapuramu",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 397,
+      "accepted": 116,
+      "joined": 27,
+      "reads": "Ananthapuramu",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 84,
+      "accepted": 47,
+      "joined": 34,
+      "reads": "Ananthapuramu",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "Annamayya": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "1,078 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 1,078 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 1,078 houses were sanctioned in our district from 1 April 2016. Of these, 189 are completed and 189 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 1,078 ఇళ్లు మంజూరయ్యాయి. వీటిలో 189 పూర్తయ్యాయి; 189 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "436 village health centres are working",
+    "head_te": "436 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "436 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 436 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 363710,
+    "with_tap": 363710,
+    "yet": 0,
+    "reads": "Annamayya",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 172 offers, 57 accepted, 10 joined. Round II: 277 offers, 77 accepted, 16 joined. Round III (still going on, as on 15 July 2026): 32 offers, 19 accepted, 8 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 172 ఆఫర్లు, 57 మంది ఒప్పుకున్నారు, 10 మంది చేరారు. విడత 2: 277 ఆఫర్లు, 77 మంది ఒప్పుకున్నారు, 16 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 32 ఆఫర్లు, 19 మంది ఒప్పుకున్నారు, 8 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 172,
+      "accepted": 57,
+      "joined": 10,
+      "reads": "Annamayya",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 277,
+      "accepted": 77,
+      "joined": 16,
+      "reads": "Annamayya",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 32,
+      "accepted": 19,
+      "joined": 8,
+      "reads": "Annamayya",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "Bapatla": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "19,325 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 19,325 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 19,325 houses were sanctioned in our district from 1 April 2016. Of these, 4,538 are completed and 4,538 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 19,325 ఇళ్లు మంజూరయ్యాయి. వీటిలో 4,538 పూర్తయ్యాయి; 4,538 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "423 village health centres are working",
+    "head_te": "423 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "423 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 423 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 364788,
+    "with_tap": 156326,
+    "yet": 208462,
+    "reads": "Bapatla",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 189 offers, 60 accepted, 12 joined. Round II: 312 offers, 65 accepted, 16 joined. Round III (still going on, as on 15 July 2026): 34 offers, 15 accepted, 6 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 189 ఆఫర్లు, 60 మంది ఒప్పుకున్నారు, 12 మంది చేరారు. విడత 2: 312 ఆఫర్లు, 65 మంది ఒప్పుకున్నారు, 16 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 34 ఆఫర్లు, 15 మంది ఒప్పుకున్నారు, 6 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 189,
+      "accepted": 60,
+      "joined": 12,
+      "reads": "Bapatla",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 312,
+      "accepted": 65,
+      "joined": 16,
+      "reads": "Bapatla",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 34,
+      "accepted": 15,
+      "joined": 6,
+      "reads": "Bapatla",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "Chittoor": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "316 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 316 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 316 houses were sanctioned in our district from 1 April 2016. Of these, 245 are completed and 245 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 316 ఇళ్లు మంజూరయ్యాయి. వీటిలో 245 పూర్తయ్యాయి; 245 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "532 village health centres are working",
+    "head_te": "532 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "532 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 532 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 370234,
+    "with_tap": 370206,
+    "yet": 28,
+    "reads": "Chittoor",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 186 offers, 51 accepted, 8 joined. Round II: 291 offers, 72 accepted, 20 joined. Round III (still going on, as on 15 July 2026): 35 offers, 23 accepted, 20 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 186 ఆఫర్లు, 51 మంది ఒప్పుకున్నారు, 8 మంది చేరారు. విడత 2: 291 ఆఫర్లు, 72 మంది ఒప్పుకున్నారు, 20 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 35 ఆఫర్లు, 23 మంది ఒప్పుకున్నారు, 20 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 186,
+      "accepted": 51,
+      "joined": 8,
+      "reads": "Chittoor",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 291,
+      "accepted": 72,
+      "joined": 20,
+      "reads": "Chittoor",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 35,
+      "accepted": 23,
+      "joined": 20,
+      "reads": "Chittoor",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "Dr. B.R. Ambedkar Konaseema": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "16,212 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 16,212 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 16,212 houses were sanctioned in our district from 1 April 2016. Of these, 8,400 are completed and 8,400 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 16,212 ఇళ్లు మంజూరయ్యాయి. వీటిలో 8,400 పూర్తయ్యాయి; 8,400 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "488 village health centres are working",
+    "head_te": "488 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "488 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 488 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 402434,
+    "with_tap": 306188,
+    "yet": 96246,
+    "reads": "Dr. B.R. Ambedkar Konaseema",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 314 offers, 83 accepted, 22 joined. Round II: 1,027 offers, 257 accepted, 73 joined. Round III (still going on, as on 15 July 2026): 89 offers, 36 accepted, 27 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 314 ఆఫర్లు, 83 మంది ఒప్పుకున్నారు, 22 మంది చేరారు. విడత 2: 1,027 ఆఫర్లు, 257 మంది ఒప్పుకున్నారు, 73 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 89 ఆఫర్లు, 36 మంది ఒప్పుకున్నారు, 27 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 314,
+      "accepted": 83,
+      "joined": 22,
+      "reads": "Dr. B.R. Ambedkar Konaseema",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 1027,
+      "accepted": 257,
+      "joined": 73,
+      "reads": "Dr. B.R. Ambedkar Konaseema",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 89,
+      "accepted": 36,
+      "joined": 27,
+      "reads": "Dr. B.R. Ambedkar Konaseema",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "East Godavari": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "9,779 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 9,779 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 9,779 houses were sanctioned in our district from 1 April 2016. Of these, 3,425 are completed and 3,425 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 9,779 ఇళ్లు మంజూరయ్యాయి. వీటిలో 3,425 పూర్తయ్యాయి; 3,425 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "418 village health centres are working",
+    "head_te": "418 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "418 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 418 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 356543,
+    "with_tap": 335830,
+    "yet": 20713,
+    "reads": "East Godavari",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 288 offers, 89 accepted, 15 joined. Round II: 391 offers, 105 accepted, 15 joined. Round III (still going on, as on 15 July 2026): 157 offers, 96 accepted, 82 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 288 ఆఫర్లు, 89 మంది ఒప్పుకున్నారు, 15 మంది చేరారు. విడత 2: 391 ఆఫర్లు, 105 మంది ఒప్పుకున్నారు, 15 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 157 ఆఫర్లు, 96 మంది ఒప్పుకున్నారు, 82 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 288,
+      "accepted": 89,
+      "joined": 15,
+      "reads": "East Godavari",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 391,
+      "accepted": 105,
+      "joined": 15,
+      "reads": "East Godavari",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 157,
+      "accepted": 96,
+      "joined": 82,
+      "reads": "East Godavari",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "Eluru": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "19,453 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 19,453 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 19,453 houses were sanctioned in our district from 1 April 2016. Of these, 7,928 are completed and 7,928 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 19,453 ఇళ్లు మంజూరయ్యాయి. వీటిలో 7,928 పూర్తయ్యాయి; 7,928 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "546 village health centres are working",
+    "head_te": "546 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "546 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 546 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 479752,
+    "with_tap": 418785,
+    "yet": 60967,
+    "reads": "Eluru",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 180 offers, 62 accepted, 15 joined. Round II: 449 offers, 112 accepted, 32 joined. Round III (still going on, as on 15 July 2026): 50 offers, 26 accepted, 18 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 180 ఆఫర్లు, 62 మంది ఒప్పుకున్నారు, 15 మంది చేరారు. విడత 2: 449 ఆఫర్లు, 112 మంది ఒప్పుకున్నారు, 32 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 50 ఆఫర్లు, 26 మంది ఒప్పుకున్నారు, 18 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 180,
+      "accepted": 62,
+      "joined": 15,
+      "reads": "Eluru",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 449,
+      "accepted": 112,
+      "joined": 32,
+      "reads": "Eluru",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 50,
+      "accepted": 26,
+      "joined": 18,
+      "reads": "Eluru",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "Guntur": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "7,886 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 7,886 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 7,886 houses were sanctioned in our district from 1 April 2016. Of these, 2,622 are completed and 2,622 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 7,886 ఇళ్లు మంజూరయ్యాయి. వీటిలో 2,622 పూర్తయ్యాయి; 2,622 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "290 village health centres are working",
+    "head_te": "290 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "290 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 290 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 233883,
+    "with_tap": 158982,
+    "yet": 74901,
+    "reads": "Guntur",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 255 offers, 73 accepted, 20 joined. Round II: 576 offers, 146 accepted, 34 joined. Round III (still going on, as on 15 July 2026): 82 offers, 45 accepted, 29 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 255 ఆఫర్లు, 73 మంది ఒప్పుకున్నారు, 20 మంది చేరారు. విడత 2: 576 ఆఫర్లు, 146 మంది ఒప్పుకున్నారు, 34 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 82 ఆఫర్లు, 45 మంది ఒప్పుకున్నారు, 29 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 255,
+      "accepted": 73,
+      "joined": 20,
+      "reads": "Guntur",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 576,
+      "accepted": 146,
+      "joined": 34,
+      "reads": "Guntur",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 82,
+      "accepted": 45,
+      "joined": 29,
+      "reads": "Guntur",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "Kakinada": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "4,726 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 4,726 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 4,726 houses were sanctioned in our district from 1 April 2016. Of these, 1,792 are completed and 1,792 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 4,726 ఇళ్లు మంజూరయ్యాయి. వీటిలో 1,792 పూర్తయ్యాయి; 1,792 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "479 village health centres are working",
+    "head_te": "479 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "479 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 479 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 389205,
+    "with_tap": 336129,
+    "yet": 53076,
+    "reads": "Kakinada",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 227 offers, 75 accepted, 17 joined. Round II: 421 offers, 87 accepted, 18 joined. Round III (still going on, as on 15 July 2026): 67 offers, 36 accepted, 23 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 227 ఆఫర్లు, 75 మంది ఒప్పుకున్నారు, 17 మంది చేరారు. విడత 2: 421 ఆఫర్లు, 87 మంది ఒప్పుకున్నారు, 18 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 67 ఆఫర్లు, 36 మంది ఒప్పుకున్నారు, 23 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 227,
+      "accepted": 75,
+      "joined": 17,
+      "reads": "Kakinada",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 421,
+      "accepted": 87,
+      "joined": 18,
+      "reads": "Kakinada",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 67,
+      "accepted": 36,
+      "joined": 23,
+      "reads": "Kakinada",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "Krishna": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "12,506 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 12,506 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 12,506 houses were sanctioned in our district from 1 April 2016. Of these, 3,610 are completed and 3,610 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 12,506 ఇళ్లు మంజూరయ్యాయి. వీటిలో 3,610 పూర్తయ్యాయి; 3,610 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "431 village health centres are working",
+    "head_te": "431 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "431 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 431 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 375691,
+    "with_tap": 223278,
+    "yet": 152413,
+    "reads": "Krishna",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 203 offers, 60 accepted, 8 joined. Round II: 472 offers, 105 accepted, 17 joined. Round III (still going on, as on 15 July 2026): 53 offers, 31 accepted, 22 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 203 ఆఫర్లు, 60 మంది ఒప్పుకున్నారు, 8 మంది చేరారు. విడత 2: 472 ఆఫర్లు, 105 మంది ఒప్పుకున్నారు, 17 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 53 ఆఫర్లు, 31 మంది ఒప్పుకున్నారు, 22 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 203,
+      "accepted": 60,
+      "joined": 8,
+      "reads": "Krishna",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 472,
+      "accepted": 105,
+      "joined": 17,
+      "reads": "Krishna",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 53,
+      "accepted": 31,
+      "joined": 22,
+      "reads": "Krishna",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "Kurnool": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "14,548 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 14,548 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 14,548 houses were sanctioned in our district from 1 April 2016. Of these, 4,560 are completed and 4,560 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 14,548 ఇళ్లు మంజూరయ్యాయి. వీటిలో 4,560 పూర్తయ్యాయి; 4,560 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "495 village health centres are working",
+    "head_te": "495 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "495 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 495 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 345790,
+    "with_tap": 242507,
+    "yet": 103283,
+    "reads": "Kurnool",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 302 offers, 99 accepted, 17 joined. Round II: 568 offers, 110 accepted, 20 joined. Round III (still going on, as on 15 July 2026): 57 offers, 38 accepted, 25 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 302 ఆఫర్లు, 99 మంది ఒప్పుకున్నారు, 17 మంది చేరారు. విడత 2: 568 ఆఫర్లు, 110 మంది ఒప్పుకున్నారు, 20 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 57 ఆఫర్లు, 38 మంది ఒప్పుకున్నారు, 25 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 302,
+      "accepted": 99,
+      "joined": 17,
+      "reads": "Kurnool",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 568,
+      "accepted": 110,
+      "joined": 20,
+      "reads": "Kurnool",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 57,
+      "accepted": 38,
+      "joined": 25,
+      "reads": "Kurnool",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "Markapuram": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "5,822 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 5,822 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 5,822 houses were sanctioned in our district from 1 April 2016. Of these, 1,784 are completed and 1,784 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 5,822 ఇళ్లు మంజూరయ్యాయి. వీటిలో 1,784 పూర్తయ్యాయి; 1,784 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "629 village health centres in Prakasam district, which included us",
+    "head_te": "ప్రకాశం జిల్లాలో (మనం అప్పుడు అందులో) 629 గ్రామ ఆరోగ్య కేంద్రాలు",
+    "en": "629 health centres that give basic care close to home were working on 30 June 2026. This table is on the 26-district map, so the figure is for Prakasam district, which then included Markapuram.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 629 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి. ఈ పట్టిక 26 జిల్లాల పటం ప్రకారం; అందుకే ఇది ప్రకాశం జిల్లా అంకె, అప్పట్లో మార్కాపురం అందులోనే ఉంది.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 476454,
+    "with_tap": 332359,
+    "yet": 144095,
+    "reads": "Prakasam",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "This table is on the 26-district map, so the figure is for Prakasam district, which then included Markapuram.",
+    "note_te": "ఈ పట్టిక 26 జిల్లాల పటం ప్రకారం; అందుకే ఇది ప్రకాశం జిల్లా అంకె, అప్పట్లో మార్కాపురం అందులోనే ఉంది."
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 345 offers, 111 accepted, 21 joined (Prakasam district). Round II: 481 offers, 133 accepted, 26 joined (Prakasam district). Round III (still going on, as on 15 July 2026): 2 offers, 2 accepted, 0 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 345 ఆఫర్లు, 111 మంది ఒప్పుకున్నారు, 21 మంది చేరారు (ప్రకాశం జిల్లా). విడత 2: 481 ఆఫర్లు, 133 మంది ఒప్పుకున్నారు, 26 మంది చేరారు (ప్రకాశం జిల్లా). విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 2 ఆఫర్లు, 2 మంది ఒప్పుకున్నారు, 0 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 345,
+      "accepted": 111,
+      "joined": 21,
+      "reads": "Prakasam",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 481,
+      "accepted": 133,
+      "joined": 26,
+      "reads": "Prakasam",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 2,
+      "accepted": 2,
+      "joined": 0,
+      "reads": "Markapuram",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "Nandyal": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "14,932 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 14,932 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 14,932 houses were sanctioned in our district from 1 April 2016. Of these, 4,523 are completed and 4,523 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 14,932 ఇళ్లు మంజూరయ్యాయి. వీటిలో 4,523 పూర్తయ్యాయి; 4,523 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "444 village health centres are working",
+    "head_te": "444 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "444 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 444 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 346130,
+    "with_tap": 265060,
+    "yet": 81070,
+    "reads": "Nandyal",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 191 offers, 52 accepted, 10 joined. Round II: 388 offers, 102 accepted, 20 joined. Round III (still going on, as on 15 July 2026): 41 offers, 16 accepted, 6 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 191 ఆఫర్లు, 52 మంది ఒప్పుకున్నారు, 10 మంది చేరారు. విడత 2: 388 ఆఫర్లు, 102 మంది ఒప్పుకున్నారు, 20 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 41 ఆఫర్లు, 16 మంది ఒప్పుకున్నారు, 6 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 191,
+      "accepted": 52,
+      "joined": 10,
+      "reads": "Nandyal",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 388,
+      "accepted": 102,
+      "joined": 20,
+      "reads": "Nandyal",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 41,
+      "accepted": 16,
+      "joined": 6,
+      "reads": "Nandyal",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "NTR": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "6,544 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 6,544 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 6,544 houses were sanctioned in our district from 1 April 2016. Of these, 3,067 are completed and 3,067 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 6,544 ఇళ్లు మంజూరయ్యాయి. వీటిలో 3,067 పూర్తయ్యాయి; 3,067 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "338 village health centres are working",
+    "head_te": "338 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "338 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 338 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 267874,
+    "with_tap": 163925,
+    "yet": 103949,
+    "reads": "NTR",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 226 offers, 73 accepted, 14 joined. Round II: 269 offers, 69 accepted, 16 joined. Round III (still going on, as on 15 July 2026): 42 offers, 19 accepted, 9 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 226 ఆఫర్లు, 73 మంది ఒప్పుకున్నారు, 14 మంది చేరారు. విడత 2: 269 ఆఫర్లు, 69 మంది ఒప్పుకున్నారు, 16 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 42 ఆఫర్లు, 19 మంది ఒప్పుకున్నారు, 9 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 226,
+      "accepted": 73,
+      "joined": 14,
+      "reads": "NTR",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 269,
+      "accepted": 69,
+      "joined": 16,
+      "reads": "NTR",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 42,
+      "accepted": 19,
+      "joined": 9,
+      "reads": "NTR",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "Palnadu": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "16,987 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 16,987 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 16,987 houses were sanctioned in our district from 1 April 2016. Of these, 6,248 are completed and 6,248 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 16,987 ఇళ్లు మంజూరయ్యాయి. వీటిలో 6,248 పూర్తయ్యాయి; 6,248 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "434 village health centres are working",
+    "head_te": "434 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "434 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 434 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 434399,
+    "with_tap": 163169,
+    "yet": 271230,
+    "reads": "Palnadu",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 288 offers, 92 accepted, 13 joined. Round II: 420 offers, 109 accepted, 14 joined. Round III (still going on, as on 15 July 2026): 38 offers, 18 accepted, 11 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 288 ఆఫర్లు, 92 మంది ఒప్పుకున్నారు, 13 మంది చేరారు. విడత 2: 420 ఆఫర్లు, 109 మంది ఒప్పుకున్నారు, 14 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 38 ఆఫర్లు, 18 మంది ఒప్పుకున్నారు, 11 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 288,
+      "accepted": 92,
+      "joined": 13,
+      "reads": "Palnadu",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 420,
+      "accepted": 109,
+      "joined": 14,
+      "reads": "Palnadu",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 38,
+      "accepted": 18,
+      "joined": 11,
+      "reads": "Palnadu",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "Parvathipuram Manyam": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "9,748 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 9,748 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 9,748 houses were sanctioned in our district from 1 April 2016. Of these, 4,749 are completed and 4,749 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 9,748 ఇళ్లు మంజూరయ్యాయి. వీటిలో 4,749 పూర్తయ్యాయి; 4,749 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "325 village health centres are working",
+    "head_te": "325 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "325 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 325 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 222495,
+    "with_tap": 165114,
+    "yet": 57381,
+    "reads": "Parvathipuram Manyam",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 91 offers, 32 accepted, 11 joined. Round II: 152 offers, 44 accepted, 5 joined. Round III (still going on, as on 15 July 2026): 15 offers, 8 accepted, 7 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 91 ఆఫర్లు, 32 మంది ఒప్పుకున్నారు, 11 మంది చేరారు. విడత 2: 152 ఆఫర్లు, 44 మంది ఒప్పుకున్నారు, 5 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 15 ఆఫర్లు, 8 మంది ఒప్పుకున్నారు, 7 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 91,
+      "accepted": 32,
+      "joined": 11,
+      "reads": "Parvathipuram Manyam",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 152,
+      "accepted": 44,
+      "joined": 5,
+      "reads": "Parvathipuram Manyam",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 15,
+      "accepted": 8,
+      "joined": 7,
+      "reads": "Parvathipuram Manyam",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "Polavaram": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "6,080 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 6,080 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 6,080 houses were sanctioned in our district from 1 April 2016. Of these, 2,822 are completed and 2,822 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 6,080 ఇళ్లు మంజూరయ్యాయి. వీటిలో 2,822 పూర్తయ్యాయి; 2,822 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "360 village health centres in Alluri Sitharama Raju district, which included us",
+    "head_te": "అల్లూరి సీతారామరాజు జిల్లాలో (మనం అప్పుడు అందులో) 360 గ్రామ ఆరోగ్య కేంద్రాలు",
+    "en": "360 health centres that give basic care close to home were working on 30 June 2026. This table is on the 26-district map, so the figure is for Alluri Sitharama Raju district, which then included Polavaram.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 360 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి. ఈ పట్టిక 26 జిల్లాల పటం ప్రకారం; అందుకే ఇది అల్లూరి సీతారామరాజు జిల్లా అంకె, అప్పట్లో పోలవరం అందులోనే ఉంది.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 290912,
+    "with_tap": 180917,
+    "yet": 109995,
+    "reads": "Alluri Sitharama Raju",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "This table is on the 26-district map, so the figure is for Alluri Sitharama Raju district, which then included Polavaram.",
+    "note_te": "ఈ పట్టిక 26 జిల్లాల పటం ప్రకారం; అందుకే ఇది అల్లూరి సీతారామరాజు జిల్లా అంకె, అప్పట్లో పోలవరం అందులోనే ఉంది."
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 55 offers, 17 accepted, 3 joined (Alluri Sitharama Raju district). Round II: 101 offers, 18 accepted, 1 joined (Alluri Sitharama Raju district). Round III (still going on, as on 15 July 2026): 7 offers, 2 accepted, 0 joined (Alluri Sitharama Raju district).",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 55 ఆఫర్లు, 17 మంది ఒప్పుకున్నారు, 3 మంది చేరారు (అల్లూరి సీతారామరాజు జిల్లా). విడత 2: 101 ఆఫర్లు, 18 మంది ఒప్పుకున్నారు, 1 మంది చేరారు (అల్లూరి సీతారామరాజు జిల్లా). విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 7 ఆఫర్లు, 2 మంది ఒప్పుకున్నారు, 0 మంది చేరారు (అల్లూరి సీతారామరాజు జిల్లా).",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 55,
+      "accepted": 17,
+      "joined": 3,
+      "reads": "Alluri Sitharama Raju",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 101,
+      "accepted": 18,
+      "joined": 1,
+      "reads": "Alluri Sitharama Raju",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 7,
+      "accepted": 2,
+      "joined": 0,
+      "reads": "Alluri Sitharama Raju",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "Prakasam": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "7,150 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 7,150 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 7,150 houses were sanctioned in our district from 1 April 2016. Of these, 1,907 are completed and 1,907 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 7,150 ఇళ్లు మంజూరయ్యాయి. వీటిలో 1,907 పూర్తయ్యాయి; 1,907 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "629 village health centres are working",
+    "head_te": "629 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "629 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 629 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 476454,
+    "with_tap": 332359,
+    "yet": 144095,
+    "reads": "Prakasam",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 345 offers, 111 accepted, 21 joined. Round II: 481 offers, 133 accepted, 26 joined. Round III (still going on, as on 15 July 2026): 56 offers, 26 accepted, 14 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 345 ఆఫర్లు, 111 మంది ఒప్పుకున్నారు, 21 మంది చేరారు. విడత 2: 481 ఆఫర్లు, 133 మంది ఒప్పుకున్నారు, 26 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 56 ఆఫర్లు, 26 మంది ఒప్పుకున్నారు, 14 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 345,
+      "accepted": 111,
+      "joined": 21,
+      "reads": "Prakasam",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 481,
+      "accepted": 133,
+      "joined": 26,
+      "reads": "Prakasam",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 56,
+      "accepted": 26,
+      "joined": 14,
+      "reads": "Prakasam",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "Sri Potti Sriramulu Nellore": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "14,669 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 14,669 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 14,669 houses were sanctioned in our district from 1 April 2016. Of these, 3,456 are completed and 3,456 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 14,669 ఇళ్లు మంజూరయ్యాయి. వీటిలో 3,456 పూర్తయ్యాయి; 3,456 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "586 village health centres are working",
+    "head_te": "586 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "586 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 586 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 460415,
+    "with_tap": 402419,
+    "yet": 57996,
+    "reads": "Sri Potti Sriramulu Nellore",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 211 offers, 78 accepted, 21 joined. Round II: 392 offers, 95 accepted, 26 joined. Round III (still going on, as on 15 July 2026): 47 offers, 25 accepted, 15 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 211 ఆఫర్లు, 78 మంది ఒప్పుకున్నారు, 21 మంది చేరారు. విడత 2: 392 ఆఫర్లు, 95 మంది ఒప్పుకున్నారు, 26 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 47 ఆఫర్లు, 25 మంది ఒప్పుకున్నారు, 15 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 211,
+      "accepted": 78,
+      "joined": 21,
+      "reads": "Sri Potti Sriramulu Nellore",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 392,
+      "accepted": 95,
+      "joined": 26,
+      "reads": "Sri Potti Sriramulu Nellore",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 47,
+      "accepted": 25,
+      "joined": 15,
+      "reads": "Sri Potti Sriramulu Nellore",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "Sri Sathya Sai": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "5,985 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 5,985 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 5,985 houses were sanctioned in our district from 1 April 2016. Of these, 1,095 are completed and 1,095 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 5,985 ఇళ్లు మంజూరయ్యాయి. వీటిలో 1,095 పూర్తయ్యాయి; 1,095 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "443 village health centres are working",
+    "head_te": "443 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "443 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 443 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 365072,
+    "with_tap": 309588,
+    "yet": 55484,
+    "reads": "Sri Sathya Sai",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 145 offers, 55 accepted, 13 joined. Round II: 275 offers, 85 accepted, 21 joined. Round III (still going on, as on 15 July 2026): 32 offers, 11 accepted, 6 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 145 ఆఫర్లు, 55 మంది ఒప్పుకున్నారు, 13 మంది చేరారు. విడత 2: 275 ఆఫర్లు, 85 మంది ఒప్పుకున్నారు, 21 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 32 ఆఫర్లు, 11 మంది ఒప్పుకున్నారు, 6 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 145,
+      "accepted": 55,
+      "joined": 13,
+      "reads": "Sri Sathya Sai",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 275,
+      "accepted": 85,
+      "joined": 21,
+      "reads": "Sri Sathya Sai",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 32,
+      "accepted": 11,
+      "joined": 6,
+      "reads": "Sri Sathya Sai",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "Srikakulam": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "6,516 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 6,516 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 6,516 houses were sanctioned in our district from 1 April 2016. Of these, 3,383 are completed and 3,383 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 6,516 ఇళ్లు మంజూరయ్యాయి. వీటిలో 3,383 పూర్తయ్యాయి; 3,383 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "681 village health centres are working",
+    "head_te": "681 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "681 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 681 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 535764,
+    "with_tap": 238438,
+    "yet": 297326,
+    "reads": "Srikakulam",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 271 offers, 87 accepted, 18 joined. Round II: 382 offers, 122 accepted, 28 joined. Round III (still going on, as on 15 July 2026): 58 offers, 36 accepted, 21 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 271 ఆఫర్లు, 87 మంది ఒప్పుకున్నారు, 18 మంది చేరారు. విడత 2: 382 ఆఫర్లు, 122 మంది ఒప్పుకున్నారు, 28 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 58 ఆఫర్లు, 36 మంది ఒప్పుకున్నారు, 21 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 271,
+      "accepted": 87,
+      "joined": 18,
+      "reads": "Srikakulam",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 382,
+      "accepted": 122,
+      "joined": 28,
+      "reads": "Srikakulam",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 58,
+      "accepted": 36,
+      "joined": 21,
+      "reads": "Srikakulam",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "Tirupati": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "5,780 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 5,780 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 5,780 houses were sanctioned in our district from 1 April 2016. Of these, 2,015 are completed and 2,015 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 5,780 ఇళ్లు మంజూరయ్యాయి. వీటిలో 2,015 పూర్తయ్యాయి; 2,015 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "529 village health centres are working",
+    "head_te": "529 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "529 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 529 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 417349,
+    "with_tap": 417349,
+    "yet": 0,
+    "reads": "Tirupati",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 170 offers, 53 accepted, 10 joined. Round II: 467 offers, 104 accepted, 27 joined. Round III (still going on, as on 15 July 2026): 73 offers, 44 accepted, 36 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 170 ఆఫర్లు, 53 మంది ఒప్పుకున్నారు, 10 మంది చేరారు. విడత 2: 467 ఆఫర్లు, 104 మంది ఒప్పుకున్నారు, 27 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 73 ఆఫర్లు, 44 మంది ఒప్పుకున్నారు, 36 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 170,
+      "accepted": 53,
+      "joined": 10,
+      "reads": "Tirupati",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 467,
+      "accepted": 104,
+      "joined": 27,
+      "reads": "Tirupati",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 73,
+      "accepted": 44,
+      "joined": 36,
+      "reads": "Tirupati",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "Visakhapatnam": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "683 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 683 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 683 houses were sanctioned in our district from 1 April 2016. Of these, 466 are completed and 466 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 683 ఇళ్లు మంజూరయ్యాయి. వీటిలో 466 పూర్తయ్యాయి; 466 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "130 village health centres are working",
+    "head_te": "130 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "130 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 130 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 59338,
+    "with_tap": 41180,
+    "yet": 18158,
+    "reads": "Visakhapatnam",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 370 offers, 139 accepted, 36 joined. Round II: 657 offers, 175 accepted, 48 joined. Round III (still going on, as on 15 July 2026): 92 offers, 55 accepted, 28 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 370 ఆఫర్లు, 139 మంది ఒప్పుకున్నారు, 36 మంది చేరారు. విడత 2: 657 ఆఫర్లు, 175 మంది ఒప్పుకున్నారు, 48 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 92 ఆఫర్లు, 55 మంది ఒప్పుకున్నారు, 28 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 370,
+      "accepted": 139,
+      "joined": 36,
+      "reads": "Visakhapatnam",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 657,
+      "accepted": 175,
+      "joined": 48,
+      "reads": "Visakhapatnam",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 92,
+      "accepted": 55,
+      "joined": 28,
+      "reads": "Visakhapatnam",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "Vizianagaram": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "3,129 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 3,129 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 3,129 houses were sanctioned in our district from 1 April 2016. Of these, 2,360 are completed and 2,360 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 3,129 ఇళ్లు మంజూరయ్యాయి. వీటిలో 2,360 పూర్తయ్యాయి; 2,360 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "554 village health centres are working",
+    "head_te": "554 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "554 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 554 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 444171,
+    "with_tap": 312735,
+    "yet": 131436,
+    "reads": "Vizianagaram",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 246 offers, 80 accepted, 18 joined. Round II: 371 offers, 100 accepted, 17 joined. Round III (still going on, as on 15 July 2026): 58 offers, 34 accepted, 16 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 246 ఆఫర్లు, 80 మంది ఒప్పుకున్నారు, 18 మంది చేరారు. విడత 2: 371 ఆఫర్లు, 100 మంది ఒప్పుకున్నారు, 17 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 58 ఆఫర్లు, 34 మంది ఒప్పుకున్నారు, 16 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 246,
+      "accepted": 80,
+      "joined": 18,
+      "reads": "Vizianagaram",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 371,
+      "accepted": 100,
+      "joined": 17,
+      "reads": "Vizianagaram",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 58,
+      "accepted": 34,
+      "joined": 16,
+      "reads": "Vizianagaram",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "West Godavari": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "3,840 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 3,840 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 3,840 houses were sanctioned in our district from 1 April 2016. Of these, 2,761 are completed and 2,761 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 3,840 ఇళ్లు మంజూరయ్యాయి. వీటిలో 2,761 పూర్తయ్యాయి; 2,761 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "423 village health centres are working",
+    "head_te": "423 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "423 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 423 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 369137,
+    "with_tap": 311454,
+    "yet": 57683,
+    "reads": "West Godavari",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 214 offers, 60 accepted, 10 joined. Round II: 673 offers, 213 accepted, 48 joined. Round III (still going on, as on 15 July 2026): 81 offers, 60 accepted, 42 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 214 ఆఫర్లు, 60 మంది ఒప్పుకున్నారు, 10 మంది చేరారు. విడత 2: 673 ఆఫర్లు, 213 మంది ఒప్పుకున్నారు, 48 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 81 ఆఫర్లు, 60 మంది ఒప్పుకున్నారు, 42 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 214,
+      "accepted": 60,
+      "joined": 10,
+      "reads": "West Godavari",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 673,
+      "accepted": 213,
+      "joined": 48,
+      "reads": "West Godavari",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 81,
+      "accepted": 60,
+      "joined": 42,
+      "reads": "West Godavari",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  },
+  "YSR Kadapa": {
+   "houses": {
+    "kind": "houses",
+    "kicker_en": "Homes",
+    "kicker_te": "ఇళ్లు",
+    "head_en": "3,925 village houses sanctioned since 2016",
+    "head_te": "2016 నుంచి గ్రామాల్లో 3,925 ఇళ్లు మంజూరు",
+    "en": "Under the Centre's rural housing scheme, 3,925 houses were sanctioned in our district from 1 April 2016. Of these, 944 are completed and 944 have people living in them.",
+    "te": "కేంద్ర గ్రామీణ గృహ పథకం కింద 1 ఏప్రిల్ 2016 నుంచి మన జిల్లాలో 3,925 ఇళ్లు మంజూరయ్యాయి. వీటిలో 944 పూర్తయ్యాయి; 944 ఇళ్లలో ప్రజలు ఉంటున్నారు.",
+    "source_en": "Lok Sabha, unstarred question 3685, 11 August 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 3685, 11 ఆగస్టు 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3685_Klr4h7.pdf?source=lsapps",
+    "date": "2026-08-11"
+   },
+   "health": {
+    "kind": "health",
+    "kicker_en": "Health",
+    "kicker_te": "ఆరోగ్యం",
+    "head_en": "470 village health centres are working",
+    "head_te": "470 గ్రామ ఆరోగ్య కేంద్రాలు పనిచేస్తున్నాయి",
+    "en": "470 health centres that give basic care close to home were working on 30 June 2026.",
+    "te": "ఇంటికి దగ్గర్లో ప్రాథమిక వైద్యం ఇచ్చే 470 ఆరోగ్య కేంద్రాలు 30 జూన్ 2026 నాటికి పనిచేస్తున్నాయి.",
+    "source_en": "Lok Sabha, unstarred question 2274, 31 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 2274, 31 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2274_PmR4yf.pdf?source=lsapps",
+    "date": "2026-07-31"
+   },
+   "taps_july": {
+    "date": "2026-07-20",
+    "rural": 329890,
+    "with_tap": 329890,
+    "yet": 0,
+    "reads": "YSR Kadapa",
+    "source_en": "Lok Sabha, unstarred question 841, 23 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 841, 23 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU841_H8W0dU.pdf?source=lsapps",
+    "note_en": "",
+    "note_te": ""
+   },
+   "intern": {
+    "kind": "intern",
+    "kicker_en": "Youth",
+    "kicker_te": "యువత",
+    "head_en": "Internships in companies: three rounds",
+    "head_te": "కంపెనీల్లో ఇంటర్న్‌షిప్: మూడు విడతలు",
+    "en": "Under the Centre's internship scheme, companies offer young people paid places. Round I: 342 offers, 97 accepted, 15 joined. Round II: 414 offers, 121 accepted, 36 joined. Round III (still going on, as on 15 July 2026): 77 offers, 43 accepted, 28 joined.",
+    "te": "కేంద్ర ఇంటర్న్‌షిప్ పథకం కింద కంపెనీలు యువతకు స్టైపెండ్‌తో అవకాశాలు ఇస్తాయి. విడత 1: 342 ఆఫర్లు, 97 మంది ఒప్పుకున్నారు, 15 మంది చేరారు. విడత 2: 414 ఆఫర్లు, 121 మంది ఒప్పుకున్నారు, 36 మంది చేరారు. విడత 3 (ఇంకా జరుగుతోంది, 15 జూలై 2026 నాటికి): 77 ఆఫర్లు, 43 మంది ఒప్పుకున్నారు, 28 మంది చేరారు.",
+    "rounds": [
+     {
+      "en": "Round I",
+      "te": "విడత 1",
+      "offers": 342,
+      "accepted": 97,
+      "joined": 15,
+      "reads": "YSR Kadapa",
+      "as_on": null
+     },
+     {
+      "en": "Round II",
+      "te": "విడత 2",
+      "offers": 414,
+      "accepted": 121,
+      "joined": 36,
+      "reads": "YSR Kadapa",
+      "as_on": null
+     },
+     {
+      "en": "Round III",
+      "te": "విడత 3",
+      "offers": 77,
+      "accepted": 43,
+      "joined": 28,
+      "reads": "YSR Kadapa",
+      "as_on": "15 July 2026"
+     }
+    ],
+    "source_en": "Lok Sabha, unstarred question 1213, 27 July 2026",
+    "source_te": "లోక్‌సభ, ప్రశ్న 1213, 27 జూలై 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1213_c9JedJ.pdf?source=lsapps",
+    "date": "2026-07-27"
+   }
+  }
+ }
+}

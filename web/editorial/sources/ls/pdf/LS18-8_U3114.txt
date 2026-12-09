@@ -1,0 +1,548 @@
+source: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3114_baMEWt.pdf?source=lsapps
+read: 2026-12-09 by scripts/fetch_quote_sources.py, pdftotext -layout
+
+                        GOVERNMENT OF INDIA
+              MINISTRY OF ROAD TRANSPORT AND HIGHWAYS
+
+                              LOK SABHA
+                      UNSTARRED QUESTION NO. 3114
+                     ANSWERED ON 06TH AUGUST, 2026
+
+        EXPRESSWAY PROJECTS UNDER BHARATMALA PARIYOJANA
+
+3114.   SHRI ATUL GARG:
+        SHRI ARUN BHARTI:
+        SHRI RAJESH VERMA:
+        DR. D. PURANDESWARI:
+        DR. LATA WANKHEDE:
+        SMT. SHAMBHAVI:
+
+           Will the Minister of ROAD TRANSPORT AND HIGHWAYS
+                           सड़क परिवहन औि िाजमार्ग मंत्री
+be pleased to state:
+
+(a) the physical and financial progress of the expressway and economic
+corridor projects sanctioned under the Bharatmala Pariyojana during the last
+three years in Uttar Pradesh, Bihar, Andhra Pradesh and Madhya Pradesh;
+
+(b) the total length of national highways successfully constructed, four-laned
+and opened for commercial traffic across the said States during the last one
+year;
+
+(c) the total capital expenditure allocated, released and utilized by the
+National Highways Authority of India (NHAI) for executing these
+infrastructure projects in the said States;
+
+(d) whether the Ministry has identified severe delays in civil construction due
+to prolonged land acquisition disputes or slow disbursement of compensation
+in the said States, if so, the details thereof; and
+
+(e) the administrative steps being taken by the Government to expedite
+utility shifting and statutory clearances to meet the project completion
+deadlines in the said States?
+                                     ANSWER
+
+           THE MINISTER OF ROAD TRANSPORT AND HIGHWAYS
+                    (SHRI NITIN JAIRAM GADKARI)
+
+(a) The details are at Annexure-A.
+
+(b) The details are at Annexure-B.
+
+(c) No State-wise funds allocation is made by Government to National
+Highways Authority of India (NHAI). The details of Funds allocated by the
+Ministry to NHAI under various schemes including Bharatmala Pariyojana for
+the last three years including Current Financial Year (FY) 2026-27 are as
+under:-
+                                                                (Rs. In Crores)
+
+FY                               Total funds allocated & released
+
+2023-24                          2,05,136
+
+2024-25                          2,28,774
+
+2025-26                          2,38,384
+
+2026-27 (upto June 2026)         50,272
+
+
+
+Further, the details of expenditure incurred by NHAI including Bharatmala
+Pariyojana on all the projects in Uttar Pradesh, Bihar, Andhra Pradesh and
+Madhya Pradesh State during last three year including Current FY 2026-27
+(upto July 2026) are as under:-
+                                                              (Rs. In Crores)
+
+FY                       Total expenditure
+
+                         Uttar Pradesh Bihar Andhra Pradesh Madhya Pradesh
+
+2023-24                  21,610           8,757 7,399         6,031
+
+2024-25                  15,632           6,612 7,504         5,695
+
+2025-26                  18,981           7,457 7,917         7,661
+
+2026-27 (upto june 2026) 4,597            2,635 1,769         1,938
+
+
+
+(d) & (e) The primary reasons for delay in National Highway (NH) projects are
+issues / bottlenecks relating to land acquisition, delay in getting statutory
+clearances / permissions, utility shifting, encroachment removal, law &
+order, non-availability of construction material / minerals, poor performance
+of Contractor / Concessionaire, and Force Majeure events like Covid-19
+pandemic, heavy rainfall, floods, cyclone, landslides / avalanches, etc. To
+expedite project execution, various initiatives have been undertaken. These
+include streamlining and expediting the land acquisition process through
+Bhoomi Rashi portal, revamping the Parivesh Portal through Ministry of
+Environment, Forests and Climate Change to expedite forest and
+environmental clearances, enabling online approval of General Arrangement
+Drawings (GAD) for Road over Bridges (ROBs) and Road under Bridges (RUBs)
+from the Railways, and conducting review meetings at various levels with all
+stakeholders, including State Governments. The Government is taking all
+necessary steps for timely completion of these projects.
+                                                                                    ANNEXURE-A
+
+ANNEXURE REFERRED TO IN REPLY TO PART (a) OF LOK SABHA
+UNSTARRED QUESTION NO. 3114 ON 06TH AUGUST, 2026 ASKED BY SHRI
+ATUL GARG, SHRI ARUN BHARTI, SHRI RAJESH VERMA, DR. D.
+PURANDESWARI, DR. LATA WANKHEDE AND SMT. SHAMBHAVI REGARDING
+“EXPRESSWAY PROJECTS UNDER BHARATMALA PARIYOJANA”.
+
+
+S. State    Name of Project                             Expressway Le Sanc Phys Exp Project St
+
+N                                                       s/Economic nt tione ical endi atus
+
+o.                                                      Corridor     h    d Co Prog ture
+
+                                                                     (in st (in ress (in
+
+                                                                     K Cr.)    %     Cr.)
+
+                                                                     m)
+
+1 Madhya P 4-lanning of Mohari to Satai Ghat section NH-
+                                                                      39
+             934 from km. 50+300 to km. 89+875 (Total len Economic C     710.      518. Under Co
+  radesh                                                              .5      98.5
+             gth 39.575 km) (Pkg-2) in the State of Madhya   orridor      92        83 nstruction
+                                                                      75
+             Pradesh on EPC Mode.
+2 Madhya P Four laning of MP/UP Border to Kabrai Section
+  radesh     of NH- 34 from km 197.000 to km 242.991 (Le              45
+                                                           Economic C    1632 60.0 529. Under Co
+             ngth = 45.991 km) (Sagar-Kabrai Package-5)               .9
+                                                             orridor      .93  2    84 nstruction
+             Under Bharat Mala Pariyojna (EC) in the State            91
+             of Uttar Pradesh on Hybrid Annuity Mode.
+3 Madhya P Operation and maintenance of eight lane acc
+  radesh     ess-controlled expressway from Rajasthan/ M
+             P Board Ch. 452+420 to 696+920; Design Ch.
+                                                                      24           105 Operation
+             0+000 to Ch.244+500) MP/Gujrat Border secti                 1197 100
+                                                           Expressway 4.           82.8 & Mainten
+             on of Delhi Vadodara Greenfield alignment (N                8.71 %
+                                                                       5             9    ance
+             H-148N) on EPC mode under Bharatmala Pariy
+             ojana in the state of Madhya Pradesh- (Pkg-1
+             7 to 25)
+4 Madhya P Four laning of Indore to Raghav Garh Section
+  radesh     of NH-59 (Indore-Harda Pkg-I stretch) from MR
+             -10 Junction on NH-3 Bypass ch. 0.250 to Rag             36
+                                                           Economic C    358. 93.8 348. Under Co
+             hav Garh Ch. 26.903 (Design length = 26.653              .6
+                                                             orridor      74   4     9 nstruction
+             Km) under Bharatmala Pariyojana Phase-I (Ec              53
+             onomic Corridor) in the State of Madhya Prad
+             eshthe State of Madhya Pradesh-
+5 Madhya P -Laning of Tejaji Nagar to Balwara Section of
+  radesh     NH-347BG (Indore to Boregaon Pkg-II) Design
+             Ch. 9.000 to Design Ch. 42.400 (Length 33.400
+             km) under Bharatmala Pariyojna Phase-I in th
+             e state of Madhya Pradesh on Hybrid Annuity
+             Mode
+6            Improvement and Rehabilitation of existing 4
+   Uttar Pra
+             L Ayodhya Bypass Section from design Km. 1
+     desh
+             21+ 600 to Km. 144+020 (Package-3)
+7 Uttar Pra Strengthening and Improvement of Lucknow
+  desh       Ayodhya section of NH-28 (New NH-27) from
+             Km. 68.900 to Km. 121.600 (Package-2)
+8 Uttar Pra Strengthening Work of Ayodhya-Gorakhpur se
+  desh      ction of (Km. 142.810 to Km.252.8660) (Packa
+            ge-4)
+9 Uttar Pra 4/6L of Northern Ayodhya Bypass starting Km.
+  desh      112.540 and ending Km. 139.928 north of exis Economic C 35         33.1 170. TC- 07.01.
+                                                                          1894
+            ting NH-27 (part-1) and part-2 south of NH-27 f   orridor  .4       2     4    2028
+            rom km 0.000 to km 5.000 (Package-1)
+1 Uttar Pra 4/6 lane Southern Ayodhya Bypass from Km.5.
+                                                                       32
+  desh      000 to Km 37.172 (Starting near Km. 112.540 Economic C             39.0 476. TC- 26.09.
+0                                                                      .1 2041
+            and ending at Km.153.281 of NH-27) (Package       orridor           4    84    2027
+                                                                       72
+            -2)
+1 Uttar Pra
+                                                                               45.1 622. TC- 18.05.
+  desh      Varanasi-Ranchi-Kolkata Expressway              Expressway 27 1433
+1                                                                               5     5    2027
+
+1 Uttar Pra 4-laning of Mathura-Bareilly (Badaun-Bareilly)                                 Under Co
+                                                           Economic C 38 1527 30.0 477.
+  desh      from Km 179.500 to 218.000 Section of NH-53                                    nstruction
+2                                                             orridor    .5 .4     6 818
+            0B (Pkg-4)                                                                        Stage
+1 Andhra Pr Four laning of Mydukur to Badvel Section of N Mydukur (Ka                      Provision
+            H-67 on HAM in the State of Andhra Pradesh u dapa) - Nello 45                  al Comple
+3 adesh                                                                     1063 91.6 879.
+            nder Bharatmala Pariyojana                     re (Inter Cor .1                tion Certif
+                                                                             .72 4% 18
+                                                           ridor Routes 40                 icate issu
+                                                                  )                             ed
+1 Andhra Pr Six lane Access Controlled Greenfield Highwa Bangalore -                       Provision
+                                                                         24
+            y from Kodur to Vanavolu Bangalore - Kadapa                     912. 86.8 648. al Comple
+4 adesh                                                    Kadapa - Vij .3
+            - Vijayawada Economic Corridor of NH-544G i                      94   5% 91 tion Certif
+                                                                         00
+            n the State of Andhra Pradesh (Pkg-1)          ayawada Ec                         icate
+1 Andhra Pr Six lane Access Controlled Greenfield Highwa
+                                                           onomic Corr                     Provision
+  adesh     y from Vanavolu to Vankarakunta Bangalore -                  21
+5                                                                           750. 86.5 444. al Comple
+            Kadapa - Vijayawada Economic Corridor of N idor              .4
+                                                                             81   1% 34 tion Certif
+            H-544G in the State of Andhra Pradesh (Pkg-2                 00
+                                                                                              icate
+            )
+1 Andhra Pr Six lane Access Controlled Greenfield Highwa
+  adesh     y from Vankarakuntato Odulapalle Bangalore                   26
+6                                                                           992. 78.1 605. Under Co
+            - Kadapa - Vijayawada Economic Corridor of N                 .3
+                                                                             89   0% 44 nstruction
+            H-544G in the State of Andhra Pradesh (Pkg-3                 00
+            )
+1 Andhra Pr Six lane Access Controlled Greenfield Highwa                                   Provision
+  adesh     y from Odulapalle to Nallacheruvu-palli Banga                24                al Comple
+7                                                                           1058 76.7 725.
+            lore - Kadapa - Vijayawada Economic Corridor                 .3                tion Certif
+                                                                              .9  3% 54
+            of NH-544G in the State of Andhra Pradesh (P                 00                icate issu
+            kg-4)                                                                               ed
+1           Six lane Access Controlled Greenfield Highwa
+            y from Nallacheruvu-palli to Yerragudipadu Ba                32
+8 Andhra Pr                                                                 1253 65.3 647. Under Co
+            ngalore - Kadapa - Vijayawada Economic Corr                  .7
+    adesh                                                                    .24 1% 36 nstruction
+            idor of NH-544G in the State of Andhra Prades                00
+            h (Pkg-5)
+1           Six lane Access Controlled Greenfield Highwa
+            y from Yerragudipadu to Audireddipalle Banga                 31
+9 Andhra Pr                                                                 1200 45.5 446. Under Co
+            lore - Kadapa - Vijayawada Economic Corridor                 .0
+    adesh                                                                    .43 6% 01 nstruction
+            of NH-544G in the State of Andhra Pradesh (P                 00
+            kg-6)
+2           Six lane Access Controlled Greenfield Highwa                                   Provision
+            y from Audireddipalle to Mallapalle Bangalore                16                al Comple
+0 Andhra Pr                                                                 956. 73.2 730.
+            - Kadapa - Vijayawada Economic Corridor of N                 .0                tion Certif
+    adesh                                                                    14   0% 48
+            H-544G in the State of Andhra Pradesh (Pkg-7                 00                icate issu
+            )                                                                                   ed
+2           Six lane Access Controlled Greenfield Highwa
+  Andhra Pr y from Mallapalle to Kavulakuntla Bangalore -
+1
+    adesh Kadapa-Vijayawada Economic Corridor of NH-
+            544G in the State of Andhra Pradesh (Pkg-8)
+2 Andhra Pr Six lane Access Controlled Green Field Highw
+  adesh     ay from Kavulakuntla to Narayanampet of NH-
+2
+            544G Bengaluru-Vijayawada Economic Corrid                 7. 1092 54.5 242. Under Co
+            or on HAM Mode in the State of Andhra Prade                5 .18 6% 13 nstruction
+            sh Under Bharatmala Pariyojana Phase-I (Pkg-
+            09)
+2 Andhra Pr Six lane Access Controlled Green Field Highw
+  adesh     ay from Narayanampet to chandrasekharapur
+3
+            am of NH-544G Bengaluru-Vijayawada Econo                  24 813. 67.8 223. Under Co
+            mic Corridor on HAM Mode in the State of And              .5 66    0% 14 nstruction
+            hra Pradesh Under Bharatmala Pariyojana Ph
+            ase-I (Pkg-10)
+2 Andhra Pr Six lane Access Controlled Green Field Higha
+  adesh     y from chandrasekharapuram to Polavaram of
+4
+            NH-544G Bengaluru-Vijayawada Economic Co                     1292 64.2 337. Under Co
+                                                                      32
+            rridor on HAM Mode in the State of Andhra Pr                  .65 0% 53 nstruction
+            adesh Under Bharatmala Pariyojana Phase-I (
+            Pkg-11)
+2 Andhra Pr Six lane Access Controlled Green Field Higha
+  adesh     y from Polavaram to Marripudi of NH-544G Be
+5                                                                     25 747. 73.2 242. Under Co
+            ngaluru-Vijayawada Economic Corridor on HA
+                                                                      .5 29    0% 41 nstruction
+            M Mode in the State of Andhra Pradesh Under
+            Bharatmala Pariyojana Phase-I (Pkg-12)
+2 Andhra Pr Six lane Access Controlled Green Field Higha
+  adesh     y from Marripudi to somavaappadu of NH-544
+6                                                                     29 976. 93.0 370. Under Co
+            G Bengaluru-Vijayawada Economic Corridor o
+                                                                      .1   4   2% 66 nstruction
+            n HAM Mode in the State of Andhra Pradesh U
+            nder Bharatmala Pariyojana Phase-I (Pkg-13)
+2 Andhra Pr Six lane Access Controlled Green Field Higha
+  adesh     y from Somavarappadu to Muppavaram of NH-
+7                                                                     28
+            544G Bengaluru-Vijayawada Economic Corrid                    1103 48.2 267. Under Co
+                                                                      .6
+            or on HAM Mode in the State of Andhra Prade                   .89 0% 38 nstruction
+                                                                       4
+            sh Under Bharatmala Pariyojana Phase-I (Pkg-
+            14)
+2 Andhra Pr                                               Guntur-Toka
+  adesh
+8           Four laning of NH 544D from existing km 346. palle-Nandiy                   PCC issue
+            300 of NH 44 (Design Chainage km 0.000) to k                                d w.e.f 21
+                                                          al-Ananthpu
+            m 39.380 (Design Chainage km 37.000) of Ana                  907. 92.3 624. .08.2025 f
+                                                                      37
+            ntapur-Muchukota section on Hybrid Annuity r (Other Eco       76   4% 55 or a lengt
+            Mode under NH (O) in the state of Andhra Pra                                h of 34.83
+                                                          nomic Corri
+            desh                                                                             5
+                                                          dor)
+
+2 Andhra Pr Four laning from existing Km 39.380 (Design Guntur-Toka
+  adesh     Ch. 37.000) to Km 74.450 (Design Ch. 69.000)
+9                                                        palle-Nandiy
+            of Muchukota – Bugga section of NH 544D on
+            Hybrid Annuity Mode under NH(O) in the state al-Ananthpu
+                                                                         1055 84.9 622. Under Co
+            of Andhra Pradesh                                         32
+                                                         r (Other Eco     .23 2% 76 nstruction
+
+                                                         nomic Corri
+
+                                                         dor)
+                                                                            ANNEXURE-B
+
+ANNEXURE REFERRED TO IN REPLY TO PART (b) OF LOK SABHA
+UNSTARRED QUESTION NO. 3114 ON 06TH AUGUST, 2026 ASKED BY SHRI
+ATUL GARG, SHRI ARUN BHARTI, SHRI RAJESH VERMA, DR. D.
+PURANDESWARI, DR. LATA WANKHEDE AND SMT. SHAMBHAVI REGARDING
+“EXPRESSWAY PROJECTS UNDER BHARATMALA PARIYOJANA”.
+
+                                                                       Expen
+                                                     Leng        Physi
+                                                           Santi        diture
+S.                                                     th        cal P            Project
+    State                Name of work                      oned        allocat
+No.                                                  (in K       rogre            Status
+                                                           Cost           ed
+                                                       m)         ss%
+                                                                       (in Cr.)
+
+           Balance 11.96 Km. stretch between Km 66+
+    Madhy 000 to Km 77+960 (New NH-45) in Nauradeh
+                                                         11.9 161. 100
+1   a Prad i Wildlife Sanctuary area, Hiran River to Sin               122.25 Completed
+                                                          6    97   %
+     esh dooer River section, in the state of Madhya
+           Pradesh, on EPC mode
+
+           4-laning of Sagar-Mohari section of NH-934 f
+           rom Design Chainage km 8.000 to 50.300 (L
+    Madhy
+           ength 42.300 km) under Bharatmala Pariyoj         790. 100
+2   a Prad                                              42.3          555.31 Completed
+           ana Phase-I (Economic Corridor category) i         78   %
+     esh
+           n the state of Madhya Pradesh on EPC mod
+           e
+
+    Madhy
+           Indore - Harda (Pkg-III) [Nanasa to Pidgaon 47.4 1146 100
+3   a Prad                                                           758.23 Completed
+           Section from km 95.000 to km 142.445]        45 .22    %
+     esh
+
+
+           Balance work for 4 laning of Itarsi to Betul
+    Madhy section of NH-46 old NH-69 from 63.000 to
+                                                        53.0 511. 100
+4   a Prad Km 137.000(design length 73.955 Km / Revi                  663.67 Completed
+                                                         45   46   %
+     esh sed length 53.045 Km) in the state of Madh
+           ya Pradesh on EPC mode
+
+
+           Four Lanning of Ratapani Stretch from Km.
+    Madhy
+           8.300 to Km. 20.740 (length 12.44 Km.) of O 12.4 417. 100
+5   a Prad                                                           345.58 Completed
+           bedullaganj–Budni section of NH-46 (Old NH 4      51   %
+     esh
+           -69) in the state of Madhya Pradesh.
+
+
+           Construction of 4 Lane divided carriageway
+    Madhy with paved shoulder from Km 0+000 to Km
+                                                      41.2 547. 100
+6   a Prad 41+210 (Balaghat–Gondia section) of NH 54                547.48 Completed
+                                                       1    48   %
+     esh 3 under Bharatmala Pariyojana in the State
+           of Madhya Pradesh and Maharashtra
+          Four laning of Katni Bypass Section of Nat
+          ional Highway -30 (Old NH-7) from km 359+
+  Madhy
+          375 to km 378+555 having a length of 19.23 19.2 252. 100
+7 a Prad                                                            239.09 Completed
+          0 Km in the state of Madhya Pradesh on En 3        76  %
+    esh
+          gineering, Procurement & Construction (EP
+          C) Mode
+          Improvement & Up-Gradation of Existing Ro
+           ad to 4L-PS from Km. 229+070 to 260+800,
+  Uttar P                                             31.7 1138 100
+8         end of Hardoi district to Lucknow Outer Rin                541   completed
+  radesh                                               3    .81  %
+           g Road of NH 731 on EPC in the state of UP
+                             (Pkg-4)
+
+     Uttar P                                           12.6       100
+9                    Agra Bypass (Northern)                 305           305   Completed
+     radesh                                             7          %
+
+
+     Uttar P                                           32.9       100
+10                  NH-530B : Package-I (B)                 885           885   Completed
+     radesh                                             82         %
+
+
+     Uttar P                                           33.0       100
+11                  NH-530B : Package-I (C)                 738           738   Completed
+     radesh                                             18         %
+
+
+           2-Lane Existing Rampur Bypass of Rampur t
+                                                             346.
+   Uttar P o be developed to 4-Lane in the State of Utt 10.1       100
+12                                                           47 Cr       21.37 Completed
+   radesh ar Pradesh (Km 0+000 to Km 10+190) (Leng 9                %
+                                                               .
+                   th= 10.19 km) on EPC Mode
+
+                                                                          Provisional
+           Bakhtiyarpur (Km 153.300) to Mokama (Km      1898 99.9 1799.2 completion
+13   Bihar                                         44.6
+                           197.900)                      .84  5     2    certificate i
+                                                                            ssued
+            Four/Six Laning of Aunta - Simaria (Ganga
+           Bridge with approach roads) section of NH-
+           31 from Km 197.900 to Km 206.050 (Desig         2107     1209.2
+14   Bihar                                            8.15      100        Completed
+           n Chainage) (Existing Chainage Km 204.741        .68       7
+           to Km 209.945) [Total Design Length 8.15 K
+             m] in State of Bihar Hybrid Annuity Mode
+           4-laning of Balance works of Patna - Gaya -
+15   Bihar Dobhi section (Pkg-I) from km 0.000 to km 3 39            1         Completed
+                    9.000 of NH-22 (old NH-83)               5519
+           4 laning of Balance works of Patna - Gaya -       .90 (
+                                                                   0.99 4680.9
+16   Bihar Dobhi section (Pkg-II) from km 39.00 to km. 44 as p                 Completed
+                                                                     9   1 Cr.
+                    83.00 of NH-22 (old NH-83)               er SF
+           4 laning of Balance works of Patna - Gaya -        C)
+                                                        44.2       0.99
+17   Bihar Dobhi section (Pkg-III) from km 83.00 to km.                        Completed
+                                                         17          9
+                  127.217 of NH-22 (old NH-83)
+           4-laning of Pararia-Mohania Section of NH-3
+                                                         870.
+18   Bihar 19 (old NH-30) from Km 54+530 to Km 115+ 60.8           1     798.25 Completed
+                                                          06
+                            330 (Pkg-II)
+          Four laning of Bangalore – Chennai Express                        Provisional
+   Andhra
+          way (Bethamangala to Byreddypalli (phase-I       1410 99.2        Completion
+19 Prades                                               25           744.42
+          I) section of NE-7 in the State of Andhra Pra     .01 0%          Certificate i
+      h
+          desh (Pkg -1)                                                       ssued
+
+
+                                                                                Provisional
+   Andhra Four laning of Mydukur to Badvel Section of
+                                                      45.1 1063                 Completion
+20 Prades NH-67 on HAM in the State of Andhra Prade             92%      0.00
+                                                       4    .72                 Certificate i
+      h   sh under Bharatmala Pariyojana
+                                                                                  ssued
+
+          Four lane Access Controlled New Greenfiel
+          d Highway Section of NH-365BG (Khammam
+   Andhra
+          -Devarapalle) from Recherla village to Gura 27.4 752. 100             Completed.
+21 Prades                                                               499.5
+          vaygudem village under Inter Corrider Rout 28     02   %
+      h
+          e on HAM in the State of Andhra Pradesh un
+          der Bharatmala Pariyojana, Phase-I (Pkg-IV)
+          Four lane Access Controlled New Greenfiel
+          d Highway Section of NH-365BG (Khammam
+   Andhra -Devarapalle) from Guravaygudem village to
+                                                        29.4 926. 100        Completed.
+22 Prades Devarapalli village (under Inter Corrider Rou               566.19
+                                                         62   48   %
+      h   te on HAM in the State of Andhra Pradesh u
+          nder Bharatmala Pariyojana, Phase-I (Pkg-V
+          )
+
+   Andhra
+                                                          882. 100
+23 Prades Four lane PS from Kurnool to Mandlem secti 30.6          415.78 Completed.
+          on of NH‐340C  in the State of Andhra Prade      45   %
+      h
+          sh (Pkg‐1)
+
+   Andhra Four lane PS from Mandlem to Atmakur sec
+                                                      35.5 936. 99.9        Completed.
+24 Prades tion of NH‐340C in the State of Andhra Prad                430.36
+                                                       15   67   4              .
+      h   esh (Pkg‐2)
+
+
+                                                                           Provisional
+   Andhra Four laning of Madanapalli to Pileru on HAM
+                                                          1965 99.6 1182.6 Completion
+25 Prades in the State of Andhra Pradesh under Bhara 55.9
+                                                           .94 7%     5    Certificate i
+      h   tmala Pariyojana
+                                                                             ssued
+
+
+                                                                          Provisional
+   Andhra Four laning from Pileru to Kalur section of N
+                                                         588. 99.4        Completion
+26 Prades H-71 on HAM in the State of Andhra Prades 18.1           246.41
+                                                          85   1%         Certificate i
+      h   h under Bharatmala Pariyojana
+                                                                            ssued
+
+          Four laning of NH 544D from existing km 34
+          6.300 of NH 44 (Design Chainage km 0.000)                           Provisional
+   Andhra
+          to km 39.380 (Design Chainage km 37.000)           907. 92.3        Completion
+27 Prades                                               37             468.12
+          of Anantapur-Muchukota section on Hybrid            76   4%         Certificate i
+      h
+          Annuity Mode under NH (O) in the state of A                           ssued
+          ndhra Pradesh
+                                         *****
+

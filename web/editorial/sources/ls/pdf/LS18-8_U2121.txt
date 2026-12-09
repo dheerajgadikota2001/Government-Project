@@ -1,0 +1,64 @@
+source: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2121_Ot8RuI.pdf?source=lsapps
+read: 2026-12-09 by scripts/fetch_quote_sources.py, pdftotext -raw
+
+GOVERNMENT OF INDIA
+MINISTRY OF HEALTH AND FAMILY WELFARE
+DEPARTMENT OF HEALTH AND FAMILY WELFARE
+LOK SABHA
+UNSTARRED QUESTION NO. 2121
+TO BE ANSWERED ON 31ST
+JULY, 2026
+IMPLEMENTATION OF AB-PMJAY IN AMALAPURAM
+2121. SHRI G M HARISH BALAYOGI:
+Will the Minister of HEALTH AND FAMILY WELFARE be pleased to state:
+(a) the details of hospitals empanelled under the Ayushman Bharat Pradhan Mantri Jan
+Arogya Yojana (AB-PMJAY) in Amalapuram Parliamentary Constituency of Andhra Pradesh,
+indicating Government and private hospitals separately;
+(b) the number of Ayushman Cards issued, beneficiaries covered, hospital admissions, claims
+submitted, claims settled and amount disbursed under the Scheme during the last three years
+in the constituency, year-wise;
+(c) the details of medical specialties and treatment packages available at the empanelled
+hospitals in the constituency;
+(d) the number of hospitals empanelled, newly added, suspended and de-empanelled under
+the Scheme during the last three years in the constituency along with the reasons therefor;
+(e) the details of beneficiary awareness, Ayushman Card enrolment and outreach activities
+undertaken in the constituency during the said period; and
+(f) the steps taken or proposed to be taken by the Government to strengthen the network of
+empanelled hospitals, improve healthcare access and expand coverage under AB-PMJAY in
+the said constituency?
+ANSWER
+THE MINISTER OF STATE IN THE MINISTRY OF HEALTH AND
+FAMILY WELFARE
+(SHRI PRATAPRAO JADHAV)
+(a) to (f): A total of 59 hospitals are empanelled under Ayushman Bharat - Pradhan Mantri
+Jan Arogya Yojana (AB-PMJAY) in the Amalapuram Parliamentary Constituency of Andhra
+Pradesh, of which 11 are private hospitals and 48 are public hospitals. During the last three
+years, 4 new hospitals have been empanelled in the Amalapuram constituency. Further, no
+hospital has been suspended or de-empanelled during the said period.
+The year-wise and district-wise details of Ayushman cards created in the districts under the
+Amalapuram constituency can be accessed at https://dashboard.nha.gov.in/public/card
+The year-wise details of number of hospital admissions authorized in Amalapuram
+parliamentary constituency of Andhra Pradesh are as under:
+Financial Year No. of hospital admissions authorized
+2023-24 25,365
+2024-25 29,594
+2025-26 32,767
+A total of 2,635 treatment procedures across 25 specialities are available through the
+empanelled hospitals in the State, including the empanelled hospitals located in the
+constituency.
+Further, several measures have been undertaken to strengthen the network of empanelled
+hospitals, improve access to quality healthcare services, and expand coverage under
+AB-PMJAY in the Amalapuram constituency. The major initiatives undertaken are as follows:
+ Regular monitoring and quality assessment of empanelled network hospitals to ensure
+compliance with the prescribed standards and treatment protocols.
+ Capacity building and periodic training programmes for hospital staff, District
+Coordinators, and other stakeholders to facilitate effective implementation of
+AB-PMJAY.
+ Strengthening beneficiary awareness through Information, Education and
+Communication (IEC) activities, enrolment drives, health camps, and outreach
+programmes to increase Ayushman card generation and utilisation.
+ Regular review meetings with district authorities, network hospitals, and other
+stakeholders to identify implementation challenges and take corrective measures for
+improving healthcare access and scheme performance.
+*****
+

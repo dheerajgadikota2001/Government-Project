@@ -3,6 +3,79 @@
  "written_by": "Claude (fork), draft for Dheeraj's approval",
  "lead": [
   {
+   "id": "crop-insurance",
+   "kicker_en": "Farming",
+   "kicker_te": "పంటల బీమా",
+   "head_en": "Crop insurance 2026: every eligible farmer to be enrolled",
+   "head_te": "పంటల బీమా 2026: అర్హులైన రైతులందరికీ నమోదు",
+   "en": "Officers were told to finish enrolling every eligible farmer for the 2026 crop insurance season. Farmers who paid premiums for rabi 2024-25 and kharif 2025 are to be checked against their e-crop entries in the field before their details go to the government.",
+   "te": "2026 పంటల బీమా సీజన్‌లో అర్హులైన రైతులందరినీ నమోదు చేయాలని అధికారులను ఆదేశించారు. రబీ 2024-25, ఖరీఫ్ 2025లో ప్రీమియం కట్టిన రైతుల వివరాలను ఈ-క్రాప్ నమోదుతో క్షేత్రస్థాయిలో సరిచూసి ప్రభుత్వానికి పంపాలన్నారు.",
+   "date": "2026-11-23",
+   "source_en": "West Godavari collectorate press release, 23 November 2026",
+   "source_te": "పశ్చిమ గోదావరి కలెక్టరేట్ పత్రికా ప్రకటన, 23 నవంబర్ 2026",
+   "url": "https://westgodavari.ap.gov.in/%e0%b0%aa%e0%b0%82%e0%b0%9f%e0%b0%b2-%e0%b0%ac%e0%b1%80%e0%b0%ae%e0%b0%be-%e0%b0%a8%e0%b0%ae%e0%b1%8b%e0%b0%a6%e0%b1%81%e0%b0%b2%e0%b1%8b-%e0%b0%85%e0%b0%b0%e0%b1%8d%e0%b0%b9%e0%b1%81%e0%b0%b2/",
+   "quote": "రబీ 2024–25, ఖరీఫ్ 2025 పంటల బీమా ప్రీమియం చెల్లించిన రైతుల వివరాలను ఈ-క్రాప్ నమోదుతో సరిపోల్చి క్షేత్రస్థాయిలో క్షుణ్ణంగా ధ్రువీకరించాలని"
+  },
+  {
+   "id": "crop-loss-call",
+   "kicker_en": "Farming",
+   "kicker_te": "వ్యవసాయం",
+   "head_en": "Cyclone crop loss: call 08816299181 if no farm staff come to your village",
+   "head_te": "తుఫాను పంట నష్టం: సిబ్బంది రాకపోతే 08816299181కు ఫోన్ చేయండి",
+   "en": "Farm department staff are going to villages to assess crops lost in the recent Arnab and Murusu cyclones. If they have not come to your village, call the control room at the collectorate on 08816299181.",
+   "te": "ఇటీవలి ఆర్నాబ్, మురుసు తుఫానుల్లో దెబ్బతిన్న పంటల నష్టాన్ని అంచనా వేయడానికి వ్యవసాయ సిబ్బంది గ్రామాలకు వస్తున్నారు. మీ గ్రామానికి రాకపోతే కలెక్టరేట్‌లోని కంట్రోల్ రూమ్ నంబర్ 08816299181కు ఫోన్ చేయండి.",
+   "date": "2026-11-22",
+   "source_en": "West Godavari collectorate press release, 22 November 2026",
+   "source_te": "పశ్చిమ గోదావరి కలెక్టరేట్ పత్రికా ప్రకటన, 22 నవంబర్ 2026",
+   "url": "https://westgodavari.ap.gov.in/%e0%b0%aa%e0%b0%82%e0%b0%9f-%e0%b0%a8%e0%b0%b7%e0%b1%8d%e0%b0%9f%e0%b0%82-%e0%b0%85%e0%b0%82%e0%b0%9a%e0%b0%a8%e0%b0%be%e0%b0%95%e0%b1%81-%e0%b0%b5%e0%b1%8d%e0%b0%af%e0%b0%b5%e0%b0%b8%e0%b0%be/",
+   "quote": "పంట నష్టం అంచనా కోసం వ్యవసాయ సిబ్బంది తమ గ్రామాలకు రాకపోయినట్లయితే రైతులు కలెక్టరేట్‌లో ఏర్పాటు చేసిన కంట్రోల్ రూమ్ నంబర్ 08816299181 కు ఫోన్ చేసి సమాచారం అందించాలని ఆమె సూచించారు",
+   "mean_en": "If the staff have not visited your fields, this number is the way to ask them to come.",
+   "mean_te": "మీ పొలాలకు సిబ్బంది రాకపోతే, వారిని పిలిపించుకోవడానికి ఈ నంబరే మార్గం."
+  },
+  {
+   "id": "damp-grain",
+   "kicker_en": "Farming",
+   "kicker_te": "వ్యవసాయం",
+   "head_en": "Grain hit by the cyclones will be bought, even if discoloured or damp",
+   "head_te": "తుఫానుకు దెబ్బతిన్న ధాన్యాన్నీ ప్రభుత్వమే కొంటుంది",
+   "en": "Farmers whose crop was hit by the Arnab and Murasu cyclones need not worry, the district joint collector said on a visit to fields near Mogalturu: the government will buy their grain even if rain has changed its colour or left it damp. Farmers were asked to take harvested grain to the nearest buying centre or Rythu Seva Kendram without delay.",
+   "te": "ఆర్నబ్, మురసు తుఫాన్లతో పంట నష్టపోయిన రైతులు ఆందోళన చెందాల్సిన అవసరం లేదని, వర్షాలకు ధాన్యం రంగు మారినా, తేమ ఎక్కువగా ఉన్నా ప్రభుత్వమే కొంటుందని మొగల్తూరు దగ్గర పొలాలను పరిశీలించిన జిల్లా జాయింట్ కలెక్టర్ చెప్పారు. కోసిన ధాన్యాన్ని ఆలస్యం చేయకుండా దగ్గరలోని కొనుగోలు కేంద్రానికి లేదా రైతు సేవా కేంద్రానికి తీసుకెళ్లాలని సూచించారు.",
+   "date": "2026-11-17",
+   "source_en": "West Godavari collectorate press release, 17 November 2026",
+   "source_te": "పశ్చిమ గోదావరి కలెక్టరేట్ పత్రికా ప్రకటన, 17 నవంబర్ 2026",
+   "url": "https://westgodavari.ap.gov.in/%e0%b0%a4%e0%b1%81%e0%b0%ab%e0%b0%be%e0%b0%a8%e0%b1%8d%e0%b0%b2-%e0%b0%95%e0%b0%be%e0%b0%b0%e0%b0%a3%e0%b0%82%e0%b0%97%e0%b0%be-%e0%b0%a8%e0%b0%b7%e0%b1%8d%e0%b0%9f%e0%b0%aa%e0%b1%8b%e0%b0%af%e0%b0%bf/",
+   "quote": "వర్షాల కారణంగా ధాన్యం రంగు మారినా, తేమ శాతం అధికంగా ఉన్నప్పటికీ రైతులు ఆందోళన చెందవద్దని, అటువంటి ధాన్యాన్ని కూడా ప్రభుత్వం కొనుగోలు చేస్తుందని స్పష్టం చేశారు",
+   "quote_file": "pages/26dd14c6fdf5a165.txt"
+  },
+  {
+   "id": "buying-centres",
+   "kicker_en": "Farming",
+   "kicker_te": "వ్యవసాయం",
+   "head_en": "246 paddy buying centres to be set up in the district",
+   "head_te": "జిల్లాలో 246 ధాన్యం కొనుగోలు కేంద్రాలు",
+   "en": "The district joint collector told officers to finish all arrangements to set up 246 centres to buy paddy from farmers: gunny bags, loaders and transport ready in advance, and staff present at every centre.",
+   "te": "రైతుల నుంచి ధాన్యం కొనడానికి జిల్లాలో 246 కొనుగోలు కేంద్రాల ఏర్పాటుకు అన్ని ఏర్పాట్లు త్వరగా పూర్తి చేయాలని జిల్లా జాయింట్ కలెక్టర్ అధికారులను ఆదేశించారు. గోనె సంచులు, హమాలీలు, రవాణా వాహనాలు ముందుగానే సిద్ధం చేయాలని, ప్రతి కేంద్రంలో సిబ్బంది తప్పనిసరిగా ఉండాలని చెప్పారు.",
+   "date": "2026-11-11",
+   "source_en": "West Godavari collectorate press release, 11 November 2026",
+   "source_te": "పశ్చిమ గోదావరి కలెక్టరేట్ పత్రికా ప్రకటన, 11 నవంబర్ 2026",
+   "url": "https://westgodavari.ap.gov.in/%e0%b0%9c%e0%b0%bf%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b0%be%e0%b0%b2%e0%b1%8b-246-%e0%b0%a7%e0%b0%be%e0%b0%a8%e0%b1%8d%e0%b0%af%e0%b0%82-%e0%b0%95%e0%b1%8a%e0%b0%a8%e0%b1%81%e0%b0%97%e0%b1%8b%e0%b0%b2/",
+   "quote": "జిల్లాలో రైతుల నుంచి ధాన్యం సేకరణకు 246 ధాన్యం కొనుగోలు కేంద్రాలను ఏర్పాటు చేసేందుకు అవసరమైన అన్ని ఏర్పాట్లను త్వరితగతిన పూర్తి చేయాలని"
+  },
+  {
+   "id": "cattle-feed",
+   "kicker_en": "Livestock",
+   "kicker_te": "పశువులు",
+   "head_en": "Free cattle feed for flooded villages: 300 tonnes",
+   "head_te": "వరద గ్రామాల్లో పశువులకు ఉచిత దాణా: 300 టన్నులు",
+   "en": "With fields under flood water after the Arnab and Murasu cyclones, cattle had no green fodder. The district readied 300 tonnes of cattle feed worth ₹66 lakh and medicines worth ₹4 lakh, and the district collector handed out free feed to farmers at the Rythu Seva Kendram in Thurpu Thallu village, Narasapuram mandal.",
+   "te": "ఆర్నబ్, మురసు తుఫాన్లతో పొలాలు నీట మునిగి పశువులకు పచ్చిమేత దొరకలేదు. రూ.66 లక్షలతో 300 టన్నుల పశుదాణా, రూ.4 లక్షలతో మందులు సిద్ధం చేశారు. నరసాపురం మండలం తూర్పు తాళ్లు గ్రామంలోని రైతు సేవా కేంద్రంలో జిల్లా కలెక్టర్ రైతులకు ఉచిత దాణా అందజేశారు.",
+   "date": "2026-11-10",
+   "source_en": "West Godavari collectorate press release, 10 November 2026",
+   "source_te": "పశ్చిమ గోదావరి కలెక్టరేట్ పత్రికా ప్రకటన, 10 నవంబర్ 2026",
+   "url": "https://westgodavari.ap.gov.in/%e0%b0%86%e0%b0%b0%e0%b1%8d%e0%b0%a8%e0%b0%be%e0%b0%ac%e0%b1%8d-%e0%b0%ae%e0%b1%81%e0%b0%b0%e0%b0%b8%e0%b1%81-%e0%b0%a4%e0%b1%81%e0%b0%ab%e0%b0%be%e0%b0%a8%e0%b1%8d%e0%b0%b2-%e0%b0%aa%e0%b1%8d/",
+   "quote": "పశుసంపదను కాపాడేందుకు రూ.66 లక్షలతో 300 టన్నుల పశుదాణా, రూ.4 లక్షలతో మందులు సిద్ధం చేయడం జరిగింది"
+  },
+  {
    "id": "canal-water",
    "kicker_en": "Farming",
    "kicker_te": "సాగునీరు",
@@ -15,7 +88,7 @@
    "source_te": "పశ్చిమ గోదావరి కలెక్టరేట్ పత్రికా ప్రకటన, 27 జూలై 2026",
    "url": "https://westgodavari.ap.gov.in/%e0%b0%b8%e0%b0%be%e0%b0%97%e0%b1%81%e0%b0%a8%e0%b1%80%e0%b0%b0%e0%b1%81-%e0%b0%85%e0%b0%82%e0%b0%a6%e0%b0%95-%e0%b0%8f-%e0%b0%92%e0%b0%95%e0%b1%8d%e0%b0%95-%e0%b0%b0%e0%b1%88%e0%b0%a4%e0%b1%81/",
    "quote": "పోడూరు మండలం వద్దిపర్రు, గుమ్ములూరు, పెనుమదం, కవిటం గ్రామాల్లో సుమారు 760 ఎకరాలకు, అలాగే యలమంచిలి మండలంలోని యలమంచిలి, మేడపాడు గ్రామాల్లో 150 ఎకరాలకు సాగునీరు అందక రైతులు ఇబ్బందులు పడుతున్నట్లు గుర్తించామని తెలిపారు.",
-   "quote_file": "pages/18ba7dc94ad41915.html"
+   "quote_file": "pages/18ba7dc94ad41915.txt"
   },
   {
    "id": "revenue-clinics",
@@ -30,7 +103,7 @@
    "source_te": "పశ్చిమ గోదావరి కలెక్టరేట్ పత్రికా ప్రకటన, 28 జూలై 2026",
    "url": "https://westgodavari.ap.gov.in/27-%e0%b0%b5%e0%b0%bf%e0%b0%a1%e0%b0%a4%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b1%8b-401-%e0%b0%a6%e0%b0%b0%e0%b0%96%e0%b0%be%e0%b0%b8%e0%b1%8d%e0%b0%a4%e0%b1%81%e0%b0%b2%e0%b0%95%e0%b1%81-%e0%b0%aa%e0%b0%b0/",
    "quote": "2025 డిసెంబర్ 29న ప్రారంభమైన రెవెన్యూ క్లినిక్స్ ద్వారా 2026 జూలై 27 నాటికి మొత్తం 27 విడతలు నిర్వహించామని తెలిపారు. ఈ కాలంలో జిల్లావ్యాప్తంగా 1016 దరఖాస్తులు అందగా, వాటిలో 401 దరఖాస్తులను పరిష్కరించడం జరిగిందన్నారు. నిబంధనలకు అనుగుణంగా 230 దరఖాస్తులను తిరస్కరించగా, ప్రస్తుతం 385 దరఖాస్తులు వివిధ దశల్లో పరిష్కార ప్రక్రియలో ఉన్నాయని వెల్లడించారు.",
-   "quote_file": "pages/bb49d5d1964f5a78.html",
+   "quote_file": "pages/bb49d5d1964f5a78.txt",
    "mean_en": "If you have a land record problem, you can take it to a revenue clinic.",
    "mean_te": "మీకు భూ రికార్డుల సమస్య ఉంటే రెవెన్యూ క్లినిక్‌కు తీసుకెళ్లవచ్చు."
   },
@@ -47,7 +120,7 @@
    "source_te": "పశ్చిమ గోదావరి కలెక్టరేట్ పత్రికా ప్రకటన, 28 జూలై 2026",
    "url": "https://westgodavari.ap.gov.in/%e0%b0%b0%e0%b0%be%e0%b0%ac%e0%b1%8b%e0%b0%af%e0%b1%87-%e0%b0%b0%e0%b1%86%e0%b0%82%e0%b0%a1%e0%b1%81-%e0%b0%a8%e0%b1%86%e0%b0%b2%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b1%8b-%e0%b0%b0%e0%b1%80-%e0%b0%b8/",
    "quote": "రీ-సర్వే ప్రక్రియ పూర్తయిన అనంతరం సెప్టెంబర్, అక్టోబర్, నవంబర్ నెలల్లో రైతులకు పట్టాదారు పాస్ పుస్తకాల పంపిణీని సమర్థవంతంగా నిర్వహించేందుకు అవసరమైన చర్యలు చేపట్టాలని ఆదేశించారు.",
-   "quote_file": "pages/7e8ef81bfc3ce91e.html"
+   "quote_file": "pages/7e8ef81bfc3ce91e.txt"
   },
   {
    "id": "rail-electrification",
@@ -109,7 +182,7 @@
    "source_te": "పశ్చిమ గోదావరి కలెక్టరేట్ పత్రికా ప్రకటన, 29 జూలై 2026",
    "url": "https://westgodavari.ap.gov.in/%e0%b0%9c%e0%b0%bf%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b0%be-%e0%b0%95%e0%b0%b2%e0%b1%86%e0%b0%95%e0%b1%8d%e0%b0%9f%e0%b0%b0%e0%b1%8d-%e0%b0%a8%e0%b1%81-%e0%b0%95%e0%b0%b2%e0%b0%bf%e0%b0%b8%e0%b0%bf/",
    "quote": "జూలై 27, 28, 29 తేదీల్లో పశ్చిమగోదావరి జిల్లాలోని పలు ప్రాంతాల్లో విస్తృతంగా పర్యటించింది.",
-   "quote_file": "pages/0e9ab0d0c31e09de.html",
+   "quote_file": "pages/0e9ab0d0c31e09de.txt",
    "mean_en": "Do not let water stand around the house; mosquitoes breed in it.",
    "mean_te": "ఇంటి చుట్టూ నీరు నిల్వ ఉండనివ్వకండి; దోమలు అక్కడే పెరుగుతాయి."
   }

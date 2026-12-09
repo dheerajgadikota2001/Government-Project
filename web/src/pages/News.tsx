@@ -20,10 +20,15 @@ import raw from '@/data/news.json'
 // period they cover. The plain HTML of this page (seo.ts) prints the same items in the same order.
 
 type Item = LeadItem & { d: string[] }
-type News = { window: { from_en: string; to_en: string; from_te: string; to_te: string }; items: Item[] }
+// The newest collectorate notices of all papers, titles exactly as printed (scripts/build_news.mjs `latest`).
+type Notice = { date: string; title: string; url: string; kind: 'press' | 'job' | 'tender' | 'announcement' | 'event'; d: string[] }
+type News = { window: { from_en: string; to_en: string; from_te: string; to_te: string }; items: Item[]; latest: Notice[] }
 const NEWS = raw as unknown as News
 // The newest 30 are printed in full; the rest open in place. seo.ts NEWS_FULL prints the same split in the plain HTML.
 const FULL = 30
+// The newest notices shown open; the rest of the list opens in place. seo.ts NOTICES_OPEN keeps the same split.
+const NOTICES_OPEN = 6
+const KIND = { press: ['Press release', 'పత్రికా ప్రకటన'], job: ['Jobs', 'ఉద్యోగాలు'], tender: ['Tender', 'టెండర్'], announcement: ['Announcement', 'ప్రకటన'], event: ['Event', 'కార్యక్రమం'] } as const
 const MT = ['జనవరి', 'ఫిబ్రవరి', 'మార్చి', 'ఏప్రిల్', 'మే', 'జూన్', 'జూలై', 'ఆగస్టు', 'సెప్టెంబర్', 'అక్టోబర్', 'నవంబర్', 'డిసెంబర్']
 const ME = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
 
@@ -46,6 +51,13 @@ export default function News() {
   })}</p>
   const w = NEWS.window
   const words = PAGE_WORDS.news
+  const notices = slug ? NEWS.latest.filter((n) => n.d.includes(slug)) : NEWS.latest
+  const noticeRow = (n: Notice) => (
+    <li key={`${n.url}\n${n.title}`} className="py-2.5">
+      <span className="block text-[12.5px] font-semibold text-[var(--chart-1)]" lang={L}>{day(n.date)} · {n.d.map((s) => { const d = districtBySlug.get(s); return d ? (te ? d.te : d.name) : s }).join(', ')} · {te ? KIND[n.kind][1] : KIND[n.kind][0]}</span>
+      <a href={n.url} target="_blank" rel="noreferrer" className="mt-0.5 block text-[15px] leading-snug underline-offset-4 hover:underline">{n.title}</a>
+    </li>
+  )
 
   return (
     <div className="mx-auto max-w-3xl px-4 pb-32 pt-6 md:pt-10">
@@ -87,6 +99,20 @@ export default function News() {
         {te ? `${items.length} అంశాలు` : `${items.length} items`}
         {slug ? <> · <a className="underline underline-offset-4" href={href(`paper-${slug}`)}>{tr('Open this district’s paper', 'ఈ జిల్లా పత్రిక తెరవండి')}</a></> : null}
       </p>
+
+      {notices.length ? (
+        <section className="mt-6 rounded-2xl border border-border p-4 md:p-5" aria-labelledby="notices">
+          <h2 id="notices" className="font-serif text-[20px] font-bold" lang={L}>{tr('Newest notices from collectorate websites', 'కలెక్టరేట్ వెబ్‌సైట్లలో తాజా నోటీసులు')}</h2>
+          <p className="mt-1 text-[13.5px] text-muted-foreground" lang={L}>{tr('Titles exactly as the office printed them. Each opens on the official site.', 'శీర్షికలు కార్యాలయం ముద్రించినట్టే ఉంచాం. ప్రతిదీ అధికారిక సైట్‌లో తెరుచుకుంటుంది.')}</p>
+          <ul className="mt-2 divide-y divide-border">{notices.slice(0, NOTICES_OPEN).map(noticeRow)}</ul>
+          {notices.length > NOTICES_OPEN ? (
+            <details className="mt-1">
+              <summary className="cursor-pointer py-2 text-[14.5px] font-medium underline underline-offset-4" lang={L}>{te ? `మరో ${notices.length - NOTICES_OPEN} నోటీసులు` : `${notices.length - NOTICES_OPEN} more notices`}</summary>
+              <ul className="divide-y divide-border">{notices.slice(NOTICES_OPEN).map(noticeRow)}</ul>
+            </details>
+          ) : null}
+        </section>
+      ) : null}
 
       <div>
         {items.slice(0, FULL).map((it, i) => (

@@ -99,6 +99,36 @@ DISTRICT_HOSTS: dict[str, str] = {
 
 # Site category slug -> our category. "elections" is deliberately absent.
 NOTICE_CATEGORIES = {"announcements": "announcement", "tenders": "tender", "recruitment": "recruitment", "events": "event"}
+# A few sites file notices under a second slug of their own. These are the ones the October
+# 2026 gathering found notices under; a slug a site does not have answers 404 and costs nothing.
+EXTRA_NOTICE_SLUGS: dict[str, dict[str, str]] = {
+    "West Godavari": {"recruitment-en": "recruitment"},
+    "Prakasam": {"announcements-en": "announcement"},
+    "Bapatla": {"recruitments": "recruitment"},
+}
+# Where each site keeps its press releases. West Godavari files them under News.
+PRESS_PATH = "/category/press-release/"
+EXTRA_PRESS_PATHS: dict[str, tuple[str, ...]] = {"West Godavari": ("/category/news/press-release/",)}
+SLUG_CATEGORY = {**NOTICE_CATEGORIES, **{k: v for m in EXTRA_NOTICE_SLUGS.values() for k, v in m.items()}}
+
+
+def reader_paths(district: str) -> tuple[list[str], list[str]]:
+    """The notice slugs and press-release paths read for one district."""
+    return ([*NOTICE_CATEGORIES, *EXTRA_NOTICE_SLUGS.get(district, {})],
+            [PRESS_PATH, *EXTRA_PRESS_PATHS.get(district, ())])
+
+
+def read_by_reader(district: str, listed_at: str) -> bool:
+    """True when a stored row was listed on a page this reader reads for the district.
+
+    The October gathering also read the home page widget, What's New and the documents
+    list. Rows from those cannot be seen by this reader, so they must not count when the
+    sanity check asks whether a district has gone suspiciously empty.
+    """
+    path = re.sub(r"^https://[^/]+", "", listed_at or "").split("?")[0]
+    path = re.sub(r"/page/\d+/?$", "/", path).rstrip("/") + "/"
+    slugs, presses = reader_paths(district)
+    return any(path in (f"/past-notices/{sl}/", f"/notice_category/{sl}/") for sl in slugs) or path in presses
 WINDOW_DAYS = 60          # each daily run re-reads two months, so a missed day is caught up
 MAX_PAGES = 10            # per listing; the busiest district needed 3 pages for a quarter
 FUTURE_GRACE = timedelta(days=2)
@@ -213,7 +243,7 @@ def to_raw(district: str, host: str, site_slug: str, parsed: dict, listed_at: st
     # The site cuts long titles ("... Revised Final Merit Lis"), so the description is
     # read for the same words. A false alarm only costs a summary we would not show.
     personal = is_personal_list(title) or is_personal_list(parsed.get("description") or "")
-    category = "press release" if site_slug == "press-release" else NOTICE_CATEGORIES[site_slug]
+    category = "press release" if site_slug == "press-release" else SLUG_CATEGORY[site_slug]
     basis = "section of the site where it is listed"
     if category == "recruitment" and TENDER_RE.search(title) and not personal:
         # The site filed a purchase under recruitment. Moved, and the move is recorded.
@@ -341,15 +371,17 @@ class DistrictNoticesScraper(BaseScraper):
         frm, to = self.window_start.isoformat(), self.today.isoformat()
         raws: list[dict] = []
         front_door = False
-        for slug in NOTICE_CATEGORIES:
+        slugs, presses = reader_paths(district)
+        for slug in slugs:
             for url in (f"{base}/past-notices/{slug}?date_from={frm}&date_to={to}",
                         f"{base}/notice_category/{slug}/?sortby=publish_date"):
                 rows, found = await self._walk(host, url, parse_notice_table)
                 front_door = front_door or found
                 raws += [to_raw(district, host, slug, r, at) for r, at in rows]
-        for year in sorted({self.window_start.year, self.today.year}):
-            rows, _ = await self._walk(host, f"{base}/category/press-release/?cyear={year}", parse_press_posts)
-            raws += [to_raw(district, host, "press-release", r, at) for r, at in rows]
+        for path in presses:
+            for year in sorted({self.window_start.year, self.today.year}):
+                rows, _ = await self._walk(host, f"{base}{path}?cyear={year}", parse_press_posts)
+                raws += [to_raw(district, host, "press-release", r, at) for r, at in rows]
         if not front_door:
             raise httpx.ConnectError(f"{host}: none of the notice listings answered")
         # The same notice shows in the archive and in the current list; keep the first.

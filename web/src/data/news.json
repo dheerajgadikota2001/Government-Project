@@ -1,13 +1,145 @@
 {
  "window": {
   "from": "2026-07-01",
-  "to": "2026-10-21",
+  "to": "2026-12-10",
   "from_en": "1 July 2026",
-  "to_en": "21 October 2026",
+  "to_en": "10 December 2026",
   "from_te": "1 జూలై 2026",
-  "to_te": "21 అక్టోబర్ 2026"
+  "to_te": "10 డిసెంబర్ 2026"
  },
  "items": [
+  {
+   "kicker_en": "Land",
+   "kicker_te": "భూ సమస్యలు",
+   "head_en": "22A land list: 237 of 571 removal requests approved in five months",
+   "head_te": "22ఏ భూముల జాబితా: 5 నెలల్లో 571 అర్జీలు, 237 ఆమోదం",
+   "en": "In the last five months the district received 571 applications to take land off the 22A list and approved 237 of them, the district collector told the state's land administration chief. Applications that meet the rules are to be settled on time, and the rest returned with the reasons. Pattadar passbooks due in December are to be handed out on schedule.",
+   "te": "గత 5 నెలల్లో 22ఏ జాబితా నుంచి భూమిని తొలగించమని 571 అర్జీలు రాగా, వాటిలో 237 ఆమోదించామని జిల్లా కలెక్టర్ రాష్ట్ర భూ పరిపాలన శాఖ ముఖ్య కమిషనర్‌కు తెలిపారు. నిబంధనల ప్రకారం ఉన్న అర్జీలను సమయానికి పరిష్కరించాలని, లేనివాటిని కారణాలతో తిప్పి పంపాలని చెప్పారు. డిసెంబర్‌లో ఇవ్వాల్సిన పట్టాదార్ పాస్ పుస్తకాలను సమయానికి పంపిణీ చేయాలన్నారు.",
+   "mean_en": "Land on the 22A list cannot be registered. If your land is on it by mistake, you can apply to have it taken off.",
+   "mean_te": "22ఏ జాబితాలో ఉన్న భూమికి రిజిస్ట్రేషన్ జరగదు. మీ భూమి పొరపాటున అందులో ఉంటే తొలగించమని అర్జీ పెట్టుకోవచ్చు.",
+   "date": "2026-11-24",
+   "source_en": "Eluru collectorate press release, 24 November 2026",
+   "source_te": "ఏలూరు కలెక్టరేట్ పత్రికా ప్రకటన, 24 నవంబర్ 2026",
+   "url": "https://eluru.ap.gov.in/%e0%b0%9c%e0%b0%bf%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b0%be%e0%b0%b2%e0%b1%8b-%e0%b0%97%e0%b0%a4-5-%e0%b0%a8%e0%b1%86%e0%b0%b2%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b1%8b-22%e0%b0%8f-%e0%b0%9c%e0%b0%be%e0%b0%ac/",
+   "id": "eluru-22a-list",
+   "d": [
+    "eluru"
+   ]
+  },
+  {
+   "kicker_en": "Farming",
+   "kicker_te": "వ్యవసాయం",
+   "head_en": "Farmer ID: every farmer's land and crop details to go online",
+   "head_te": "ఫార్మర్ ఐడీ: ప్రతి రైతు భూమి, పంట వివరాలు డిజిటల్‌గా",
+   "en": "Under AgriStack, the Centre's digital farming platform, each farmer gets a unique Farmer ID through Aadhaar-based enrolment, linked to land records and the digital crop survey. The district collector told officers to record every farmer's land ownership and crop details digitally, so that schemes and farm services reach farmers easily.",
+   "te": "కేంద్ర ప్రభుత్వ డిజిటల్ వ్యవసాయ వేదిక అగ్రిస్టాక్ కింద ఆధార్ ఆధారిత నమోదుతో ప్రతి రైతుకు ప్రత్యేక ఫార్మర్ ఐడీ వస్తుంది; భూమి రికార్డులు, డిజిటల్ పంట సర్వే వివరాలు దానికి అనుసంధానం అవుతాయి. రైతుల భూమి యాజమాన్య, పంటల వివరాలను డిజిటల్‌గా నమోదు చేయాలని జిల్లా కలెక్టర్ అధికారులను ఆదేశించారు; దీంతో పథకాలు, వ్యవసాయ సేవలు రైతులకు సులభంగా అందుతాయి.",
+   "date": "2026-11-23",
+   "source_en": "Eluru collectorate press release, 23 November 2026",
+   "source_te": "ఏలూరు కలెక్టరేట్ పత్రికా ప్రకటన, 23 నవంబర్ 2026",
+   "url": "https://eluru.ap.gov.in/%e0%b0%9c%e0%b0%bf%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b0%be%e0%b0%b2%e0%b1%8b%e0%b0%a8%e0%b0%bf-%e0%b0%b0%e0%b1%88%e0%b0%a4%e0%b1%81%e0%b0%b2-%e0%b0%ad%e0%b1%82%e0%b0%ae%e0%b0%bf-%e0%b0%af%e0%b0%be/",
+   "id": "eluru-farmer-id",
+   "d": [
+    "eluru"
+   ]
+  },
+  {
+   "kicker_en": "Farming",
+   "kicker_te": "పంటల బీమా",
+   "head_en": "Crop insurance 2026: every eligible farmer to be enrolled",
+   "head_te": "పంటల బీమా 2026: అర్హులైన రైతులందరికీ నమోదు",
+   "en": "Officers were told to finish enrolling every eligible farmer for the 2026 crop insurance season. Farmers who paid premiums for rabi 2024-25 and kharif 2025 are to be checked against their e-crop entries in the field before their details go to the government.",
+   "te": "2026 పంటల బీమా సీజన్‌లో అర్హులైన రైతులందరినీ నమోదు చేయాలని అధికారులను ఆదేశించారు. రబీ 2024-25, ఖరీఫ్ 2025లో ప్రీమియం కట్టిన రైతుల వివరాలను ఈ-క్రాప్ నమోదుతో క్షేత్రస్థాయిలో సరిచూసి ప్రభుత్వానికి పంపాలన్నారు.",
+   "date": "2026-11-23",
+   "source_en": "West Godavari collectorate press release, 23 November 2026",
+   "source_te": "పశ్చిమ గోదావరి కలెక్టరేట్ పత్రికా ప్రకటన, 23 నవంబర్ 2026",
+   "url": "https://westgodavari.ap.gov.in/%e0%b0%aa%e0%b0%82%e0%b0%9f%e0%b0%b2-%e0%b0%ac%e0%b1%80%e0%b0%ae%e0%b0%be-%e0%b0%a8%e0%b0%ae%e0%b1%8b%e0%b0%a6%e0%b1%81%e0%b0%b2%e0%b1%8b-%e0%b0%85%e0%b0%b0%e0%b1%8d%e0%b0%b9%e0%b1%81%e0%b0%b2/",
+   "id": "west-godavari-crop-insurance",
+   "d": [
+    "west-godavari"
+   ]
+  },
+  {
+   "kicker_en": "Panchayat",
+   "kicker_te": "పంచాయతీ",
+   "head_en": "Panchayat polls, first phase: 13 sarpanches elected unopposed",
+   "head_te": "పంచాయతీ ఎన్నికలు, మొదటి విడత: 13 మంది సర్పంచ్‌లు ఏకగ్రీవం",
+   "en": "In the first phase, elections were due for 177 sarpanch posts and 1896 ward member posts in 177 gram panchayats of 11 mandals. 13 sarpanches and 324 ward members were elected unopposed, the district election officer said.",
+   "te": "మొదటి విడతలో 11 మండలాల్లోని 177 గ్రామ పంచాయతీల్లో 177 సర్పంచ్, 1896 వార్డు సభ్యుల పదవులకు ఎన్నికలు జరగాల్సి ఉంది. వాటిలో 13 మంది సర్పంచ్‌లు, 324 మంది వార్డు సభ్యులు ఏకగ్రీవంగా ఎన్నికయ్యారని జిల్లా ఎన్నికల అధికారి తెలిపారు.",
+   "date": "2026-11-22",
+   "source_en": "Eluru collectorate press release, 22 November 2026",
+   "source_te": "ఏలూరు కలెక్టరేట్ పత్రికా ప్రకటన, 22 నవంబర్ 2026",
+   "url": "https://eluru.ap.gov.in/%e0%b0%8f%e0%b0%b2%e0%b1%82%e0%b0%b0%e0%b1%81-%e0%b0%9c%e0%b0%bf%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b0%be%e0%b0%b2%e0%b1%8b-%e0%b0%97%e0%b1%8d%e0%b0%b0%e0%b0%be%e0%b0%ae-%e0%b0%aa%e0%b0%82%e0%b0%9a-2/",
+   "id": "eluru-gp-unopposed",
+   "d": [
+    "eluru"
+   ]
+  },
+  {
+   "kicker_en": "Farming",
+   "kicker_te": "వ్యవసాయం",
+   "head_en": "Cyclone crop loss: call 08816299181 if no farm staff come to your village",
+   "head_te": "తుఫాను పంట నష్టం: సిబ్బంది రాకపోతే 08816299181కు ఫోన్ చేయండి",
+   "en": "Farm department staff are going to villages to assess crops lost in the recent Arnab and Murusu cyclones. If they have not come to your village, call the control room at the collectorate on 08816299181.",
+   "te": "ఇటీవలి ఆర్నాబ్, మురుసు తుఫానుల్లో దెబ్బతిన్న పంటల నష్టాన్ని అంచనా వేయడానికి వ్యవసాయ సిబ్బంది గ్రామాలకు వస్తున్నారు. మీ గ్రామానికి రాకపోతే కలెక్టరేట్‌లోని కంట్రోల్ రూమ్ నంబర్ 08816299181కు ఫోన్ చేయండి.",
+   "mean_en": "If the staff have not visited your fields, this number is the way to ask them to come.",
+   "mean_te": "మీ పొలాలకు సిబ్బంది రాకపోతే, వారిని పిలిపించుకోవడానికి ఈ నంబరే మార్గం.",
+   "date": "2026-11-22",
+   "source_en": "West Godavari collectorate press release, 22 November 2026",
+   "source_te": "పశ్చిమ గోదావరి కలెక్టరేట్ పత్రికా ప్రకటన, 22 నవంబర్ 2026",
+   "url": "https://westgodavari.ap.gov.in/%e0%b0%aa%e0%b0%82%e0%b0%9f-%e0%b0%a8%e0%b0%b7%e0%b1%8d%e0%b0%9f%e0%b0%82-%e0%b0%85%e0%b0%82%e0%b0%9a%e0%b0%a8%e0%b0%be%e0%b0%95%e0%b1%81-%e0%b0%b5%e0%b1%8d%e0%b0%af%e0%b0%b5%e0%b0%b8%e0%b0%be/",
+   "id": "west-godavari-crop-loss-call",
+   "d": [
+    "west-godavari"
+   ]
+  },
+  {
+   "kicker_en": "Farming",
+   "kicker_te": "వ్యవసాయం",
+   "head_en": "Grain hit by the cyclones will be bought, even if discoloured or damp",
+   "head_te": "తుఫానుకు దెబ్బతిన్న ధాన్యాన్నీ ప్రభుత్వమే కొంటుంది",
+   "en": "Farmers whose crop was hit by the Arnab and Murasu cyclones need not worry, the district joint collector said on a visit to fields near Mogalturu: the government will buy their grain even if rain has changed its colour or left it damp. Farmers were asked to take harvested grain to the nearest buying centre or Rythu Seva Kendram without delay.",
+   "te": "ఆర్నబ్, మురసు తుఫాన్లతో పంట నష్టపోయిన రైతులు ఆందోళన చెందాల్సిన అవసరం లేదని, వర్షాలకు ధాన్యం రంగు మారినా, తేమ ఎక్కువగా ఉన్నా ప్రభుత్వమే కొంటుందని మొగల్తూరు దగ్గర పొలాలను పరిశీలించిన జిల్లా జాయింట్ కలెక్టర్ చెప్పారు. కోసిన ధాన్యాన్ని ఆలస్యం చేయకుండా దగ్గరలోని కొనుగోలు కేంద్రానికి లేదా రైతు సేవా కేంద్రానికి తీసుకెళ్లాలని సూచించారు.",
+   "date": "2026-11-17",
+   "source_en": "West Godavari collectorate press release, 17 November 2026",
+   "source_te": "పశ్చిమ గోదావరి కలెక్టరేట్ పత్రికా ప్రకటన, 17 నవంబర్ 2026",
+   "url": "https://westgodavari.ap.gov.in/%e0%b0%a4%e0%b1%81%e0%b0%ab%e0%b0%be%e0%b0%a8%e0%b1%8d%e0%b0%b2-%e0%b0%95%e0%b0%be%e0%b0%b0%e0%b0%a3%e0%b0%82%e0%b0%97%e0%b0%be-%e0%b0%a8%e0%b0%b7%e0%b1%8d%e0%b0%9f%e0%b0%aa%e0%b1%8b%e0%b0%af%e0%b0%bf/",
+   "id": "west-godavari-damp-grain",
+   "d": [
+    "west-godavari"
+   ]
+  },
+  {
+   "kicker_en": "Farming",
+   "kicker_te": "వ్యవసాయం",
+   "head_en": "246 paddy buying centres to be set up in the district",
+   "head_te": "జిల్లాలో 246 ధాన్యం కొనుగోలు కేంద్రాలు",
+   "en": "The district joint collector told officers to finish all arrangements to set up 246 centres to buy paddy from farmers: gunny bags, loaders and transport ready in advance, and staff present at every centre.",
+   "te": "రైతుల నుంచి ధాన్యం కొనడానికి జిల్లాలో 246 కొనుగోలు కేంద్రాల ఏర్పాటుకు అన్ని ఏర్పాట్లు త్వరగా పూర్తి చేయాలని జిల్లా జాయింట్ కలెక్టర్ అధికారులను ఆదేశించారు. గోనె సంచులు, హమాలీలు, రవాణా వాహనాలు ముందుగానే సిద్ధం చేయాలని, ప్రతి కేంద్రంలో సిబ్బంది తప్పనిసరిగా ఉండాలని చెప్పారు.",
+   "date": "2026-11-11",
+   "source_en": "West Godavari collectorate press release, 11 November 2026",
+   "source_te": "పశ్చిమ గోదావరి కలెక్టరేట్ పత్రికా ప్రకటన, 11 నవంబర్ 2026",
+   "url": "https://westgodavari.ap.gov.in/%e0%b0%9c%e0%b0%bf%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b0%be%e0%b0%b2%e0%b1%8b-246-%e0%b0%a7%e0%b0%be%e0%b0%a8%e0%b1%8d%e0%b0%af%e0%b0%82-%e0%b0%95%e0%b1%8a%e0%b0%a8%e0%b1%81%e0%b0%97%e0%b1%8b%e0%b0%b2/",
+   "id": "west-godavari-buying-centres",
+   "d": [
+    "west-godavari"
+   ]
+  },
+  {
+   "kicker_en": "Livestock",
+   "kicker_te": "పశువులు",
+   "head_en": "Free cattle feed for flooded villages: 300 tonnes",
+   "head_te": "వరద గ్రామాల్లో పశువులకు ఉచిత దాణా: 300 టన్నులు",
+   "en": "With fields under flood water after the Arnab and Murasu cyclones, cattle had no green fodder. The district readied 300 tonnes of cattle feed worth ₹66 lakh and medicines worth ₹4 lakh, and the district collector handed out free feed to farmers at the Rythu Seva Kendram in Thurpu Thallu village, Narasapuram mandal.",
+   "te": "ఆర్నబ్, మురసు తుఫాన్లతో పొలాలు నీట మునిగి పశువులకు పచ్చిమేత దొరకలేదు. రూ.66 లక్షలతో 300 టన్నుల పశుదాణా, రూ.4 లక్షలతో మందులు సిద్ధం చేశారు. నరసాపురం మండలం తూర్పు తాళ్లు గ్రామంలోని రైతు సేవా కేంద్రంలో జిల్లా కలెక్టర్ రైతులకు ఉచిత దాణా అందజేశారు.",
+   "date": "2026-11-10",
+   "source_en": "West Godavari collectorate press release, 10 November 2026",
+   "source_te": "పశ్చిమ గోదావరి కలెక్టరేట్ పత్రికా ప్రకటన, 10 నవంబర్ 2026",
+   "url": "https://westgodavari.ap.gov.in/%e0%b0%86%e0%b0%b0%e0%b1%8d%e0%b0%a8%e0%b0%be%e0%b0%ac%e0%b1%8d-%e0%b0%ae%e0%b1%81%e0%b0%b0%e0%b0%b8%e0%b1%81-%e0%b0%a4%e0%b1%81%e0%b0%ab%e0%b0%be%e0%b0%a8%e0%b1%8d%e0%b0%b2-%e0%b0%aa%e0%b1%8d/",
+   "id": "west-godavari-cattle-feed",
+   "d": [
+    "west-godavari"
+   ]
+  },
   {
    "kicker_en": "Livelihoods",
    "kicker_te": "జీవనోపాధి",
@@ -3134,6 +3266,368 @@
    "id": "tirupati-rural-jobs-launch",
    "d": [
     "tirupati"
+   ]
+  }
+ ],
+ "latest": [
+  {
+   "date": "2026-12-10",
+   "title": "NOTIFICATION NO. 6/MVS/SAA&CH/2025, Dated:08/12/2026 RECRUITMENT TO THE POSTS DCPU, CHILDREN HOMES & SAA UNIT UNDER MISSION VATSALYA SCHEME (SCHEME CONTRACT & OUT SOURCING & PART TIME BASIS) (FEMALE ONLY)",
+   "url": "https://tirupati.ap.gov.in/past-notices/recruitment?date_from=2026-12-10&date_to=2026-12-10",
+   "kind": "job",
+   "d": [
+    "tirupati"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "title": "GMC, RJY – Admissions -Two Years Allied and Health care Diploma Courses for the Academic Year 2026-2027 – Third Phase Counseling to fill the leftover seats of diploma courses.",
+   "url": "https://kakinada.ap.gov.in/past-notices/announcements?date_from=2026-12-09&date_to=2026-12-09",
+   "kind": "announcement",
+   "d": [
+    "kakinada"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "title": "GMC, RJY – Admissions -Two Years Allied and Health care Diploma Courses for the Academic Year 2026-2027 – Third Phase Counselling to fill the leftover seats of diploma courses.",
+   "url": "https://eastgodavari.ap.gov.in/past-notices/announcements?date_from=2026-12-09&date_to=2026-12-09",
+   "kind": "announcement",
+   "d": [
+    "east-godavari"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "title": "DCHS-Parvathipurammanyam tender notification for the supply of meals to In-Patients, attendants of tribal patients and duty doctors in five DSH hospitals for the financial years 2026-2027 and 2027-2028 -regarding",
+   "url": "https://parvathipurammanyam.ap.gov.in/past-notices/announcements?date_from=2026-12-08&date_to=2026-12-08",
+   "kind": "announcement",
+   "d": [
+    "parvathipuram-manyam"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "title": "NPCB&VI/DBCS/DPM Polavaram District School Children Eye Screening Programme for procurement of spectacles to publish short tender notification.",
+   "url": "https://polavaram.ap.gov.in/past-notices/announcements?date_from=2026-12-07&date_to=2026-12-07",
+   "kind": "announcement",
+   "d": [
+    "polavaram"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Quotations are invited from eligible and registered firms/agencies for the supply of electrical items, plumbing materials, air-conditioning equipment (including repairs), and computer spare parts, as required by the Government General Teaching Hospit",
+   "url": "https://eastgodavari.ap.gov.in/past-notices/announcements?date_from=2026-12-07&date_to=2026-12-07",
+   "kind": "announcement",
+   "d": [
+    "east-godavari"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Prakasam District – Kandukur Division – Ulavapadu & Gudlur Mandal – proposed for Land acquisition for development of Ramayapatnam Port Phase – II",
+   "url": "https://prakasam.ap.gov.in/past-notices/announcements-en?date_from=2026-12-04&date_to=2026-12-04",
+   "kind": "announcement",
+   "d": [
+    "prakasam"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "title": "RMC, Kakinada – Installation of CC TV cameras in Exam Halls on quotation basis – Display of Quotation Letter – Request – Regarding",
+   "url": "https://kakinada.ap.gov.in/past-notices/announcements?date_from=2026-12-03&date_to=2026-12-03",
+   "kind": "announcement",
+   "d": [
+    "kakinada"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "GGH, Nandyal – “Tender Notice” Inviting fresh Tenders for supply of Lab Chemicals/Reagents & Kitsto Govt. General Hospital, Nandyal for a period of 02 years.",
+   "url": "https://nandyal.ap.gov.in/past-notices/tenders?date_from=2026-12-02&date_to=2026-12-02",
+   "kind": "tender",
+   "d": [
+    "nandyal"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "GGH, Nandyal – “Tender Notice” Inviting fresh Tenders for supply of Ortho & Neuro Implants to Govt. General Hospital, Nandyal for a period of 02 years.",
+   "url": "https://nandyal.ap.gov.in/past-notices/tenders?date_from=2026-12-02&date_to=2026-12-02",
+   "kind": "tender",
+   "d": [
+    "nandyal"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Lands- East Godavari District – Anaparthi Mandal & Village -Land measuring an extent of Ac. 0.50 Cts. in S.No. 421/2A classified as Zilla Parishad Board – Exclusion of land from the control of the Zilla Parishad under Section 58(2) of the A.P.",
+   "url": "https://eastgodavari.ap.gov.in/past-notices/announcements?date_from=2026-12-02&date_to=2026-12-02",
+   "kind": "announcement",
+   "d": [
+    "east-godavari"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "జిల్లాలో మూడు విడతలుగా నిర్వహించిన గ్రామ పంచాయతీ ఎన్నికలు పారదర్శకంగా, నిష్పక్షపాతంగా, ప్రశాంతవాతావరణంలో నిర్వహించామని జిల్లా కలెక్టర్ కె. వెట్రిసెల్వి చెప్పారు.",
+   "url": "https://eluru.ap.gov.in/%e0%b0%9c%e0%b0%bf%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b0%be%e0%b0%b2%e0%b1%8b-%e0%b0%ae%e0%b1%82%e0%b0%a1%e0%b1%81-%e0%b0%b5%e0%b0%bf%e0%b0%a1%e0%b0%a4%e0%b0%b2%e0%b1%81%e0%b0%97%e0%b0%be-%e0%b0%a8/",
+   "kind": "press",
+   "d": [
+    "eluru"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "title": "ఉమ్మడి తూర్పు-పశ్చిమ గోదావరి మరియు కృష్ణా – గుంటూరు జిల్లాల ఉపాధ్యాయ MLC ఎన్నికలకు సంబంధించి జిల్లా లో ఓటర్లుగా నమోదుకు ఫారం-19 ద్వారా 3407 దరఖాస్తులు అందాయని జిల్లా కలెక్టర్ కె. వెట్రిసెల్వి చెప్పారు.",
+   "url": "https://eluru.ap.gov.in/%e0%b0%89%e0%b0%ae%e0%b1%8d%e0%b0%ae%e0%b0%a1%e0%b0%bf-%e0%b0%a4%e0%b1%82%e0%b0%b0%e0%b1%8d%e0%b0%aa%e0%b1%81-%e0%b0%aa%e0%b0%b6%e0%b1%8d%e0%b0%9a%e0%b0%bf%e0%b0%ae-%e0%b0%97%e0%b1%8b%e0%b0%a6-3/",
+   "kind": "press",
+   "d": [
+    "eluru"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "title": "గ్రామ పంచాయతీ ఎన్నికల పోలింగ్, కౌంటింగ్ విధులలో ఎటువంటి పొరపాటు జరగకుండా ఎన్నికల కమిషన్ నిబంధనల ప్రకారం గ్రామ పంచాయతీ ఎన్నికల పోలింగ్, కౌంటింగ్ విధులు నిర్వర్తించాలని జిల్లా కలెక్టర్ కె. వెట్రిసెల్వి చెప్పారు.",
+   "url": "https://eluru.ap.gov.in/%e0%b0%97%e0%b1%8d%e0%b0%b0%e0%b0%be%e0%b0%ae-%e0%b0%aa%e0%b0%82%e0%b0%9a%e0%b0%be%e0%b0%af%e0%b0%a4%e0%b1%80-%e0%b0%8e%e0%b0%a8%e0%b1%8d%e0%b0%a8%e0%b0%bf%e0%b0%95%e0%b0%b2-%e0%b0%aa%e0%b1%8b/",
+   "kind": "press",
+   "d": [
+    "eluru"
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "title": "ఎలాంటి పొరపాటుకు తావివ్వకుండా ఎన్నికల విధులు నిర్వహించాలని జిల్లా కలెక్టర్ కె. వెట్రిసెల్వి ఎన్నికల సిబ్బందిని ఆదేశించారు.",
+   "url": "https://eluru.ap.gov.in/%e0%b0%8e%e0%b0%b2%e0%b0%be%e0%b0%82%e0%b0%9f%e0%b0%bf-%e0%b0%aa%e0%b1%8a%e0%b0%b0%e0%b0%aa%e0%b0%be%e0%b0%9f%e0%b1%81%e0%b0%95%e0%b1%81-%e0%b0%a4%e0%b0%be%e0%b0%b5%e0%b0%bf%e0%b0%b5%e0%b1%8d%e0%b0%b5/",
+   "kind": "press",
+   "d": [
+    "eluru"
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "title": "ఏలూరు జిల్లాలో మొదటి విడత గ్రామ పంచాయతీ ఎన్నికలు ప్రశాంతవాతావరణంలో జరిగాయని జిల్లా కలెక్టర్ కె. వెట్రిసెల్వి చెప్పారు.",
+   "url": "https://eluru.ap.gov.in/%e0%b0%8f%e0%b0%b2%e0%b1%82%e0%b0%b0%e0%b1%81-%e0%b0%9c%e0%b0%bf%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b0%be%e0%b0%b2%e0%b1%8b-%e0%b0%ae%e0%b1%8a%e0%b0%a6%e0%b0%9f%e0%b0%bf-%e0%b0%b5%e0%b0%bf%e0%b0%a1/",
+   "kind": "press",
+   "d": [
+    "eluru"
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "title": "ఏలూరు, నవంబర్, 26: మన దేశ రాజ్యాంగం ప్రపంచంలోని ప్రజాస్వామ్య దేశాలకు ఆదర్శమని జిల్లా జాయింట్ కలెక్టర్ డా.ఎం.జె. అభిషేక్ గౌడ చెప్పారు.",
+   "url": "https://eluru.ap.gov.in/%e0%b0%8f%e0%b0%b2%e0%b1%82%e0%b0%b0%e0%b1%81-%e0%b0%a8%e0%b0%b5%e0%b0%82%e0%b0%ac%e0%b0%b0%e0%b1%8d-26-%e0%b0%ae%e0%b0%a8-%e0%b0%a6%e0%b1%87%e0%b0%b6-%e0%b0%b0%e0%b0%be%e0%b0%9c%e0%b1%8d%e0%b0%af/",
+   "kind": "press",
+   "d": [
+    "eluru"
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "title": "జిల్లా జాయింట్ కలెక్టర్ డా.ఎం.జె. అభిషేక్ గౌడ లింగపాలెం మండలం ధర్మాజీగూడెంలోని జిల్లా పరిషత్ హైస్కూల్ ఏర్పాటుచేసిన గ్రామ పంచాయతీ ఎన్నికల పోలింగ్ కేంద్రాన్ని గురువారం సందర్శించారు.",
+   "url": "https://eluru.ap.gov.in/%e0%b0%9c%e0%b0%bf%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b0%be-%e0%b0%9c%e0%b0%be%e0%b0%af%e0%b0%bf%e0%b0%82%e0%b0%9f%e0%b1%8d-%e0%b0%95%e0%b0%b2%e0%b1%86%e0%b0%95%e0%b1%8d%e0%b0%9f%e0%b0%b0%e0%b1%8d/",
+   "kind": "press",
+   "d": [
+    "eluru"
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "title": "::TENDER:: Notification for Procurement of Bio medical Equipment to ENT and Main OT Department Dist. HQrs. Hospital, Chittoor – Extended to 28-11-2026",
+   "url": "https://chittoor.ap.gov.in/past-notices/tenders?date_from=2026-11-25&date_to=2026-11-25",
+   "kind": "tender",
+   "d": [
+    "chittoor"
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Tender Notification – Procurement of Children Spectacles Palnadu District",
+   "url": "https://palnadu.ap.gov.in/past-notices/announcements?date_from=2026-11-25&date_to=2026-11-25",
+   "kind": "announcement",
+   "d": [
+    "palnadu"
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "title": "చింతలపూడి నగర పంచాయతీ ఎన్నికలలో ఓటర్లు చైర్ పర్సన్, కౌన్సిలర్ ఓట్లకు సంబందించిన బ్యాలెట్ పేపర్లను బ్యాలెట్ బాక్సులో వేసేవిధంగా అవగాహన కలిగించాలని జిల్లా కలెక్టర్ కె. వెట్రిసెల్వి పోలింగ్ సిబ్బందిని ఆదేశించారు.",
+   "url": "https://eluru.ap.gov.in/%e0%b0%9a%e0%b0%bf%e0%b0%82%e0%b0%a4%e0%b0%b2%e0%b0%aa%e0%b1%82%e0%b0%a1%e0%b0%bf-%e0%b0%a8%e0%b0%97%e0%b0%b0-%e0%b0%aa%e0%b0%82%e0%b0%9a%e0%b0%be%e0%b0%af%e0%b0%a4%e0%b1%80-%e0%b0%8e%e0%b0%a8/",
+   "kind": "press",
+   "d": [
+    "eluru"
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "title": "జిల్లాలో గ్రామ పంచాయతీ ఎన్నికలను నిష్పక్షపాతంగా ప్రశాంత వాతావరణంలో నిర్వహించాలని జిల్లా కలెక్టర్ కె. వెట్రిసెల్వి పోలింగ్ సిబ్బందిని ఆదేశించారు.",
+   "url": "https://eluru.ap.gov.in/%e0%b0%9c%e0%b0%bf%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b0%be%e0%b0%b2%e0%b1%8b-%e0%b0%97%e0%b1%8d%e0%b0%b0%e0%b0%be%e0%b0%ae-%e0%b0%aa%e0%b0%82%e0%b0%9a%e0%b0%be%e0%b0%af%e0%b0%a4%e0%b1%80-%e0%b0%8e/",
+   "kind": "press",
+   "d": [
+    "eluru"
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "title": "ఏలూరు జిల్లాలో గ్రామ పంచాయతీ మొదటి విడత ఎన్నికల నిర్వహణకు పటిష్టమైన చర్యలు తీసుకున్నామని జిల్లా కలెక్టర్ కె. వెట్రిసెల్వి రాష్ట్ర ఎన్నికల కమీషనర్ అనిల్ చంద్ర పునేఠా కి తెలిపారు.",
+   "url": "https://eluru.ap.gov.in/%e0%b0%8f%e0%b0%b2%e0%b1%82%e0%b0%b0%e0%b1%81-%e0%b0%9c%e0%b0%bf%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b0%be%e0%b0%b2%e0%b1%8b-%e0%b0%97%e0%b1%8d%e0%b0%b0%e0%b0%be%e0%b0%ae-%e0%b0%aa%e0%b0%82%e0%b0%9a/",
+   "kind": "press",
+   "d": [
+    "eluru"
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "title": "జిల్లాలో గత 5 నెలల్లో 22ఏ జాబితా నుండి తొలగింపునకు 571అర్జీలు అందగా వాటిలో 237 అర్జీలు ఆమోదించామని జిల్లా కలెక్టర్ కె. వెట్రిసెల్వి రాష్ట్ర ప్రభుత్వ భూ పరిపాలన శాఖ ముఖ్య కమీషనర్ జి. జయలక్ష్మి కి చెప్పారు.",
+   "url": "https://eluru.ap.gov.in/%e0%b0%9c%e0%b0%bf%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b0%be%e0%b0%b2%e0%b1%8b-%e0%b0%97%e0%b0%a4-5-%e0%b0%a8%e0%b1%86%e0%b0%b2%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b1%8b-22%e0%b0%8f-%e0%b0%9c%e0%b0%be%e0%b0%ac/",
+   "kind": "press",
+   "d": [
+    "eluru"
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "title": "పశ్చిమ గోదావరి జిల్లాలో స్టేట్ రివ్యూ మిషన్ (SRM) బృందం పర్యటన",
+   "url": "https://westgodavari.ap.gov.in/%e0%b0%aa%e0%b0%b6%e0%b1%8d%e0%b0%9a%e0%b0%bf%e0%b0%ae-%e0%b0%97%e0%b1%8b%e0%b0%a6%e0%b0%be%e0%b0%b5%e0%b0%b0%e0%b0%bf-%e0%b0%9c%e0%b0%bf%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b0%be%e0%b0%b2%e0%b1%8b-4/",
+   "kind": "press",
+   "d": [
+    "west-godavari"
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "title": "ఏలూరు జిల్లాలో ఓటర్ల జాబితా ప్రత్యేక సమగ్ర సవరణ (SIR) సవరించిన షెడ్యూలుపై ప్రజలకు, రాజకీయ పార్టీల ప్రతినిధులకు అవగాహన కలిగించామని జిల్లా కలెక్టర్ కె.వెట్రిసెల్వి రాష్ట్ర ఎలెక్టోరల్ అధికారి వివేక్ యాదవ్ కు తెలిపారు.",
+   "url": "https://eluru.ap.gov.in/%e0%b0%8f%e0%b0%b2%e0%b1%82%e0%b0%b0%e0%b1%81-%e0%b0%9c%e0%b0%bf%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b0%be%e0%b0%b2%e0%b1%8b-%e0%b0%93%e0%b0%9f%e0%b0%b0%e0%b1%8d%e0%b0%b2-%e0%b0%9c%e0%b0%be%e0%b0%ac/",
+   "kind": "press",
+   "d": [
+    "eluru"
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "title": "ఏలూరు నగర మేయర్ గా రెడ్డి అప్పలనాయుడు సోమవారం పదవీ స్వీకారం చేశారు. ఏలూరు నగరపాలక సంస్థ కౌన్సిల్ సమావేశపు హాలులో సోమవారం జిల్లా కలెక్టర్ మరియు జిల్లా ఎన్నికల అధికారి కె. వెట్రిసెల్వి రెడ్డి అప్పలనాయుడుచే ఏలూరు నగర మేయర్ గా పదవీ స్వీకారం చేయించారు.",
+   "url": "https://eluru.ap.gov.in/%e0%b0%8f%e0%b0%b2%e0%b1%82%e0%b0%b0%e0%b1%81-%e0%b0%a8%e0%b0%97%e0%b0%b0-%e0%b0%ae%e0%b1%87%e0%b0%af%e0%b0%b0%e0%b1%8d-%e0%b0%97%e0%b0%be-%e0%b0%b0%e0%b1%86%e0%b0%a1%e0%b1%8d%e0%b0%a1%e0%b0%bf/",
+   "kind": "press",
+   "d": [
+    "eluru"
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "title": "ఏలూరు నగరపాలక సంస్థ కౌన్సిల్ సమావేశపు హాలులో సోమవారం ఏలూరు నగరపాలక సంస్థలో కార్పొరేటర్లుగా ఎన్నికైన కార్పొరేటర్లతో జిల్లా కలెక్టర్ మరియు జిల్లా ఎన్నికల అధికారి కె. వెట్రిసెల్వి ప్రమాణ స్వీకారం చేయించారు.",
+   "url": "https://eluru.ap.gov.in/%e0%b0%8f%e0%b0%b2%e0%b1%82%e0%b0%b0%e0%b1%81-%e0%b0%a8%e0%b0%97%e0%b0%b0%e0%b0%aa%e0%b0%be%e0%b0%b2%e0%b0%95-%e0%b0%b8%e0%b0%82%e0%b0%b8%e0%b1%8d%e0%b0%a5-%e0%b0%95%e0%b1%8c%e0%b0%a8%e0%b1%8d/",
+   "kind": "press",
+   "d": [
+    "eluru"
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "title": "గ్రామ పంచాయతీ ఎన్నికల విధుల్లో ఉన్న ఉద్యోగులకు పోస్టల్ బ్యాలెట్ ద్వారా ఓటు వేసే అవకాశం",
+   "url": "https://westgodavari.ap.gov.in/%e0%b0%97%e0%b1%8d%e0%b0%b0%e0%b0%be%e0%b0%ae-%e0%b0%aa%e0%b0%82%e0%b0%9a%e0%b0%be%e0%b0%af%e0%b0%a4%e0%b1%80-%e0%b0%8e%e0%b0%a8%e0%b1%8d%e0%b0%a8%e0%b0%bf%e0%b0%95%e0%b0%b2-%e0%b0%b5%e0%b0%bf/",
+   "kind": "press",
+   "d": [
+    "west-godavari"
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "title": "చింతలపూడి నగర పంచాయతీ ఎన్నికల పోలింగ్ ప్రక్రియను ప్రశాంత వాతావరణంలో నిష్పక్షపాతంగా, పారదర్శకంగా నిర్వహించేందుకు చర్యలు తీసుకోవాలని జిల్లా జాయింట్ కలెక్టర్ డాక్టర్ ఎం జె అభిషేక గౌడ అధికారులను ఆదేశించారు.",
+   "url": "https://eluru.ap.gov.in/%e0%b0%9a%e0%b0%bf%e0%b0%82%e0%b0%a4%e0%b0%b2%e0%b0%aa%e0%b1%82%e0%b0%a1%e0%b0%bf-%e0%b0%a8%e0%b0%97%e0%b0%b0-%e0%b0%aa%e0%b0%82%e0%b0%9a%e0%b0%be%e0%b0%af%e0%b0%a4%e0%b1%80-%e0%b0%8e%e0%b0%a8-2/",
+   "kind": "press",
+   "d": [
+    "eluru"
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "title": "జిల్లాలోని రైతుల, భూమి యాజమాన్య వివరాలు మరియు పంటల సమాచారాన్ని డిజిటల్ రూపంలో పొందుపరచాలని జిల్లా కలెక్టర్ కె. వెట్రిసెల్వి అధికారులను ఆదేశించారు.",
+   "url": "https://eluru.ap.gov.in/%e0%b0%9c%e0%b0%bf%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b0%be%e0%b0%b2%e0%b1%8b%e0%b0%a8%e0%b0%bf-%e0%b0%b0%e0%b1%88%e0%b0%a4%e0%b1%81%e0%b0%b2-%e0%b0%ad%e0%b1%82%e0%b0%ae%e0%b0%bf-%e0%b0%af%e0%b0%be/",
+   "kind": "press",
+   "d": [
+    "eluru"
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "title": "నామినేషన్ స్వీకరణ ప్రక్రియను పరిశీలించిన జిల్లా ఇన్చార్జ్ కలెక్టర్ కె.ఆర్ కల్పశ్రీ",
+   "url": "https://westgodavari.ap.gov.in/%e0%b0%a8%e0%b0%be%e0%b0%ae%e0%b0%bf%e0%b0%a8%e0%b1%87%e0%b0%b7%e0%b0%a8%e0%b1%8d-%e0%b0%b8%e0%b1%8d%e0%b0%b5%e0%b1%80%e0%b0%95%e0%b0%b0%e0%b0%a3-%e0%b0%aa%e0%b1%8d%e0%b0%b0%e0%b0%95%e0%b1%8d%e0%b0%b0/",
+   "kind": "press",
+   "d": [
+    "west-godavari"
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "title": "పంటల బీమా నమోదులో అర్హులైన రైతులందరికీ అవకాశం కల్పించాలి",
+   "url": "https://westgodavari.ap.gov.in/%e0%b0%aa%e0%b0%82%e0%b0%9f%e0%b0%b2-%e0%b0%ac%e0%b1%80%e0%b0%ae%e0%b0%be-%e0%b0%a8%e0%b0%ae%e0%b1%8b%e0%b0%a6%e0%b1%81%e0%b0%b2%e0%b1%8b-%e0%b0%85%e0%b0%b0%e0%b1%8d%e0%b0%b9%e0%b1%81%e0%b0%b2/",
+   "kind": "press",
+   "d": [
+    "west-godavari"
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "title": "పోస్టల్ బ్యాలెట్ ప్రక్రియ, స్ట్రాంగ్ రూమ్ ఏర్పాట్లు పరిశీలించిన జిల్లా ఇంచార్జ్ కలెక్టర్ కె.ఆర్. కల్పశ్రీ",
+   "url": "https://westgodavari.ap.gov.in/%e0%b0%aa%e0%b1%8b%e0%b0%b8%e0%b1%8d%e0%b0%9f%e0%b0%b2%e0%b1%8d-%e0%b0%ac%e0%b1%8d%e0%b0%af%e0%b0%be%e0%b0%b2%e0%b1%86%e0%b0%9f%e0%b1%8d-%e0%b0%aa%e0%b1%8d%e0%b0%b0%e0%b0%95%e0%b1%8d%e0%b0%b0%e0%b0%bf/",
+   "kind": "press",
+   "d": [
+    "west-godavari"
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "title": "మిల్లర్ల నుంచి సేకరించిన గోనె సంచులను రైతు సేవా కేంద్రాల ద్వారా రైతులకు పంపిణీ చేయాలి.",
+   "url": "https://westgodavari.ap.gov.in/%e0%b0%ae%e0%b0%bf%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b0%b0%e0%b1%8d%e0%b0%b2-%e0%b0%a8%e0%b1%81%e0%b0%82%e0%b0%9a%e0%b0%bf-%e0%b0%b8%e0%b1%87%e0%b0%95%e0%b0%b0%e0%b0%bf%e0%b0%82%e0%b0%9a%e0%b0%bf%e0%b0%a8/",
+   "kind": "press",
+   "d": [
+    "west-godavari"
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "title": "యాంటీమైక్రోబియల్ రెసిస్టెన్స్‌పై ఆక్వా రైతులకు అవగాహన కల్పించాలి",
+   "url": "https://westgodavari.ap.gov.in/%e0%b0%af%e0%b0%be%e0%b0%82%e0%b0%9f%e0%b1%80%e0%b0%ae%e0%b1%88%e0%b0%95%e0%b1%8d%e0%b0%b0%e0%b1%8b%e0%b0%ac%e0%b0%bf%e0%b0%af%e0%b0%b2%e0%b1%8d-%e0%b0%b0%e0%b1%86%e0%b0%b8%e0%b0%bf%e0%b0%b8%e0%b1%8d/",
+   "kind": "press",
+   "d": [
+    "west-godavari"
+   ]
+  },
+  {
+   "date": "2026-11-22",
+   "title": "ఏలూరు జిల్లాలో గ్రామ పంచాయతీ మొదటి విడత ఎన్నికలలో 13 మంది సర్పంచ్ లు, 324 మంది వార్డ్ మెంబర్లు ఏకగ్రీవంగా ఎన్నికయ్యారని జిల్లా కలెక్టర్ మరియు జిల్లా ఎన్నికల అధికారి కె. వెట్రిసెల్వి చెప్పారు.",
+   "url": "https://eluru.ap.gov.in/%e0%b0%8f%e0%b0%b2%e0%b1%82%e0%b0%b0%e0%b1%81-%e0%b0%9c%e0%b0%bf%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b0%be%e0%b0%b2%e0%b1%8b-%e0%b0%97%e0%b1%8d%e0%b0%b0%e0%b0%be%e0%b0%ae-%e0%b0%aa%e0%b0%82%e0%b0%9a-2/",
+   "kind": "press",
+   "d": [
+    "eluru"
+   ]
+  },
+  {
+   "date": "2026-11-22",
+   "title": "పంట నష్టం అంచనాకు వ్యవసాయ సిబ్బంది రాకపోతే కంట్రోల్ రూంకు ఫోన్ చేయాలి – ఇన్‌చార్జి కలెక్టర్ కే.ఆర్. కల్పశ్రీ",
+   "url": "https://westgodavari.ap.gov.in/%e0%b0%aa%e0%b0%82%e0%b0%9f-%e0%b0%a8%e0%b0%b7%e0%b1%8d%e0%b0%9f%e0%b0%82-%e0%b0%85%e0%b0%82%e0%b0%9a%e0%b0%a8%e0%b0%be%e0%b0%95%e0%b1%81-%e0%b0%b5%e0%b1%8d%e0%b0%af%e0%b0%b5%e0%b0%b8%e0%b0%be/",
+   "kind": "press",
+   "d": [
+    "west-godavari"
+   ]
+  },
+  {
+   "date": "2026-11-22",
+   "title": "పశ్చిమగోదావరి జిల్లాలో కేంద్ర సమీక్షా బృందం (CRM) పర్యటన",
+   "url": "https://westgodavari.ap.gov.in/%e0%b0%aa%e0%b0%b6%e0%b1%8d%e0%b0%9a%e0%b0%bf%e0%b0%ae%e0%b0%97%e0%b1%8b%e0%b0%a6%e0%b0%be%e0%b0%b5%e0%b0%b0%e0%b0%bf-%e0%b0%9c%e0%b0%bf%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b0%be%e0%b0%b2%e0%b1%8b-2/",
+   "kind": "press",
+   "d": [
+    "west-godavari"
+   ]
+  },
+  {
+   "date": "2026-11-22",
+   "title": "మున్సిపల్, గ్రామ పంచాయతీ ఎన్నికల పోలింగ్ సిబ్బంది ర్యాండమైజేషన్ ప్రక్రియ పరిశీలించిన ఇన్చార్జ్ జిల్లా కలెక్టర్ కె.ఆర్. కల్పశ్రీ",
+   "url": "https://westgodavari.ap.gov.in/%e0%b0%ae%e0%b1%81%e0%b0%a8%e0%b1%8d%e0%b0%b8%e0%b0%bf%e0%b0%aa%e0%b0%b2%e0%b1%8d-%e0%b0%97%e0%b1%8d%e0%b0%b0%e0%b0%be%e0%b0%ae-%e0%b0%aa%e0%b0%82%e0%b0%9a%e0%b0%be%e0%b0%af%e0%b0%a4%e0%b1%80/",
+   "kind": "press",
+   "d": [
+    "west-godavari"
    ]
   }
  ]

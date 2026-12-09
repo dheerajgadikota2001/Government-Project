@@ -1,0 +1,31 @@
+{
+ "about": "Lead stories whose quote comes from a PIB release that PIB no longer lets us read again (its edge network answers automated readers with HTTP 403 since November 2026). Each passed scripts/check_editorial.py at the 22 October 2026 build, against the October gathering's copy of the release: the built papers carry exactly these stories, and that build refuses to write unless the check passes. The value is sha256 of the story's url and its quote (spacing and case ignored). Change either and the story must be proven again from a kept source under editorial/sources/. Never add a story to this file by hand.",
+ "recorded": "2026-12-10",
+ "quotes": {
+  "annamayya/madanapalle-waste": "8fee19333cc7e8faa4c47430a408c6e6475caa71c7202d3840197f8996fe9695",
+  "annamayya/mango": "ff6c2d13248d24eb5fe75289fdf957f83b2d806dc593cbe69c9451e8efb44b25",
+  "guntur/3d-houses": "a300eb65b114c6dd15afe5b3df6d7e62b838a798371befb78caaaff224f03ba8",
+  "guntur/rob": "320026ba41a54f5b3e0a8fe37db1bf34d3c8f516c9a7854ebc3bea37e4794133",
+  "kakinada/tuni-lab": "9302e98305566b233b13c312fce39cd4d1ed8822f57c30c9d47137fb08a2008d",
+  "krishna/train": "be43e6c662898f92930746bdf7cedbd94c0a1dbb9f0b153f5b3c58538229dd5f",
+  "kurnool/flying-school": "152084d1b4393f678ac93f950cee3eb6b4bd42b843adb928ea4daefe9a61f5ae",
+  "kurnool/critical-care": "9302e98305566b233b13c312fce39cd4d1ed8822f57c30c9d47137fb08a2008d",
+  "kurnool/train": "be43e6c662898f92930746bdf7cedbd94c0a1dbb9f0b153f5b3c58538229dd5f",
+  "markapuram/train": "be43e6c662898f92930746bdf7cedbd94c0a1dbb9f0b153f5b3c58538229dd5f",
+  "nandyal/health-lab": "8f51a9b105ef892ce0bf8565dd952e5732134bae2a3fc2d5e1a45430e3afd796",
+  "ntr/women-fair": "0278dc771247d423fcdf120d037f6dc7042ad9c3dc48a67836f4ccd07b1ecee1",
+  "ntr/health": "9302e98305566b233b13c312fce39cd4d1ed8822f57c30c9d47137fb08a2008d",
+  "palnadu/health-lab": "9302e98305566b233b13c312fce39cd4d1ed8822f57c30c9d47137fb08a2008d",
+  "palnadu/train": "be43e6c662898f92930746bdf7cedbd94c0a1dbb9f0b153f5b3c58538229dd5f",
+  "parvathipuram-manyam/health-lab": "9302e98305566b233b13c312fce39cd4d1ed8822f57c30c9d47137fb08a2008d",
+  "sri-potti-sriramulu-nellore/tunnel": "92d6d8a7dd419218eb8c6abb71c4b735f77f71765add32e9d79ae08403fa5bf5",
+  "srikakulam/mulapeta-port": "a993d31430cfd1b062d75ee6194abfac4785184d99371a605b84db6ebe64af09",
+  "tirupati/arakkonam-renigunta": "39155e8f387202e02143f7f6111cde35745fe24b32bd5ea36b7d6a67d96c0395",
+  "visakhapatnam/coaching-yard": "8a8d27254cf9ee525b255dbfd63d2d1dcd86ae5c28209383c6a0acedf2c08485",
+  "visakhapatnam/port-flyover": "758500f7fec125f6a6ee105164d7622f1a80d4455beb9a2f228e3eaf71b67c74",
+  "visakhapatnam/rinl-land": "2a8ec5d5a785c4932daa84be29b3cb160cd9c95872214fec5876688b1de83f87",
+  "vizianagaram/airport": "920a9294a6e3a99e95230b4cb81084ae4d94d8833bdf22c5f7dc4ee5ca0e720e",
+  "vizianagaram/tank-revival": "81be567da9a3b36ebb4629d1a03d925a30cd10d2a63a3c31c79cabc31d50c8e3",
+  "ysr-kadapa/tunnel": "92d6d8a7dd419218eb8c6abb71c4b735f77f71765add32e9d79ae08403fa5bf5"
+ }
+}

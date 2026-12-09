@@ -42,7 +42,28 @@ for (const f of files) {
   }
 }
 const items = [...seen.values()].sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id))
+
+// The newest collectorate notices of all 28 papers, titles as printed. Stories are written by hand and so lag; this
+// list moves with every refresh of the district store (backend/scripts/refresh_district_happenings.py), so the page
+// never shows only old news while new notices sit on the papers. Personal lists are never in it: they are counted on
+// the papers, not shown. A notice two districts carry (one hospital serving both) is kept once, with both districts.
+const LATEST = 40
+const KINDS = [['press', 'press'], ['jobs', 'job'], ['tenders', 'tender'], ['announcements', 'announcement'], ['events', 'event']]
+const notices = new Map()
+for (const f of files) {
+  const slug = f.slice(0, -5)
+  const h = JSON.parse(readFileSync(join(DIR, f), 'utf8'))
+  for (const [key, kind] of KINDS) {
+    for (const r of h.feed?.[key] ?? []) {
+      const k = `${r.url}\n${r.title}`
+      const prev = notices.get(k)
+      if (prev) { if (!prev.d.includes(slug)) prev.d.push(slug); continue }
+      notices.set(k, { date: r.date, title: r.title, url: r.url, kind, d: [slug] })
+    }
+  }
+}
+const latest = [...notices.values()].sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title)).slice(0, LATEST)
 if (items.length < 50) { console.error(`build_news: only ${items.length} items from ${files.length} district files. The district files look empty; nothing written.`); process.exit(1) }
-const out = JSON.stringify({ window: index.window, items }, null, 1) + '\n'
+const out = JSON.stringify({ window: index.window, items, latest }, null, 1) + '\n'
 if (!existsSync(OUT) || readFileSync(OUT, 'utf8') !== out) writeFileSync(OUT, out)
-console.log(`News: ${items.length} items from ${files.length} district papers, ${items.at(-1).date} to ${items[0].date}.`)
+console.log(`News: ${items.length} items from ${files.length} district papers, ${items.at(-1).date} to ${items[0].date}; newest notice ${latest[0]?.date}.`)

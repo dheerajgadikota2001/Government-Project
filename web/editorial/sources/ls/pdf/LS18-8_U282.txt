@@ -1,0 +1,142 @@
+source: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU282_4M4hq3.pdf?source=lsapps
+read: 2026-12-09 by scripts/fetch_quote_sources.py, pdftotext -raw
+
+1
+GOVERNMENT OF INDIA
+MINISTRY OF COMMERCE AND INDUSTRY
+DEPARTMENT OF COMMERCE
+LOK SABHA
+UNSTARRED QUESTION NO. 282
+ANSWERED ON 21/07/2026
+SEA FOOD EXPORTS FROM ANDHRA PRADESH
+282. SHRI TANGELLA UDAY SRINIVAS:
+Will the Minister of COMMERCE AND INDUSTRY (वाणिज्य एवं उद्योग मंत्री) be
+pleased to state:
+(a) the value of shrimp and seafood exports from Andhra Pradesh during each of
+the last five years and the contribution of Kakinada-based processing units
+thereto;
+(b) the cold chain and seafood processing infrastructure sanctioned under central
+schemes in Andhra Pradesh during the last five years, including funds
+released, Integrated Cold Chain facilities and export-oriented clusters
+supported;
+(c) whether the Government has assessed non-tariff barriers and quality
+compliance challenges faced by Andhra Pradesh’s aquaculture exporters in
+the EU, USA and Japan, and if so, the steps taken in this regard;
+(d) the status of any proposal for development of an aquaculture export
+processing zone in Kakinada district; and
+(e) the measures proposed to promote geographic indication protection for
+premium seafood products from coastal Andhra Pradesh?
+ANSWER
+वाणिज्य एवं उद्योग मंत्रालय में राज्यमंत्री (श्री णिणिन प्रसाद)
+THE MINISTER OF STATE IN THE MINISTRY OF COMMERCE AND INDUSTRY
+(SHRI JITIN PRASADA)
+(a) The value of frozen shrimp and other seafood items exports from Andhra Pradesh
+during each of the last five years and the seafood exports carried out through
+Kakinada Sea port are enclosed as Annexure I.
+(b) Marine Products Export Development Authority (MPEDA), a statutory body under
+the Department of Commerce, Ministry of Commerce & Industry, has been
+implementing various schemes that provide financial assistance for setting up value
+addition infrastructure, installation of automated processing machinery,
+establishment of cold chain facilities and handling units for live, chilled, dried and
+ornamental fish, including support for new product development. The schemes are
+being operated by MPEDA in all States including Andhra Pradesh and can be availed
+by eligible exporters on a pan-India basis.
+2
+During 2021-22 to 2025-26, MPEDA has released financial assistance amounting to
+Rs. 3,530.18 lakh in Andhra Pradesh under its various schemes for the development
+of value addition, seafood processing and cold chain infrastructure. The year-wise
+details are as given below:
+2021-
+22
+2022-
+23
+2023-
+24
+2024-25 2025-
+26
+Total
+Financial Assistance (Rs in
+Lakh)
+1075.84 545.14 309.271 1,036.79563.14 3530.18
+(Source: MPEDA)
+Further, during 2020-21 to 2025-26, Department of Fisheries has accorded approval
+to fisheries development proposals submitted by the Government of Andhra Pradesh
+at a total outlay of Rs.2,333.61 crore, with a Central share of Rs. 683.93 crore under
+Pradhan Mantri Matsya Sampada Yojana (PMMSY). These aim to strengthen
+fisheries and aquaculture infrastructure and improve the overall value chain in the
+fisheries sector. This includes the establishment of 16 cold storages, 1,710 fish
+transportation facilities, 85 fish retail markets, 4,215 fish kiosks, 25 value-added
+enterprises, one e-platform for e-trading and e-marketing, and an Integrated Aqua
+Park at Parasavanipalem Village, Bapatla District.
+(c) The Government, in coordination with the Marine Products Export Development
+Authority (MPEDA), Export Inspection Council (EIC) and other stakeholder agencies,
+continuously monitors the non-tariff barriers and quality compliance challenges faced
+by Indian marine product exporters in the international markets including
+the European Union (EU), United States of America (USA) and Japan. Steps taken
+in this respect include implementation of Turtle Excluder Devices (TEDs) - its
+redesign, validation, field trials, training and awareness, mandating its use by
+amending State Marine Fisheries Regulation Acts; providing financial assistance
+under Pradhan Mantri Matsya Sampada Yojana to restore US market access for
+wild-caught shrimp; Conducting Marine Mammal Stock Assessment Survey and
+submitting the Comparability Finding Application to US-NOAA (National Oceanic and
+Atmospheric Administration) leading to the U.S. National Marine Fisheries Service
+(NMFS) certifying India's export of fisheries under US Marine Mammal Protection
+Act (MMPA) ensuring continued access to the U.S. market beyond December 2025;
+submitting detailed response to the US Department of Labour seeking exclusion of
+Indian shrimp from the child/forced labour list under Executive Order (E.O.) 13126
+on 16 December 2024; conducting ILO-supported orientation programmes on
+international labour standards and responsible seafood supply chains; formation of
+state level Tripartite Committees on labour; monitoring antibiotic-residue control by
+prohibiting the use of Chloramphenicol and Nitrofurans in food producing animals;
+banning 37 anti-microbials in aquaculture sector aligning with EU Regulation
+3
+2022/1255; Pre-harvest screening of aquaculture raw material for banned antibiotics,
+etc.
+(d) At present, there is no proposal for development of an exclusive aquaculture
+export processing zone in Kakinada district. However, the Government is promoting
+the development of export-oriented fisheries infrastructure through various initiatives
+under the PMMSY and MPEDA in Andhra Pradesh. Further, an Integrated Aqua
+Park in Bapatla District of Andhra Pradesh has been sanctioned under PMMSY
+which is envisaged to serve as a modern hub for aquaculture development, value
+addition and export-linked incentives, thereby supporting enhanced competitiveness
+of the fisheries sector in Andhra Pradesh.
+(e) There is no specific proposal for Geographical Indication (GI) protection for
+premium seafood products from coastal Andhra Pradesh at present. However, the
+Government is promoting value addition, branding, traceability and quality
+certification of seafood products through various interventions under PMMSY and
+MPEDA in Andhra Pradesh.
+*****
+4
+Annexure referred to in reply to Part (a) of Lok Sabha Unstarred Question No.
+282 for answer on 21.07.2026
+Annexure I
+SEAFOOD EXPORT DETAILS FROM ANDHRA PRADESH
+V: Value in Rs. Crore, $: US Dollar Million.
+ITEM 2021-22 2022-23 2023-24 2024-25 2025-26
+FROZEN
+SHRIMP
+V 19698.27 19454.32 18945.45 20848.18 23194.06
+$ 2675.17 2463.26 2311.39 2489.27 2658.89
+OTHER ITEMS
+V 337.23 392.63 474.93 397.72 571.04
+$ 45.78 49.72 57.94 47.49 65.48
+TOTAL
+V 20035.49 19846.95 19420.38 21245.90 23765.11
+$ 2720.96 2512.99 2369.33 2536.77 2724.38
+(Source: MPEDA)
+SEAFOOD EXPORT DETAILS FROM KAKINADA SEA PORT
+V: Value in Rs. Crore, $: US Dollar Million
+ITEM 2021-22 2022-23 2023-24 2024-25 2025-26
+FROZEN
+SHRIMP
+V 0.87 59.69 359.45 0.00 75.69
+$ 0.12 7.31 43.93 0.00 8.73
+OTHER ITEMS
+V 0.00 0.00 0.00 0.00 0.00
+$ 0.00 0.00 0.00 0.00 0.00
+TOTAL
+V 0.87 59.69 359.45 0.00 75.69
+$ 0.12 7.31 43.93 0.00 8.73
+(Source: MPEDA)
+*****
+

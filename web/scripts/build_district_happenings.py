@@ -1,18 +1,19 @@
 """What is happening in each district: pages 1 to 3 of the district paper (board 11).
 
-Writes src/data/happenings.json from three inputs:
+Writes src/data/happenings/ (index.json and one file per district) from three inputs, all in git:
 
-1. site/editorial/<slug>.json: hand-written lead stories. The build refuses to run unless
+1. editorial/<slug>.json: hand-written lead stories. The build refuses to run unless
    scripts/check_editorial.py passes for every file, so a story with a number that is not in
    its official quote can never reach the page.
-2. Four Lok Sabha tables that print a row for every district (rural houses, village health
-   centres, tap connections, company internships). These are parsed here straight from the
-   answer text, not from the gathered items, because the gathered rows missed districts printed
-   as "Y.S.R." and "Visakhapatanam" and flattened the three internship rounds into one.
-   Each table must reproduce the printed Total in every column before it is used. That sum is
-   a check only; no total, share or difference of ours is ever shown.
-3. gather/district_happenings/items.json: collectorate notices (jobs, tenders, announcements,
-   press releases), PIB releases and the list of Lok Sabha answers that name the district.
+2. editorial/standard.json: four Lok Sabha tables that print a row for every district (rural
+   houses, village health centres, tap connections, company internships), read from the
+   Monsoon 2026 answers. When the answer texts are on disk (AP_GATHER), they are parsed again
+   here and must give exactly the kept values; each table must also reproduce its printed Total
+   in every column. That sum is a check only; no total, share or difference of ours is shown.
+3. ../backend/seed/district_happenings_seed.json: collectorate notices (jobs, tenders,
+   announcements, press releases), PIB releases and the Lok Sabha answers that name the district.
+   The same store the API loads. backend/scripts/refresh_district_happenings.py brings it up to
+   date; its `reads` say when each source was last read, and every paper prints those dates.
    Merit, selection and seniority lists are counted and linked, never shown, because they
    carry people's names.
 
@@ -27,10 +28,12 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SITE = HERE.parent
-# The gathered sweep is not in git (it holds raw PDFs). Point AP_GATHER at an unpacked copy,
-# e.g. sources/gather/district_happenings after extracting the gather bundle.
+# The October gathering's raw answer texts are not in git. Point AP_GATHER at an unpacked copy to
+# parse the four standard tables again; without it the kept values in editorial/standard.json are used.
 GATHER = Path(os.environ.get('AP_GATHER', SITE.parent / 'gather/district_happenings'))
 LS = GATHER / 'raw/ls/pdf'
+SEED = SITE.parent / 'backend' / 'seed' / 'district_happenings_seed.json'
+STANDARD = SITE / 'editorial' / 'standard.json'
 OUT = SITE / 'src/data/happenings'   # index.json plus one file per district, loaded only when that paper opens
 
 _DI = json.loads((SITE / 'src/data/districts.json').read_text())['items']
@@ -38,8 +41,10 @@ D28 = [d['name'] for d in _DI]
 SLUG = {d['name']: d['slug'] for d in _DI}
 TE = {d['name']: d['te'] for d in _DI}
 NEW_2026 = {'Markapuram': 'Prakasam', 'Polavaram': 'Alluri Sitharama Raju'}
-WINDOW = ('2026-07-01', '2026-10-21')
-HOST = {a: b for a, b in (ln.split('|') for ln in (GATHER / 'hosts.txt').read_text().splitlines() if '|' in ln)}
+STORE = json.loads(SEED.read_text(encoding='utf-8'))
+WINDOW = (STORE['window']['from'], STORE['window']['to'])
+KEPT = json.loads(STANDARD.read_text(encoding='utf-8'))
+HOST = KEPT['hosts']
 BAN_FROM = '2026-07-13'   # state Finance memo of 6 July 2026 stops fresh recruitment from this day
 MONTH_TE = ['జనవరి', 'ఫిబ్రవరి', 'మార్చి', 'ఏప్రిల్', 'మే', 'జూన్', 'జూలై', 'ఆగస్టు', 'సెప్టెంబర్', 'అక్టోబర్', 'నవంబర్', 'డిసెంబర్']
 MONTH_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
@@ -145,9 +150,8 @@ def standard() -> dict[str, dict]:
     r2 = table(LS / 'LS18-8_U1213.txt', 'in Round II are as under', 'TOTAL', 3, D26)
     r3 = table(LS / 'LS18-8_U1213.txt', 'in Round III* (as on', 'TOTAL', 3, D26 | {'Markapuram'})
     urls = {}
-    items = json.loads((GATHER / 'items.json').read_text())
     for key, q in (('houses', 'Q.No.3685:'), ('aam', 'Q.No.2274:'), ('taps', 'Q.No.841:'), ('intern', 'Q.No.1213:')):
-        urls[key] = next(i['url'] for i in items if q in i['title'])
+        urls[key] = next(i['url'] for i in STORE['rows'] if q in i['title'])
 
     out: dict[str, dict] = {}
     for d in D28:
@@ -204,18 +208,18 @@ PERSONAL = 'personal records'
 
 
 def feed() -> dict[str, dict]:
-    items = json.loads((GATHER / 'items.json').read_text())
     out: dict[str, dict] = {d: {'jobs': [], 'tenders': [], 'announcements': [], 'press': [], 'events': [], 'lists': [], 'pib': [], 'parliament': []} for d in D28}
-    for i in items:
+    for i in STORE['rows']:
         d = i['district']
         if d not in out:
-            raise SystemExit(f'unknown district {d!r} in items.json')
+            raise SystemExit(f'unknown district {d!r} in the store')
         if not (WINDOW[0] <= (i.get('date') or '') <= WINDOW[1]):
             continue
         f = out[d]
+        meta = i.get('meta') or {}
         base = {'date': i['date'], 'title': i['title'].strip(), 'url': i['url']}
-        if i['source'] == 'district site':
-            if PERSONAL in (i.get('summary') or ''):
+        if i['source_kind'] == 'district_site':
+            if i.get('personal_list'):
                 f['lists'].append(base)
                 continue
             cat = i['category']
@@ -230,15 +234,15 @@ def feed() -> dict[str, dict]:
                 f['events'].append(base)
             else:
                 f['announcements'].append(base)
-        elif i['source'] == 'PIB':
-            f['pib'].append({**base, 'ministry': i.get('ministry'), 'places': i.get('places_as_printed') or []})
+        elif i['source_kind'] == 'pib':
+            f['pib'].append({**base, 'ministry': meta.get('ministry'), 'places': meta.get('places_as_printed') or []})
         else:
             m = re.match(r'(Starred|Unstarred) Q\.No\.(\d+):\s*(.*)', base['title'])
             kind, no, subject = (m.group(1), m.group(2), m.group(3)) if m else ('', '', base['title'])
             f['parliament'].append({**base, 'starred': kind == 'Starred', 'no': no, 'subject': subject})
     for f in out.values():
         for k in f:
-            f[k].sort(key=lambda x: x['date'], reverse=True)
+            f[k].sort(key=lambda x: (x['date'], x['title']), reverse=True)
         # One Lok Sabha answer can carry two tables that both name the district; list it once.
         seen, uniq = set(), []
         for p in f['parliament']:
@@ -249,12 +253,50 @@ def feed() -> dict[str, dict]:
     return out
 
 
+# Why a source was not read, in words a reader can follow. Matched on the refresh's own note.
+NOT_READ = [
+    ('TLS', 'the website\'s security certificate did not pass our check, so it was not read',
+     'వెబ్‌సైట్ భద్రతా సర్టిఫికెట్ మా తనిఖీలో నెగ్గలేదు, అందుకే చదవలేదు'),
+    ('403', 'the website refuses automated reading, so it was not read',
+     'వెబ్‌సైట్ యంత్రాల ద్వారా చదవడాన్ని అనుమతించడం లేదు, అందుకే చదవలేదు'),
+    ('', 'the website could not be read', 'వెబ్‌సైట్ తెరుచుకోలేదు'),
+]
+
+
+def last_reads(d: str) -> dict:
+    """When this district's site and PIB were last read in full, and why not since, if behind."""
+    reads = STORE.get('reads') or {}
+    last = (STORE.get('refreshes') or [{}])[-1]
+    out = {}
+    for key, src in (('site', d), ('pib', 'PIB')):
+        on = min(reads.get(src, WINDOW[1]), WINDOW[1])
+        out[key] = on
+        out[f'{key}_en'], out[f'{key}_te'] = date_en(on), date_te(on)
+        if on < WINDOW[1]:
+            why = (last.get('not_read') or {}).get(src, '')
+            en, te = next((e, t) for k, e, t in NOT_READ if k in why)
+            out[f'{key}_why_en'], out[f'{key}_why_te'] = en, te
+    return out
+
+
+def kept_standard() -> dict[str, dict]:
+    """The four Lok Sabha tables: parsed again when the answer texts are on disk, else the kept values."""
+    kept = KEPT['districts']
+    if not LS.exists():
+        return kept
+    fresh = standard()
+    if fresh != kept:
+        bad = sorted(d for d in D28 if fresh.get(d) != kept.get(d))
+        raise SystemExit(f'the answer texts under {LS} give different standard tables than editorial/standard.json for {bad}')
+    return kept
+
+
 def main() -> int:
     r = subprocess.run([sys.executable, str(HERE / 'check_editorial.py')], capture_output=True, text=True)
     if r.returncode:
         print(r.stdout)
         raise SystemExit('editorial check failed; fix the stories before building')
-    std = standard()
+    std = kept_standard()
     fd = feed()
     districts = {}
     for d in D28:
@@ -265,12 +307,14 @@ def main() -> int:
         districts[d] = {
             'lead': lead, 'standard': std[d], 'feed': f, 'host': HOST[d],
             'counts': {'site': site_n, 'pib': len(f['pib']), 'parliament': len(f['parliament']), 'lists': len(f['lists'])},
+            'reads': last_reads(d),
             'thin': site_n <= 3,
             'none_reason_en': ed.get('none_reason_en'), 'none_reason_te': ed.get('none_reason_te'),
         }
     doc = {
         'window': {'from': WINDOW[0], 'to': WINDOW[1], 'from_en': date_en(WINDOW[0]), 'to_en': date_en(WINDOW[1]), 'from_te': date_te(WINDOW[0]), 'to_te': date_te(WINDOW[1])},
-        'session': {'from': '2026-07-20', 'to': '2026-08-12'},
+        'session': KEPT['session'],
+        'pib_read': last_reads(D28[0])['pib'],
         'ban': {'from': BAN_FROM, 'memo': '2026-07-06'},
         'districts': districts,
     }
@@ -287,7 +331,7 @@ def main() -> int:
     print(f'wrote {OUT.relative_to(SITE)}/: {len(districts)} district files, {n_lead} lead stories, {size} KB in all')
     for d, v in districts.items():
         c = v['counts']
-        print(f'  {d:30} lead {len(v["lead"]):2}  site {c["site"]:3}  pib {c["pib"]:3}  ls {c["parliament"]:3}{"  THIN" if v["thin"] else ""}')
+        print(f'  {d:30} lead {len(v["lead"]):2}  site {c["site"]:3}  pib {c["pib"]:3}  ls {c["parliament"]:3}  read {v["reads"]["site"]}{"  THIN" if v["thin"] else ""}')
     return 0
 
 
