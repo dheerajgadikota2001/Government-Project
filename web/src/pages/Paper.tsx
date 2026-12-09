@@ -8,6 +8,8 @@ import { districtBySlug, districtByName, districts, MERGED } from '@/lib/data'
 import { worksIn, paperOf } from '@/lib/data-projects'
 import { href, go } from '@/lib/route'
 import { useSpeaker } from '@/lib/speak'
+import { LeadStory, leadSpeech } from '@/components/lead-story'
+import { lazyRetry } from '@/components/safe'
 import { DM } from '@/components/DistrictFacts'
 import raw from '@/data/editions.json'
 import hIndex from '@/data/happenings/index.json'
@@ -194,13 +196,18 @@ const LOADERS = import.meta.glob<{ default: Happen }>(['../data/happenings/*.jso
 
 function useHappen(slug: string): Happen | null {
   const [h, setH] = React.useState<Happen | null>(null)
+  const [failed, setFailed] = React.useState<string | null>(null)
   React.useEffect(() => {
     let live = true
     setH(null)
     const load = LOADERS[`../data/happenings/${slug}.json`]
-    if (load) load().then((m) => { if (live) setH(m.default) })
+    if (load) lazyRetry(load)().then((m) => { if (live) setH(m.default) }, () => { if (live) setFailed(slug) })
     return () => { live = false }
   }, [slug])
+  // The district's own file did not arrive, even on the second try (test_never_blank.mjs found this on 9 Dec 2026: the
+  // page stayed up with its first three pages missing). Thrown during render, so KeepFacts in App.tsx catches it and
+  // puts the server's text of this paper back on screen, every story included, with a Try again button.
+  if (failed === slug) throw new Error(`The ${slug} district file did not load`)
   return h
 }
 
@@ -220,26 +227,6 @@ function Band({ id, n, title }: { id: string; n: number; title: string }) {
   )
 }
 
-function LeadStory({ it, te, speaking, onListen, big }: { it: Lead; te: boolean; speaking: boolean; onListen: () => void; big?: boolean }) {
-  const { tr } = useLang()
-  const L = te ? 'te' : undefined
-  return (
-    <article id={`lead-${it.id}`} className={cn('scroll-mt-24 border-b border-border py-5', speaking && 'rounded-xl bg-[color-mix(in_oklab,var(--chart-1)_8%,transparent)] px-3')}>
-      <p className="text-[12px] font-semibold uppercase tracking-[0.1em] text-[var(--chart-1)]" lang={L}>{te ? it.kicker_te : it.kicker_en}</p>
-      <h3 className={cn('mt-1 font-serif font-bold leading-snug [text-wrap:balance]', big ? 'text-[26px] md:text-[32px]' : 'text-[21px] md:text-[24px]')} lang={L}>{te ? it.head_te : it.head_en}</h3>
-      <p className="mt-2 text-[17px] leading-relaxed md:text-[18px]" lang={L}>{te ? it.te : it.en}</p>
-      {(te ? it.mean_te : it.mean_en) ? <p className="mt-2 border-l-4 border-[var(--chart-1)] pl-3 text-[15.5px] leading-relaxed text-foreground/85" lang={L}>{te ? it.mean_te : it.mean_en}</p> : null}
-      <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
-        <a href={it.url} target="_blank" rel="noreferrer" className="min-w-0 text-[12.5px] leading-snug text-muted-foreground underline-offset-4 hover:underline" lang={L}>
-          {tr('Source', 'మూలం')}: {te ? it.source_te : it.source_en}<ArrowUpRight className="ml-0.5 inline size-3.5" />
-        </a>
-        <button type="button" onClick={onListen} className="inline-flex h-10 items-center gap-2 rounded-full border border-border px-4 text-[14px] font-medium hover:border-foreground/40">
-          {speaking ? <Pause className="size-4" /> : <Volume2 className="size-4" />}{speaking ? tr('Stop', 'ఆపండి') : tr('Listen', 'వినండి')}
-        </button>
-      </div>
-    </article>
-  )
-}
 
 function Collapse<T>({ rows, first = 5, render }: { rows: T[]; first?: number; render: (r: T, i: number) => React.ReactNode }) {
   const { tr } = useLang()
@@ -387,7 +374,6 @@ function TapsExtra({ t, oct, te, district }: { t: TapsJuly; oct: number | null; 
   )
 }
 
-const leadSpeech = (it: Lead, te: boolean) => [(te ? it.head_te : it.head_en) + '.', te ? it.te : it.en, (te ? it.mean_te : it.mean_en) ?? ''].join(' ')
 
 export default function Paper({ slug }: { slug: string }) {
   const { lang, tr, setLang } = useLang()

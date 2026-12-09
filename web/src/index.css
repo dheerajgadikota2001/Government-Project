@@ -576,6 +576,16 @@ body { font-family: var(--font-sans); font-size: 1rem; line-height: 1.5; }
 .pre .pre-site, .pre .pre-note, .pre .pre-nav { font-size: 0.875rem; color: var(--muted-foreground); }
 .pre .pre-lede { font-size: 1.05rem; line-height: 1.55; color: var(--muted-foreground); }
 .pre .pre-nav { margin-top: 1.5rem; line-height: 2; }
+/* Sections, short reports and tables in the plain HTML (seo.ts Section, 9 Dec 2026). */
+.pre section { margin-top: 2rem; }
+.pre h2 { font-size: 1.3rem; line-height: 1.25; font-weight: 600; margin: 0 0 0.5rem; text-wrap: balance; }
+.pre h3 { font-size: 1.08rem; line-height: 1.3; font-weight: 600; margin: 0.15rem 0 0.35rem; }
+.pre section > p, .pre article p { line-height: 1.55; margin: 0.4rem 0; }
+.pre article { border-top: 1px solid var(--border); padding: 0.9rem 0; }
+.pre .pre-kicker, .pre .pre-src { font-size: 0.85rem; color: var(--muted-foreground); }
+.pre .pre-notice { border: 1px solid color-mix(in oklab, orange 45%, transparent); border-radius: 0.6rem; padding: 0.5rem 0.8rem; font-size: 0.9rem; }
+.pre table { width: 100%; border-collapse: collapse; font-size: 0.9rem; margin: 0.75rem 0; display: block; overflow-x: auto; }
+.pre th, .pre td { text-align: left; padding: 0.35rem 0.5rem; border-bottom: 1px solid var(--border); vertical-align: top; }
 /* A project page's plain version has the same heading as the app's page (Project.tsx: text-[32px] leading-[1.08]
    tracking-tight, md:text-[46px]), so the phone paints the big heading once. Keep the numbers equal to the app's;
    scripts/test_prerender.mjs fails if the two drift apart. */

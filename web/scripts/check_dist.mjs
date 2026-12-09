@@ -55,6 +55,10 @@ else {
   if (statSync(join(dist, 'index.html')).size < 5000) problems.push('the home page is only the empty shell')
   // Bing and AI search: the IndexNow key file and llms.txt must ship with the pages.
   if (!readdirSync(dist).some((f) => /^[0-9a-f]{32}\.txt$/.test(f))) problems.push('the IndexNow key file is missing from dist (it lives in web/public)')
+  // Bing's ownership proof. The old site shipped it; the new one dropped it at the cutover on 22 Oct 2026 and
+  // nobody noticed, because nothing checked. Without it Bing Webmaster Tools stops treating us as the owner.
+  const bing = join(dist, 'BingSiteAuth.xml')
+  if (!existsSync(bing) || !/<user>[0-9A-F]{32}<\/user>/.test(readFileSync(bing, 'utf8'))) problems.push('BingSiteAuth.xml is missing or has no user id (it lives in web/public): Bing would stop treating the site as ours')
   if (!existsSync(join(dist, 'llms.txt'))) problems.push('llms.txt is missing: the pre-render step did not finish')
   // Visitor counting. The redesign shipped without it and nobody noticed for weeks (28 Oct 2026): the old
   // site's tag lived in a folder the new site does not build, and the new security policy blocked Google's
@@ -72,6 +76,23 @@ else {
       const dir = (name) => (new RegExp(`(?:^|;)\\s*${name}\\s+([^;]*)`).exec(csp) ?? [, ''])[1]
       if (!dir('script-src').includes('googletagmanager.com')) problems.push('firebase.web.json: script-src does not allow googletagmanager.com, so the tag would be blocked')
       if (!dir('connect-src').includes('google-analytics.com')) problems.push('firebase.web.json: connect-src does not allow google-analytics.com, so nothing counted would reach Google')
+    }
+  }
+}
+// The deploy target itself. On 3 Dec 2026 a plain `firebase deploy` (no --config) read firebase.json, which still
+// pointed at the September app in ap-nadu-nedu/dist and ran no check, and that two-month-old site stayed live for
+// days. Both files must now say the same thing, so whichever one a command picks, it publishes web/dist and runs
+// this script first. This check can only run when the command reached this script, so the real protection is that
+// firebase.json carries the same predeploy step; this keeps the two from drifting apart again.
+{
+  const read = (f) => { try { return JSON.parse(readFileSync(join(root, '..', f), 'utf8')) } catch { return null } }
+  const a = read('firebase.json'), b = read('firebase.web.json')
+  if (!a || !b) problems.push('firebase.json or firebase.web.json is missing or not valid JSON')
+  else {
+    if (JSON.stringify(a) !== JSON.stringify(b)) problems.push('firebase.json and firebase.web.json differ: a deploy without --config would publish something else. Copy firebase.web.json over firebase.json.')
+    for (const [name, c] of [['firebase.json', a], ['firebase.web.json', b]]) {
+      if (c.hosting?.public !== 'web/dist') problems.push(`${name} publishes "${c.hosting?.public}", not web/dist`)
+      if (!JSON.stringify(c.hosting?.predeploy ?? '').includes('check_dist.mjs')) problems.push(`${name} does not run web/scripts/check_dist.mjs before a deploy`)
     }
   }
 }

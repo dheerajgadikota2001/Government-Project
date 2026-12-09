@@ -1,4 +1,5 @@
 import * as React from 'react'
+import { lazyRetry } from '@/components/safe'
 import { AlertTriangle, ArrowUpRight, Info } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { useLang } from '@/lib/i18n'
@@ -36,7 +37,8 @@ type Doc = {
 }
 
 let cache: Promise<Doc> | null = null
-const load = () => (cache ??= import('@/data/district_history.json').then((m) => m.default as unknown as Doc))
+// Asked once more if it fails, and a failure is not kept: the next time the section opens it tries again.
+const load = () => (cache ??= lazyRetry(() => import('@/data/district_history.json'))().then((m) => m.default as unknown as Doc, (e) => { cache = null; throw e }))
 
 function useDoc() {
   const [doc, setDoc] = React.useState<Doc | null>(null)

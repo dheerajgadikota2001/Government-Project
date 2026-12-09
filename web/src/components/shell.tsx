@@ -1,4 +1,5 @@
 import * as React from 'react'
+import { SHARE_PAGES, ShareCard } from '@/components/share'
 import { PREVIEW } from '@/lib/preview'
 import {
   Building2, ChevronDown, FileText, HandCoins, Home, Landmark, Languages, Layers, MapPin, Menu, Phone, Scale, Search, CalendarRange, BookOpenText,
@@ -38,6 +39,7 @@ export const NAV: NavItem[] = [
 ]
 
 export const MORE: { token: string; key: StringKey }[] = [
+  { token: 'news', key: 'navNews' },
   { token: 'tenders', key: 'navTenders' },
   { token: 'state-facts', key: 'navFacts' },
   { token: 'money-states', key: 'navStates' },
@@ -102,11 +104,12 @@ export function AppShell({ route, children }: { route: Route; children: React.Re
   if (pickerOpen && !pickerEver) setPickerEver(true)
   const ctx = React.useMemo(() => ({ openSearch: () => setSearchOpen(true), openDesign: () => setPickerOpen(true) }), [])
   const feed = route.page === 'cards'
+  const share = SHARE_PAGES.has(route.page) ? <ShareCard route={route} /> : null
   return (
     <ShellContext.Provider value={ctx}>
       {d.shell === 'sidebar'
-        ? <SideShell route={route} onSearch={() => setSearchOpen(true)} feed={feed}>{children}</SideShell>
-        : <TopShell route={route} onSearch={() => setSearchOpen(true)} feed={feed}>{children}</TopShell>}
+        ? <SideShell route={route} onSearch={() => setSearchOpen(true)} feed={feed}>{children}{share}</SideShell>
+        : <TopShell route={route} onSearch={() => setSearchOpen(true)} feed={feed}>{children}{share}</TopShell>}
       <BottomBar route={route} onSearch={() => setSearchOpen(true)} />
       <SearchDialog open={searchOpen} onOpenChange={setSearchOpen} />
       {pickerEver ? <React.Suspense fallback={null}><DesignPicker open={pickerOpen} onOpenChange={setPickerOpen} /></React.Suspense> : null}
@@ -129,9 +132,10 @@ function MoreMenu({ route }: { route: Route }) {
         <NavLabel k="navMore" /><ChevronDown className="size-4" aria-hidden />
       </DropdownMenuTrigger>
       <DropdownMenuContent align="end" className="w-60">
-        {MORE.map((m, i) => (
+        {MORE.map((m) => (
           <React.Fragment key={m.token}>
-            {i === 6 || i === 8 ? <DropdownMenuSeparator /> : null}
+            {/* Tied to the items, not their positions: adding District news on top on 9 Dec 2026 would have moved index-based lines. */}
+            {m.token === 'community' || m.token === 'about' ? <DropdownMenuSeparator /> : null}
             <DropdownMenuItem asChild className={cn('h-9 text-[14px]', route.page === m.token && 'bg-accent font-semibold')}>
               <a href={href(m.token)} lang={lang === 'te' ? 'te' : undefined}>{t(m.key)}</a>
             </DropdownMenuItem>
@@ -294,7 +298,7 @@ function Footer() {
   const { t, lang, tr } = useLang()
   const { openDesign } = React.useContext(ShellContext)
   const groups: { title: string; items: { token: string; key: StringKey }[] }[] = [
-    { title: tr('Look up', 'చూడండి'), items: [{ token: 'projects', key: 'navProjects' }, { token: 'districts', key: 'navDistrict' }, { token: 'money', key: 'navMoney' }, { token: 'investments', key: 'navInvest' }, { token: 'reports', key: 'navReports' }, { token: 'governments', key: 'navPeriods' }, { token: 'claims', key: 'navClaims' }] },
+    { title: tr('Look up', 'చూడండి'), items: [{ token: 'projects', key: 'navProjects' }, { token: 'districts', key: 'navDistrict' }, { token: 'news', key: 'navNews' }, { token: 'money', key: 'navMoney' }, { token: 'investments', key: 'navInvest' }, { token: 'reports', key: 'navReports' }, { token: 'governments', key: 'navPeriods' }, { token: 'claims', key: 'navClaims' }] },
     { title: tr('The record', 'రికార్డు'), items: [{ token: 'papers', key: 'navPapers' }, { token: 'tenders', key: 'navTenders' }, { token: 'state-facts', key: 'navFacts' }, { token: 'money-states', key: 'navStates' }, { token: 'updates', key: 'navUpdates' }, { token: 'words', key: 'navWords' }] },
     { title: tr('Help and us', 'సహాయం, మేము'), items: [{ token: 'helplines', key: 'navHelp' }, { token: 'community', key: 'navCommunity' }, { token: 'sources', key: 'navSources' }, { token: 'about', key: 'navAbout' }, { token: 'disclaimer', key: 'navDisclaimer' }, { token: 'privacy', key: 'navPrivacy' }] },
   ]

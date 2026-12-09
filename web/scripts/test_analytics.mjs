@@ -45,6 +45,7 @@ const here = 'https://apfactcheck.dheeco.com/projects/613'
 const d = (h) => A.describeOutbound(h, here)
 expect('a link on this site is not an outbound click', d('/districts/eluru') === null && d('https://apfactcheck.dheeco.com/x') === null)
 expect('mail and phone links are not outbound clicks', d('mailto:a@b.c') === null && d('tel:1100') === null)
+expect('a WhatsApp share link is not a source click (share_opened counts it)', d('https://wa.me/?text=x') === null && d('https://api.whatsapp.com/send?text=x') === null)
 const g = d('https://www.apfinance.gov.in/files/budget/2025/vol2.pdf?x=1')
 expect('a government PDF: portal only, flagged government and document',
   g && g.portal === 'apfinance.gov.in' && g.is_government && g.is_document && g.file_type === 'pdf' && !JSON.stringify(g).includes('vol2'), JSON.stringify(g))

@@ -41,10 +41,23 @@ const dated = applyLastmod(seo.allPages(), lastState, seo.TODAY)
 // here, in descriptions and lines. Titles are left as the app writes them (scripts/test_titles.mjs pins them).
 const tidy = (s) => String(s).replace(/\s*\u2014\s*/g, ', ')
 const tidyBi = (b) => ({ ...b, en: tidy(b.en), te: tidy(b.te) })
+const tidyLine = (l) => ({ ...l, text: tidyBi(l.text) })
+const tidyCell = (c) => ('text' in c ? { ...c, text: tidyBi(c.text) } : tidyBi(c))
+const tidySection = (x) => ({
+  ...x,
+  heading: tidyBi(x.heading),
+  ...(x.lede ? { lede: tidyBi(x.lede) } : {}),
+  ...(x.note ? { note: tidyBi(x.note) } : {}),
+  ...(x.lines ? { lines: x.lines.map(tidyLine) } : {}),
+  ...(x.stories ? { stories: x.stories.map((st) => ({ ...st, ...(st.kicker ? { kicker: tidyBi(st.kicker) } : {}), ...(st.when ? { when: tidyBi(st.when) } : {}), head: tidyBi(st.head), text: tidyBi(st.text), ...(st.more ? { more: tidyBi(st.more) } : {}), source: tidyBi(st.source) })) } : {}),
+  ...(x.table ? { table: { head: x.table.head.map(tidyBi), rows: x.table.rows.map((r) => r.map(tidyCell)) } } : {}),
+})
 const pages = dated.pages.map((p) => ({
   ...p,
   description: tidyBi(p.description),
-  lines: p.lines.map((l) => ({ ...l, text: tidyBi(l.text) })),
+  lines: p.lines.map(tidyLine),
+  ...(p.notice ? { notice: tidyBi(p.notice) } : {}),
+  ...(p.sections ? { sections: p.sections.map(tidySection) } : {}),
 }))
 {
   const text = serialise(dated.next)
@@ -210,6 +223,34 @@ function line(l, lang) {
   return `<li><a href="${esc(href)}"${l.external ? ' rel="noopener" target="_blank"' : ''}>${t}</a></li>`
 }
 
+// A part of the page under its own heading (seo.ts Section). Plain, semantic HTML: h2, p, ul, table, article with h3.
+// Short reports are <article>s with their date in a <time>, so a crawler can tell one item from the next and when it is from.
+function cellHtml(c, lang) {
+  const text = 'text' in c ? c.text : c
+  return 'text' in c && c.href ? `<a href="${esc(c.href)}" rel="noopener" target="_blank">${esc(text[lang])}</a>` : esc(text[lang])
+}
+function section(x, lang) {
+  if (x.only && x.only !== lang) return ''
+  const parts = [`<h2>${esc(x.heading[lang])}</h2>`]
+  if (x.lede) parts.push(`<p>${esc(x.lede[lang])}</p>`)
+  if (x.table && x.table.rows.length) {
+    parts.push(`<table><thead><tr>${x.table.head.map((h) => `<th scope="col">${esc(h[lang])}</th>`).join('')}</tr></thead><tbody>${x.table.rows.map((r) => `<tr>${r.map((c) => `<td>${cellHtml(c, lang)}</td>`).join('')}</tr>`).join('')}</tbody></table>`)
+  }
+  for (const st of x.stories ?? []) {
+    const when = st.date ? `<time datetime="${esc(st.date)}">${esc(st.when ? st.when[lang] : lang === 'te' ? dateTe(st.date) : dateEn(st.date))}</time>` : ''
+    const kicker = st.kicker || when ? `<p class="pre-kicker">${st.kicker ? esc(st.kicker[lang]) : ''}${st.kicker && when ? ' · ' : ''}${when}</p>` : ''
+    const src = st.href ? `<a href="${esc(st.href)}" rel="noopener" target="_blank">${esc(st.source[lang])}</a>` : esc(st.source[lang])
+    parts.push(`<article>${kicker}<h3>${esc(st.head[lang])}</h3><p>${esc(st.text[lang])}</p>${st.more ? `<p>${esc(st.more[lang])}</p>` : ''}<p class="pre-src">${lang === 'te' ? 'ఆధారం' : 'Source'}: ${src}</p></article>`)
+  }
+  if (x.lines?.length) parts.push(`<ul>${x.lines.map((l) => line(l, lang)).join('')}</ul>`)
+  if (x.note) parts.push(`<p class="pre-note">${esc(x.note[lang])}</p>`)
+  return `<section>${parts.join('')}</section>`
+}
+const MONTHS_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+const MONTHS_TE = ['జనవరి', 'ఫిబ్రవరి', 'మార్చి', 'ఏప్రిల్', 'మే', 'జూన్', 'జూలై', 'ఆగస్టు', 'సెప్టెంబర్', 'అక్టోబర్', 'నవంబర్', 'డిసెంబర్']
+const dateEn = (s) => { const [y, m, d] = s.slice(0, 10).split('-').map(Number); return !m ? String(y) : !d ? `${MONTHS_EN[m - 1]} ${y}` : `${d} ${MONTHS_EN[m - 1]} ${y}` }
+const dateTe = (s) => { const [y, m, d] = s.slice(0, 10).split('-').map(Number); return !m ? String(y) : !d ? `${y} ${MONTHS_TE[m - 1]}` : `${y} ${MONTHS_TE[m - 1]} ${d}` }
+
 function body(p, lang) {
   const other = lang === 'te' ? 'en' : 'te'
   const nav = seo.footerLinks.map((l) => `<a href="${at(l.href, lang)}">${esc(l.text[lang])}</a>`).join(' · ')
@@ -225,7 +266,9 @@ function body(p, lang) {
       <p class="pre-site"><a href="${at('/', lang)}">${esc(SITE[lang])}</a> · <a href="${at(p.path, other)}" lang="${other}" hreflang="${other}">${other === 'te' ? 'తెలుగు' : 'English'}</a></p>
       <h1>${esc(p.title[lang])}</h1>
       <p class="pre-lede">${esc(p.description[lang])}</p>
+      ${p.notice ? `<p class="pre-notice">${esc(p.notice[lang])}</p>` : ''}
       ${p.lines.length ? `<ul>${p.lines.map((l) => line(l, lang)).join('')}</ul>` : ''}
+      ${(p.sections ?? []).map((x) => section(x, lang)).join('')}
       <p class="pre-note" data-nosnippet>${p.note ? esc(p.note[lang]) : lang === 'te' ? 'ఇక్కడ ప్రతి అంకె ప్రభుత్వ పత్రం నుంచే, ఆ పత్రానికి లింకుతో.' : 'Every number here is from a government paper, with the paper linked.'}</p>
       <nav class="pre-nav">${nav} · <a href="https://dheeco.com/">${lang === 'te' ? 'AP Fact Check, Dheeco రూపొందించింది' : 'AP Fact Check by Dheeco'}</a> · <a href="https://strata.dheeco.com/">${lang === 'te' ? 'Dheeco నుండి మరొకటి: Strata, AI వార్తలు' : 'Also by Dheeco: Strata, AI news'}</a></nav>
     </main>`
@@ -250,7 +293,10 @@ for (const p of pages) {
   }
 }
 // The 404 page is the app too: its script shows the "not here" page, in the reader's language.
-writeFileSync(join(DIST, '404.html'), render(seo.notFoundPage, 'en', { noindex: true }))
+// It marks itself (data-kind="notfound"): Firebase serves this file, with a real 404 status, for every address it has no
+// file for, including a bad record inside a known section (/paper/cGFydmF0aG, a link pasted with a citation mark).
+// The app reads that mark for the first address and shows "not here" instead of guessing a record (src/lib/prerendered.ts).
+writeFileSync(join(DIST, '404.html'), render(seo.notFoundPage, 'en', { noindex: true }).replace('<main class="pre"', '<main class="pre" data-kind="notfound"'))
 
 /* ------------------------------------------------------------------ sitemaps and robots.txt */
 const NOTE = '<!-- Written by web/scripts/prerender.mjs at build time, from the same page list as the pages. -->'
@@ -325,7 +371,20 @@ Sitemap: ${ORIGIN}/sitemap.xml
     `Each section is one page. The Telugu page is the same address with /te in front. Built ${seo.TODAY}.`, '']
   for (const p of pages) {
     out.push(`## ${p.title.en}`, `${ORIGIN}${p.path}`, '', p.description.en)
+    if (p.notice) out.push(`Note: ${p.notice.en}`)
     for (const l of p.lines) out.push(`- ${l.text.en}${l.href ? ` (${l.external ? l.href : ORIGIN + l.href})` : ''}`)
+    for (const x of p.sections ?? []) {
+      if (x.only && x.only !== 'en') continue
+      out.push('', `### ${x.heading.en}`)
+      if (x.lede) out.push(x.lede.en)
+      if (x.table?.rows.length) {
+        out.push(`| ${x.table.head.map((h) => h.en).join(' | ')} |`, `|${x.table.head.map(() => ' --- |').join('')}`)
+        for (const r of x.table.rows) out.push(`| ${r.map((c) => ('text' in c ? c.text.en : c.en).replace(/\|/g, '/')).join(' | ')} |`)
+      }
+      for (const st of x.stories ?? []) out.push('', `${st.kicker ? st.kicker.en + ', ' : ''}${st.date ? (st.when?.en ?? dateEn(st.date)) + ': ' : ''}${st.head.en}`, st.text.en, ...(st.more ? [st.more.en] : []), `Source: ${st.source.en}${st.href ? ` (${st.href})` : ''}`)
+      for (const l of x.lines ?? []) out.push(`- ${l.text.en}${l.href ? ` (${l.external ? l.href : ORIGIN + l.href})` : ''}`)
+      if (x.note) out.push(x.note.en)
+    }
     out.push('')
   }
   writeFileSync(join(DIST, 'llms-full.txt'), out.join('\n'))

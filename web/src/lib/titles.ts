@@ -69,6 +69,11 @@ export const PAGE_WORDS: Record<string, PageWords> = {
     title: { en: 'Every government paper we hold, in one place', te: 'మా దగ్గర ఉన్న ప్రతి ప్రభుత్వ పత్రం, ఒకే చోట' },
     description: { en: 'Budget papers, CAG reports, orders and registers for Andhra Pradesh, each linked to where the government published it.', te: 'ఆంధ్రప్రదేశ్ బడ్జెట్ పత్రాలు, కాగ్ నివేదికలు, ఉత్తర్వులు, రిజిస్టర్లు. ప్రతిదీ ప్రభుత్వం ప్రచురించిన చోటుకు లింకుతో.' },
   },
+  // "From official sources", not "today": every item carries its own date, and the newest can be weeks old.
+  news: {
+    title: { en: 'Andhra Pradesh news from official sources, district by district', te: 'ఆంధ్రప్రదేశ్ వార్తలు: అధికారిక మూలాల నుంచి, జిల్లాల వారీగా' },
+    description: { en: 'What central releases, Lok Sabha answers and collectorates say about each district of Andhra Pradesh, in plain words, each item dated and linked to its source.', te: 'ఆంధ్రప్రదేశ్ ప్రతి జిల్లా గురించి కేంద్ర ప్రకటనలు, లోక్‌సభ జవాబులు, కలెక్టరేట్లు ఏం చెప్పాయో సులువైన మాటల్లో. ప్రతి అంశానికి తేదీ, మూలం లింక్.' },
+  },
   tenders: {
     title: { en: 'Which works are out for bids? Andhra Pradesh tenders', te: 'ఏ పనులకు టెండర్లు పిలిచారు? ఆంధ్రప్రదేశ్ టెండర్లు' },
     description: { en: 'Tender notices read every day from the government portals we can reach, with the portal named on every entry. India time.', te: 'మేము చేరగలిగే ప్రభుత్వ పోర్టళ్ల నుంచి రోజూ చదివే టెండర్ నోటీసులు, ప్రతి దానిపై పోర్టల్ పేరుతో.' },

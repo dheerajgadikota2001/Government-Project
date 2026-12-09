@@ -5,6 +5,7 @@ import { useDesign } from '@/lib/design'
 import { href } from '@/lib/route'
 import { districtByName, districts, mapViewBox } from '@/lib/data'
 import { pol } from '@/lib/data-polavaram'
+import { deadlineRows, progressRows } from '@/lib/polavaram-rows'
 import { crore, croreTe, dateLong, dateShort, dateTe, num } from '@/lib/format'
 import { Page } from '@/components/shell'
 import { View3D, Pin } from '@/three/View3D'
@@ -183,11 +184,8 @@ export default function Polavaram() {
 
 function HowFar() {
   const { te, tr, day } = useWords()
-  const rows: ProgRow[] = [
-    ...pol.progress.filter((p: any) => p.src.startsWith('mospi')).reverse().map((p: any) => ({ measure: te ? p.measure_te : p.measure, date: p.date, pct: p.pct, paper: P[p.src]?.short ?? p.src, kind: 'gov' as const })),
-    ...pol.progress.filter((p: any) => !p.src.startsWith('mospi')).map((p: any) => ({ measure: te ? p.measure_te : p.measure, date: p.date, pct: p.pct, paper: P[p.src]?.short ?? p.src, kind: 'gov' as const })),
-    ...pol.press.flatMap((n: any) => n.figures.filter((f: any) => f.kind === 'progress').map((f: any) => ({ measure: te ? f.label_te : f.label, date: f.date, pct: f.pct, paper: n.paper, kind: 'press' as const }))),
-  ]
+  // Built in src/lib/polavaram-rows.ts, which the page's plain HTML (seo.ts) reads too.
+  const rows: ProgRow[] = progressRows(pol).map((r) => ({ measure: te ? r.measure.te : r.measure.en, date: r.date, pct: r.pct, paper: r.paper, kind: r.kind }))
   return (
     <Section eyebrow={tr('How far along', 'ఎంతవరకు వచ్చింది')} title={te ? <Te>ఏది లెక్కిస్తారో దాన్ని బట్టి</Te> : 'It depends on what is counted'} te={te ? undefined : 'ఏది లెక్కిస్తారో దాన్ని బట్టి'}
       lede={tr('The building works are much further along than the moving of families. These papers do not say how they measure progress, so read each row on its own.', 'నిర్మాణ పనులు కుటుంబాల తరలింపు కంటే చాలా ముందున్నాయి. ఈ పత్రాలు పురోగతిని ఎలా కొలుస్తాయో చెప్పవు, కాబట్టి ప్రతి వరుసను విడిగా చదవండి.')}>
@@ -246,10 +244,7 @@ function Cost() {
 
 function Deadlines() {
   const { te, tr, day } = useWords()
-  const items: Deadline[] = [
-    ...pol.deadlines.map((d: any) => ({ said: d.said, target: d.target, prec: d.prec, paper: d.paper, kind: 'gov' as const })),
-    ...pol.press.flatMap((n: any) => n.figures.filter((f: any) => f.kind === 'deadline').map((f: any) => ({ said: n.date.slice(0, 7), target: f.target, prec: f.prec, paper: `${n.paper}: ${te ? f.label_te : f.label}`, kind: 'press' as const }))),
-  ]
+  const items: Deadline[] = deadlineRows(pol).map((d) => ({ said: d.said, target: d.target, prec: d.prec, paper: te ? d.paper.te : d.paper.en, kind: d.kind }))
   return (
     <Section eyebrow={tr('A date that keeps moving', 'మారుతూ వచ్చిన తేదీ')} title={te ? <Te>పత్రాలు ఇచ్చిన ప్రతి పూర్తి తేదీ</Te> : 'Every completion date a paper has given'} te={te ? undefined : 'మారుతూ వచ్చిన గడువు'}
       lede={tr('Each dot is one paper. Up the page is the date it gave; across is when it was printed. A dot below the dashed line gave a date that had already passed.', 'ప్రతి చుక్క ఒక పత్రం. నిలువుగా పత్రం ఇచ్చిన తేదీ; అడ్డంగా పత్రం ముద్రించిన తేదీ. గీతల గీత కింద ఉన్న చుక్క, అప్పటికే దాటిపోయిన తేదీని ఇచ్చింది.')}>

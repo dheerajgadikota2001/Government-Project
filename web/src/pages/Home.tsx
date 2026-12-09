@@ -1,4 +1,5 @@
 import * as React from 'react'
+import { Optional, lazyRetry } from '@/components/safe'
 import { Building2, Droplets, HandCoins, Landmark, MapPin, Scale } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { useLang } from '@/lib/i18n'
@@ -19,12 +20,12 @@ import { Poster } from '@/three/Poster'
 // the voice place. The big works (3D models and their data) and every section below the hero
 // arrive as separate files after the hero has painted. On a slow phone the reader sees the
 // title and can search while the rest is still on its way.
-const BigWorks = React.lazy(() => import('@/components/BigWorks').then((m) => ({ default: m.BigWorks })))
-const HomeBelow = React.lazy(() => import('./HomeBelow'))
+const BigWorks = React.lazy(() => lazyRetry(() => import('@/components/BigWorks'))().then((m) => ({ default: m.BigWorks })))
+const HomeBelow = React.lazy(() => lazyRetry(() => import('./HomeBelow'))())
 // The dotted backdrop of the "search" hero design animates with the motion library; only that design loads it.
-const DotPattern = React.lazy(() => import('@/vendor/magicui/dot-pattern').then((m) => ({ default: m.DotPattern })))
+const DotPattern = React.lazy(() => lazyRetry(() => import('@/vendor/magicui/dot-pattern'))().then((m) => ({ default: m.DotPattern })))
 // Only the "ask" hero design uses this component; the default design never downloads it.
-const ActionSearchBar = React.lazy(() => import('@/vendor/kokonut/action-search-bar'))
+const ActionSearchBar = React.lazy(() => lazyRetry(() => import('@/vendor/kokonut/action-search-bar'))())
 
 // Holds the big works' place with the first work's baked 3D picture, so the model is on screen from the
 // moment the hero is, while the big works' own file is still on its way. Same shape as the real card.
@@ -51,6 +52,8 @@ export default function Home() {
       {d.hero === 'ask' ? <HeroAsk /> : d.hero === 'search' ? <HeroSearch /> : <HeroRecord />}
       <Page className="space-y-20 py-12 md:space-y-28 md:py-16">
         {/* Holds the space the sections will take, so the page does not jump when they arrive. */}
+        {/* Not <Optional>: this is the page's main content. If it cannot load, the error reaches <KeepFacts> in App.tsx,
+            which puts the server's facts for the home page back on screen (test_never_blank.mjs, 9 Dec 2026). */}
         <React.Suspense fallback={<div className="min-h-[70vh]" aria-busy="true" />}>
           <HomeBelow />
         </React.Suspense>
@@ -127,9 +130,11 @@ function HeroRecord() {
             <span className="text-[13px] text-muted-foreground">{tr('Ask aloud in Telugu or English. Coming with the voice assistant.', 'తెలుగులో లేదా ఇంగ్లీషులో అడగండి. వాయిస్ సహాయకుడితో వస్తుంది.')}</span>
           </div>
         </div>
-        <React.Suspense fallback={<WorksPlaceholder />}>
-          <BigWorks />
-        </React.Suspense>
+        <Optional fallback={<WorksPlaceholder />}>
+          <React.Suspense fallback={<WorksPlaceholder />}>
+            <BigWorks />
+          </React.Suspense>
+        </Optional>
       </Page>
     </section>
   )
@@ -139,7 +144,7 @@ function HeroSearch() {
   const { openSearch } = React.useContext(ShellContext)
   return (
     <section className="relative overflow-hidden border-b border-border">
-      <React.Suspense fallback={null}><DotPattern width={22} height={22} cr={1.1} className="text-foreground/[0.13] [mask-image:radial-gradient(ellipse_70%_60%_at_50%_0%,#000_40%,transparent_100%)]" /></React.Suspense>
+      <Optional><React.Suspense fallback={null}><DotPattern width={22} height={22} cr={1.1} className="text-foreground/[0.13] [mask-image:radial-gradient(ellipse_70%_60%_at_50%_0%,#000_40%,transparent_100%)]" /></React.Suspense></Optional>
       <Page className="relative py-16 md:py-24">
         <HeroText center />
         <BlurFade delay={0.2}>
@@ -177,9 +182,9 @@ function HeroAsk() {
         <BlurFade delay={0.2}>
           <div className="min-h-[440px]">
             <div className="mb-2 px-1 text-[13px] font-medium text-muted-foreground">Ask a question, or pick one</div>
-            <React.Suspense fallback={null}>
+            <Optional><React.Suspense fallback={null}>
               <ActionSearchBar items={items} defaultRecent={['pol', 'debt']} defaultOpen onSelect={onSelect} placeholder="Ask about a work, a district or money…" label="Ask a question" className="w-full max-w-none" />
-            </React.Suspense>
+            </React.Suspense></Optional>
           </div>
         </BlurFade>
       </Page>

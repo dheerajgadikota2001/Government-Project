@@ -3,7 +3,7 @@ import { ArrowRight, Check, CircleDashed, FileText, MessagesSquare, TriangleAler
 import { cn } from '@/lib/utils'
 import { useLang } from '@/lib/i18n'
 import { href } from '@/lib/route'
-import { meta } from '@/lib/data'
+import { districts, meta } from '@/lib/data'
 import { legal } from '@/lib/data-site'
 import { apiGet } from '@/lib/api'
 import { useLive, useUpdates, type UpdateSource } from '@/lib/live'
@@ -362,8 +362,33 @@ function CountingSwitch({ ch }: { ch: Record<string, string> }) {
 }
 
 /* ------------------------------------------------------------ an address the site does not have */
+// The nearest district for a mistyped district address (/paper/krishnaa, /districts/guntu). Only districts: they are
+// few and their names are what people type. A wrong project number has no "nearest" that would not be a guess.
+function nearDistrict(): { slug: string; section: 'paper' | 'district' } | null {
+  const m = location.pathname.replace(/^\/te(?=\/)/, '').match(/^\/(paper|districts)\/([^/]+)/)
+  if (!m) return null
+  const bad = decodeURIComponent(m[2]).toLowerCase().replace(/[^a-z-]/g, '')
+  if (bad.length < 3) return null
+  const dist = (a: string, b: string) => {
+    const row = Array.from({ length: b.length + 1 }, (_, i) => i)
+    for (let i = 1; i <= a.length; i++) {
+      let prev = row[0]; row[0] = i
+      for (let j = 1; j <= b.length; j++) { const t = row[j]; row[j] = Math.min(row[j] + 1, row[j - 1] + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = t }
+    }
+    return row[b.length]
+  }
+  let best: { slug: string; d: number } | null = null
+  for (const d of districts) {
+    const score = d.slug.startsWith(bad) || bad.startsWith(d.slug) ? 0 : dist(bad, d.slug)
+    if (!best || score < best.d) best = { slug: d.slug, d: score }
+  }
+  return best && best.d <= 3 ? { slug: best.slug, section: m[1] === 'paper' ? 'paper' : 'district' } : null
+}
+
 export function NotFound() {
-  const { tr } = useLang()
+  const { tr, lang } = useLang()
+  const near = React.useMemo(nearDistrict, [])
+  const nd = near ? districts.find((d) => d.slug === near.slug) : null
   const links: [string, string, string][] = [
     ['projects', 'Projects', 'పనులు'], ['districts', 'My district', 'మా జిల్లా'], ['money', 'Money', 'డబ్బు'],
     ['claims', 'Check a claim', 'నిజమేనా?'], ['papers', 'Government papers', 'ప్రభుత్వ పత్రాలు'],
@@ -374,6 +399,13 @@ export function NotFound() {
         <div className="text-[12px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">404</div>
         <h1 className="mt-2 text-[32px] font-semibold leading-tight tracking-tight [text-wrap:balance]">{tr('This page is not here', 'ఈ పేజీ ఇక్కడ లేదు')}</h1>
         <p className="mt-3 text-[16.5px] leading-relaxed text-foreground/85">{tr('The address may be mistyped, or the page may have moved. Nothing on this site is removed quietly: if a record you saw before is gone, tell us and we will say why.', 'చిరునామా తప్పుగా ఉండవచ్చు, లేదా పేజీ మారి ఉండవచ్చు. ఈ సైట్‌లో ఏదీ చెప్పకుండా తీసేయం: మీరు ముందు చూసిన రికార్డు కనిపించకపోతే మాకు చెప్పండి, ఎందుకో చెబుతాం.')}</p>
+        {near && nd ? (
+          <p className="mt-5 text-[16.5px]">{tr('Did you mean', 'మీరు వెతికింది ఇదేనా')}:{' '}
+            <a className="font-semibold underline underline-offset-4" href={href(`${near.section}-${near.slug}`)}>
+              {near.section === 'paper' ? (lang === 'te' ? `${nd.te} జిల్లా పత్రిక` : `${nd.name} district paper`) : (lang === 'te' ? `${nd.te} జిల్లా` : `${nd.name} district`)}
+            </a>?
+          </p>
+        ) : null}
         <ul className="mt-6 flex flex-wrap gap-2">
           {links.map(([k, en, te]) => <li key={k}><a href={href(k)} className="inline-flex h-10 items-center gap-1.5 rounded-full border border-border px-4 text-[14.5px] font-medium hover:border-foreground/40">{tr(en, te)}<ArrowRight className="size-4" aria-hidden /></a></li>)}
           <li><a href={href('community')} className="inline-flex h-10 items-center rounded-full px-4 text-[14.5px] font-medium underline underline-offset-4">{tr('Tell us', 'మాకు చెప్పండి')}</a></li>

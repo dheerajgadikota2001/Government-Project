@@ -136,11 +136,15 @@ const S3_GOV = /^s3\.[a-z0-9-]+\.amazonaws\.com$/i   // AP Finance serves its bo
 /** What a click on an outbound link says, or null for a link that stays on this site. Only the portal is
  *  kept, never the file's address: enough to learn which sources readers follow, without a per-reader trail
  *  of documents. */
+const SHARE_HOST = /^(?:wa\.me|api\.whatsapp\.com|web\.whatsapp\.com)$/i
+
 export function describeOutbound(rawHref: string, here: string): { portal: string; is_government: boolean; is_document: boolean; file_type?: string } | null {
   let url: URL
   try { url = new URL(rawHref, here) } catch { return null }
   if (!/^https?:$/.test(url.protocol)) return null
   if (url.host === new URL(here).host) return null
+  // Sending the page on is not opening a source. share_opened counts it (components/share.tsx).
+  if (SHARE_HOST.test(url.hostname)) return null
   const s3gov = S3_GOV.test(url.hostname) && url.pathname.startsWith('/apfinance.gov.in/')
   const doc = DOC_EXT.exec(url.pathname)
   return {

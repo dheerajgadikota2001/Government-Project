@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<!--
+  Bing Webmaster Tools ownership proof for apfactcheck.dheeco.com.
+
+  The file form, not the <meta name="msvalidate.01"> form. Bing's own note
+  beside the meta tag says it must stay on the page forever, and that page is
+  the single index.html every prerendered page is built from. One verification
+  token would have shipped in the head of every page, to prove one thing to
+  one crawler.
+
+  Vite copies public/ to the root of dist/, so Firebase serves this at
+  https://apfactcheck.dheeco.com/BingSiteAuth.xml, which is where Bing looks.
+  It has to survive every deploy: deleting it un-verifies the site. The new site
+  dropped it at the cutover on 22 Oct 2026; web/scripts/check_dist.mjs now
+  refuses a deploy without it.
+-->
+<users>
+  <user>5626E3365C10732C580E1831FDD743BB</user>
+</users>

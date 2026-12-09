@@ -149,6 +149,11 @@
     "trailingSlash": false,
     "redirects": [
       {
+        "regex": "^/(?P<clean>[^\\[\\]]+?)(?:\\[[0-9]+\\]|%5B[0-9]+%5D|[).\\],;:]|%5D|%29)+$",
+        "destination": "/:clean",
+        "type": 301
+      },
+      {
         "regex": "^/(?:hi|ur|ta|or)$",
         "destination": "/",
         "type": 301
@@ -239,14 +244,14 @@
         "type": 301
       },
       {
-        "regex": "^/news(?:/[^/]+)?$",
-        "destination": "/",
-        "type": 302
+        "regex": "^/news/[^/]+$",
+        "destination": "/news",
+        "type": 301
       },
       {
-        "regex": "^/te/news(?:/[^/]+)?$",
-        "destination": "/te",
-        "type": 302
+        "regex": "^/te/news/[^/]+$",
+        "destination": "/te/news",
+        "type": 301
       }
     ]
   }

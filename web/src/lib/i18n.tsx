@@ -23,6 +23,7 @@ const STRINGS = {
   navMore: { en: 'More', te: 'మరిన్ని' },
   navHelp: { en: 'Helplines', te: 'సహాయ నంబర్లు' },
   navTenders: { en: 'Tenders', te: 'టెండర్లు' },
+  navNews: { en: 'District news', te: 'జిల్లా వార్తలు' },
   navFacts: { en: 'State facts', te: 'రాష్ట్ర గణాంకాలు' },
   navStates: { en: 'All states', te: 'అన్ని రాష్ట్రాలు' },
   navUpdates: { en: "What's new", te: 'కొత్తగా ఏముంది' },

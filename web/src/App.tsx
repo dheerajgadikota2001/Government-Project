@@ -6,12 +6,13 @@ import { useRoute } from '@/lib/route'
 import { prerenderedHere } from '@/lib/prerendered'
 import { AppShell } from '@/components/shell'
 import { Measure } from '@/components/measure'
+import { KeepFacts, lazyRetry } from '@/components/safe'
 import * as React from 'react'
 
 // Each page and its data arrive only when a reader opens it, so the first screen stays small.
 // The home page is in the main file, because it is the first screen.
 import Home from '@/pages/Home'
-const lazy = <T extends object>(load: () => Promise<T>, pick: (m: T) => React.ComponentType<any>) => React.lazy(() => load().then((m) => ({ default: pick(m) })))
+const lazy = <T extends object>(load: () => Promise<T>, pick: (m: T) => React.ComponentType<any>) => React.lazy(() => lazyRetry(load)().then((m) => ({ default: pick(m) })))
 const Projects = lazy(() => import('@/pages/Projects'), (m) => m.default)
 const ProjectPage = lazy(() => import('@/pages/Project'), (m) => m.default)
 const Districts = lazy(() => import('@/pages/Districts'), (m) => m.default)
@@ -38,6 +39,7 @@ const Words = lazy(() => import('@/pages/More'), (m) => m.Words)
 const DocPage = lazy(() => import('@/pages/Docs'), (m) => m.DocPage)
 const SummitPage = lazy(() => import('@/pages/Docs'), (m) => m.SummitPage)
 const Paper = lazy(() => import('@/pages/Paper'), (m) => m.default)
+const News = lazy(() => import('@/pages/News'), (m) => m.default)
 const NotFound = lazy(() => import('@/pages/More'), (m) => m.NotFound)
 const CardsFeed = lazy(() => import('@/components/cards'), (m) => m.CardsFeed)
 
@@ -65,6 +67,7 @@ function Router() {
     case 'doc': body = <DocPage slug={r.arg!} />; break
     case 'summit': body = <SummitPage slug={r.arg!} />; break
     case 'paper': body = <Paper slug={r.arg!} />; break
+    case 'news': body = <News />; break
     case 'money': body = <MoneyPage />; break
     case 'money-departments': body = <Departments />; break
     case 'money-states': body = <AllStates />; break
@@ -90,7 +93,7 @@ function Router() {
   return (
     <>
       <Measure route={r} lang={lang} />
-      <AppShell route={r}><React.Suspense fallback={<Wait />}>{body}</React.Suspense></AppShell>
+      <AppShell route={r}><KeepFacts page={`${r.page}/${r.arg ?? ''}/${lang}`}><React.Suspense fallback={<Wait />}>{body}</React.Suspense></KeepFacts></AppShell>
     </>
   )
 }

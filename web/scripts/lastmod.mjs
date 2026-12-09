@@ -9,8 +9,13 @@
 import { createHash } from 'node:crypto'
 
 /** A short fingerprint of everything a reader can see on a page that comes from the data. */
-export const pageHash = (p) =>
-  createHash('sha256').update(JSON.stringify([p.title, p.tabTitle ?? null, p.description, p.lines, p.ld ?? null])).digest('hex').slice(0, 12)
+export const pageHash = (p) => {
+  const parts = [p.title, p.tabTitle ?? null, p.description, p.lines, p.ld ?? null]
+  // Sections and the notice came on 9 Dec 2026. They join the fingerprint only on pages that have them, so the
+  // thousands of pages without them keep their fingerprint and their date.
+  if (p.sections?.length || p.notice) parts.push(p.sections ?? null, p.notice ?? null)
+  return createHash('sha256').update(JSON.stringify(parts)).digest('hex').slice(0, 12)
+}
 
 /** The calendar day in India, as YYYY-MM-DD. The day a build ran is the day its changes reached readers. */
 export const buildDay = (now = new Date()) => new Date(now.getTime() + 5.5 * 3600 * 1000).toISOString().slice(0, 10)

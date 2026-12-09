@@ -25,10 +25,14 @@ import factsRaw from '@/data/statefacts.json'
 import { clean, crore, croreTe, dateLong, lakhCrore, lakhCroreTe, dateTe, MONTHS, MONTHS_TE, num, PORTAL_WORDS, STATUS_WORDS, TYPE_WORDS, TODAY } from '@/lib/format'
 import { events } from '@/lib/data-events'
 import polavaramRaw from '@/data/polavaram.json'
+import happenIndex from '@/data/happenings/index.json'
+import editionsRaw from '@/data/editions.json'
+import newsRaw from '@/data/news.json'
 import { ARG_PATHS, STATIC_PATHS } from '@/lib/route'
 import { projectTab } from '@/lib/project-title'
 import { bigWorks } from '@/lib/bigworks'
 import { workPoster } from '@/three/posters'
+import { deadlineRows, progressRows } from '@/lib/polavaram-rows'
 import { docDescription, isPressSummit, docFacts, docRecs, docSiblings, docTab, docTitle, kindOf, summitDescription, summitFacts, summitName, summitReport, summits, summitTitle, type DocRec } from '@/lib/docs'
 import { REPORTS, reportForSummit, type ReportEntry } from '@/lib/reports'
 import { CARD_NAME_MAX, CLAIM_Q, PAGE_WORDS, districtTitle, paperTitle, projectKey, projectQuestion, projectCardBase, projectQuestionTe, shortName, type Bi } from '@/lib/titles'
@@ -59,6 +63,14 @@ export type Card =
     }
   | { kind: 'place'; tag: Bi; title: Bi; line: Bi; source: Bi }
 
+/** One short report a reader reads on its own: what happened, what it means for them, and the official paper it is from. */
+export type Story = { kicker?: Bi; head: Bi; text: Bi; more?: Bi; source: Bi; href?: string; date?: string; when?: Bi }
+/** A table as the page prints it (the app's NumTable): a header row, then rows. A cell may link to its paper. */
+export type Table = { head: Bi[]; rows: ({ text: Bi; href?: string } | Bi)[][] }
+/** A part of the page under its own heading, in the order the app shows it. `only` keeps a part to one language: the
+ *  notice and Parliament lists are English titles as printed, and a Telugu page full of English reads as a poor page. */
+export type Section = { heading: Bi; lede?: Bi; lines?: Line[]; stories?: Story[]; table?: Table; note?: Bi; only?: 'en' | 'te' }
+
 export type PageOut = {
   /** The English address. The Telugu one is the same with /te in front. */
   path: string
@@ -70,8 +82,14 @@ export type PageOut = {
   ld?: object[]
   /** What the page is about (a place, for a district page): added to the page's own WebPage node. */
   about?: object
+  /** A line a reader must see before the facts (a draft edition that no person has checked yet). */
+  notice?: Bi
   /** A few facts or links under the heading, in the order a reader needs them. */
   lines: Line[]
+  /** The rest of the page's readable content, under the page's own headings (9 Dec 2026). Before this, the plain HTML of
+   *  Polavaram carried 133 words against the app's 4,757 and a district paper 77 against 1,902, so a crawler that does
+   *  not run the app, and Google when its renderer skips a file, saw almost none of what the page says. */
+  sections?: Section[]
   /** The closing line, when the page's figures are not all from government papers (a press summit). */
   note?: Bi
   /** The page's own share picture. Pages without one use the site's default picture. */
@@ -89,6 +107,7 @@ const P = (token: string, arg?: string) => (arg ? ARG_PATHS[token] + encodeURICo
 const NAV: Line[] = [
   { text: { en: 'Projects', te: 'పనులు' }, href: P('projects') },
   { text: { en: 'My district', te: 'మా జిల్లా' }, href: P('districts') },
+  { text: { en: 'District news', te: 'జిల్లా వార్తలు' }, href: P('news') },
   { text: { en: 'Money', te: 'డబ్బు' }, href: P('money') },
   { text: { en: 'Reports', te: 'నివేదికలు' }, href: P('reports') },
   { text: { en: 'Check a claim', te: 'నిజమేనా?' }, href: P('claims') },
@@ -149,6 +168,88 @@ function polavaramLines(): Line[] {
   for (const c of pol.story.chapters) if (c.line) out.push({ text: { en: `${c.title.en}. ${c.line.en}`, te: `${c.title.te}. ${c.line.te}` } })
   for (const q of pol.story.questions) out.push({ text: { en: `${q.q.en} ${q.a.en}`, te: `${q.q.te} ${q.a.te}` } })
   return out
+}
+
+// The "Every figure, from every paper" half of Polavaram's page, as plain HTML: progress, cost, dates, families, water and
+// the newspaper reports, each table row with its paper. None of it is the story (that waits for review, above). The rows
+// come from src/lib/polavaram-rows.ts, the same module the page draws from, and every other figure is read from
+// polavaram.json here: nothing is copied from the page's own sentences, which name a month ("the August 2026 report")
+// and would go stale here without anyone noticing.
+type PolFigures = {
+  papers: Record<string, { short: string; url?: string; date?: string }>
+  cost_history: { date: string; value: number; label: string; label_te: string; scope: string; scope_te: string; src: string }[]
+  money: { label: string; label_te: string; value: number; src: string }[]
+  families: { total: number; resettled_by_2023_03: number; src: string; by_year: { year: string; year_te: string; n: number }[]; phase1: { date: string; n: number; label: string; label_te: string }[] }
+  land: { needed: number; requested: number; acquired: number; pct_printed: number; src: string }
+  water: { src: string; total_printed: number; rows: { paper: string; district: string; tmc: number }[] }
+  press: { id: string; paper: string; date: string; url: string; summary: string; summary_te: string }[]
+  press_read_on: string
+}
+const polF = polavaramRaw as unknown as PolFigures & Parameters<typeof progressRows>[0]
+const day = (d: string): Bi => ({ en: dateLong(d), te: dateTe(d) })
+const cell = (text: Bi, href?: string) => ({ text, href })
+const paperCell = (src: string) => { const p = polF.papers[src]; return cell(same(p?.short ?? src), p?.url) }
+const NEWS: Bi = { en: 'Newspaper says', te: 'పత్రిక చెప్పింది' }
+
+function polavaramSections(): Section[] {
+  const f = polF.families, l = polF.land, w = polF.water
+  return [
+    {
+      heading: { en: 'How far along: it depends on what is counted', te: 'ఎంతవరకు వచ్చింది: ఏది లెక్కిస్తారో దాన్ని బట్టి' },
+      lede: { en: 'The building works are much further along than the moving of families. These papers do not say how they measure progress, so read each row on its own.', te: 'నిర్మాణ పనులు కుటుంబాల తరలింపు కంటే చాలా ముందున్నాయి. ఈ పత్రాలు పురోగతిని ఎలా కొలుస్తాయో చెప్పవు, కాబట్టి ప్రతి వరుసను విడిగా చదవండి.' },
+      table: {
+        head: [{ en: 'Measure', te: 'కొలత' }, { en: 'Date', te: 'తేదీ' }, { en: 'Share', te: 'శాతం' }, { en: 'Paper', te: 'పత్రం' }],
+        rows: progressRows(polF).map((r) => [r.measure, day(r.date), same(`${num(r.pct)}%`), cell(r.kind === 'press' ? { en: `${r.paper} (${NEWS.en})`, te: `${r.paper} (${NEWS.te})` } : same(r.paper), r.url)]),
+      },
+    },
+    {
+      heading: { en: 'What it costs: the cost has changed with each paper', te: 'ఖర్చు ఎంత: ప్రతి పత్రంతో వ్యయం మారింది' },
+      lede: { en: 'Each row is a cost as one paper printed it. They cover different scopes and price years, so they are not added or compared as one series. A revised cost replaces the one before it.', te: 'ప్రతి వరుస ఒక పత్రం ముద్రించిన వ్యయం. అవి వేర్వేరు పరిధులు, వేర్వేరు ధరల సంవత్సరాలకు చెందినవి, అందుకే వాటిని కలపలేదు. సవరించిన వ్యయం ముందున్న వ్యయం స్థానంలో వస్తుంది.' },
+      table: {
+        head: [{ en: 'Date', te: 'తేదీ' }, { en: 'What happened', te: 'ఏం జరిగింది' }, { en: 'Scope', te: 'పరిధి' }, { en: 'Cost', te: 'వ్యయం' }, { en: 'Paper', te: 'పత్రం' }],
+        rows: polF.cost_history.map((c) => [day(c.date), { en: c.label, te: c.label_te }, { en: c.scope, te: c.scope_te }, { en: crore(c.value), te: croreTe(c.value) }, paperCell(c.src)]),
+      },
+    },
+    {
+      heading: { en: 'Money spent and paid back', te: 'ఖర్చు, తిరిగి చెల్లింపు' },
+      lede: { en: 'The state spends first. The Centre pays back the irrigation part.', te: 'ముందు రాష్ట్రం ఖర్చు చేస్తుంది. సాగునీటి భాగాన్ని కేంద్రం తిరిగి చెల్లిస్తుంది.' },
+      lines: polF.money.map((m) => ({ text: { en: `${m.label}: ${crore(m.value)} (${polF.papers[m.src]?.short ?? m.src})`, te: `${m.label_te}: ${croreTe(m.value)} (${polF.papers[m.src]?.short ?? m.src})` }, href: polF.papers[m.src]?.url, external: true })),
+    },
+    {
+      heading: { en: 'Every completion date a paper has given', te: 'పత్రాలు ఇచ్చిన ప్రతి పూర్తి తేదీ' },
+      lede: { en: 'Each row is one paper: when it was printed, and the completion date it gave. The papers give the new date, rarely the reason.', te: 'ప్రతి వరుస ఒక పత్రం: అది ముద్రించిన తేదీ, అది ఇచ్చిన పూర్తి తేదీ. పత్రాలు కొత్త తేదీ ఇస్తాయి, కారణం అరుదుగా చెబుతాయి.' },
+      table: {
+        head: [{ en: 'Paper', te: 'పత్రం' }, { en: 'Printed', te: 'ముద్రించిన తేదీ' }, { en: 'Date given', te: 'ఇచ్చిన తేదీ' }, { en: 'Kind', te: 'రకం' }],
+        rows: deadlineRows(polF).map((d) => [cell(d.paper, d.url), day(d.said), d.prec === 'year' ? same(d.target) : day(d.target), d.kind === 'press' ? NEWS : { en: 'Government record', te: 'ప్రభుత్వ రికార్డు' }]),
+      },
+    },
+    {
+      heading: { en: `Land and families: ${num(f.total, 0)} families have to move`, te: `భూమి, కుటుంబాలు: ${num(f.total, 0)} కుటుంబాలు తరలాల్సి ఉంది` },
+      lede: { en: "The CAG counts the families, the land and the colonies from the department's own records, up to March 2023.", te: 'కుటుంబాలు, భూమి, కాలనీలను CAG శాఖ సొంత రికార్డుల నుంచి 2023 మార్చి వరకు లెక్కించింది.' },
+      lines: [
+        { text: { en: `${num(f.resettled_by_2023_03, 0)} of the ${num(f.total, 0)} families to be moved had been resettled by March 2023, as the CAG counts them.`, te: `2023 మార్చి నాటికి, తరలించాల్సిన ${num(f.total, 0)} కుటుంబాల్లో ${num(f.resettled_by_2023_03, 0)} కుటుంబాలకు పునరావాసం కల్పించారు, CAG లెక్క ప్రకారం.` }, href: polF.papers[f.src]?.url, external: true },
+        ...f.by_year.map((r) => ({ text: { en: `Families resettled, ${r.year}: ${num(r.n, 0)}`, te: `పునరావాసం పొందిన కుటుంబాలు, ${r.year_te}: ${num(r.n, 0)}` } })),
+        ...f.phase1.map((r) => ({ text: { en: `${r.label}, ${dateLong(r.date)}: ${num(r.n, 0)} families`, te: `${r.label_te}, ${dateTe(r.date)}: ${num(r.n, 0)} కుటుంబాలు` } })),
+        { text: { en: `Land the project needs: ${num(l.needed, 0)} acres. Requested for acquisition: ${num(l.requested, 0)} acres. Acquired by March 2023: ${num(l.acquired, 0)} acres. The CAG prints ${num(l.pct_printed)}% of the land requested as acquired.`, te: `ప్రాజెక్టుకు కావాల్సిన భూమి: ${num(l.needed, 0)} ఎకరాలు. సేకరణకు కోరినది: ${num(l.requested, 0)} ఎకరాలు. 2023 మార్చి నాటికి సేకరించినది: ${num(l.acquired, 0)} ఎకరాలు. సేకరణకు కోరిన భూమిలో ${num(l.pct_printed)}% సేకరించినట్లు CAG ముద్రించింది.` }, href: polF.papers[l.src]?.url, external: true },
+      ],
+    },
+    {
+      heading: { en: 'Who gets the water: nine districts, once it is complete', te: 'నీరు ఎవరికి: పూర్తయ్యాక తొమ్మిది జిల్లాలకు' },
+      lede: { en: `A Lok Sabha answer of 1 August 2024 lists the water each district is to get, in TMC (a thousand million cubic feet). These are amounts planned for when the project is complete.`, te: '2024 ఆగస్టు 1 నాటి లోక్‌సభ సమాధానం ప్రతి జిల్లాకు ఎంత నీరు రావాలో TMCలలో (వంద కోట్ల ఘనపుటడుగులు) చెబుతుంది. ఇవి ప్రాజెక్టు పూర్తయ్యాక వచ్చేలా ప్రణాళిక చేసిన పరిమాణాలు.' },
+      table: { head: [{ en: 'District, as the answer spells it', te: 'జిల్లా, సమాధానంలో రాసినట్లు' }, same('TMC')], rows: w.rows.map((r) => [same(r.paper), same(num(r.tmc))]) },
+      note: { en: `The answer prints a total of ${num(w.total_printed)} TMC for these nine districts.`, te: `ఈ తొమ్మిది జిల్లాలకు మొత్తం ${num(w.total_printed)} TMC అని సమాధానమే ముద్రించింది.` },
+      lines: [{ text: same(polF.papers[w.src]?.short ?? w.src), href: polF.papers[w.src]?.url, external: true }],
+    },
+    {
+      heading: { en: 'What newspapers have reported', te: 'పత్రికలు ఏం రాశాయి' },
+      lede: { en: `Newspaper reports; the newest was read on ${dateLong(polF.press_read_on)}. Each is a claim, not a record: compare it with the government papers above. The summaries are ours, in plain words.`, te: `పత్రికల వార్తలు; తాజాది ${dateTe(polF.press_read_on)}న చదివాం. ప్రతిదీ ఒక మాట మాత్రమే, రికార్డు కాదు: పై ప్రభుత్వ పత్రాలతో పోల్చి చూడండి. సారాంశాలు మావి, సులువైన మాటల్లో.` },
+      stories: polF.press.map((n): Story => ({ kicker: NEWS, head: { en: `${n.paper}, ${dateLong(n.date)}`, te: `${n.paper}, ${dateTe(n.date)}` }, text: { en: n.summary, te: n.summary_te }, source: { en: `Read the report in ${n.paper}`, te: `${n.paper}లో వార్త చదవండి` }, href: n.url, date: n.date, when: day(n.date) })),
+    },
+    {
+      heading: { en: 'The papers this page uses', te: 'ఈ పేజీకి ఆధారమైన పత్రాలు' },
+      lines: Object.values(polF.papers).sort((a, b) => String(b.date).localeCompare(String(a.date))).map((p) => ({ text: same(p.short), href: p.url, external: true })),
+    },
+  ]
 }
 
 // Each work's dated history, oldest first, as the page's "project road" shows it. A progress reading is rebuilt in
@@ -238,6 +339,7 @@ function projectPage(p: Project): PageOut {
       te: fitDesc(`${projectKey(p).te}: ${st?.te ?? p.st}, ${placeText(p, 'te')}.${p.c != null ? ` ముద్రించిన వ్యయం ${croreTe(p.c)}.` : ''} ఆధారం: ${paperOf(p)}.`),
     },
     lines,
+    sections: p.id === POLAVARAM_ID ? polavaramSections() : undefined,
     trail: [{ name: PAGE_WORDS.projects.title, path: P('projects') }],
     lastmod: p.l && p.l <= TODAY ? p.l.slice(0, 10) : TODAY,
   }
@@ -273,6 +375,107 @@ function districtPage(d: (typeof districts)[number]): PageOut {
   }
 }
 
+// What a district paper says, as plain HTML (9 Dec 2026). Each district's file is written by
+// scripts/build_district_happenings.py; the app loads only the one district a reader opens, and the build reads all of
+// them here (esbuild bundles the matching files for this template import). The words are the page's own: the stories
+// as written, the notice and Parliament sentences as the page builds them. Left out on purpose, as the page leaves them
+// out: merit and selection lists (they carry people's names) and the names of members who asked in Parliament.
+type HLead = { id?: string; kind?: string; kicker_en: string; kicker_te: string; head_en: string; head_te: string; en: string; te: string; mean_en?: string; mean_te?: string; date: string; source_en: string; source_te: string; url: string }
+type HRow = { date: string; title: string; url: string }
+type Happen = {
+  lead: HLead[]
+  standard: { houses: HLead; health: HLead; intern: HLead }
+  feed: { jobs: (HRow & { posts: { label: string; value: number }[] })[]; lists: HRow[]; tenders: HRow[]; announcements: HRow[]; press: HRow[]; events: HRow[]; pib: (HRow & { ministry?: string | null })[]; parliament: (HRow & { starred: boolean; no: string; subject: string })[] }
+  counts: { site: number; parliament: number; pib: number }
+  host: string; none_reason_en?: string | null; none_reason_te?: string | null
+}
+const HAPPEN: Record<string, Happen | null> = Object.fromEntries(await Promise.all(districts.map(async (d) =>
+  [d.slug, await import(`../data/happenings/${d.slug}.json`).then((m) => m.default as Happen, () => null)] as const)))
+const HW = (happenIndex as unknown as { window: { to: string; from_en: string; to_en: string; from_te: string; to_te: string } }).window
+const EDITION = editionsRaw as unknown as { name_en: string; name_te: string; edition: number; date: string; status: string }
+
+// The paper page writes its dates day first in both languages ("28 September 2026", "28 సెప్టెంబర్ 2026"; Paper.tsx dEn/dTe).
+const paperDay = (s: string): Bi => { const [y, m, d] = s.slice(0, 10).split('-').map(Number); return { en: `${d} ${MONTHS[m - 1]} ${y}`, te: `${d} ${MONTHS_TE[m - 1]} ${y}` } }
+const leadStory = (it: HLead): Story => ({
+  kicker: { en: it.kicker_en, te: it.kicker_te }, head: { en: it.head_en, te: it.head_te }, text: { en: it.en, te: it.te },
+  more: it.mean_en && it.mean_te ? { en: it.mean_en, te: it.mean_te } : undefined,
+  source: { en: it.source_en, te: it.source_te }, href: it.url, date: it.date, when: paperDay(it.date),
+})
+const rowLine = (r: HRow, extra = ''): Line => ({ text: same(`${paperDay(r.date).en}: ${r.title}${extra}`), href: r.url, external: true })
+
+function paperSections(d: (typeof districts)[number]): Section[] {
+  const h = HAPPEN[d.slug]
+  if (!h) return []
+  const f = h.feed
+  const std = [h.standard.houses, h.standard.health, h.standard.intern].filter(Boolean)
+  const out: Section[] = [{
+    heading: { en: 'What is happening in our district', te: 'మన జిల్లాలో జరుగుతున్నవి' },
+    lede: h.lead.length === 0 && h.none_reason_en && h.none_reason_te ? { en: h.none_reason_en, te: h.none_reason_te } : undefined,
+    stories: [...h.lead, ...std].map(leadStory),
+  }]
+  const site = h.counts.site
+  out.push({
+    heading: { en: 'Collectorate notices: jobs, tenders', te: 'కలెక్టరేట్ నోటీసులు: ఉద్యోగాలు, టెండర్లు' },
+    lede: site === 0
+      ? { en: `From ${HW.from_en} to ${HW.to_en}, the ${d.name} collectorate website posted no new notice.`, te: `${HW.from_te} నుంచి ${HW.to_te} వరకు ${d.te} కలెక్టరేట్ వెబ్‌సైట్‌లో కొత్త నోటీసు ఏదీ రాలేదు.` }
+      : { en: `From ${HW.from_en} to ${HW.to_en}, the ${d.name} collectorate website posted ${site} notices.${f.press.length ? '' : ' It posted no press release in this period.'} Titles are shown exactly as the office printed them.`,
+          te: `${HW.from_te} నుంచి ${HW.to_te} వరకు ${d.te} కలెక్టరేట్ వెబ్‌సైట్‌లో ${site} నోటీసులు వచ్చాయి.${f.press.length ? '' : ' ఈ కాలంలో పత్రికా ప్రకటన ఒక్కటీ లేదు.'} శీర్షికలు కార్యాలయం ముద్రించినట్టే (చాలావరకు ఆంగ్లంలో) ఉంచాం.` },
+    lines: [{ text: same(h.host), href: `https://${h.host}`, external: true }],
+  })
+  const notices = [
+    ...f.press.map((r) => rowLine(r, ' (press release)')),
+    ...f.jobs.map((r) => rowLine(r, r.posts.length ? ` (${r.posts.map((p) => `${p.label}: ${p.value} posts`).join(', ')})` : ' (job notification)')),
+    ...f.tenders.map((r) => rowLine(r, ' (tender)')),
+    ...f.announcements.map((r) => rowLine(r, ' (announcement)')),
+    ...f.events.map((r) => rowLine(r, ' (event)')),
+  ]
+  // Merit and selection lists are counted and the newest linked on the collectorate site, never listed: they carry names.
+  if (f.lists?.length) notices.push({ text: same(`${f.lists.length} merit and selection lists were published. They carry people's names, so we do not show them here. The newest is dated ${paperDay(f.lists[0].date).en}.`), href: f.lists[0].url, external: true })
+  if (notices.length) out.push({ heading: { en: `${d.name} collectorate: the notices`, te: '' }, only: 'en', lines: notices, note: f.jobs.length ? same('Before you apply: these may be old notices whose dates have passed. Ask the office which posts are open today.') : undefined })
+  out.push({
+    heading: { en: 'Parliament and the Centre on our district', te: 'పార్లమెంటు, కేంద్రం మాటల్లో మన జిల్లా' },
+    lede: {
+      en: `In the Lok Sabha session from 20 July to 12 August 2026, ${h.counts.parliament} answers named ${d.name}. ${f.pib.length} Press Information Bureau releases named the district. We do not print the names of the members who asked.`,
+      te: `20 జూలై నుంచి 12 ఆగస్టు 2026 వరకు జరిగిన లోక్‌సభ సమావేశాల్లో ${h.counts.parliament} జవాబుల్లో ${d.te} పేరు వచ్చింది. ${f.pib.length} కేంద్ర ప్రభుత్వ (PIB) ప్రకటనల్లో మన జిల్లా పేరు ఉంది. ప్రశ్న అడిగిన సభ్యుల పేర్లు ఇక్కడ వేయడం లేదు.`,
+    },
+  })
+  const centre = [
+    ...f.parliament.map((r): Line => ({ text: same(`${paperDay(r.date).en}: ${r.subject} (Lok Sabha, ${r.starred ? 'starred' : 'unstarred'} question ${r.no})`), href: r.url, external: true })),
+    ...f.pib.map((r) => rowLine(r, ` (Press Information Bureau${r.ministry ? `, ${r.ministry}` : ''})`)),
+  ]
+  if (centre.length) out.push({ heading: { en: `Lok Sabha answers and central releases that name ${d.name}`, te: '' }, only: 'en', lines: centre })
+  return out
+}
+
+// The statewide news page (/news, pages/News.tsx): the same items in the same order. The page prints the newest 30 in
+// full and the rest as dated headlines that open in place; the plain HTML prints the 30 in full and the rest as dated
+// headlines linking to their district paper, where each is printed in full. That keeps the first paint light on a slow
+// phone, and each report's full text in one place for a crawler.
+type NewsItem = HLead & { id: string; d: string[] }
+const NEWS_DATA = newsRaw as unknown as { items: NewsItem[] }
+const NEWS_FULL = 30
+function newsSections(): Section[] {
+  const placeOf = (it: NewsItem): Bi => {
+    const ds = it.d.map((s) => districts.find((x) => x.slug === s)).filter((x): x is (typeof districts)[number] => !!x)
+    return { en: ds.map((x) => `${x.name} district`).join(', '), te: ds.map((x) => `${x.te} జిల్లా`).join(', ') }
+  }
+  const full = NEWS_DATA.items.slice(0, NEWS_FULL), rest = NEWS_DATA.items.slice(NEWS_FULL)
+  const out: Section[] = [{
+    heading: { en: 'The newest items', te: 'తాజా అంశాలు' },
+    stories: full.map((it) => { const st = leadStory(it), pl = placeOf(it); return { ...st, kicker: { en: `${st.kicker!.en} · ${pl.en}`, te: `${st.kicker!.te} · ${pl.te}` } } }),
+  }]
+  if (rest.length) out.push({
+    heading: { en: 'Earlier items', te: 'ఇంతకు ముందు అంశాలు' },
+    lede: { en: 'Each is also printed in full on its district paper.', te: 'ప్రతిదీ దాని జిల్లా పత్రికలోనూ పూర్తిగా ఉంది.' },
+    lines: rest.map((it) => { const pl = placeOf(it), dd = paperDay(it.date); return { text: { en: `${dd.en}, ${pl.en}: ${it.head_en}`, te: `${dd.te}, ${pl.te}: ${it.head_te}` }, href: P('paper', it.d[0]) } }),
+  })
+  out.push({
+    heading: { en: 'Every district paper', te: 'ప్రతి జిల్లా పత్రిక' },
+    lines: districts.map((d) => ({ text: paperTitle(d), href: P('paper', d.slug) })),
+  })
+  return out
+}
+
 function paperPage(d: (typeof districts)[number]): PageOut {
   return {
     card: {
@@ -286,9 +489,17 @@ function paperPage(d: (typeof districts)[number]): PageOut {
       en: `A daily page for ${d.name} district: official notices, water, works and welfare, each with the government source it came from. Can be read aloud.`,
       te: `${d.te} జిల్లాకు రోజువారీ పేజీ: అధికారిక నోటీసులు, నీరు, పనులు, సంక్షేమం, ప్రతిదీ ప్రభుత్వ మూలంతో. వినవచ్చు కూడా.`,
     },
-    lines: [{ text: { en: `${d.name} district: projects and facts`, te: `${d.te} జిల్లా: పనులు, గణాంకాలు` }, href: P('district', d.slug) }],
+    // The page shows this note while the edition is a draft; the plain HTML says the same (Paper.tsx, the non-preview line).
+    notice: EDITION.status === 'draft' ? { en: 'A person has not yet checked this edition line by line. Every item names its official source.', te: 'ఈ సంచికను ఇంకా ఒక వ్యక్తి లైన్ లైన్‌గా సరిచూడలేదు. ప్రతి అంశం తన అధికారిక మూలాన్ని చూపుతుంది.' } : undefined,
+    lines: [
+      { text: { en: `${EDITION.name_en}, edition ${EDITION.edition}. Government papers only, no opinions. ${HW.from_en} to ${HW.to_en}.`, te: `${EDITION.name_te}, సంచిక ${EDITION.edition}. ప్రభుత్వ పత్రాలే, అభిప్రాయాలు కాదు. ${HW.from_te} నుంచి ${HW.to_te} వరకు.` } },
+      { text: { en: `${d.name} district: projects and facts`, te: `${d.te} జిల్లా: పనులు, గణాంకాలు` }, href: P('district', d.slug) },
+      { text: { en: `News from all ${districts.length} districts`, te: `మొత్తం ${districts.length} జిల్లాల వార్తలు` }, href: P('news') },
+    ],
+    sections: paperSections(d),
     trail: [{ name: districtTitle(d), path: P('district', d.slug) }],
-    lastmod: TODAY,
+    // The newest thing the page says, not the build day: a crawler that sees a new date with nothing new stops trusting it.
+    lastmod: HW.to <= TODAY ? HW.to : TODAY,
   }
 }
 
@@ -540,6 +751,9 @@ export function allPages(): PageOut[] {
     staticPage('investments', [...REPORTS.map((r): Line => ({ text: r.title, href: P('report', r.slug) })), ...summits.map((s): Line => ({ text: summitTitle(s), href: P('summit', s.key) }))]),
     staticPage('reports', REPORTS.flatMap((r): Line[] => [{ text: r.title, href: P('report', r.slug) }, { text: r.description }, ...r.card.map((f): Line => ({ text: { en: `${f.amount.en}: ${f.what.en}`, te: `${f.amount.te}: ${f.what.te}` } })), { text: r.missing }])), staticPage('governments', [...periodLines(), ...moneyLinks.slice(2), { text: { en: 'Debt, income and interest', te: 'అప్పు, ఆదాయం, వడ్డీ' }, href: P('money') }]),
     staticPage('claims', clinks),
+    { ...staticPage('news', [{ text: { en: `${NEWS_DATA.items.length} items from the ${districts.length} district papers. ${HW.from_en} to ${HW.to_en}, newest first. Each has its own date and source.`, te: `${districts.length} జిల్లా పత్రికల నుంచి ${NEWS_DATA.items.length} అంశాలు. ${HW.from_te} నుంచి ${HW.to_te} వరకు, తాజావి ముందు. ప్రతిదానికీ దాని తేదీ, మూలం ఉన్నాయి.` } }]),
+      notice: EDITION.status === 'draft' ? { en: 'A person has not yet checked these items line by line. Every item names its official source.', te: 'ఈ అంశాలను ఇంకా ఒక వ్యక్తి లైన్ లైన్‌గా సరిచూడలేదు. ప్రతి అంశం తన అధికారిక మూలాన్ని చూపుతుంది.' } : undefined,
+      sections: newsSections(), lastmod: HW.to <= TODAY ? HW.to : TODAY },
     staticPage('papers', paperLinks), staticPage('tenders'), staticPage('updates'), staticPage('helplines'), staticPage('words'),
     staticPage('community'), staticPage('sources'), staticPage('about'), staticPage('disclaimer'), staticPage('privacy'),
   ]

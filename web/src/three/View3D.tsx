@@ -1,4 +1,5 @@
 import * as React from 'react'
+import { lazyRetry } from '@/components/safe'
 import { cn } from '@/lib/utils'
 import { useThemeTick } from '@/lib/design'
 import { useLang } from '@/lib/i18n'
@@ -9,7 +10,7 @@ import { createGovernor, pageQuiet, perfMeter, settle, startLevel, type Level } 
 import { afterLoad, holdEarlyLoad, loadEngine, type Engine } from './engine'
 import { Poster } from './Poster'
 
-const Explore3D = React.lazy(() => import('./Explore3D'))
+const Explore3D = React.lazy(lazyRetry(() => import('./Explore3D')))
 
 // The one React door into the 3D models.
 //  - A baked picture of the model (`poster`) fills the place at once, so there is never an empty box.

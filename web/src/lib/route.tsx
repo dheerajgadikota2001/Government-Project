@@ -1,4 +1,5 @@
 import * as React from 'react'
+import { servedAsMissing } from '@/lib/prerendered'
 
 // Every link in the app is written as a token: 'projects', 'project-613', 'district-eluru',
 // 'money-departments'. One file turns a token into an address and an address back into a page.
@@ -48,7 +49,7 @@ const PATHS: Record<string, string> = {
   home: '/', cards: '/cards', projects: '/projects', districts: '/districts', money: '/finances',
   'money-departments': '/finances/departments', 'money-states': '/states', 'state-facts': '/state-facts',
   investments: '/investments', reports: '/reports', governments: '/governments', claims: '/factcheck', papers: '/documents',
-  updates: '/updates', tenders: '/tenders', helplines: '/contacts', words: '/words', community: '/community',
+  updates: '/updates', tenders: '/tenders', news: '/news', helplines: '/contacts', words: '/words', community: '/community',
   sources: '/sources', about: '/about', disclaimer: '/disclaimer', privacy: '/privacy',
 }
 const PAGES: Record<string, string> = Object.fromEntries(Object.entries(PATHS).map(([k, v]) => [v, k]))
@@ -88,6 +89,7 @@ export function parsePath(path: string): Route {
 }
 
 function current(): Route {
+  if (!HASH && servedAsMissing()) return { page: 'notfound' }
   return HASH ? parseToken(location.hash.replace(/^#/, '')) : parsePath(location.pathname)
 }
 
