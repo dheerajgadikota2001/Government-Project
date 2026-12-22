@@ -46,7 +46,8 @@ const used = new Set(bigWorks.map((w) => `w${w.id}-${w.drawPct == null ? 'plan' 
 const extra = existsSync(dir) ? readdirSync(dir).filter((f) => ![...used].some((u) => f.startsWith(u))) : []
 expect('no leftover pictures of an old share', !extra.length, extra.slice(0, 4).join(', '))
 const now = createHash('sha256')
-for (const f of [...readdirSync(join(root, 'src/three/scenes')).filter((f) => f.endsWith('.ts')).sort().map((f) => join(root, 'src/three/scenes', f)), join(root, 'src/three/core.ts')]) now.update(readFileSync(f, 'utf8').replace(/\r/g, ''))
+const codeIn = (d) => readdirSync(join(root, d)).filter((f) => f.endsWith('.ts')).sort().map((f) => join(root, d, f))
+for (const f of [...codeIn('src/three/scenes'), ...codeIn('src/three/scenes/places'), join(root, 'src/three/core.ts')]) now.update(readFileSync(f, 'utf8').replace(/\r/g, ''))
 expect('the scene code is the code the pictures were drawn from', now.digest('hex').slice(0, 12) === scenes, 'a 3D scene changed: run scripts/make_posters.py again (and bump REV in it)')
 console.log(ok ? '\nAll poster checks passed.' : '\nPoster checks failed.')
 process.exit(ok ? 0 : 1)

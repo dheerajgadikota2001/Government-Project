@@ -25,7 +25,13 @@ import { useTokens } from '@/graphics/util'
 import { StoryScroller } from '@/components/story/StoryScroller'
 import { polavaramStory } from '@/data/stories/polavaram'
 import { mix } from '@/graphics/tokens'
+import { Optional, lazyRetry } from '@/components/safe'
+import { BigWorkModel, modelNote } from '@/components/BigWorks'
+import { bigWorks } from '@/lib/bigworks'
 
+const ProjectSpace = React.lazy(lazyRetry(() => import('@/components/project-space')))
+
+const here = bigWorks.find((w) => w.id === 613)
 const P = pol.papers as Record<string, any>
 const paper = (id: string) => (P[id] ? { label: P[id].short, url: P[id].url } : null)
 const latest = pol.readings[pol.readings.length - 1]
@@ -135,8 +141,19 @@ export default function Polavaram() {
           </BlurFade>
         </div>
 
+        {/* The dam where it stands: the newest satellite picture on the measured land (three/scenes/place.ts) */}
+        {here ? (
+          <div className="mt-12 overflow-hidden rounded-2xl border border-border bg-[radial-gradient(120%_90%_at_50%_0%,var(--color-muted),transparent_70%)]">
+            <div className="relative h-[300px] sm:h-[460px]"><BigWorkModel w={here} /></div>
+            <div className="border-t border-border bg-card px-4 py-3 text-[12.5px] text-muted-foreground" lang={te ? 'te' : undefined}>{tr(modelNote(here, true).en, modelNote(here, true).te)}</div>
+          </div>
+        ) : null}
+
         {/* Layer 2: the picture */}
         <div className="mt-12"><Tiles variant={d.tiles} tiles={tiles} /></div>
+
+        {/* Layer 2a: the ground itself, two winters side by side */}
+        <Optional><React.Suspense fallback={<div className="mt-16 min-h-[640px]" />}><ProjectSpace slug="polavaram" className="mt-16" /></React.Suspense></Optional>
 
         {/* Layer 2b: the story, step by step, with a picture that changes as the reader scrolls */}
         <StoryScroller story={polavaramStory} className="mt-20" />

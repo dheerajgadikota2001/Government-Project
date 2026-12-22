@@ -1,11 +1,27 @@
 import * as THREE from 'three'
-import { fbm } from './kit'
 
 // Surface detail drawn once on canvases: no image files to download, and sharp up close.
 // Each texture tiles seamlessly (the noise is sampled on a torus), so a small canvas can cover a
 // large surface many times without a visible seam. Made once per page and shared by every model.
 
 const cache = new Map<string, THREE.CanvasTexture>()
+
+// The noise here is asked for millions of times while a model is being built, so its random numbers are read from a
+// table. The kit's own noise works each one out with a sine: on a phone that was most of the wait for a model.
+const TABLE = new Float32Array(65536)
+for (let i = 0, s = 1234567; i < 65536; i++) { s = Math.imul(s ^ (s >>> 15), 2246822519) + 0x9e3779b9 | 0; TABLE[i] = ((s ^ (s >>> 13)) >>> 0) / 4294967296 }
+function noise(x: number, y: number, seed: number) {
+  const xi = Math.floor(x), yi = Math.floor(y), xf = x - xi, yf = y - yi
+  const u = xf * xf * (3 - 2 * xf), v = yf * yf * (3 - 2 * yf), k = Math.imul(seed, 83492791)
+  const x0 = Math.imul(xi, 73856093), x1 = Math.imul(xi + 1, 73856093), y0 = Math.imul(yi, 19349663), y1 = Math.imul(yi + 1, 19349663)
+  const a = TABLE[(x0 ^ y0 ^ k) & 65535], b = TABLE[(x1 ^ y0 ^ k) & 65535], c = TABLE[(x0 ^ y1 ^ k) & 65535], d = TABLE[(x1 ^ y1 ^ k) & 65535]
+  return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v
+}
+function fbm(x: number, y: number, seed: number, oct: number) {
+  let f = 0, amp = 0.5, fr = 1
+  for (let i = 0; i < oct; i++) { f += amp * noise(x * fr, y * fr, seed + i * 13); amp *= 0.5; fr *= 2 }
+  return f
+}
 
 function tileable(N: number, f: (u: number, v: number) => number) {
   // sample noise on a torus so the left edge meets the right and the top meets the bottom

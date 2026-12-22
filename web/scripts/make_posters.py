@@ -42,7 +42,8 @@ GEN = ROOT / "src/three/posters.gen.ts"
 
 
 def scenes_hash() -> str:
-    files = sorted((ROOT / "src/three").glob("scenes/*.ts")) + [ROOT / "src/three/core.ts"]
+    # The places (scenes/places) count too: a new satellite picture or a retraced sea wall changes what is drawn.
+    files = sorted((ROOT / "src/three").glob("scenes/*.ts")) + sorted((ROOT / "src/three").glob("scenes/places/*.ts")) + [ROOT / "src/three/core.ts"]
     return hashlib.sha256("".join(f.read_text(encoding="utf-8").replace("\r", "") for f in files).encode("utf-8")).hexdigest()[:12]
 
 
@@ -58,7 +59,9 @@ SHAPES = {
     "w": ({"width": 1440, "height": 900}, 1.5, False),
 }
 THEMES = {"l": "light", "d": "dark"}
-QUALITY = 80
+# A model on real satellite ground holds far more detail than a plain one, so its picture may step down in
+# quality until it fits: the limit protects a phone on a slow line, and the live model replaces it in seconds.
+QUALITIES = (80, 74, 68, 62, 56, 50)
 MAX_KB = 90
 
 # Make the sandbox look like a machine with a good graphics chip, so the model is drawn at full level.
@@ -122,14 +125,17 @@ def capture(browser, base, shape, theme_key, out_dir: Path, only=None):
         covered = sum(alpha.histogram()[9:]) / (im.width * im.height)
         if covered < 0.03:
             sys.exit(f"work {wid} ({shape}, {THEMES[theme_key]}): the picture is empty ({covered:.1%} drawn)")
-        buf = io.BytesIO()
-        im.save(buf, "WEBP", quality=QUALITY, method=6)
-        kb = len(buf.getvalue()) / 1024
+        for quality in QUALITIES:
+            buf = io.BytesIO()
+            im.save(buf, "WEBP", quality=quality, method=6)
+            kb = len(buf.getvalue()) / 1024
+            if kb <= MAX_KB:
+                break
         if kb > MAX_KB:
             sys.exit(f"work {wid} ({shape}, {THEMES[theme_key]}): {kb:.0f} KB is over the {MAX_KB} KB limit")
         (out_dir / f"w{wid}-{tag}-{theme_key}{shape}.webp").write_bytes(buf.getvalue())
         done[wid] = tag
-        print(f"  {shape} {THEMES[theme_key]:5s} work {wid:4d} {im.width}x{im.height} {kb:5.1f} KB, {covered:.0%} drawn")
+        print(f"  {shape} {THEMES[theme_key]:5s} work {wid:4d} {im.width}x{im.height} {kb:5.1f} KB (quality {quality}), {covered:.0%} drawn")
     ctx.close()
     return done, [w for w, _ in works]
 

@@ -27,7 +27,9 @@
     "test:crawlable": "node scripts/test_crawlable.mjs",
     "test:hosting": "node scripts/test_hosting.mjs",
     "test:ai": "node scripts/test_ai_readable.mjs",
-    "test:summits": "node scripts/test_summit_reports.mjs",
+    "test:summits": "node scripts/test_summit_reports.mjs && node scripts/test_lender_reports.mjs && node scripts/test_space.mjs",
+    "test:lenders": "node scripts/test_lender_reports.mjs",
+    "test:space": "node scripts/test_space.mjs",
     "test:neutrality": "node scripts/test_neutrality.mjs",
     "test:never-blank": "node scripts/test_never_blank.mjs"
   },

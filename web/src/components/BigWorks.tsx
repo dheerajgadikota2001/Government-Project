@@ -8,19 +8,23 @@ import { clean, crore, croreTe, dateLong, dateTe, num } from '@/lib/format'
 import { PaperChip, StatusWord, Te } from '@/components/kit'
 import { View3D, Pin } from '@/three/View3D'
 import { Carousel, CarouselContent, CarouselItem, type CarouselApi } from '@/components/ui/carousel'
-import { Dam } from '@/graphics/Dam'
-import { pol } from '@/lib/data-polavaram'
 import { Poster } from '@/three/Poster'
 import { workPoster } from '@/three/posters'
 import { pageQuiet } from '@/three/governor'
+import type { WorkKind } from '@/three/scenes/works'
+import { PLACE_LOADERS } from '@/three/scenes/places'
+import { SPACE_OF } from '@/lib/space-sites'
+import { PLACE_PINS, placeNote } from '@/lib/place-words'
 
 // The first screen's big works: one model at a time, chips to jump, swipe on phones.
 // Only the work on screen runs its model; the others wait until they are swiped in.
 
-const loadDam = () => import('@/three/scenes/dam')
 const loadWorks = () => import('@/three/scenes/works')
 const loadBhogapuram = () => import('@/three/scenes/bhogapuram')
 const pinCls = 'rounded-full bg-background/92 px-2.5 py-1 text-[12px] font-semibold shadow-sm ring-1 ring-border backdrop-blur'
+
+/** The real place a work's model stands on, when it has one: nine of the works, each on its newest satellite picture. */
+const placeOf = (w: BigWork) => (w.id !== 2 && PLACE_LOADERS[SPACE_OF[w.id]] ? SPACE_OF[w.id] : null)
 
 /** What the reader should know about how a model was drawn. Hand-made models say what they are built from. */
 export function modelNote(w: BigWork, long = false): { en: string; te: string } {
@@ -28,9 +32,11 @@ export function modelNote(w: BigWork, long = false): { en: string; te: string } 
     ? { en: 'Phase 1 as built, at true scale on the real ground. The ground is a Copernicus Sentinel-2 satellite picture of 28 September 2026; the land’s shape is the Copernicus elevation model, and inside the fence the runway level the AIP publishes (rising 0.544% to the east). The runway, every aircraft stand, the control tower and the approach lights stand at their surveyed points (AAI AIP Supplement 80/2026). Taxiways, aprons, the terminal’s footprint and the 7 boarding bridges follow AAI’s aerodrome chart and are close, not exact. The terminal’s architecture and building heights are not published, so their form is simplified. Parked and moving aircraft show size and use, not real traffic.',
         te: 'మొదటి దశ, నిజమైన నేలపై, అసలు కొలతల్లో. నేల 2026 సెప్టెంబర్ 28 నాటి కోపర్నికస్ సెంటినెల్-2 ఉపగ్రహ చిత్రం; భూమి ఎత్తుపల్లాలు కోపర్నికస్ ఎత్తు నమూనా, కంచె లోపల ఏఏఐ ప్రచురించిన రన్‌వే మట్టం (తూర్పుకు 0.544% ఎగుడు). రన్‌వే, ప్రతి విమాన స్టాండ్, కంట్రోల్ టవర్, అప్రోచ్ లైట్లు సర్వే చేసిన చోట్లలోనే ఉన్నాయి (AIP సప్లిమెంట్ 80/2026). టాక్సీవేలు, ఏప్రాన్లు, టెర్మినల్ ఆకారం, 7 బోర్డింగ్ బ్రిడ్జిలు ఏఏఐ చార్టు ప్రకారం; దగ్గరగా, ఖచ్చితంగా కాదు. టెర్మినల్ నిర్మాణ రూపం, భవనాల ఎత్తులు ప్రచురించలేదు; అందుకే సరళంగా గీశాం. నిలిపిన, కదిలే విమానాలు పరిమాణం, వాడకం చూపడానికే; నిజమైన రాకపోకలు కాదు.' }
     : { en: 'AAI’s surveyed layout on a satellite picture of 28 Sep 2026. True scale.', te: 'ఏఏఐ సర్వే లేఅవుట్, 2026 సెప్టెంబర్ 28 ఉపగ్రహ చిత్రంపై. అసలు కొలతల్లో.' }
+  const place = placeOf(w)
+  if (place) return placeNote(place, long)
   return long
-    ? { en: 'Model, not to scale. The solid part is the share of work the latest government paper prints; the faint part is still to build. With no share printed, the whole work is drawn faint: the plan.',
-        te: 'నమూనా బొమ్మ, కొలతల ప్రకారం కాదు. తాజా ప్రభుత్వ పత్రం ముద్రించిన పని శాతాన్ని గట్టిగా, ఇంకా కట్టాల్సిన భాగాన్ని లేతగా చూపాం. పని శాతం ముద్రించకపోతే, మొత్తం పనిని లేతగా చూపాం: అది ప్రణాళిక.' }
+    ? { en: 'Model, not to scale. The solid part is the share of work the latest government paper prints; the faint part is still to build. With no share printed, the whole work is drawn faint: the plan. The land, houses and trees around it are drawn to show the kind of country; they are not a picture of the place.',
+        te: 'నమూనా బొమ్మ, కొలతల ప్రకారం కాదు. తాజా ప్రభుత్వ పత్రం ముద్రించిన పని శాతాన్ని గట్టిగా, ఇంకా కట్టాల్సిన భాగాన్ని లేతగా చూపాం. పని శాతం ముద్రించకపోతే, మొత్తం పనిని లేతగా చూపాం: అది ప్రణాళిక. చుట్టూ ఉన్న నేల, ఇళ్లు, చెట్లు మేము గీసినవి; అవి ఆ చోటి చిత్రం కాదు.' }
     : { en: 'Model, not to scale. Solid: the share built. Faint: still to build.', te: 'నమూనా చిత్రం. ఘనం: కట్టింది. లేత: ఇంకా కట్టాలి.' }
 }
 
@@ -91,24 +97,27 @@ export function BigWorkModel({ w, compact }: { w: BigWork; compact?: boolean }) 
       </View3D>
     )
   }
-  if (w.kind === 'dam') {
+  const place = placeOf(w)
+  if (place) {
     return (
-      <View3D explorable poster={poster} build={loadDam} params={{ pct: w.drawPct, compact }} label={label} className="size-full"
-        fallback={<div className="grid size-full place-items-center p-6"><Dam readings={pol.readings} index={pol.readings.length - 1} notes={false} /></div>}>
-        {pins}
+      <View3D explorable poster={poster} build={PLACE_LOADERS[place]} params={{ compact }} className="size-full"
+        label={lang === 'te' ? `${w.te}: నిజమైన నేలపై నమూనా, తాజా ఉపగ్రహ చిత్రం నుంచి` : `${w.name}: a model on the real ground, from the newest satellite picture`}
+        fallback={<div className="grid size-full place-items-center text-[13px] text-muted-foreground">{lang === 'te' ? w.te : w.name}</div>}>
+        {PLACE_PINS[place].map(([id, words], i) => <Pin key={id} id={id} priority={3 - i} spare={i > 2}><span className={pinCls} lang={lang === 'te' ? 'te' : undefined}>{lang === 'te' ? words.te : words.en}</span></Pin>)}
       </View3D>
     )
   }
   return (
-    <View3D explorable poster={poster} build={loadWorks} params={{ kind: w.kind, pct: w.drawPct, compact, seed: w.id % 7 }} label={label} className="size-full"
+    <View3D explorable poster={poster} build={loadWorks} params={{ kind: w.kind as WorkKind, pct: w.drawPct, compact, seed: w.id % 7 }} label={label} className="size-full"
       fallback={<div className="grid size-full place-items-center text-[13px] text-muted-foreground">{lang === 'te' ? w.te : w.name}</div>}>
       {pins}
     </View3D>
   )
 }
 
-// Due dates in these papers are a month, not a day: print them as the paper does.
-const monthYear = (d: string) => new Date(d + (d.length === 7 ? '-01' : '')).toLocaleDateString('en-GB', { month: 'long', year: 'numeric' })
+// Due dates in these papers are a month, not a day: print them as the paper does. The date has no time in it, so it is
+// read and printed in one time zone; printed in the reader's own, 1 June 2027 was "May 2027" everywhere in America.
+const monthYear = (d: string) => new Date(d + (d.length === 7 ? '-01' : '')).toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' })
 
 function Reading({ w }: { w: BigWork }) {
   const { tr, lang } = useLang()
@@ -198,7 +207,8 @@ export function BigWorks({ className }: { className?: string }) {
               <article data-work={w.id} data-pct={w.drawPct ?? 'plan'} className="overflow-hidden rounded-2xl border border-border bg-card shadow-[0_24px_48px_-28px_rgba(0,0,0,.35)]" aria-roledescription="slide" aria-label={lang === 'te' ? `${bigWorks.length}లో ${i + 1}: ${w.te}` : `${i + 1} of ${bigWorks.length}: ${w.name}`}>
                 <div className="relative h-[260px] bg-[radial-gradient(120%_90%_at_50%_0%,var(--color-muted),transparent_70%)] sm:h-[320px] lg:h-[340px]">
                   {Math.abs(i - active) <= 0 ? <BigWorkModel w={w} /> : <WorkStill w={w} near={Math.abs(i - active) <= 1} />}
-                  <div className="pointer-events-none absolute bottom-2.5 left-3 right-[9.75rem] text-[11px] leading-snug text-muted-foreground">{tr(modelNote(w).en, modelNote(w).te)}</div>
+                  {/* on its own plate: the model fills the frame, and grey words on a satellite picture cannot be read */}
+                  <div className="pointer-events-none absolute bottom-2.5 left-2.5 right-[9.5rem] flex"><span className="rounded-md bg-background/92 px-2 py-1 text-[11px] leading-snug text-foreground/80 ring-1 ring-border" lang={lang === 'te' ? 'te' : undefined}>{tr(modelNote(w).en, modelNote(w).te)}</span></div>
                 </div>
                 <div className="p-5 md:p-6"><Reading w={w} /></div>
               </article>

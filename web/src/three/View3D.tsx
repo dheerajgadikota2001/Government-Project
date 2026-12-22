@@ -359,11 +359,12 @@ export function View3D<P>({ build, params, className, style, fallback, label, ch
 }
 
 /** A label that follows a point in the model. Its own corner sits on the point; `place` picks which corner.
- *  Labels make room for each other: `priority` goes first, `fixed` never moves (ruler ticks). */
-export function Pin({ id, place = 'top', children, className, priority, fixed }: { id: string; place?: Place; children: React.ReactNode; className?: string; priority?: number; fixed?: boolean }) {
+ *  Labels make room for each other: `priority` goes first, `fixed` never moves (ruler ticks). A `spare` label
+ *  is left out where the picture is small, so a phone sees the model and not only its labels. */
+export function Pin({ id, place = 'top', children, className, priority, fixed, spare }: { id: string; place?: Place; children: React.ReactNode; className?: string; priority?: number; fixed?: boolean; spare?: boolean }) {
   const shift = { top: 'translate(-50%, calc(-100% - 6px))', bottom: 'translate(-50%, 6px)', left: 'translate(calc(-100% - 8px), -50%)', right: 'translate(8px, -50%)', center: 'translate(-50%, -50%)' }[place]
   return (
-    <div data-anchor={id} data-place={place} data-priority={priority} data-fixed={fixed ? '' : undefined} className="absolute left-0 top-0 will-change-transform" style={{ visibility: 'hidden' }}>
+    <div data-anchor={id} data-place={place} data-priority={priority} data-fixed={fixed ? '' : undefined} data-spare={spare ? '' : undefined} className="absolute left-0 top-0 will-change-transform" style={{ visibility: 'hidden' }}>
       <div className={cn('whitespace-nowrap', className)} style={{ transform: shift }}>{children}</div>
       <span data-leader="" aria-hidden className="absolute left-0 top-0 h-px origin-left bg-foreground/40" style={{ display: 'none' }} />
     </div>

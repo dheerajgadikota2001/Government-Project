@@ -35,7 +35,7 @@ export function createLabelPlacer(THREE: typeof T, box: HTMLElement, getOverlay:
     const items: Item[] = []
     Array.from(overlay.querySelectorAll<HTMLElement>('[data-anchor]')).forEach((el, i) => {
       const p = map.get(el.dataset.anchor!)
-      if (!p) { el.style.visibility = 'hidden'; return }
+      if (!p || (el.dataset.spare != null && W * H < 150000)) { el.style.visibility = 'hidden'; return }
       v.set(p.x, p.y, p.z).project(camera)
       if (v.z >= 1) { el.style.visibility = 'hidden'; return }
       const x = (v.x * 0.5 + 0.5) * W, y = (-v.y * 0.5 + 0.5) * H
