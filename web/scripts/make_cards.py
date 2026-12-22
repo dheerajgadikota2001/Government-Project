@@ -13,7 +13,7 @@ How it keeps the pictures honest
   * The fonts must really load (Geist, Source Serif 4, Noto Sans Telugu). If they did not (no network), it stops, rather
     than drawing a page of pictures in a fallback font.
   * A headline that does not fit even at the smallest size is cut with an ellipsis, and the picture is listed at the end.
-  * A headline that leaves its box at the top stops the run: until December 2026 two in five of one kind did, unseen.
+  * A headline that leaves its box at the top, or a line that runs into the footer, stops the run.
   * Pictures are saved as 128-colour PNG: about 30 to 60 KB, far under the 300 KB WhatsApp allows.
 
 Needs: pip install playwright pillow ; playwright install chromium
@@ -97,10 +97,14 @@ def main():
             page.evaluate('document.fonts.ready')
             if not res['fitted']:
                 cut.append(s['file'])
-            # the words must be inside their box, top and bottom: a headline once ran out at the top for weeks, unseen
-            out = page.evaluate("""() => { for (const id of ['pt', 'q']) { const el = document.getElementById(id); if (!el || !el.offsetParent) continue
-                const r = document.createRange(); r.selectNodeContents(el.querySelector('.t') ?? el); const b = el.getBoundingClientRect(), t = r.getBoundingClientRect()
-                if (b.top - t.top > 4) return `${id}: ${Math.round(b.top - t.top)} dots above its box` } return '' }""")
+            # The place headline stands on the bottom of its box, so one that is too tall runs out at the top (it once did
+            # for weeks, unseen). Measure its block of lines, not the letters' own cells: a font's cell is taller than its
+            # line and sticks out of every box by a few empty dots, which stopped a whole run on 21 December 2026.
+            out = page.evaluate("""() => { const el = document.getElementById('pt'), t = el.querySelector(':scope > .t'); if (!t || !el.offsetParent) return ''
+                const over = Math.round(el.getBoundingClientRect().top - t.getBoundingClientRect().top)
+                if (over > 2) return `pt: ${over} dots above its box`
+                const low = Math.round(document.getElementById('pl').getBoundingClientRect().bottom - document.querySelector('.foot').getBoundingClientRect().top)
+                return low > 0 ? `pl: ${low} dots into the footer` : '' }""")
             if out:
                 raise SystemExit(f"{s['file']}: the headline runs out of the picture ({out}). Nothing more drawn.")
             shot = page.screenshot(type='png')

@@ -50,7 +50,8 @@ body.te #big{line-height:1.5}
 #where b{color:#111114}
 /* the place card */
 #place{position:absolute;left:64px;right:64px;top:112px;height:394px;display:flex;flex-direction:column;justify-content:center;gap:26px}
-#pt{flex:none;height:290px;display:flex;align-items:flex-end;overflow:hidden;padding-bottom:.14em;font-weight:700;letter-spacing:-.03em;line-height:1.05;text-wrap:balance}
+/* the headline gives way when the line under it is long, so the two together never reach the footer */
+#pt{flex:0 1 290px;min-height:0;display:flex;align-items:flex-end;overflow:hidden;padding-bottom:.14em;font-weight:700;letter-spacing:-.03em;line-height:1.05;text-wrap:balance}
 body.te #pt{line-height:1.3;padding-top:.2em}
 /* Telugu vowel signs stand above the line: the space on top keeps them from being shaved by the box */
 #pt .t{width:100%}
