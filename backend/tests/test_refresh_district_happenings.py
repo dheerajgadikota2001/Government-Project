@@ -7,6 +7,7 @@ What these tests hold it to, with no network:
 - a district that was refused, blocked or down keeps its old "last read" date, so the next run
   reads its whole gap again;
 - a third of the sites down refuses the whole run; a part run never moves the window;
+- a dropped connection is tried again after a pause; a site that says no is not;
 - the sanity count only includes notices this reader could have seen again;
 - the reader reads the extra listings the October gathering found (West Godavari's press
   releases under News, its English recruitment list, Prakasam's and Bapatla's variants);
@@ -14,11 +15,13 @@ What these tests hold it to, with no network:
   window, personal lists bare, and every source has a last read date.
 """
 
+import asyncio
 import importlib.util
 import json
 import pathlib
 from datetime import date
 
+import httpx
 import pytest
 
 from app.scrapers import district_notices as dn
@@ -158,8 +161,31 @@ def test_extra_listings_are_read_and_mapped():
 def test_store_on_disk_keeps_its_promises():
     doc = json.loads(SEED.read_text(encoding="utf-8"))
     assert rf.row_problems(doc["rows"], date.fromisoformat(doc["window"]["to"])) == []
-    assert set(doc["reads"]) == set(DISTRICTS) | {"PIB"}
+    assert set(doc["reads"]) == set(DISTRICTS) | {"PIB", "Lok Sabha"}
     assert all(doc["reads"][k] <= doc["window"]["to"] for k in doc["reads"])
     for r in doc["rows"]:
         if r["personal_list"]:
             assert not r["summary"] and not r["figures"] and not r["file_url"]
+
+
+def test_a_dropped_connection_is_tried_again_and_a_refusal_is_not(monkeypatch):
+    calls, pauses = [], []
+
+    async def read_district(self, district, host):
+        calls.append(district)
+        if district == "Eluru":
+            raise dn.SourceBlocked("certificate has expired")
+        if district == "Krishna" or (district == "Bapatla" and calls.count("Bapatla") < 3):
+            raise httpx.ConnectError("connection reset")
+        return []
+
+    async def sleep(seconds):
+        pauses.append(seconds)
+    monkeypatch.setattr(dn.DistrictNoticesScraper, "read_district", read_district)
+    monkeypatch.setattr(rf.asyncio, "sleep", sleep)
+    monkeypatch.setattr("app.scrapers.district_notices.check_district", lambda *a: None)
+    doc = json.loads(SEED.read_text(encoding="utf-8"))
+    got = asyncio.run(rf.read_districts(doc, TODAY, ["Eluru", "Bapatla", "Krishna"]))
+    assert {d: r["status"] for d, r in got.items()} == {"Eluru": "blocked", "Bapatla": "ok", "Krishna": "down"}
+    assert calls.count("Eluru") == 1 and calls.count("Bapatla") == 3 and calls.count("Krishna") == 3
+    assert pauses == list(rf.RETRY_PAUSES)

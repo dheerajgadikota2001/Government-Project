@@ -1,6 +1,6 @@
 {
  "_readme": "Jobs and prices for Andhra Pradesh and All India, as MoSPI serves them. Built by scripts/build_jobs_prices_seed.py from MoSPI's data service, after every gate in app/services/jobs_prices.py passed. Never edited by hand: rebuild, read the diff, commit.",
- "read_on": "2026-11-14",
+ "read_on": "2026-12-21",
  "sources": {
   "mospi_plfs_quarterly": {
    "title": "Periodic Labour Force Survey, Quarterly Bulletin",
@@ -8,6 +8,7 @@
    "url": "https://www.mospi.gov.in/",
    "checked_against": {
     "release": "PLFS Quarterly Bulletin April-June 2026, released 10 August 2026",
+    "release_te": "పీఎల్ఎఫ్ఎస్ త్రైమాసిక బులెటిన్, ఏప్రిల్-జూన్ 2026, 2026 ఆగస్టు 10న విడుదల",
     "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1786356638461_03375143-dcda-4a2e-89bf-036a8c7a87fc_PLFS_QB_April_June_2026.pdf"
    },
    "table": "Detailed Tables 2, 3 and 5 (state-level LFPR, WPR and UR in current weekly status)",
@@ -18,8 +19,9 @@
    "publisher": "National Statistics Office, Ministry of Statistics and Programme Implementation",
    "url": "https://www.mospi.gov.in/",
    "checked_against": {
-    "release": "CPI press release for September 2026, released 12 October 2026 (Annexure III)",
-    "url": "https://www.mospi.gov.in/uploads/latestreleasesfiles/1791801549227-Press%20Release%20for%20the%20month%20of%20September,%202026.pdf"
+    "release": "CPI press release for November 2026, released 14 December 2026 (Annexure III)",
+    "release_te": "నవంబర్ 2026 సీపీఐ పత్రికా ప్రకటన, 2026 డిసెంబర్ 14న విడుదల (అనుబంధం III)",
+    "url": "https://mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"
    },
    "table": "State/UT wise general index and inflation (base 2024=100)",
    "originating_agency": "National Statistics Office, MoSPI"
@@ -3599,7 +3601,8 @@
     "unit": "%",
     "source": "mospi_plfs_quarterly"
    }
-  ]
+  ],
+  "read_on": "2026-11-14"
  },
  "prices": {
   "what": "How much the prices of what households buy changed against the same month a year earlier, with the index itself (2024 = 100).",
@@ -4370,7 +4373,7 @@
     "inflation": 8.7,
     "base": "2024=100",
     "source": "mospi_cpi",
-    "stage": "provisional"
+    "stage": "final"
    },
    {
     "measure": "food",
@@ -4382,7 +4385,7 @@
     "inflation": 8.51,
     "base": "2024=100",
     "source": "mospi_cpi",
-    "stage": "provisional"
+    "stage": "final"
    },
    {
     "measure": "food",
@@ -4390,8 +4393,44 @@
     "year": 2026,
     "month": 10,
     "area": "urban",
-    "index": 112.7,
+    "index": 112.71,
     "inflation": 8.19,
+    "base": "2024=100",
+    "source": "mospi_cpi",
+    "stage": "final"
+   },
+   {
+    "measure": "food",
+    "place": "all_india",
+    "year": 2026,
+    "month": 11,
+    "area": "rural",
+    "index": 113.55,
+    "inflation": 8.83,
+    "base": "2024=100",
+    "source": "mospi_cpi",
+    "stage": "provisional"
+   },
+   {
+    "measure": "food",
+    "place": "all_india",
+    "year": 2026,
+    "month": 11,
+    "area": "total",
+    "index": 113.44,
+    "inflation": 8.64,
+    "base": "2024=100",
+    "source": "mospi_cpi",
+    "stage": "provisional"
+   },
+   {
+    "measure": "food",
+    "place": "all_india",
+    "year": 2026,
+    "month": 11,
+    "area": "urban",
+    "index": 113.25,
+    "inflation": 8.31,
     "base": "2024=100",
     "source": "mospi_cpi",
     "stage": "provisional"
@@ -5162,7 +5201,7 @@
     "inflation": 12.87,
     "base": "2024=100",
     "source": "mospi_cpi",
-    "stage": "provisional"
+    "stage": "final"
    },
    {
     "measure": "food",
@@ -5174,7 +5213,7 @@
     "inflation": 12.42,
     "base": "2024=100",
     "source": "mospi_cpi",
-    "stage": "provisional"
+    "stage": "final"
    },
    {
     "measure": "food",
@@ -5184,6 +5223,42 @@
     "area": "urban",
     "index": 112.33,
     "inflation": 11.52,
+    "base": "2024=100",
+    "source": "mospi_cpi",
+    "stage": "final"
+   },
+   {
+    "measure": "food",
+    "place": "andhra_pradesh",
+    "year": 2026,
+    "month": 11,
+    "area": "rural",
+    "index": 115.83,
+    "inflation": 12.82,
+    "base": "2024=100",
+    "source": "mospi_cpi",
+    "stage": "provisional"
+   },
+   {
+    "measure": "food",
+    "place": "andhra_pradesh",
+    "year": 2026,
+    "month": 11,
+    "area": "total",
+    "index": 114.89,
+    "inflation": 12.0,
+    "base": "2024=100",
+    "source": "mospi_cpi",
+    "stage": "provisional"
+   },
+   {
+    "measure": "food",
+    "place": "andhra_pradesh",
+    "year": 2026,
+    "month": 11,
+    "area": "urban",
+    "index": 113.04,
+    "inflation": 10.37,
     "base": "2024=100",
     "source": "mospi_cpi",
     "stage": "provisional"
@@ -5954,7 +6029,7 @@
     "inflation": 6.63,
     "base": "2024=100",
     "source": "mospi_cpi",
-    "stage": "provisional"
+    "stage": "final"
    },
    {
     "measure": "general",
@@ -5962,11 +6037,11 @@
     "year": 2026,
     "month": 10,
     "area": "total",
-    "index": 110.05,
+    "index": 110.06,
     "inflation": 6.09,
     "base": "2024=100",
     "source": "mospi_cpi",
-    "stage": "provisional"
+    "stage": "final"
    },
    {
     "measure": "general",
@@ -5975,7 +6050,43 @@
     "month": 10,
     "area": "urban",
     "index": 109.22,
-    "inflation": 5.41,
+    "inflation": 5.42,
+    "base": "2024=100",
+    "source": "mospi_cpi",
+    "stage": "final"
+   },
+   {
+    "measure": "general",
+    "place": "all_india",
+    "year": 2026,
+    "month": 11,
+    "area": "rural",
+    "index": 111.18,
+    "inflation": 6.74,
+    "base": "2024=100",
+    "source": "mospi_cpi",
+    "stage": "provisional"
+   },
+   {
+    "measure": "general",
+    "place": "all_india",
+    "year": 2026,
+    "month": 11,
+    "area": "total",
+    "index": 110.43,
+    "inflation": 6.17,
+    "base": "2024=100",
+    "source": "mospi_cpi",
+    "stage": "provisional"
+   },
+   {
+    "measure": "general",
+    "place": "all_india",
+    "year": 2026,
+    "month": 11,
+    "area": "urban",
+    "index": 109.5,
+    "inflation": 5.46,
     "base": "2024=100",
     "source": "mospi_cpi",
     "stage": "provisional"
@@ -6746,7 +6857,7 @@
     "inflation": 7.81,
     "base": "2024=100",
     "source": "mospi_cpi",
-    "stage": "provisional"
+    "stage": "final"
    },
    {
     "measure": "general",
@@ -6758,7 +6869,7 @@
     "inflation": 7.25,
     "base": "2024=100",
     "source": "mospi_cpi",
-    "stage": "provisional"
+    "stage": "final"
    },
    {
     "measure": "general",
@@ -6770,12 +6881,48 @@
     "inflation": 6.37,
     "base": "2024=100",
     "source": "mospi_cpi",
+    "stage": "final"
+   },
+   {
+    "measure": "general",
+    "place": "andhra_pradesh",
+    "year": 2026,
+    "month": 11,
+    "area": "rural",
+    "index": 110.76,
+    "inflation": 7.73,
+    "base": "2024=100",
+    "source": "mospi_cpi",
+    "stage": "provisional"
+   },
+   {
+    "measure": "general",
+    "place": "andhra_pradesh",
+    "year": 2026,
+    "month": 11,
+    "area": "total",
+    "index": 110.3,
+    "inflation": 7.02,
+    "base": "2024=100",
+    "source": "mospi_cpi",
+    "stage": "provisional"
+   },
+   {
+    "measure": "general",
+    "place": "andhra_pradesh",
+    "year": 2026,
+    "month": 11,
+    "area": "urban",
+    "index": 109.58,
+    "inflation": 5.9,
+    "base": "2024=100",
+    "source": "mospi_cpi",
     "stage": "provisional"
    }
   ]
  },
  "counts": {
   "job_points": 324,
-  "price_points": 264
+  "price_points": 276
  }
 }

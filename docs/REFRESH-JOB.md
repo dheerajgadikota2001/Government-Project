@@ -192,6 +192,8 @@ cd backend
 python scripts/refresh_district_happenings.py --save reads.json   # read all 28 sites and PIB, report, write nothing
 python scripts/refresh_district_happenings.py --from reads.json --write
 python scripts/refresh_reservoirs_today.py --write                  # reservoir readings, read twice and checked
+python scripts/read_news_on_air.py --write                          # Akashvani headlines that name the state or a place in it
+python scripts/read_lok_sabha_days.py --session 9 --from 2026-12-22 --write   # only while Parliament sits: new answers that name us
 cd ..\web
 python scripts/build_district_editions.py                          # edition number and date move with the refresh
 python scripts/build_district_happenings.py                        # runs the quote check first
@@ -202,11 +204,41 @@ npm run build
 |---|---|---|
 | refresh_district_happenings.py | Same prepare() as the scrapers: 28 districts, voter rolls refused, personal lists cut to title and link. A notice already stored is never changed. | A site that reads empty where notices are known, a date ahead of today, or a third of the sites down. A district that could not be read keeps its old date and is read in full next time. |
 | refresh_reservoirs_today.py | Two reads compared field by field; storage against the map endpoint within 0.005 TMC. | Any difference, fewer than 120 reservoirs, or more than five reservoirs gone. |
+| read_news_on_air.py | Only headlines that name Andhra Pradesh or a place in it. Titles as printed, never rewritten. | The site's reader does not answer, or fewer headlines than are already stored. |
+| read_lok_sabha_days.py | Reads the day's own question list and each answer. Every sentence kept is found again in a second extraction of the same PDF. Table cells left empty stay "(blank)". An answer that names more than eight districts is left out: it is a list, not news of a place. | An answer it cannot prove twice. |
 | build_district_happenings.py | scripts/check_editorial.py: every story's quote is in its official text (kept under web/editorial/sources/), every number is in the quote or title. | Any story that fails. |
 
 What each paper says about freshness comes from the store itself: the collectorate site's
 last read date, PIB's, and the reason when one is behind. A source that is refused is
 shown as refused, never filled from elsewhere.
+
+### The satellite pictures and the 3D models (once a month in winter)
+
+The pictures on /reports/satellite-pictures and the ground under the 3D models come from the same place, the
+European Sentinel-2 satellite. It needs four extra packages, once: `pip install rasterio httpx pillow numpy opencv-python`.
+
+```powershell
+cd web
+python scripts/make_space_views.py --newest      # only where a newer clear day exists; look at each new picture
+python scripts/make_places.py                    # the models' ground, from the newest picture
+npm run test:space                               # pictures, words, models and pages agree
+npx vite build --outDir dist-posters --emptyOutDir
+python scripts/make_posters.py --dist dist-posters   # the instant pictures of the models, about 25 minutes
+npm run test:posters
+```
+
+A new picture can change what is true. Read `src/data/space_notes.json` against it before it goes out: the words
+under each place were written by eye from the first and the newest picture. A new sea wall is traced by hand in
+`src/three/scenes/places/structures.ts`.
+
+Known on 21 December 2026:
+- Final voter rolls for 2026 are being put on the collectorate sites from 22 December. The reader refuses them by
+  name and shape (`app/scrapers/district_documents.py`). The live job refuses the new shapes only once it is deployed.
+- guntur, nellore (spsnellore) and srikakulam serve certificates that fail. They keep their last read date and their
+  papers say so. TLS is never relaxed.
+- westgodavari.ap.gov.in drops the connection for some readers. The refresh now tries a dropped connection twice more.
+- The RBI Handbook 2025-26 is out (30 November 2026). Its tables sit behind a picture code, which is a no to a
+  program. Most state facts on the site come from the 2024-25 edition until someone downloads the new one by hand.
 
 Known on 10 December 2026:
 - PIB answers every automated reader with HTTP 403 (cloud and PC alike). PIB items stay at

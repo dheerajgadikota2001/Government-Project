@@ -97,6 +97,12 @@ ELECTORAL_PATTERNS = [
     r"\bp\.?\s?s\.?\s*no\.?\s*\d+",                     # "02 Palasa - PS. No. 297 Gunupalli"
     r"no\s*mapping",                                     # "22- VSP SOUTH(NO MAPPING)": roll revision wording
     r"^\s*\d{1,3}\s*[-\u2013]\s*[a-z][a-z .()]*$",       # "23-VSP North": a constituency number and name, nothing else
+    # The final roll of the 2026 special revision, published from 22 December 2026. Seen on 21 December:
+    # "S01 PALAKONDA-240". S01 is the Election Commission's code for Andhra Pradesh, then the
+    # constituency and the part. The Commission's own file names carry "EROLL" and "S01" or "S01A10P240".
+    r"^\s*s0?1(\s|[-_]|a\d)",
+    r"\be-?roll|(draft|final)[-_]?roll",
+    r"ఓటర్ల?\s*జాబితా.{0,40}(భాగం|పార్ట్|part)\D{0,12}\d+",
 ]
 _ELECTORAL_RE = re.compile("|".join(ELECTORAL_PATTERNS), re.IGNORECASE)
 
@@ -104,6 +110,8 @@ _ELECTORAL_RE = re.compile("|".join(ELECTORAL_PATTERNS), re.IGNORECASE)
 # roll parts are listed as the constituency in capitals, then "Part" and a number.
 ELECTORAL_PATTERNS_CASED = [
     r"^\s*(\d{1,3}\s*[-\u2013]?\s*)?[A-Z][A-Z.]+(\s+[A-Z][A-Z.]+)*\s+Part\s*[-\u2013]?\s*\d+",  # "PATHAPATNAM Part 216 Tamaraguda Althi"
+    # The same final roll without the state code: a name in capitals, a dash and a part number, nothing else.
+    r"^\s*(\d{1,3}\s*[-\u2013. ]\s*)?[A-Z][A-Z .()]{3,}\s*[-\u2013]\s*\d{1,3}\s*$",
 ]
 _ELECTORAL_CASED_RE = re.compile("|".join(ELECTORAL_PATTERNS_CASED))
 

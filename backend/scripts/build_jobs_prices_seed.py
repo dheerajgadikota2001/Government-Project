@@ -4,6 +4,9 @@ Build seed/jobs_prices_seed.json from MoSPI's data service.
 Usage (from backend/):
     python scripts/build_jobs_prices_seed.py            # dry run: fetch, check, report; writes nothing
     python scripts/build_jobs_prices_seed.py --write    # the same, then write the seed if every gate passed
+    python scripts/build_jobs_prices_seed.py --prices-only --write
+        # keep the jobs figures already published and take only the prices. For the days when the jobs table is
+        # refused (see crossed_quarters in app/services/jobs_prices.py): a fault in one must not hold back the other.
 
 Then: python -m pytest tests/test_jobs_and_prices.py, read `git diff seed/jobs_prices_seed.json`,
 and commit. The commit is the sign-off: nothing reaches the site that a person has not read.
@@ -46,8 +49,8 @@ CPI_DIVISIONS = {0: "CPI (General)", 1: "Food and beverages"}
 PLFS_FIRST_YEAR = 2025
 
 
-def fetch(client: MospiClient) -> tuple[list[dict], list[dict]]:
-    plfs_years = sorted(int(y["year"]) for y in client.metadata("PLFS", indicator_code=3, frequency_code=2)["year"]
+def fetch(client: MospiClient, prices_only: bool = False) -> tuple[list[dict], list[dict]]:
+    plfs_years = [] if prices_only else sorted(int(y["year"]) for y in client.metadata("PLFS", indicator_code=3, frequency_code=2)["year"]
                         if int(y["year"]) >= PLFS_FIRST_YEAR)
     plfs = []
     for indicator in (1, 2, 3):
@@ -80,11 +83,11 @@ def summary(seed: dict) -> str:
             f"  Newest month {m[1]}/{m[0]}: Andhra Pradesh CPI inflation {cpi['inflation']}% ({cpi['stage']}).")
 
 
-def main(write: bool) -> int:
+def main(write: bool, prices_only: bool = False) -> int:
     started = datetime.now(timezone.utc)
     client = MospiClient(user_agent=settings.scraper_user_agent, log=lambda line: print(line, flush=True))
     try:
-        plfs, cpi = fetch(client)
+        plfs, cpi = fetch(client, prices_only)
     except MospiError as e:
         print(f"MoSPI could not be read: {e}")
         return 3
@@ -95,12 +98,19 @@ def main(write: bool) -> int:
     os.makedirs(os.path.dirname(raw), exist_ok=True)
     with open(raw, "w", encoding="utf-8") as f:
         json.dump({"plfs": plfs, "cpi": cpi}, f, ensure_ascii=False)
+    previous = json.load(open(SEED, encoding="utf-8")) if os.path.exists(SEED) else None
+    if prices_only and not previous:
+        print("--prices-only keeps the jobs figures already published, and there are none yet.")
+        return 2
     try:
         seed = build_seed(plfs, cpi, read_on=date.today())
     except GateFailure as e:
         print(f"Refused: {e}\nNothing written. What MoSPI sent: {raw}")
         return 2
-    previous = json.load(open(SEED, encoding="utf-8")) if os.path.exists(SEED) else None
+    if prices_only:
+        # The jobs part keeps its own read date, so the page never says it was read again when it was not.
+        seed["jobs"] = {**previous["jobs"], "read_on": previous["jobs"].get("read_on", previous["read_on"])}
+        seed["counts"]["job_points"] = len(seed["jobs"]["points"])
     try:
         notes = validate(seed, previous)
     except GateFailure as e:
@@ -128,4 +138,6 @@ def main(write: bool) -> int:
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description="Build the jobs and prices seed from MoSPI's data service.")
     ap.add_argument("--write", action="store_true", help="write the seed; without it this is a dry run")
-    sys.exit(main(ap.parse_args().write))
+    ap.add_argument("--prices-only", action="store_true", help="keep the published jobs figures, read only the prices")
+    a = ap.parse_args()
+    sys.exit(main(a.write, a.prices_only))

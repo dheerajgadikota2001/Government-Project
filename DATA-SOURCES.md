@@ -67,7 +67,8 @@ Accessibility markers below: 🌍 = reachable from anywhere · 🇮🇳 = Indian
 | AP Industries Single Desk | https://www.apindustries.gov.in | Clearances, industrial policies, incentives | 🇮🇳 (partly login) |
 | CII Partnership Summit | https://www.ciipartnershipsummit.in | Summit MoU tallies | 🌍 |
 | IBEF AP page | https://www.ibef.org/states/andhra-pradesh | Secondary investment data | 🌍 |
-| PIB / News On AIR | https://www.pib.gov.in | Central-side announcements | 🌍 |
+| PIB | https://www.pib.gov.in | Central-side announcements | 🌍 but refuses programs (403) |
+| **News On AIR (Akashvani)** | https://newsonair.gov.in | The public broadcaster's news, with a feed a program may read | 🌍 ✅ reader built (`read_news_on_air.py`) |
 
 **Best now:** PIB + credible press with citations (our curated seed approach). APEDB needs India access.
 
@@ -90,6 +91,21 @@ Accessibility markers below: 🌍 = reachable from anywhere · 🇮🇳 = Indian
 | CAG — AG (A&E) AP | https://cag.gov.in/ae/andhra-pradesh | Monthly civil accounts, finance/appropriation accounts | 🌍 |
 | APERC | https://aperc.gov.in | Power tariff orders, DISCOM filings | intermittent |
 | AP State Audit Dept | https://stateaudit.ap.gov.in | Local-body audit reports | 🇮🇳 |
+
+## Category 6b — What others say about the state (added 21 Dec 2026)
+
+Papers the state does not write itself. They answer when a department's own page is silent.
+
+| Portal | URL | What it holds | Access |
+|---|---|---|---|
+| **World Bank documents** | https://documents.worldbank.org | Status reports on every loan (targets, ratings, money drawn), completion reviews, and the borrower's audited accounts: 32 Amaravati contracts with what each firm was paid | 🌍 ✅ on /reports/world-bank-loans |
+| **Sentinel-2 satellite** (Copernicus) | https://registry.opendata.aws/sentinel-2-l2a-cogs/ | A picture of every work every few days since 2016, 10 metres to a dot, free and open | 🌍 ✅ `make_space_views.py` |
+| Copernicus DEM GLO-30 | https://registry.opendata.aws/copernicus-dem/ | The shape of the land, surveyed 2011 to 2015 | 🌍 ✅ `make_places.py` |
+| ESA WorldCover 2021 | https://esa-worldcover.org | Land cover at ten metres: trees, houses, water | 🌍 ✅ `make_places.py` |
+| Lok Sabha question lists | https://sansad.in/ls/questions | Ministry answers, on the day they are given | 🌍 ✅ `read_lok_sabha_days.py` |
+| CAG State Finances | https://saiindia.gov.in | The auditor's yearly report on the state's money | drops connections from the cloud |
+| ADB projects | https://www.adb.org/projects | Loans for the industrial corridor and Amaravati | refuses programs |
+| Environment clearances | https://environmentclearance.nic.in | Conditions and site corners of each big plant | certificate chain fails |
 
 ## Category 7 — District-Level Data (all 26 districts)
 

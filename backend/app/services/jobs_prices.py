@@ -51,6 +51,7 @@ SOURCES = {
         "url": "https://www.mospi.gov.in/",
         "checked_against": {
             "release": "PLFS Quarterly Bulletin April-June 2026, released 10 August 2026",
+            "release_te": "పీఎల్ఎఫ్ఎస్ త్రైమాసిక బులెటిన్, ఏప్రిల్-జూన్ 2026, 2026 ఆగస్టు 10న విడుదల",
             "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1786356638461_03375143-dcda-4a2e-89bf-036a8c7a87fc_PLFS_QB_April_June_2026.pdf",
         },
         "table": "Detailed Tables 2, 3 and 5 (state-level LFPR, WPR and UR in current weekly status)",
@@ -61,8 +62,9 @@ SOURCES = {
         "publisher": "National Statistics Office, Ministry of Statistics and Programme Implementation",
         "url": "https://www.mospi.gov.in/",
         "checked_against": {
-            "release": "CPI press release for September 2026, released 12 October 2026 (Annexure III)",
-            "url": "https://www.mospi.gov.in/uploads/latestreleasesfiles/1791801549227-Press%20Release%20for%20the%20month%20of%20September,%202026.pdf",
+            "release": "CPI press release for November 2026, released 14 December 2026 (Annexure III)",
+            "release_te": "నవంబర్ 2026 సీపీఐ పత్రికా ప్రకటన, 2026 డిసెంబర్ 14న విడుదల (అనుబంధం III)",
+            "url": "https://mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf",
         },
         "table": "State/UT wise general index and inflation (base 2024=100)",
         "originating_agency": "National Statistics Office, MoSPI",
@@ -169,6 +171,29 @@ def build_seed(plfs_rows: list[dict], cpi_rows: list[dict], read_on: date) -> di
     }
 
 
+# Which group sits where when MoSPI's service serves a table turned on its side: the men's column under "rural",
+# the women's under "urban", everybody's under "rural + urban", and the other way round.
+CROSSED = {"male": "rural", "female": "urban", "person": "total"}
+UNCROSSED = {area: sex for sex, area in CROSSED.items()}
+# A published quarterly rate is final. MoSPI may correct a decimal; it does not move a rate by three points.
+MAX_JOBS_MOVE = 3.0
+
+
+def crossed_quarters(old: dict, new: dict) -> list[tuple]:
+    """Quarters whose changed figures are all the old table's own, filed under the wrong labels.
+
+    Seen on 21 December 2026 for April-June and July-September 2025, in every measure and for both places: the share
+    of village women at work came back as 66.7 instead of 39.0. No other rule notices, because each number is right
+    and the three rates still agree with each other cell by cell.
+    """
+    out = []
+    for q in sorted({(k[2], k[3]) for k in old}):
+        moved = [k for k in old if (k[2], k[3]) == q and k in new and new[k] != old[k]]
+        if len(moved) > 2 and all(new[k] == old.get((k[0], k[1], k[2], k[3], UNCROSSED[k[5]], CROSSED[k[4]])) for k in moved):
+            out.append(q)
+    return out
+
+
 def _latest(points: list[dict], period) -> tuple:
     return max(period(p) for p in points)
 
@@ -245,6 +270,17 @@ def validate(seed: dict, previous: dict | None = None) -> list[str]:
             if gone:
                 raise GateFailure(f"{name}: {len(gone)} published values would disappear, first {gone[0]}")
             changed = [(k, old[k], new[k]) for k in old if old[k] != new[k]]
+            if name == "jobs":
+                crossed = crossed_quarters(old, new)
+                if crossed:
+                    raise GateFailure(
+                        f"jobs: MoSPI's service has men and women crossed with villages and towns for "
+                        f"{', '.join(f'{q} {y}' for y, q in crossed)}. The figures already published are the right ones. "
+                        f"Run with --prices-only until MoSPI has put its table right")
+                far = [c for c in changed if abs(c[2] - c[1]) > MAX_JOBS_MOVE]
+                if far:
+                    raise GateFailure(f"jobs: {len(far)} published rates moved by more than {MAX_JOBS_MOVE:g} points, first "
+                                      f"{far[0][0]} from {far[0][1]} to {far[0][2]}. Check the printed bulletin")
             for k, a, b in changed:
                 notes.append(f"{name}: {k} changed from {a} to {b} (MoSPI revised it, or a provisional month became final)")
             added = len(set(new) - set(old))

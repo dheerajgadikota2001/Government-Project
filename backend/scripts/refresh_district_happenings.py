@@ -65,6 +65,7 @@ SEED = os.path.join(ROOT, "seed", "district_happenings_seed.json")
 IST = timezone(timedelta(hours=5, minutes=30))
 OVERLAP_DAYS = 21
 PARALLEL_SITES = 6
+RETRY_PAUSES = (60, 240)     # seconds before each second look at a site that dropped the connection
 PIB_KEY = "PIB"
 
 
@@ -176,7 +177,7 @@ def apply(doc: dict, results: dict, today: date, districts: list[str], only: set
 
     new_doc = dict(doc)
     new_doc["rows"] = rows
-    new_doc["reads"] = reads
+    new_doc["reads"] = {**(doc.get("reads") or {}), **reads}     # Parliament's own date is kept (read_lok_sabha_days.py)
     lo = list(doc.get("left_out_election_material") or [])
     for x in report["left_out"]:
         if x not in lo:
@@ -263,6 +264,15 @@ async def read_districts(doc: dict, today: date, names: list[str]) -> dict:
         print(f"  {d:30} {res['status']:8} read {len(res['rows']):3} from {res['from']}", flush=True)
 
     await asyncio.gather(*(one(d) for d in names))
+    for pause in RETRY_PAUSES:
+        # Only a connection that dropped is tried again. A refusal, a block or an expired certificate is the
+        # site's answer, and a parser that broke would break the same way.
+        dropped = [d for d in names if out[d]["status"] == "down" and not out[d]["why"].startswith("unexpected")]
+        if not dropped:
+            break
+        print(f"  {len(dropped)} dropped the connection; reading them again in {pause} s", flush=True)
+        await asyncio.sleep(pause)
+        await asyncio.gather(*(one(d) for d in dropped))
     return {d: out[d] for d in names}
 
 

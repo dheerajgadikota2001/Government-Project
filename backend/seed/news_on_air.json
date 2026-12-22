@@ -1,0 +1,1046 @@
+{
+ "about": "News On AIR (Akashvani News, Government of India): every item whose headline names Andhra Pradesh or a place in it. Headlines as printed. Written by backend/scripts/read_news_on_air.py.",
+ "from": "2026-07-01",
+ "read_on": "2026-12-22",
+ "items": [
+  {
+   "id": 2033664,
+   "date": "2026-12-21",
+   "title": "Andhra Pradesh to showcase indigenously designed quantum chip at Quantum Leap Day event",
+   "url": "https://newsonair.gov.in/andhra-pradesh-to-showcase-indigenously-designed-quantum-chip-at-quantum-leap-day-event/",
+   "districts": []
+  },
+  {
+   "id": 2027698,
+   "date": "2026-12-17",
+   "title": "Indian Navy to induct two indigenously built platforms in Visakhapatnam",
+   "url": "https://newsonair.gov.in/indian-navy-to-induct-two-indigenously-built-platforms-in-visakhapatnam/",
+   "districts": [
+    "Visakhapatnam"
+   ]
+  },
+  {
+   "id": 2022675,
+   "date": "2026-12-14",
+   "title": "Health Minister JP Nadda reviews functioning of AIIMS Mangalagiri",
+   "url": "https://newsonair.gov.in/health-minister-jp-nadda-reviews-functioning-of-aiims-mangalagiri/",
+   "districts": [
+    "Guntur"
+   ]
+  },
+  {
+   "id": 2020654,
+   "date": "2026-12-13",
+   "title": "₹600 crore road projects planned in Tirupati district over next six months: Nitin Gadkari",
+   "url": "https://newsonair.gov.in/%e2%82%b9600-crore-road-projects-planned-in-tirupati-district-over-next-six-months-nitin-gadkari/",
+   "districts": [
+    "Tirupati"
+   ]
+  },
+  {
+   "id": 2020197,
+   "date": "2026-12-13",
+   "title": "Five killed, two seriously injured in car-bus collision in Andhra Pradesh",
+   "url": "https://newsonair.gov.in/five-killed-two-seriously-injured-in-car-bus-collision-in-andhra-pradesh/",
+   "districts": []
+  },
+  {
+   "id": 2019876,
+   "date": "2026-12-13",
+   "title": "India to take on Sri Lanka in opening ODI of three-match series in Visakhapatnam",
+   "url": "https://newsonair.gov.in/india-to-take-on-sri-lanka-in-opening-odi-of-three-match-series-in-visakhapatnam/",
+   "districts": [
+    "Visakhapatnam"
+   ]
+  },
+  {
+   "id": 2010738,
+   "date": "2026-12-07",
+   "title": "State Assemblies of Bihar, Assam, Manipur, MP, Andhra ratify legislation related to Women’s Reservation and Delimitation",
+   "url": "https://newsonair.gov.in/state-assemblies-of-bihar-assam-manipur-mp-andhra-ratify-legislation-related-to-womens-reservation-and-delimitation/",
+   "districts": []
+  },
+  {
+   "id": 2009713,
+   "date": "2026-12-07",
+   "title": "Andhra Pradesh Legislative Assembly takes up resolutions supporting Women’s Reservation Bill",
+   "url": "https://newsonair.gov.in/andhra-pradesh-legislative-assembly-takes-up-resolutions-supporting-womens-reservation-bill/",
+   "districts": []
+  },
+  {
+   "id": 2008767,
+   "date": "2026-12-06",
+   "title": "Cricket: Baroda lift Syed Mushtaq Ali trophy beating Andhra Pradesh in Final",
+   "url": "https://newsonair.gov.in/cricket-baroda-lift-syed-mushtaq-ali-trophy-beating-andhra-pradesh-in-final/",
+   "districts": []
+  },
+  {
+   "id": 2008124,
+   "date": "2026-12-06",
+   "title": "Cricket: Baroda to take on Andhra Pradesh in final of Syed Mushtaq Ali Trophy 2026 today",
+   "url": "https://newsonair.gov.in/cricket-baroda-to-take-on-andhra-pradesh-in-final-of-syed-mushtaq-ali-trophy-2026-today/",
+   "districts": []
+  },
+  {
+   "id": 2007064,
+   "date": "2026-12-05",
+   "title": "PM Modi participates in All India Conference of DGP and IGP in Tirupati; Focus on internal and external security",
+   "url": "https://newsonair.gov.in/pm-modi-participates-in-all-india-conference-of-dgp-and-igp-in-tirupati-focus-on-internal-and-external-security/",
+   "districts": [
+    "Tirupati"
+   ]
+  },
+  {
+   "id": 2005612,
+   "date": "2026-12-05",
+   "title": "PM Modi attends 61st DGP-IGP conference in Tirupati; focus on internal and external security",
+   "url": "https://newsonair.gov.in/pm-modi-attends-61st-dgp-igp-conference-in-tirupati-focus-on-internal-and-external-security/",
+   "districts": [
+    "Tirupati"
+   ]
+  },
+  {
+   "id": 2002625,
+   "date": "2026-12-03",
+   "title": "Govt approves ₹694 crore for upgradation of 47-km Nuzvid-Laxmipuram highway in Andhra Pradesh",
+   "url": "https://newsonair.gov.in/govt-approves-%e2%82%b9694-crore-for-upgradation-of-47-km-nuzvid-laxmipuram-highway-in-andhra-pradesh/",
+   "districts": [
+    "Eluru"
+   ]
+  },
+  {
+   "id": 2001223,
+   "date": "2026-12-02",
+   "title": "Culture Minister Gajendra Singh Shekhawat announces digitisation of inscriptions at Tirumala temple",
+   "url": "https://newsonair.gov.in/culture-minister-gajendra-singh-shekhawat-announces-digitisation-of-inscriptions-at-tirumala-temple/",
+   "districts": [
+    "Tirupati"
+   ]
+  },
+  {
+   "id": 1996832,
+   "date": "2026-11-29",
+   "title": "Akashvani Vijayawada organises youth musical programme under ‘AIR Rising Stars – Season 1’",
+   "url": "https://newsonair.gov.in/akashvani-vijayawada-organises-youth-musical-programme-under-air-rising-stars-season-1/",
+   "districts": [
+    "NTR"
+   ]
+  },
+  {
+   "id": 1986588,
+   "date": "2026-11-23",
+   "title": "Two-day ASEAN-India Maritime Conclave begins in Visakhapatnam to strengthen regional maritime cooperation",
+   "url": "https://newsonair.gov.in/two-day-asean-india-maritime-conclave-begins-in-visakhapatnam-to-strengthen-regional-maritime-cooperation/",
+   "districts": [
+    "Visakhapatnam"
+   ]
+  },
+  {
+   "id": 1982501,
+   "date": "2026-11-21",
+   "title": "IMD forecasts thunderstorms & strong winds over Andhra Pradesh",
+   "url": "https://newsonair.gov.in/imd-forecasts-thunderstorms-strong-winds-over-andhra-pradesh/",
+   "districts": []
+  },
+  {
+   "id": 1980283,
+   "date": "2026-11-20",
+   "title": "Cyclone Akvan crosses south Odisha and north Andhra Pradesh coasts near Gopalpur",
+   "url": "https://newsonair.gov.in/severe-cyclonic-storm-akvan-begins-landfall-along-north-andhra-pradesh-and-south-odisha-coasts-close-to-gopalpur/",
+   "districts": []
+  },
+  {
+   "id": 1978593,
+   "date": "2026-11-19",
+   "title": "Cyclone Akvan likely to cross between Andhra Pradesh’s Narsapur and Odisha’s Puri tomorrow at noon",
+   "url": "https://newsonair.gov.in/cyclone-akvan-intensifies-into-severe-cyclonic-storm-set-to-hit-andhra-pradesh-odisha-coasts-tomorrow/",
+   "districts": []
+  },
+  {
+   "id": 1978100,
+   "date": "2026-11-18",
+   "title": "Andhra Pradesh state machinery remains on high alert in wake of Cyclone Akvan",
+   "url": "https://newsonair.gov.in/andhra-pradesh-state-machinery-remains-on-high-alert-in-wake-of-cyclone-akvan/",
+   "districts": []
+  },
+  {
+   "id": 1977590,
+   "date": "2026-11-18",
+   "title": "Cyclone Akvan: IMD forecasts heavy rainfall in coastal Andhra and Odisha till Friday",
+   "url": "https://newsonair.gov.in/cyclone-akvan-intensifies-into-severe-cyclonic-storm-imd-forecasts-heavy-rainfall-in-costal-andhra-pradesh-and-odisha-till-friday/",
+   "districts": []
+  },
+  {
+   "id": 1975301,
+   "date": "2026-11-17",
+   "title": "Cyclonic storm “Akvan” moves closer to coastal states of Andhra, Tamil Nadu and Odisha",
+   "url": "https://newsonair.gov.in/cyclonic-storm-akvan-moves-closer-to-coastal-states-of-andhra-tamil-nadu-and-odisha/",
+   "districts": []
+  },
+  {
+   "id": 1951854,
+   "date": "2026-11-04",
+   "title": "Andhra Pradesh govt intensifies rescue, relief operations in view of heavy rain & flood caused by Cyclone Murasu",
+   "url": "https://newsonair.gov.in/andhra-pradesh-govt-intensifies-rescue-relief-operations-in-view-of-heavy-rain-flood-caused-by-cyclone-murasu/",
+   "districts": []
+  },
+  {
+   "id": 1951561,
+   "date": "2026-11-04",
+   "title": "IMD predicts heavy rainfall over Coastal Andhra Pradesh and Telangana today",
+   "url": "https://newsonair.gov.in/imd-says-cyclonic-storm-murasu-over-south-coastal-andhra-pradesh-moved-north-northwestward/",
+   "districts": []
+  },
+  {
+   "id": 1949628,
+   "date": "2026-11-03",
+   "title": "Home Minister Amit Shah speaks to Andhra Pradesh CM over impact of Cyclones Arnab",
+   "url": "https://newsonair.gov.in/home-minister-amit-shah-speaks-to-andhra-pradesh-cm-over-impact-of-cyclones-arnab/",
+   "districts": []
+  },
+  {
+   "id": 1949371,
+   "date": "2026-11-03",
+   "title": "Severe Cyclonic Storm Murasu makes landfall near Ongole, Andhra Pradesh",
+   "url": "https://newsonair.gov.in/severe-cyclonic-storm-murasu-makes-landfall-between-nellore-and-narsapur-in-south-andhra-pradesh-coast/",
+   "districts": [
+    "Prakasam"
+   ]
+  },
+  {
+   "id": 1946747,
+   "date": "2026-11-01",
+   "title": "Cyclonic Storm Murasu intensifies over Bay of Bengal; Odisha and Andhra Pradesh step up preparedness",
+   "url": "https://newsonair.gov.in/cyclonic-storm-murasu-intensifies-over-bay-of-bengal-andhra-pradesh-on-high-alert/",
+   "districts": []
+  },
+  {
+   "id": 1945521,
+   "date": "2026-11-01",
+   "title": "After Arnab, new cyclone named Murasu likely to hit Andhra Pradesh coast on Nov 3",
+   "url": "https://newsonair.gov.in/after-arnab-new-cyclone-named-murasu-likely-to-hit-andhra-pradesh-coast-on-nov-3/",
+   "districts": []
+  },
+  {
+   "id": 1944170,
+   "date": "2026-10-31",
+   "title": "Cyclone Arnab: Central team assesses damage in Andhra Pradesh; rescue operations continue in Odisha",
+   "url": "https://newsonair.gov.in/cyclone-arnab-central-team-assesses-damage-in-andhra-pradesh-rescue-operations-continue-in-odisha/",
+   "districts": []
+  },
+  {
+   "id": 1944157,
+   "date": "2026-10-31",
+   "title": "Central team arrives in Andhra Pradesh to assess Cyclone Arnab damage",
+   "url": "https://newsonair.gov.in/central-team-arrives-in-andhra-pradesh-to-assess-cyclone-arnab-damage/",
+   "districts": []
+  },
+  {
+   "id": 1943890,
+   "date": "2026-10-31",
+   "title": "Telecom network restoration underway in cyclone-affected areas of Andhra Pradesh and Odisha",
+   "url": "https://newsonair.gov.in/telecom-network-restoration-underway-in-cyclone-affected-areas-of-andhra-pradesh-and-odisha/",
+   "districts": []
+  },
+  {
+   "id": 1941487,
+   "date": "2026-10-30",
+   "title": "ISRO to launch navigation satellite NVS-03 aboard GSLV-F18 rocket from Sriharikota",
+   "url": "https://newsonair.gov.in/isro-to-launch-navigation-satellite-nvs-03-aboard-gslv-f18-rocket-from-sriharikota/",
+   "districts": [
+    "Tirupati"
+   ]
+  },
+  {
+   "id": 1941443,
+   "date": "2026-10-30",
+   "title": "ECI extends SIR timelines in Maharashtra, Andhra Pradesh, Telangana, Haryana, Nagaland & Delhi",
+   "url": "https://newsonair.gov.in/eci-extends-sir-schedule-in-maharashtra-andhra-pradesh-telangana-haryana-nagaland-delhi/",
+   "districts": []
+  },
+  {
+   "id": 1939411,
+   "date": "2026-10-29",
+   "title": "Cyclone Arnab damages over 80,000 hectares of crops in Andhra Pradesh",
+   "url": "https://newsonair.gov.in/cyclone-arnab-damages-over-80000-hectares-of-crops-in-andhra-pradesh/",
+   "districts": []
+  },
+  {
+   "id": 1938254,
+   "date": "2026-10-28",
+   "title": "Cyclone Arnab weakens, Andhra govt announces financial assistance to affected families and businesses",
+   "url": "https://newsonair.gov.in/cyclone-arnab-completes-landfall-heavy-rain-lashes-several-parts-of-coastal-andhra-pradesh-odisha-and-yanam-flights-train-services-affected/",
+   "districts": []
+  },
+  {
+   "id": 1938191,
+   "date": "2026-10-28",
+   "title": "NDRF says Northern Andhra Pradesh, Southern Odisha worst hit by Cyclone Arnab",
+   "url": "https://newsonair.gov.in/ndrf-says-northern-andhra-pradesh-southern-odisha-worst-hit-by-cyclone-arnab/",
+   "districts": []
+  },
+  {
+   "id": 1937560,
+   "date": "2026-10-28",
+   "title": "Cyclone Arnab weakens after landfall along Andhra Pradesh-Yanam coast",
+   "url": "https://newsonair.gov.in/cyclone-arnab-weakens-after-landfall-along-andhra-pradesh-yanam-coast/",
+   "districts": []
+  },
+  {
+   "id": 1937558,
+   "date": "2026-10-28",
+   "title": "Cyclone Arnab makes landfall along Andhra Pradesh and Yanam coasts near Kakinada; Several States witnessing heavy rainfall",
+   "url": "https://newsonair.gov.in/cyclone-arnab-makes-landfall-along-andhra-pradesh-and-yanam-coasts-near-kakinada-several-states-witnessing-heavy-rainfall/",
+   "districts": [
+    "Kakinada"
+   ]
+  },
+  {
+   "id": 1937553,
+   "date": "2026-10-28",
+   "title": "Andhra CM Chandrababu Naidu seeks early central teams to assess cyclone damage",
+   "url": "https://newsonair.gov.in/andhra-cm-chandrababu-naidu-seeks-early-central-teams-to-assess-cyclone-damage/",
+   "districts": []
+  },
+  {
+   "id": 1937084,
+   "date": "2026-10-27",
+   "title": "Cyclone Arnab to hit Andhra coast tomorrow forenoon as very severe storm, says IMD",
+   "url": "https://newsonair.gov.in/cyclone-arnab-to-hit-andhra-coast-tomorrow-forenoon-as-very-severe-storm-says-imd/",
+   "districts": []
+  },
+  {
+   "id": 1936682,
+   "date": "2026-10-27",
+   "title": "Andhra Cyclone: State authorities step up preparedness in wake of extremely heavy rainfall",
+   "url": "https://newsonair.gov.in/andhra-cyclone-state-authorities-step-up-preparedness-in-wake-of-extremely-heavy-rainfall/",
+   "districts": []
+  },
+  {
+   "id": 1935258,
+   "date": "2026-10-26",
+   "title": "Andhra Pradesh CM reviews preparedness for Cyclone Arnab",
+   "url": "https://newsonair.gov.in/andhra-pradesh-cm-reviews-preparedness-for-cyclone-arnab/",
+   "districts": []
+  },
+  {
+   "id": 1935247,
+   "date": "2026-10-26",
+   "title": "IMD warns of winds up to 140 kmph as Cyclone Arnab approaches Andhra Pradesh coast",
+   "url": "https://newsonair.gov.in/imd-warns-of-winds-up-to-140-kmph-as-cyclone-arnab-approaches-andhra-pradesh-coast/",
+   "districts": []
+  },
+  {
+   "id": 1933073,
+   "date": "2026-10-26",
+   "title": "Andhra: Govt steps up precautionary measures, Official machinery put on high alert",
+   "url": "https://newsonair.gov.in/andhra-cyclone-warning-govt-deploys-emergency-resources-in-vulnerable-areas-to-prevent-losses/",
+   "districts": []
+  },
+  {
+   "id": 1932401,
+   "date": "2026-10-25",
+   "title": "IMD issues cyclone alert for Andhra Pradesh and adjoining south Odisha coasts",
+   "url": "https://newsonair.gov.in/imd-issues-cyclone-alert-for-andhra-pradesh-and-adjoining-south-odisha-coasts/",
+   "districts": []
+  },
+  {
+   "id": 1929797,
+   "date": "2026-10-24",
+   "title": "IMD Forecasts Heavy to Very Heavy Rainfall in Odisha, Andhra Pradesh",
+   "url": "https://newsonair.gov.in/imd-forecasts-heavy-to-very-heavy-rainfall-in-odisha-andhra-pradesh/",
+   "districts": []
+  },
+  {
+   "id": 1924663,
+   "date": "2026-10-21",
+   "title": "SC directs Andhra Pradesh State EC to withhold final candidate list for urban local body polls until Oct 26",
+   "url": "https://newsonair.gov.in/sc-directs-andhra-pradesh-state-ec-to-withhold-final-candidate-list-for-urban-local-body-polls-until-oct-26/",
+   "districts": []
+  },
+  {
+   "id": 1918866,
+   "date": "2026-10-18",
+   "title": "IMD issues red alert for very heavy to extremely heavy rainfall in coastal Andhra Pradesh",
+   "url": "https://newsonair.gov.in/imd-issues-red-alert-for-very-heavy-to-extremely-heavy-rainfall-in-coastal-andhra-pradesh/",
+   "districts": []
+  },
+  {
+   "id": 1916857,
+   "date": "2026-10-17",
+   "title": "Heavy rainfall likely over Andhra Pradesh, Coastal Karnataka, Kerala and Mahe",
+   "url": "https://newsonair.gov.in/heavy-rainfall-likely-over-andhra-pradesh-coastal-karnataka-kerala-and-mahe/",
+   "districts": []
+  },
+  {
+   "id": 1912798,
+   "date": "2026-10-15",
+   "title": "President Murmu to inaugurate National SARAS Livelihoods Mela 2026 in Vijayawada today",
+   "url": "https://newsonair.gov.in/president-murmu-to-inaugurate-national-saras-livelihoods-mela-2026-in-vijayawada-today/",
+   "districts": [
+    "NTR"
+   ]
+  },
+  {
+   "id": 1910816,
+   "date": "2026-10-14",
+   "title": "President Murmu to arrive in Vijayawada today on two-day Andhra Pradesh visit",
+   "url": "https://newsonair.gov.in/president-murmu-to-arrive-in-vijayawada-today-on-two-day-andhra-pradesh-visit/",
+   "districts": [
+    "NTR"
+   ]
+  },
+  {
+   "id": 1905518,
+   "date": "2026-10-11",
+   "title": "IMD forecasts thunderstorms in Keralam, Tamil Nadu, Andhra Pradesh and other regions till tomorrow",
+   "url": "https://newsonair.gov.in/imd-forecasts-thunderstorms-in-keralam-tamil-nadu-andhra-pradesh-and-other-regions-till-tomorrow/",
+   "districts": []
+  },
+  {
+   "id": 1902413,
+   "date": "2026-10-09",
+   "title": "Over 18 Mementos from Andhra Pradesh Featured in PM Mementos e-Auction",
+   "url": "https://newsonair.gov.in/over-18-mementos-from-andhra-pradesh-featured-in-pm-mementos-e-auction/",
+   "districts": []
+  },
+  {
+   "id": 1892642,
+   "date": "2026-10-04",
+   "title": "Union Minister Shivraj Singh Chouhan hands over 3 lakh houses worth Rs 3,600 cr to Andhra Pradesh",
+   "url": "https://newsonair.gov.in/union-minister-shivraj-singh-chouhan-hands-over-first-instalment-for-3-lakh-pmay-g-2-0-houses-in-andhra-pradesh/",
+   "districts": []
+  },
+  {
+   "id": 1892375,
+   "date": "2026-10-04",
+   "title": "Centre to Support Andhra Pradesh in Providing Pucca Houses to Poor: Union Minister Shivraj Singh Chouhan",
+   "url": "https://newsonair.gov.in/centre-to-support-andhra-pradesh-in-providing-pucca-houses-to-poor-union-minister-shivraj-singh-chouhan/",
+   "districts": []
+  },
+  {
+   "id": 1891593,
+   "date": "2026-10-04",
+   "title": "Andhra Pradesh CM seeks IIT alumni support for technology and education",
+   "url": "https://newsonair.gov.in/andhra-pradesh-cm-seeks-iit-alumni-support-for-technology-and-education/",
+   "districts": []
+  },
+  {
+   "id": 1890604,
+   "date": "2026-10-03",
+   "title": "Andhra Pradesh: Four workers killed, one critically injured in boiler explosion at Sri City",
+   "url": "https://newsonair.gov.in/andhra-pradesh-four-workers-killed-one-critically-injured-in-boiler-explosion-at-sri-city/",
+   "districts": [
+    "Tirupati"
+   ]
+  },
+  {
+   "id": 1890195,
+   "date": "2026-10-03",
+   "title": "Union Minister Nirmala Sitharaman says Global Horticulture Hub will help create better opportunities for farmers in Andhra Pradesh",
+   "url": "https://newsonair.gov.in/union-minister-nirmala-sitharaman-says-global-horticulture-hub-will-help-create-better-opportunities-for-farmers-in-andhra-pradesh/",
+   "districts": []
+  },
+  {
+   "id": 1885697,
+   "date": "2026-09-30",
+   "title": "ECI extends SIR schedule for electoral rolls in Andhra Pradesh, Meghalaya",
+   "url": "https://newsonair.gov.in/eci-extends-sir-schedule-for-electoral-rolls-in-andhra-pradesh-meghalaya/",
+   "districts": []
+  },
+  {
+   "id": 1882935,
+   "date": "2026-09-29",
+   "title": "Andhra Pradesh CM stresses skill upgrades for government employees to keep pace with technology",
+   "url": "https://newsonair.gov.in/andhra-pradesh-cm-stresses-skill-upgrades-for-government-employees-to-keep-pace-with-technology/",
+   "districts": []
+  },
+  {
+   "id": 1881632,
+   "date": "2026-09-28",
+   "title": "Indian Railways Approves New Tri-Weekly Train Service Between Machilipatnam and Kurnool City",
+   "url": "https://newsonair.gov.in/indian-railways-approves-new-tri-weekly-train-service-between-machilipatnam-and-kurnool-city/",
+   "districts": [
+    "Krishna",
+    "Kurnool"
+   ]
+  },
+  {
+   "id": 1878909,
+   "date": "2026-09-27",
+   "title": "Food Safety Dept conducts surprise inspections acroos Andhra Pradesh, shuts down 25 establishments for violations",
+   "url": "https://newsonair.gov.in/food-safety-dept-conducts-surprise-inspections-acroos-andhra-pradesh-shuts-down-25-establishments-for-violations/",
+   "districts": []
+  },
+  {
+   "id": 1878906,
+   "date": "2026-09-27",
+   "title": "Eastern Naval Command to organise 11th edition of Vizag Navy Marathon in Visakhapatnam on Dec 13",
+   "url": "https://newsonair.gov.in/eastern-naval-command-to-organise-11th-edition-of-vizag-navy-marathon-in-visakhapatnam-on-dec-13/",
+   "districts": [
+    "Visakhapatnam"
+   ]
+  },
+  {
+   "id": 1878312,
+   "date": "2026-09-26",
+   "title": "Andhra Pradesh: Foundation stone laid for four-lane ROB between Guntur and Nambur",
+   "url": "https://newsonair.gov.in/andhra-pradesh-foundation-stone-laid-for-four-lane-rob-between-guntur-and-nambur/",
+   "districts": [
+    "Guntur"
+   ]
+  },
+  {
+   "id": 1877669,
+   "date": "2026-09-26",
+   "title": "Centre working to develop Andhra Pradesh as aviation hub: Ram Mohan Naidu",
+   "url": "https://newsonair.gov.in/centre-working-to-develop-andhra-pradesh-as-aviation-hub-ram-mohan-naidu/",
+   "districts": []
+  },
+  {
+   "id": 1873649,
+   "date": "2026-09-24",
+   "title": "Andhra Pradesh CM reviews rain situation, directs officials to remain alert",
+   "url": "https://newsonair.gov.in/andhra-pradesh-cm-reviews-rain-situation-directs-officials-to-remain-alert/",
+   "districts": []
+  },
+  {
+   "id": 1871556,
+   "date": "2026-09-24",
+   "title": "Deep depression crosses Andhra-Odisha coast, heavy rain lashes Odisha",
+   "url": "https://newsonair.gov.in/odisha-braces-for-very-heavy-rain-as-deep-depression-approaches-coast/",
+   "districts": []
+  },
+  {
+   "id": 1872435,
+   "date": "2026-09-23",
+   "title": "Deep depression over Bay of Bengal to cross near Kalingapatnam tonight",
+   "url": "https://newsonair.gov.in/deep-depression-over-bay-of-bengal-to-cross-near-kalingapatnam-tonight/",
+   "districts": [
+    "Srikakulam"
+   ]
+  },
+  {
+   "id": 1871816,
+   "date": "2026-09-23",
+   "title": "Four students killed, one injured after being hit by train in Andhra Pradesh",
+   "url": "https://newsonair.gov.in/four-students-killed-one-injured-after-being-hit-by-train-in-andhra-pradesh/",
+   "districts": []
+  },
+  {
+   "id": 1870931,
+   "date": "2026-09-23",
+   "title": "IMD issues red alert for heavy to very heavy rainfall in Telangana, Chhattisgarh, Andhra Pradesh, Odisha",
+   "url": "https://newsonair.gov.in/imd-forecasts-heavy-to-very-heavy-rain-in-chhattisgarh-coastal-andhra-pradesh-odisha-telangana-today/",
+   "districts": []
+  },
+  {
+   "id": 1869171,
+   "date": "2026-09-22",
+   "title": "IMD forecasts heavy to very heavy rain in Andhra Pradesh, Odisha today",
+   "url": "https://newsonair.gov.in/imd-forecasts-heavy-to-very-heavy-rain-in-andhra-pradesh-odisha-today/",
+   "districts": []
+  },
+  {
+   "id": 1867302,
+   "date": "2026-09-21",
+   "title": "IMD forecasts heavy rain in Chhattisgarh, Coastal Andhra Pradesh, Telangana, Tamil Nadu, Puducherry, Karnataka and Madhya Maharashtra today",
+   "url": "https://newsonair.gov.in/imd-forecasts-heavy-rainfall-in-chhattisgarh-coastal-andhra-pradesh-telangana-tamil-nadu-puducherry-karnataka-and-madhya-maharashtra/",
+   "districts": []
+  },
+  {
+   "id": 1867040,
+   "date": "2026-09-20",
+   "title": "IMD Issues Orange Warning for Heavy Rainfall in Odisha, Coastal Andhra, Telangana",
+   "url": "https://newsonair.gov.in/imd-issues-orange-warning-for-heavy-rainfall-in-odisha-coastal-andhra-telangana/",
+   "districts": []
+  },
+  {
+   "id": 1866964,
+   "date": "2026-09-20",
+   "title": "Andhra Pradesh CM Chandrababu Naidu Reviews El Nino Impact with senior govt officials",
+   "url": "https://newsonair.gov.in/andhra-pradesh-cm-chandrababu-naidu-reviews-el-nino-impact-with-senior-govt-officials/",
+   "districts": []
+  },
+  {
+   "id": 1866333,
+   "date": "2026-09-20",
+   "title": "Andhra Pradesh: Union Ministers Kishan Reddy, L. Murugan Offer Prayers at Tirumala Temple",
+   "url": "https://newsonair.gov.in/andhra-pradesh-union-ministers-kishan-reddy-l-murugan-offer-prayers-at-tirumala-temple/",
+   "districts": [
+    "Tirupati"
+   ]
+  },
+  {
+   "id": 1865510,
+   "date": "2026-09-20",
+   "title": "IMD forecasts heavy rainfall over Andaman and Nicobar Islands, Coastal Andhra Pradesh, Karnataka, Keralam, Tamil Nadu, Puducherry, and Telangana today",
+   "url": "https://newsonair.gov.in/imd-forecasts-heavy-rainfall-in-coastal-andhra-pradesh-telangana-tamil-nadu-keralam-karnataka-and-andaman-nicobar-islands-today/",
+   "districts": []
+  },
+  {
+   "id": 1865225,
+   "date": "2026-09-19",
+   "title": "Heavy rainfall likely over Andaman and Nicobar Islands, Coastal Andhra Pradesh, Karnataka, Kerala, Maharashtra, Tamil Nadu, Telangana tomorrow",
+   "url": "https://newsonair.gov.in/heavy-rainfall-likely-over-andaman-and-nicobar-islands-coastal-andhra-pradesh-karnataka-kerala-maharashtra-tamil-nadu-telangana-tomorrow/",
+   "districts": []
+  },
+  {
+   "id": 1864925,
+   "date": "2026-09-19",
+   "title": "Indian Railways Approves ₹142 Crore Upgradation project of Electric Traction System on Savalyapuram-Guntur Section",
+   "url": "https://newsonair.gov.in/indian-railways-approves-%e2%82%b9142-crore-upgradation-project-of-electric-traction-system-on-savalyapuram-guntur-section/",
+   "districts": [
+    "Guntur"
+   ]
+  },
+  {
+   "id": 1864687,
+   "date": "2026-09-19",
+   "title": "Union Minister K Ram Mohan Naidu Distributes Appointment Letters to 200 Recruits in Visakhapatnam",
+   "url": "https://newsonair.gov.in/union-minister-k-ram-mohan-naidu-distributes-appointment-letters-to-200-recruits-in-visakhapatnam/",
+   "districts": [
+    "Visakhapatnam"
+   ]
+  },
+  {
+   "id": 1862812,
+   "date": "2026-09-19",
+   "title": "MDL Signs MoU to Develop Greenfield Shipyard at Dugarajapatnam in Andhra Pradesh",
+   "url": "https://newsonair.gov.in/mdl-signs-mou-to-develop-greenfield-shipyard-at-dugarajapatnam-in-andhra-pradesh/",
+   "districts": []
+  },
+  {
+   "id": 1861839,
+   "date": "2026-09-18",
+   "title": "‘Aashirwad Ka Diya’ programme held across Andhra Pradesh",
+   "url": "https://newsonair.gov.in/aashirwad-ka-diya-programme-held-across-andhra-pradesh/",
+   "districts": []
+  },
+  {
+   "id": 1853889,
+   "date": "2026-09-13",
+   "title": "Four Killed in Lightning Strike in Andhra Pradesh’s Palnadu District",
+   "url": "https://newsonair.gov.in/four-killed-in-lightning-strike-in-andhra-pradeshs-palnadu-district/",
+   "districts": [
+    "Palnadu"
+   ]
+  },
+  {
+   "id": 1849408,
+   "date": "2026-09-11",
+   "title": "Andhra govt implements MSME and Entrepreneur Development Policy 4.0 to promote industrial growth",
+   "url": "https://newsonair.gov.in/andhra-govt-implements-msme-and-entrepreneur-development-policy-4-0-to-promote-industrial-growth/",
+   "districts": []
+  },
+  {
+   "id": 1849287,
+   "date": "2026-09-11",
+   "title": "Andhra Pradesh Minister Kollu Ravindra welcomes proposal to establish major shipyard in Machilipatnam",
+   "url": "https://newsonair.gov.in/andhra-pradesh-minister-kollu-ravindra-welcomes-proposal-to-establish-major-shipyard-in-machilipatnam/",
+   "districts": [
+    "Krishna"
+   ]
+  },
+  {
+   "id": 1848373,
+   "date": "2026-09-11",
+   "title": "IMD issues Orange Alert for very heavy rainfall over Chhattisgarh, Coastal Andhra Pradesh & Odisha",
+   "url": "https://newsonair.gov.in/imd-issues-orange-alert-for-very-heavy-rainfall-over-chhattisgarh-coastal-andhra-pradesh-odisha/",
+   "districts": []
+  },
+  {
+   "id": 1839661,
+   "date": "2026-09-06",
+   "title": "Tobacco market situation improving in Andhra Pradesh: Agri Minister Atchannaidu",
+   "url": "https://newsonair.gov.in/tobacco-market-situation-improving-in-andhra-pradesh-agri-minister-atchannaidu/",
+   "districts": []
+  },
+  {
+   "id": 1833337,
+   "date": "2026-09-03",
+   "title": "ISRO to launch Earth observation satellite EOS-05 from Sriharikota tomorrow",
+   "url": "https://newsonair.gov.in/isro-to-launch-earth-observation-satellite-eos-05-from-sriharikota-tomorrow/",
+   "districts": [
+    "Tirupati"
+   ]
+  },
+  {
+   "id": 1829116,
+   "date": "2026-08-31",
+   "title": "Andhra Pradesh CM N. Chandrababu Naidu inaugurates first phase of Veligonda Project",
+   "url": "https://newsonair.gov.in/andhra-pradesh-cm-n-chandrababu-naidu-inaugurates-first-phase-of-veligonda-project/",
+   "districts": []
+  },
+  {
+   "id": 1821026,
+   "date": "2026-08-27",
+   "title": "Andhra Pradesh: 6 killed, 10 injured in road accident on Chilakaluripet National Highway in Palnadu",
+   "url": "https://newsonair.gov.in/andhra-pradesh-6-killed-10-injured-in-road-accident-on-chilakaluripet-national-highway-in-palnadu/",
+   "districts": [
+    "Palnadu"
+   ]
+  },
+  {
+   "id": 1814230,
+   "date": "2026-08-23",
+   "title": "BRICS Sports Ministers adopt Joint Declaration in Visakhapatnam",
+   "url": "https://newsonair.gov.in/brics-sports-ministers-adopt-joint-declaration-in-visakhapatnam/",
+   "districts": [
+    "Visakhapatnam"
+   ]
+  },
+  {
+   "id": 1813585,
+   "date": "2026-08-23",
+   "title": "Sports Minister Dr Mansukh Mandaviya joins BRICS Friendship Cycling Event in Visakhapatnam",
+   "url": "https://newsonair.gov.in/india-to-host-brics-sports-ministers-meeting-at-visakhapatnam-in-andhra-pradesh-today/",
+   "districts": [
+    "Visakhapatnam"
+   ]
+  },
+  {
+   "id": 1804206,
+   "date": "2026-08-18",
+   "title": "Fishing boat carrying fishermen from Andhra Pradesh’s Konaseema district goes missing at sea",
+   "url": "https://newsonair.gov.in/fishing-boat-carrying-fishermen-from-andhra-pradeshs-konaseema-district-goes-missing-at-sea/",
+   "districts": [
+    "Dr. B.R. Ambedkar Konaseema"
+   ]
+  },
+  {
+   "id": 1803183,
+   "date": "2026-08-17",
+   "title": "Andhra Pradesh: Commercial operations begin at International Airport in Vizianagaram",
+   "url": "https://newsonair.gov.in/andhra-pradesh-commercial-operations-begin-at-international-airport-in-vizianagaram/",
+   "districts": [
+    "Vizianagaram"
+   ]
+  },
+  {
+   "id": 1802108,
+   "date": "2026-08-17",
+   "title": "Air India shifts all Visakhapatnam flights to Bhogapuram airport from today",
+   "url": "https://newsonair.gov.in/air-india-shifts-all-visakhapatnam-flights-to-bhogapuram-airport-from-today/",
+   "districts": [
+    "Visakhapatnam",
+    "Vizianagaram"
+   ]
+  },
+  {
+   "id": 1801460,
+   "date": "2026-08-16",
+   "title": "Dr. Pemmasani Chandrasekhar Announces New ₹20-Crore Library Building in Guntur",
+   "url": "https://newsonair.gov.in/dr-pemmasani-chandrasekhar-announces-new-%e2%82%b920-crore-library-building-in-guntur/",
+   "districts": [
+    "Guntur"
+   ]
+  },
+  {
+   "id": 1798232,
+   "date": "2026-08-14",
+   "title": "Andhra Pradesh CM N Chandrababu Naidu Launches 58 Modern Fire-Fighting Vehicles",
+   "url": "https://newsonair.gov.in/andhra-pradesh-cm-n-chandrababu-naidu-launches-58-modern-fire-fighting-vehicles/",
+   "districts": []
+  },
+  {
+   "id": 1798180,
+   "date": "2026-08-14",
+   "title": "Amaravati Land Pooling Case: SC Refuses to Interfere with HC Order",
+   "url": "https://newsonair.gov.in/amaravati-land-pooling-case-sc-refuses-to-interfere-with-hc-order/",
+   "districts": [
+    "Guntur"
+   ]
+  },
+  {
+   "id": 1796923,
+   "date": "2026-08-14",
+   "title": "Civil Aviation Minister launches direct air connectivity between Vijayawada & Varanasi",
+   "url": "https://newsonair.gov.in/civil-aviation-minister-launches-direct-air-connectivity-between-vijayawada-varanasi/",
+   "districts": [
+    "NTR"
+   ]
+  },
+  {
+   "id": 1787320,
+   "date": "2026-08-09",
+   "title": "Andhra Pradesh CM Chandrababu Naidu reviews “Partners in Nation Building” programme in Amaravati",
+   "url": "https://newsonair.gov.in/andhra-pradesh-cm-chandrababu-naidu-reviews-partners-in-nation-building-programme-in-amaravati/",
+   "districts": [
+    "Guntur"
+   ]
+  },
+  {
+   "id": 1786750,
+   "date": "2026-08-08",
+   "title": "MoS Pemmasani Chandrasekhar Inaugurates Amaravati Art Street Exhibition in Guntur",
+   "url": "https://newsonair.gov.in/mos-pemmasani-chandrasekhar-inaugurates-amaravati-art-street-exhibition-in-guntur/",
+   "districts": [
+    "Guntur"
+   ]
+  },
+  {
+   "id": 1773336,
+   "date": "2026-08-02",
+   "title": "Andhra Pradesh, Australia Sign Four MoUs to Strengthen Cooperation in Key Sectors",
+   "url": "https://newsonair.gov.in/andhra-pradesh-australia-sign-four-mous-to-strengthen-cooperation-in-key-sectors/",
+   "districts": []
+  },
+  {
+   "id": 1772652,
+   "date": "2026-08-02",
+   "title": "Andhra Pradesh CM congratulates Ministers, officials for successful organisation of PM Modi’s visit",
+   "url": "https://newsonair.gov.in/andhra-pradesh-cm-congratulates-ministers-officials-for-successful-organisation-of-pm-modis-visit/",
+   "districts": []
+  },
+  {
+   "id": 1770989,
+   "date": "2026-08-01",
+   "title": "PM Modi says Andhra Pradesh advancing rapidly towards development",
+   "url": "https://newsonair.gov.in/pm-modi-says-andhra-pradesh-advancing-rapidly-towards-development/",
+   "districts": []
+  },
+  {
+   "id": 1770663,
+   "date": "2026-08-01",
+   "title": "PM Modi inaugurates Alluri Sitarama Raju International Airport in Andhra Pradesh",
+   "url": "https://newsonair.gov.in/pm-modi-inaugurates-alluri-sitarama-raju-international-airport-in-andhra-pradesh/",
+   "districts": [
+    "Alluri Sitharama Raju"
+   ]
+  },
+  {
+   "id": 1770398,
+   "date": "2026-08-01",
+   "title": "PM Modi to launch multiple development projects in Andhra Pradesh and Karnataka today",
+   "url": "https://newsonair.gov.in/pm-modi-to-launch-multiple-development-projects-in-andhra-pradesh-and-karnataka-today/",
+   "districts": []
+  },
+  {
+   "id": 1768535,
+   "date": "2026-07-31",
+   "title": "PM Modi to visit Andhra Pradesh and Karnataka on 1 August",
+   "url": "https://newsonair.gov.in/pm-modi-to-visit-andhra-pradesh-and-karnataka-on-1-august/",
+   "districts": []
+  },
+  {
+   "id": 1765394,
+   "date": "2026-07-29",
+   "title": "Indian Navy launches anti-submarine warfare Machilipatnam to enhance maritime defence",
+   "url": "https://newsonair.gov.in/indian-navy-launches-anti-submarine-warfare-machilipatnam-to-enhance-maritime-defence/",
+   "districts": [
+    "Krishna"
+   ]
+  },
+  {
+   "id": 1763526,
+   "date": "2026-07-28",
+   "title": "Andhra CM reviews impact of El Niño and measures needed to reduce its effect across state",
+   "url": "https://newsonair.gov.in/andhra-cm-reviews-impact-of-el-nino-and-measures-needed-to-reduce-its-effect-across-state/",
+   "districts": []
+  },
+  {
+   "id": 1763219,
+   "date": "2026-07-28",
+   "title": "Three killed, 13 injured in road accident in Andhra Pradesh’s Vizianagaram district",
+   "url": "https://newsonair.gov.in/three-killed-13-injured-in-road-accident-in-andhra-pradeshs-vizianagaram-district/",
+   "districts": [
+    "Vizianagaram"
+   ]
+  },
+  {
+   "id": 1759204,
+   "date": "2026-07-26",
+   "title": "Andhra Pradesh govt launches week-long campaign titled Uttarandhra Kalalaku Rekkalu",
+   "url": "https://newsonair.gov.in/andhra-pradesh-govt-launches-a-week-long-campaign-titled-uttarandhra-kalalaku-rekkalu/",
+   "districts": []
+  },
+  {
+   "id": 1758661,
+   "date": "2026-07-25",
+   "title": "Andhra Pradesh completes house-to-house verification under Special Intensive Revision of electoral rolls",
+   "url": "https://newsonair.gov.in/andhra-pradesh-completes-house-to-house-verification-under-special-intensive-revision-of-electoral-rolls/",
+   "districts": []
+  },
+  {
+   "id": 1757693,
+   "date": "2026-07-25",
+   "title": "Andhra Pradesh CM Naidu, Centre discuss measures to support tobacco farmers",
+   "url": "https://newsonair.gov.in/andhra-pradesh-cm-naidu-centre-discuss-measures-to-support-tobacco-farmers/",
+   "districts": []
+  },
+  {
+   "id": 1757683,
+   "date": "2026-07-25",
+   "title": "Andhra Pradesh Transport Minister inaugurates Simhapuri e-bus depot power room",
+   "url": "https://newsonair.gov.in/andhra-pradesh-transport-minister-inaugurates-simhapuri-e-bus-depot-power-room/",
+   "districts": []
+  },
+  {
+   "id": 1756098,
+   "date": "2026-07-24",
+   "title": "Andhra records 51% deficit rainfall; farmers advised not to cultivate paddy",
+   "url": "https://newsonair.gov.in/andhra-records-51-deficit-rainfall-farmers-advised-not-to-cultivate-paddy/",
+   "districts": []
+  },
+  {
+   "id": 1756038,
+   "date": "2026-07-24",
+   "title": "Cabinet approves rail proposal to improve connectivity between Andhra and Karnataka",
+   "url": "https://newsonair.gov.in/cabinet-approves-rail-proposal-to-improve-connectivity-between-andhra-and-karnataka/",
+   "districts": []
+  },
+  {
+   "id": 1755225,
+   "date": "2026-07-24",
+   "title": "Andhra Pradesh CM calls for technology-driven, people-friendly policing",
+   "url": "https://newsonair.gov.in/andhra-pradesh-cm-calls-for-technology-driven-people-friendly-policing/",
+   "districts": []
+  },
+  {
+   "id": 1753598,
+   "date": "2026-07-23",
+   "title": "Andhra Pradesh Dy CM Pawan Kalyan orders probe into Panchadarla Hill mining",
+   "url": "https://newsonair.gov.in/andhra-pradesh-dy-cm-pawan-kalyan-orders-probe-into-panchadarla-hill-mining/",
+   "districts": []
+  },
+  {
+   "id": 1745000,
+   "date": "2026-07-18",
+   "title": "Andhra Pradesh: Five fishermen die after drowning in Godavari River",
+   "url": "https://newsonair.gov.in/andhra-pradesh-five-fishermen-die-after-drowning-in-godavari-river/",
+   "districts": []
+  },
+  {
+   "id": 1744472,
+   "date": "2026-07-18",
+   "title": "India’s first privately developed orbital rocket, Vikram-1 launched successfully from Satish Dhawan Space Centre",
+   "url": "https://newsonair.gov.in/indias-first-privately-developed-orbital-rocket-vikram-1-successfully-reaches-orbit/",
+   "districts": [
+    "Tirupati"
+   ]
+  },
+  {
+   "id": 1744423,
+   "date": "2026-07-18",
+   "title": "Andhra Pradesh CM seeks Centre’s support on Rayalaseema Integrated Horticulture Development Plan",
+   "url": "https://newsonair.gov.in/andhra-pradesh-cm-seeks-centres-support-on-rayalaseema-integrated-horticulture-development-plan/",
+   "districts": []
+  },
+  {
+   "id": 1742777,
+   "date": "2026-07-17",
+   "title": "Andhra Pradesh Agriculture Minister Kinjarapu Atchannaidu reviews the progress of FCV tobacco procurement",
+   "url": "https://newsonair.gov.in/andhra-pradesh-agriculture-minister-kinjarapu-atchannaidu-reviews-the-progress-of-fcv-tobacco-procurement/",
+   "districts": []
+  },
+  {
+   "id": 1741021,
+   "date": "2026-07-16",
+   "title": "Andhra Pradesh Food Processing Minister T G Bharath highlights technology’s role in food industry at FICCI Foodworld 2026",
+   "url": "https://newsonair.gov.in/andhra-pradesh-food-processing-minister-t-g-bharath-highlights-technologys-role-in-food-industry-at-ficci-foodworld-2026/",
+   "districts": []
+  },
+  {
+   "id": 1737641,
+   "date": "2026-07-14",
+   "title": "EC extends deadline for SIR in Haryana and Andhra for 10 more days till 24th July",
+   "url": "https://newsonair.gov.in/ec-extends-deadline-for-sir-in-haryana-and-andhra-for-10-more-days-till-24th-july/",
+   "districts": []
+  },
+  {
+   "id": 1737127,
+   "date": "2026-07-14",
+   "title": "Andhra Pradesh’s Tirumala Temple performs Koil Alwar Tirumanjanam ahead of Anivara Asthanam",
+   "url": "https://newsonair.gov.in/andhra-pradeshs-tirumala-temple-performs-koil-alwar-tirumanjanam-ahead-of-anivara-asthanam/",
+   "districts": [
+    "Tirupati"
+   ]
+  },
+  {
+   "id": 1736894,
+   "date": "2026-07-14",
+   "title": "Mortal remains of three Andhra tourists killed in Vietnam boat accident reach Hyderabad",
+   "url": "https://newsonair.gov.in/mortal-remains-of-three-andhra-tourists-killed-in-vietnam-boat-accident-reach-hyderabad/",
+   "districts": []
+  },
+  {
+   "id": 1735761,
+   "date": "2026-07-13",
+   "title": "Amaravati Championship 2026 to kick-off on July 15",
+   "url": "https://newsonair.gov.in/amaravati-championship-2026-to-kick-off-on-july-15/",
+   "districts": [
+    "Guntur"
+   ]
+  },
+  {
+   "id": 1732716,
+   "date": "2026-07-11",
+   "title": "Andhra Pradesh CM Chandrababu Naidu launches ‘Pillale Sampada’ initiative",
+   "url": "https://newsonair.gov.in/andhra-pradesh-cm-chandrababu-naidu-launches-pillale-sampada-initiative/",
+   "districts": []
+  },
+  {
+   "id": 1727447,
+   "date": "2026-07-09",
+   "title": "Andhra Pradesh CM N. Chandrababu Naidu to launch ‘Mee Bhoomi-Mee Hakku’ programme in Nandyal",
+   "url": "https://newsonair.gov.in/andhra-pradesh-cm-n-chandrababu-naidu-to-launch-mee-bhoomi-mee-hakku-programme-in-nandyal/",
+   "districts": [
+    "Nandyal"
+   ]
+  },
+  {
+   "id": 1726932,
+   "date": "2026-07-09",
+   "title": "Andhra Pradesh CM directs tobacco procurement at MSP to protect farmers’ interests",
+   "url": "https://newsonair.gov.in/andhra-pradesh-cm-directs-tobacco-procurement-at-msp-to-protect-farmers-interests/",
+   "districts": []
+  },
+  {
+   "id": 1726796,
+   "date": "2026-07-08",
+   "title": "Andhra govt announces Rs 10 lakh ex-gratia for missing fishermen’s families",
+   "url": "https://newsonair.gov.in/andhra-govt-announces-rs-10-lakh-ex-gratia-for-missing-fishermens-families/",
+   "districts": []
+  },
+  {
+   "id": 1719475,
+   "date": "2026-07-04",
+   "title": "MoS Bhupathiraju Srinivasa Varma Unveils Alluri Sitarama Raju Statue in Andhra Pradesh",
+   "url": "https://newsonair.gov.in/mos-bhupathiraju-srinivasa-varma-unveils-alluri-sitarama-raju-statue-in-andhra-pradesh/",
+   "districts": [
+    "Alluri Sitharama Raju"
+   ]
+  },
+  {
+   "id": 1716773,
+   "date": "2026-07-03",
+   "title": "President appoints 3 judicial officers as Additional Judges of Andhra Pradesh High Court",
+   "url": "https://newsonair.gov.in/president-appoints-3-judicial-officers-as-additional-judges-of-andhra-pradesh-high-court/",
+   "districts": []
+  },
+  {
+   "id": 1716369,
+   "date": "2026-07-03",
+   "title": "Four Killed, eight injured after speeding lorry rams into parked auto in Andhra Pradesh’s Markapuram",
+   "url": "https://newsonair.gov.in/four-killed-eight-injured-after-speeding-lorry-rams-into-parked-auto-in-andhra-pradeshs-markapuram/",
+   "districts": [
+    "Markapuram"
+   ]
+  },
+  {
+   "id": 1714911,
+   "date": "2026-07-02",
+   "title": "Andhra Pradesh CM N. Chandrababu Naidu calls for data-driven governance to boost growth",
+   "url": "https://newsonair.gov.in/andhra-pradesh-cm-n-chandrababu-naidu-calls-for-data-driven-governance-to-boost-growth/",
+   "districts": []
+  },
+  {
+   "id": 1712020,
+   "date": "2026-07-01",
+   "title": "President Droupadi Murmu to grace first convocation of Central University of Andhra Pradesh today",
+   "url": "https://newsonair.gov.in/president-droupadi-murmu-to-grace-first-convocation-of-central-university-of-andhra-pradesh-today/",
+   "districts": []
+  }
+ ]
+}

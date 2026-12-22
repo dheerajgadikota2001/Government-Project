@@ -33,7 +33,7 @@ def job(measure, sex, area, year=2026, quarter="Apr-Jun", place="andhra_pradesh"
                 if (p["measure"], p["sex"], p["area"], p["year"], p["quarter"], p["place"]) == (measure, sex, area, year, quarter, place))
 
 
-def price(area, year=2026, month=9, measure="general", place="andhra_pradesh"):
+def price(area, year=2026, month=11, measure="general", place="andhra_pradesh"):
     return next(p for p in SEED["prices"]["points"]
                 if (p["measure"], p["area"], p["year"], p["month"], p["place"]) == (measure, area, year, month, place))
 
@@ -52,8 +52,11 @@ def test_jobs_match_the_printed_bulletin(measure, sex):
 
 
 def test_prices_match_the_printed_release():
-    # "2. Andhra Pradesh 108.82 108.65 108.75 6.63 5.74 6.29", Annexure III, provisional
+    # "2 Andhra Pradesh 4.32 110.76 109.58 110.30 7.73 5.90 7.02", Annexure III, November 2026, provisional
     assert [(price(a)["index"], price(a)["inflation"]) for a in ("rural", "urban", "total")] == [
+        (110.76, 7.73), (109.58, 5.90), (110.30, 7.02)]
+    # the September release, once provisional and final since
+    assert [(price(a, month=9)["index"], price(a, month=9)["inflation"]) for a in ("rural", "urban", "total")] == [
         (108.82, 6.63), (108.65, 5.74), (108.75, 6.29)]
 
 
@@ -146,6 +149,34 @@ def test_a_revised_value_is_named_not_hidden():
     revised["jobs"]["points"][0]["value"] = round(revised["jobs"]["points"][0]["value"] + 0.1, 1)
     notes = validate(revised, SEED)
     assert any("changed from" in n for n in notes)
+
+
+def test_a_jobs_table_served_under_crossed_labels_is_refused():
+    # What MoSPI's service did on 21 December 2026 to two quarters of 2025: every number right, filed under the wrong group.
+    seed = copy.deepcopy(SEED)
+    side = {"male": "rural", "female": "urban", "person": "total"}
+    back = {v: k for k, v in side.items()}
+    was = {(p["measure"], p["place"], p["year"], p["quarter"], p["sex"], p["area"]): p["value"] for p in SEED["jobs"]["points"]}
+    for p in seed["jobs"]["points"]:
+        if (p["year"], p["quarter"]) == (2025, "Apr-Jun"):
+            p["value"] = was[(p["measure"], p["place"], p["year"], p["quarter"], back[p["area"]], side[p["sex"]])]
+    with pytest.raises(GateFailure, match="crossed with villages and towns for Apr-Jun 2025"):
+        validate(seed, SEED)
+    # on its own the same table passes every other rule, which is why this one exists
+    validate(seed)
+
+
+def test_a_published_rate_that_jumps_is_refused():
+    seed = copy.deepcopy(SEED)
+    for p in seed["jobs"]["points"]:
+        if (p["place"], p["year"], p["quarter"], p["sex"], p["area"]) == ("andhra_pradesh", 2025, "Oct-Dec", "person", "total") and p["measure"] != "ur":
+            p["value"] = round(p["value"] + 6, 1)
+        elif (p["place"], p["year"], p["quarter"], p["sex"], p["area"]) == ("andhra_pradesh", 2025, "Oct-Dec", "person", "total"):
+            lf = next(x["value"] for x in SEED["jobs"]["points"] if (x["measure"], x["place"], x["year"], x["quarter"], x["sex"], x["area"]) == ("lfpr", "andhra_pradesh", 2025, "Oct-Dec", "person", "total"))
+            wp = next(x["value"] for x in SEED["jobs"]["points"] if (x["measure"], x["place"], x["year"], x["quarter"], x["sex"], x["area"]) == ("wpr", "andhra_pradesh", 2025, "Oct-Dec", "person", "total"))
+            p["value"] = round((lf - wp) / (lf + 6) * 100, 1)
+    with pytest.raises(GateFailure, match="moved by more than 3 points"):
+        validate(seed, SEED)
 
 
 def test_two_provisional_months_are_refused():

@@ -12,6 +12,9 @@ offices actually use, so the August and September 2026 refreshes took in 232 of 
     "02 Palasa - PS. No. 297 Gunupalli"        Srikakulam
     "23-VSP North", "22- VSP SOUTH(NO MAPPING)"  Visakhapatnam, 14 files
 
+On 21 December 2026 the final roll of the special revision began to arrive in a fifth shape,
+"S01 PALAKONDA-240": the Commission's state code, the constituency and the part.
+
 The fixture is every title in the live register on 18 Oct 2026. The rule must refuse
 every voter-roll title in it and keep every other one, from every office: a filter that
 also drops land notices or budget papers would hide real government work, which is the
@@ -69,3 +72,19 @@ def test_the_older_shapes_are_still_refused(title):
 ])
 def test_ordinary_papers_are_kept(title):
     assert not is_electoral_document(title)
+
+
+@pytest.mark.parametrize("title", [
+    "S01 PALAKONDA-240", "s01 Palakonda - 7", "S01A10P240", "S01-10-PALAKONDA-240", "PALAKONDA-240", "10-PALAKONDA-240",
+    "2026-EROLLGEN-S01-10-SIR-FinalRoll-Revision1-TEL-240-WI", "ఓటర్ల జాబితా 2026 పాలకొండ భాగం సంఖ్య 240",
+])
+def test_the_final_roll_of_the_2026_revision_is_refused(title):
+    assert is_electoral_document(title), title
+
+
+@pytest.mark.parametrize("title", [
+    "SO1 of 2026: standing order", "G.O.Ms.No-240", "Tender Notice-12", "AP TRANSCO tender 12 of 2026",
+    "District Survey Report-2026", "ఏలూరు జిల్లాలో ఓటర్ల జాబితా ప్రత్యేక సమగ్ర సవరణ షెడ్యూలు",
+])
+def test_ordinary_titles_near_those_shapes_are_kept(title):
+    assert not is_electoral_document(title), title
