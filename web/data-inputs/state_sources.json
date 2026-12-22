@@ -1,0 +1,53 @@
+{
+ "about": "Official papers behind the state-wide stories in editorial/state.json that no reader of ours lists by itself: the title and date as printed. scripts/check_editorial.py reads this, and the quote must also be in the kept text under editorial/sources/.",
+ "items": [
+  {
+   "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU186_wi0XJR.pdf?source=lsapps",
+   "title": "GST Collections of Andhra Pradesh",
+   "date": "2026-12-21",
+   "publisher": "Lok Sabha"
+  },
+  {
+   "url": "https://documents.worldbank.org/curated/en/099122126082532904/pdf/P173978-6b349cd4-eb1d-4de2-9888-f46ece12fc8a.pdf",
+   "title": "Supporting Andhra's Learning Transformation: Implementation Status and Results Report, sequence 11",
+   "date": "2026-12-21",
+   "publisher": "World Bank"
+  },
+  {
+   "url": "https://newsonair.gov.in/president-murmu-to-confer-7th-national-water-awards-2025-on-28-december/",
+   "title": "President Murmu to confer 7th National Water Awards 2025 on 28 December",
+   "date": "2026-12-14",
+   "publisher": "News On AIR"
+  },
+  {
+   "url": "https://documents.worldbank.org/curated/en/099120226125515680/pdf/P160463-2b116f3c-1cbe-4343-895a-8d897ea973dd.pdf",
+   "title": "Andhra Pradesh Integrated Irrigation and Agriculture Transformation Project: Implementation Completion Report Review",
+   "date": "2026-12-02",
+   "publisher": "World Bank"
+  },
+  {
+   "url": "https://newsonair.gov.in/govt-sanctions-1-75-lakh-houses-under-pradhan-mantri-awas-yojana-urban-2-0/",
+   "title": "Govt sanctions 1.75 lakh houses under Pradhan Mantri Awas Yojana – Urban 2.0",
+   "date": "2026-11-20",
+   "publisher": "News On AIR"
+  },
+  {
+   "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU205_FLNkX8.pdf?source=lsapps",
+   "title": "School Dropout Rates among Girls and SC/ST Students in Andhra Pradesh",
+   "date": "2026-12-21",
+   "publisher": "Lok Sabha"
+  },
+  {
+   "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU184_fiZnVC.pdf?source=lsapps",
+   "title": "District Skill Development Plans in Andhra Pradesh",
+   "date": "2026-12-21",
+   "publisher": "Lok Sabha"
+  },
+  {
+   "url": "https://mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf",
+   "title": "Press release of Consumer Price Index on base 2024=100 for November, 2026",
+   "date": "2026-12-14",
+   "publisher": "Ministry of Statistics and Programme Implementation"
+  }
+ ]
+}

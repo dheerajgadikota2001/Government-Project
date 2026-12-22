@@ -154,6 +154,9 @@ export const KIND_WORDS: Record<string, { en: string; te: string }> = {
   gov: { en: 'Government record', te: 'ప్రభుత్వ రికార్డు' },
   company: { en: 'Company says', te: 'కంపెనీ చెబుతోంది' },
   press: { en: 'Newspaper says', te: 'పత్రిక చెబుతోంది' },
+  lender: { en: 'Lender’s report', te: 'రుణదాత నివేదిక' },
+  audit: { en: 'Audited accounts', te: 'ఆడిట్ అయిన లెక్కలు' },
+  satellite: { en: 'Satellite picture', te: 'ఉపగ్రహ చిత్రం' },
 }
 
 export const PORTAL_WORDS: Record<string, string> = {

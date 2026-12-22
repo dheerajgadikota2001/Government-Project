@@ -3,6 +3,24 @@
  "written_by": "Claude (fork), draft for Dheeraj's approval",
  "lead": [
   {
+   "id": "skill-plan",
+   "set": "skill-plan",
+   "kicker_en": "Jobs",
+   "kicker_te": "ఉద్యోగాలు",
+   "head_en": "Markapuram: the state’s skill plan counts 11,165 workers needed",
+   "head_te": "మార్కాపురం: రాష్ట్ర నైపుణ్య ప్రణాళిక లెక్కలో 11,165 మంది కార్మికులు కావాలి",
+   "en": "The state’s skill plan for 2026-27 puts the workers Markapuram district will need at 11,165. The work it names: construction, health care, renewable energy and mining. The Skill Ministry gave the list to Parliament.",
+   "te": "2026-27 రాష్ట్ర నైపుణ్య ప్రణాళిక ప్రకారం మార్కాపురం జిల్లాకు 11,165 మంది కార్మికులు కావాలి. అది చెప్పిన రంగాలు: నిర్మాణం, ఆరోగ్య సేవలు, పునరుత్పాదక ఇంధనం, గనులు. నైపుణ్యాభివృద్ధి శాఖ ఈ జాబితాను పార్లమెంటుకు ఇచ్చింది.",
+   "date": "2026-12-21",
+   "source_en": "Lok Sabha, unstarred question 184, 21 December 2026",
+   "source_te": "లోక్‌సభ, ప్రశ్న 184, 21 డిసెంబర్ 2026",
+   "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU184_fiZnVC.pdf?source=lsapps",
+   "quote": "Markapuram Construction, healthcare, renewable energy, mining 11,165",
+   "quote_file": "ls/pdf/LS18-9_U184.txt",
+   "mean_en": "This is a plan’s estimate, not a count of jobs open today.",
+   "mean_te": "ఇది ప్రణాళిక అంచనా. ఈ రోజు ఖాళీగా ఉన్న ఉద్యోగాల లెక్క కాదు."
+  },
+  {
    "id": "navodaya",
    "kicker_en": "Schools",
    "kicker_te": "పాఠశాలలు",

@@ -91,6 +91,7 @@ const SOURCE_FIELD = [
   { file: /./, path: /(^|\.)quote$/, why: 'a named source’s quote' },
   { file: /^happenings\//, path: /^feed\.[a-z_]+\.#\.title$/, why: 'an official release’s title as printed' },
   { file: /^register_papers\.json$/, path: /^items\.#\.t$/, why: 'a title as the register printed it' },
+  { file: /^news\.json$/, path: /^(latest|air\.items)\.#\.title$/, why: 'a headline or notice title as its publisher printed it' },
   { file: /^periods\.json$/, path: /^periods\.#\.cm$/, why: 'a government period’s label' },
 ]
 const allowedText = new Set([...PERIOD_LABELS, ...BODIES])

@@ -10,6 +10,8 @@ import { PlaceReadings } from '@/components/PlaceReadings'
 import { clean, crore, croreTe, dateLong, dateTe, dueGone, num, STATUS_WORDS, TYPE_WORDS, PORTAL_WORDS } from '@/lib/format'
 import { Page } from '@/components/shell'
 import { BigWorkModel, modelNote } from '@/components/BigWorks'
+import { Optional, lazyRetry } from '@/components/safe'
+import { SPACE_OF } from '@/lib/space-sites'
 import { bigWorks } from '@/lib/bigworks'
 import { AnswerBox, Blank, PaperChip, Section, StatusWord, Te, Term } from '@/components/kit'
 import { RoadBlock, Tiles, type Tile } from '@/components/project-parts'
@@ -45,6 +47,9 @@ const PROJECT_WORDS: { test: (p: Project) => boolean; en: string; te: string; pl
   { test: (p) => p.c != null, en: 'Cost as printed', te: 'ముద్రించిన వ్యయం', plain: { en: 'The estimate in that paper, on that date. It is not money spent.', te: 'ఆ పత్రంలో, ఆ తేదీ నాటి అంచనా. ఇది ఖర్చు చేసిన డబ్బు కాదు.' } },
   { test: (p) => p.p != null, en: 'Physical progress', te: 'భౌతిక పురోగతి', plain: { en: 'The share of the building work done, as the paper prints it. It is not the share of money spent.', te: 'నిర్మాణ పనిలో పూర్తయిన భాగం, పత్రం ముద్రించినట్లు. ఖర్చయిన డబ్బులో భాగం కాదు.' } },
 ]
+
+const ProjectSpace = React.lazy(lazyRetry(() => import('@/components/project-space')))
+const AmaravatiAccounts = React.lazy(lazyRetry(() => import('@/components/amaravati-accounts')))
 
 function GenericProject({ p }: { p: Project }) {
   const big = bigWorks.find((w) => w.id === p.id)
@@ -135,6 +140,10 @@ function GenericProject({ p }: { p: Project }) {
       ) : null}
 
       <div className="mt-10"><Tiles variant={d.tiles} tiles={tiles} /></div>
+
+      {/* Only the pages that have them load the pictures or the accounts; the rest download nothing extra. */}
+      {p.id === 4 ? <Optional><React.Suspense fallback={<div className="mt-16 min-h-[420px]" />}><AmaravatiAccounts className="mt-16" /></React.Suspense></Optional> : null}
+      {SPACE_OF[p.id] ? <Optional><React.Suspense fallback={<div className="mt-16 min-h-[640px]" />}><ProjectSpace slug={SPACE_OF[p.id]} className="mt-16" /></React.Suspense></Optional> : null}
 
       {amrut ? (
         <div className="mt-10 max-w-3xl space-y-3 rounded-xl border border-border bg-card p-5">

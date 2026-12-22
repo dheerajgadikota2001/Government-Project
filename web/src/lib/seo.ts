@@ -28,6 +28,7 @@ import polavaramRaw from '@/data/polavaram.json'
 import happenIndex from '@/data/happenings/index.json'
 import editionsRaw from '@/data/editions.json'
 import newsRaw from '@/data/news.json'
+import { NEWER_EDITION } from '@/lib/data-facts'
 import { ARG_PATHS, STATIC_PATHS } from '@/lib/route'
 import { projectTab } from '@/lib/project-title'
 import { bigWorks } from '@/lib/bigworks'
@@ -35,6 +36,10 @@ import { workPoster } from '@/three/posters'
 import { deadlineRows, progressRows } from '@/lib/polavaram-rows'
 import { docDescription, isPressSummit, docFacts, docRecs, docSiblings, docTab, docTitle, kindOf, summitDescription, summitFacts, summitName, summitReport, summits, summitTitle, type DocRec } from '@/lib/docs'
 import { REPORTS, reportForSummit, type ReportEntry } from '@/lib/reports'
+import { SPACE_OF } from '@/lib/space-sites'
+import spaceRaw from '@/data/space.json'
+import spaceNotesRaw from '@/data/space_notes.json'
+import lenderRaw from '@/data/lender_reports.json'
 import { CARD_NAME_MAX, CLAIM_Q, PAGE_WORDS, districtTitle, paperTitle, projectKey, projectQuestion, projectCardBase, projectQuestionTe, shortName, type Bi } from '@/lib/titles'
 
 export const ORIGIN = 'https://apfactcheck.dheeco.com'
@@ -69,7 +74,7 @@ export type Story = { kicker?: Bi; head: Bi; text: Bi; more?: Bi; source: Bi; hr
 export type Table = { head: Bi[]; rows: ({ text: Bi; href?: string } | Bi)[][] }
 /** A part of the page under its own heading, in the order the app shows it. `only` keeps a part to one language: the
  *  notice and Parliament lists are English titles as printed, and a Telugu page full of English reads as a poor page. */
-export type Section = { heading: Bi; lede?: Bi; lines?: Line[]; stories?: Story[]; table?: Table; note?: Bi; only?: 'en' | 'te' }
+export type Section = { heading: Bi; lede?: Bi; lines?: Line[]; stories?: Story[]; table?: Table; pictures?: { src: string; alt: Bi }[]; note?: Bi; only?: 'en' | 'te' }
 
 export type PageOut = {
   /** The English address. The Telugu one is the same with /te in front. */
@@ -279,6 +284,15 @@ function historyLines(p: Project): Line[] {
 }
 
 /* ------------------------------------------------------------------ one project */
+/** The parts of a project page that only some projects have: Polavaram's story, the satellite pictures, Amaravati's accounts. */
+function projectSections(id: number): Section[] | undefined {
+  const out = id === POLAVARAM_ID ? polavaramSections() : []
+  const pics = SPACE_OF[id] ? spaceSection(SPACE_OF[id], { en: 'Seen from space', te: 'అంతరిక్షం నుంచి' }, { text: { en: 'All ten places seen from space', te: 'అంతరిక్షం నుంచి పది చోట్లు' }, href: P('report', 'satellite-pictures') }) : null
+  if (pics) out.push(pics)
+  if (id === AMARAVATI_ID) out.push(accountsSection())
+  return out.length ? out : undefined
+}
+const AMARAVATI_ID = 4
 function projectPage(p: Project): PageOut {
   const ty = TYPE_WORDS[p.ty], st = STATUS_WORDS[p.st]
   const shownName = p.cn ?? p.t
@@ -339,7 +353,7 @@ function projectPage(p: Project): PageOut {
       te: fitDesc(`${projectKey(p).te}: ${st?.te ?? p.st}, ${placeText(p, 'te')}.${p.c != null ? ` ముద్రించిన వ్యయం ${croreTe(p.c)}.` : ''} ఆధారం: ${paperOf(p)}.`),
     },
     lines,
-    sections: p.id === POLAVARAM_ID ? polavaramSections() : undefined,
+    sections: projectSections(p.id),
     trail: [{ name: PAGE_WORDS.projects.title, path: P('projects') }],
     lastmod: p.l && p.l <= TODAY ? p.l.slice(0, 10) : TODAY,
   }
@@ -458,14 +472,17 @@ function paperSections(d: (typeof districts)[number]): Section[] {
 // full and the rest as dated headlines that open in place; the plain HTML prints the 30 in full and the rest as dated
 // headlines linking to their district paper, where each is printed in full. That keeps the first paint light on a slow
 // phone, and each report's full text in one place for a crawler.
-type NewsItem = HLead & { id: string; d: string[] }
+type NewsItem = HLead & { id: string; d: string[]; page?: string; all?: boolean }
+type AirHeadline = { date: string; title: string; url: string; d: string[] }
 type NewsNotice = { date: string; title: string; url: string; kind: 'press' | 'job' | 'tender' | 'announcement' | 'event'; d: string[] }
-const NEWS_DATA = newsRaw as unknown as { items: NewsItem[]; latest: NewsNotice[] }
+const NEWS_DATA = newsRaw as unknown as { items: NewsItem[]; latest: NewsNotice[]; air: { read_on: string; items: AirHeadline[] } }
 const NEWS_FULL = 30
 const NOTICES_OPEN = 6 // News.tsx NOTICES_OPEN
+const AIR_OPEN = 6 // News.tsx AIR_OPEN
 const NOTICE_KIND = { press: ['press release', 'పత్రికా ప్రకటన'], job: ['jobs', 'ఉద్యోగాలు'], tender: ['tender', 'టెండర్'], announcement: ['announcement', 'ప్రకటన'], event: ['event', 'కార్యక్రమం'] } as const
 function newsSections(): Section[] {
   const placeOf = (it: NewsItem): Bi => {
+    if (!it.d.length || it.all) return { en: 'Whole state', te: 'రాష్ట్రమంతా' }
     const ds = it.d.map((s) => districts.find((x) => x.slug === s)).filter((x): x is (typeof districts)[number] => !!x)
     return { en: ds.map((x) => `${x.name} district`).join(', '), te: ds.map((x) => `${x.te} జిల్లా`).join(', ') }
   }
@@ -482,14 +499,19 @@ function newsSections(): Section[] {
       return { text: { en: `${dd.en}, ${ds.map((x) => x.name).join(', ')} (${ken}): ${n.title}`, te: `${dd.te}, ${ds.map((x) => x.te).join(', ')} (${kte}): ${n.title}` }, href: n.url, external: true }
     }),
   })
+  if (NEWS_DATA.air?.items.length) out.push({
+    heading: { en: 'Headlines from News On AIR', te: 'న్యూస్ ఆన్ ఎయిర్ శీర్షికలు' },
+    lede: { en: 'The central government’s broadcaster, Akashvani. Headlines are its own words. We keep every one that names Andhra Pradesh or a place in it, whatever the subject.', te: 'ఇది కేంద్ర ప్రభుత్వ ప్రసార సంస్థ, ఆకాశవాణి. శీర్షికలు వారి మాటలే, ఆంగ్లంలో ఉంటాయి. ఆంధ్రప్రదేశ్ పేరు, లేదా ఇక్కడి ఊరి పేరు ఉన్న ప్రతి శీర్షికనూ, విషయం ఏదైనా, ఉంచుతాం.' },
+    lines: NEWS_DATA.air.items.slice(0, AIR_OPEN).map((n): Line => { const dd = paperDay(n.date); return { text: { en: `${dd.en}: ${n.title}`, te: `${dd.te}: ${n.title}` }, href: n.url, external: true } }),
+  })
   out.push({
     heading: { en: 'The newest items', te: 'తాజా అంశాలు' },
     stories: full.map((it) => { const st = leadStory(it), pl = placeOf(it); return { ...st, kicker: { en: `${st.kicker!.en} · ${pl.en}`, te: `${st.kicker!.te} · ${pl.te}` } } }),
   })
   if (rest.length) out.push({
     heading: { en: 'Earlier items', te: 'ఇంతకు ముందు అంశాలు' },
-    lede: { en: 'Each is also printed in full on its district paper.', te: 'ప్రతిదీ దాని జిల్లా పత్రికలోనూ పూర్తిగా ఉంది.' },
-    lines: rest.map((it) => { const pl = placeOf(it), dd = paperDay(it.date); return { text: { en: `${dd.en}, ${pl.en}: ${it.head_en}`, te: `${dd.te}, ${pl.te}: ${it.head_te}` }, href: P('paper', it.d[0]) } }),
+    lede: { en: 'A district’s item is also printed in full on its district paper.', te: 'జిల్లా అంశం దాని జిల్లా పత్రికలోనూ పూర్తిగా ఉంది.' },
+    lines: rest.map((it) => { const pl = placeOf(it), dd = paperDay(it.date); return { text: { en: `${dd.en}, ${pl.en}: ${it.head_en}`, te: `${dd.te}, ${pl.te}: ${it.head_te}` }, ...(it.d.length && !it.all ? { href: P('paper', it.d[0]) } : { href: it.url, external: true }) } }),
   })
   out.push({
     heading: { en: 'Every district paper', te: 'ప్రతి జిల్లా పత్రిక' },
@@ -627,8 +649,98 @@ function reportExtraLines(key: string): Line[] {
   return lines
 }
 
+/* The satellite pictures (components/space-compare.tsx): the first and the newest picture of a place, and our words. */
+type SpaceNote = { slug: string; project: number; name: Bi; where: Bi; then: Bi; now: Bi; ask?: Bi }
+const SPACE_NOTES = (spaceNotesRaw as unknown as { sites: SpaceNote[] }).sites
+const SPACE_PICS = (spaceRaw as unknown as { sites: Record<string, { pictures: { date: string; file: string }[] }> }).sites
+const SPACE_CREDIT: Bi = {
+  en: 'Contains modified Copernicus Sentinel data, 2017 to 2026. The words are our own reading of the pictures.',
+  te: 'కోపర్నికస్ సెంటినెల్ డేటా ఆధారంగా, 2017 నుంచి 2026. మాటలు చిత్రాలపై మా పరిశీలన.',
+}
+function spaceSection(slug: string, heading?: Bi, more?: Line): Section | null {
+  const n = SPACE_NOTES.find((x) => x.slug === slug), pics = SPACE_PICS[slug]?.pictures
+  if (!n || !pics?.length) return null
+  const a = pics[0], b = pics[pics.length - 1]
+  const alt = (d: string): Bi => ({ en: `${n.name.en} from space, ${dateLong(d)}`, te: `${n.name.te}, అంతరిక్షం నుంచి, ${dateTe(d)}` })
+  return {
+    heading: heading ?? n.name, lede: n.where,
+    pictures: [a, b].map((x) => ({ src: `/space/${x.file}`, alt: alt(x.date) })),
+    lines: [
+      { text: { en: `${dateLong(a.date)}: ${n.then.en}`, te: `${dateTe(a.date)}: ${n.then.te}` } },
+      { text: { en: `${dateLong(b.date)}: ${n.now.en}`, te: `${dateTe(b.date)}: ${n.now.te}` } },
+      ...(n.ask ? [{ text: n.ask }] : []), ...(more ? [more] : []),
+    ],
+    note: SPACE_CREDIT,
+  }
+}
+
+/* The World Bank report (pages/LenderReport.tsx): the same parts in the same order, every figure with its paper. */
+type LMoney = { what: Bi; value: Bi; page: number; note?: Bi }
+const LENDER = lenderRaw as unknown as {
+  papers: { id: string; title: string; publisher: string; date: string; url: string }[]
+  programmes: { key: string; paper: string; project: string; short: Bi; about: Bi; ran: Bi; rating: { value: Bi; what: Bi }; answer: Bi; money: LMoney[]
+    results: { what: Bi; before?: Bi; target: Bi | null; reached: Bi }[]; reasons_title?: Bi; reasons?: { text: Bi }[]; note?: Bi }[]
+  accounts: { paper: string; covers: Bi; flow: LMoney[]; all: { value: Bi; paid: Bi }; contracts: { rows: { what: Bi; company: string; value: string; paid: string }[] }[] }
+  not_found: Bi[]
+}
+const lenderPaper = (id: string): Line => { const p = LENDER.papers.find((x) => x.id === id)!; return { text: { en: `Paper: ${p.publisher}. ${p.title}, ${dateLong(p.date)}`, te: `పత్రం: ${p.publisher}. ${p.title}, ${dateTe(p.date)}` }, href: p.url, external: true } }
+const moneyLine = (m: LMoney): Line => ({ text: { en: `${m.what.en}: ${m.value.en}.${m.note ? ` ${m.note.en}` : ''}`, te: `${m.what.te}: ${m.value.te}.${m.note ? ` ${m.note.te}` : ''}` } })
+function accountsSection(): Section {
+  const a = LENDER.accounts
+  return {
+    heading: { en: 'Amaravati’s audited accounts, contract by contract', te: 'అమరావతి ఆడిట్ లెక్కలు, కాంట్రాక్టు వారీగా' }, lede: a.covers,
+    lines: [...a.flow.map(moneyLine),
+      { text: { en: `All contracts, as printed: ${a.all.value.en} signed, ${a.all.paid.en} paid by 31 March 2026.`, te: `అన్ని కాంట్రాక్టులు, ముద్రించినట్టే: ఒప్పుకున్నది ${a.all.value.te}, 31 మార్చి 2026 నాటికి చెల్లించింది ${a.all.paid.te}.` } },
+      lenderPaper(a.paper)],
+    table: {
+      head: [{ en: 'Work', te: 'పని' }, { en: 'Company', te: 'కంపెనీ' }, { en: 'Contract, ₹ crore', te: 'కాంట్రాక్టు, ₹ కోట్లు' }, { en: 'Paid by 31 March 2026, ₹ crore', te: '31 మార్చి 2026 నాటికి చెల్లించింది, ₹ కోట్లు' }],
+      rows: a.contracts.flatMap((c) => c.rows.map((x) => [x.what, same(x.company), same(x.value), same(x.paid)])),
+    },
+  }
+}
+function lenderSections(): Section[] {
+  return [
+    ...LENDER.programmes.map((p): Section => ({
+      heading: p.short, lede: { en: `${p.about.en} ${p.ran.en}`, te: `${p.about.te} ${p.ran.te}` },
+      lines: [
+        { text: p.answer },
+        { text: { en: `Rating: ${p.rating.value.en}. ${p.rating.what.en}.`, te: `రేటింగ్: ${p.rating.value.te}. ${p.rating.what.te}.` } },
+        ...p.money.map(moneyLine),
+        ...p.results.map((x): Line => ({ text: {
+          en: `${x.what.en}: ${x.before ? `${x.before.en} before; ` : ''}${x.target ? `target ${x.target.en}; ` : ''}reached ${x.reached.en}.`,
+          te: `${x.what.te}: ${x.before ? `ముందు ${x.before.te}; ` : ''}${x.target ? `లక్ష్యం ${x.target.te}; ` : ''}జరిగింది ${x.reached.te}.` } })),
+        ...(p.reasons ?? []).map((x): Line => ({ text: { en: `${p.reasons_title!.en}: ${x.text.en}`, te: `${p.reasons_title!.te}: ${x.text.te}` } })),
+        ...(p.note ? [{ text: p.note }] : []),
+        lenderPaper(p.paper),
+      ],
+    })),
+    accountsSection(),
+    { heading: { en: 'What we could not find', te: 'మాకు దొరకనివి' }, lines: LENDER.not_found.map((text) => ({ text })) },
+  ]
+}
+
 function reportPage(r: ReportEntry): PageOut {
-  const s = summits.find((x) => x.key === r.summit)
+  const lastmod = [r.published, r.checked].filter((d) => d <= TODAY).sort().pop() ?? TODAY
+  const trail = [{ name: PAGE_WORDS.reports.title, path: P('reports') }]
+  const ld = [{ '@type': 'Report', name: r.title.en, url: ORIGIN + P('report', r.slug), about: 'Andhra Pradesh, India', datePublished: r.published, dateModified: r.checked, inLanguage: ['en', 'te'] }]
+  if (r.kind === 'space') return {
+    card: { kind: 'place', tag: { en: 'Report', te: 'నివేదిక' }, title: r.title,
+      line: { en: 'Slide between two winters and see what changed on the ground.', te: 'రెండు చలికాలాల మధ్య జరిపి, నేల మీద ఏం మారిందో చూడండి.' },
+      source: { en: 'Copernicus Sentinel-2 satellite pictures, dated', te: 'కోపర్నికస్ సెంటినెల్-2 ఉపగ్రహ చిత్రాలు, తేదీలతో' } },
+    note: r.missing, path: P('report', r.slug), title: r.title, description: r.meta, ld, trail, lastmod,
+    lines: [{ text: r.description }],
+    sections: SPACE_NOTES.map((n) => spaceSection(n.slug, undefined, { text: { en: `What the papers say about ${n.name.en}`, te: `${n.name.te} గురించి పత్రాలు ఏం చెబుతున్నాయి` }, href: P('project', String(n.project)) })).filter((x): x is Section => !!x),
+  }
+  if (r.kind === 'lenders') return {
+    card: { kind: 'place', tag: { en: 'Report', te: 'నివేదిక' }, title: r.title,
+      line: { en: `${r.card[0].amount.en} ${r.card[0].what.en}.`, te: `${r.card[0].amount.te} ${r.card[0].what.te}.` },
+      source: { en: 'The World Bank’s own papers, each one linked', te: 'ప్రపంచ బ్యాంకు సొంత పత్రాలు, ప్రతిదీ లింక్‌తో' } },
+    note: r.missing, path: P('report', r.slug), title: r.title, description: r.meta, ld, trail, lastmod,
+    lines: [{ text: r.description }, ...r.card.map((f): Line => ({ text: { en: `${f.amount.en} ${f.what.en}`, te: `${f.amount.te} ${f.what.te}` } }))],
+    sections: lenderSections(),
+  }
+  const key = r.summit!
+  const s = summits.find((x) => x.key === key)
   return {
     card: { kind: 'place', tag: { en: 'Report', te: 'నివేదిక' }, title: r.title,
       line: { en: `${r.card[0].amount.en}: ${r.card[0].what.en}. A promise, not money spent.`, te: `${r.card[0].amount.te}: ${r.card[0].what.te}. హామీ మాత్రమే, ఖర్చు కాదు.` },
@@ -637,14 +749,13 @@ function reportPage(r: ReportEntry): PageOut {
     path: P('report', r.slug),
     title: r.title,
     description: r.meta,
-    ld: [{ '@type': 'Report', name: r.title.en, url: ORIGIN + P('report', r.slug), about: 'Andhra Pradesh, India', datePublished: r.published, dateModified: r.checked, inLanguage: ['en', 'te'] }],
+    ld,
     lines: [
       ...r.card.map((f): Line => ({ text: { en: `${f.amount.en}: ${f.what.en}`, te: `${f.amount.te}: ${f.what.te}` } })),
-      ...summitReportLines(r.summit), ...reportExtraLines(r.summit),
+      ...summitReportLines(key), ...reportExtraLines(key),
       ...(s ? [{ text: summitTitle(s), href: P('summit', s.key) }] : []),
     ],
-    trail: [{ name: PAGE_WORDS.reports.title, path: P('reports') }],
-    lastmod: [r.published, r.checked].filter((d) => d <= TODAY).sort().pop() ?? TODAY,
+    trail, lastmod,
   }
 }
 
@@ -769,11 +880,11 @@ export function allPages(): PageOut[] {
     withLd(staticPage('money', [...debtLines(), ...incomeLines(), ...outsideBudgetLines(), ...moneyLinks]), moneyDatasets.money),
     withLd(staticPage('money-departments', [...departmentLines(), { text: { en: 'Debt, income and interest', te: 'అప్పు, ఆదాయం, వడ్డీ' }, href: P('money') }]), moneyDatasets['money-departments']),
     staticPage('money-states', [...statesLines(), { text: { en: 'Debt, income and interest', te: 'అప్పు, ఆదాయం, వడ్డీ' }, href: P('money') }]),
-    withLd(staticPage('state-facts', rbiFactLines()), moneyDatasets['state-facts']),
+    withLd(staticPage('state-facts', [{ text: NEWER_EDITION }, ...rbiFactLines()]), moneyDatasets['state-facts']),
     staticPage('investments', [...REPORTS.map((r): Line => ({ text: r.title, href: P('report', r.slug) })), ...summits.map((s): Line => ({ text: summitTitle(s), href: P('summit', s.key) }))]),
     staticPage('reports', REPORTS.flatMap((r): Line[] => [{ text: r.title, href: P('report', r.slug) }, { text: r.description }, ...r.card.map((f): Line => ({ text: { en: `${f.amount.en}: ${f.what.en}`, te: `${f.amount.te}: ${f.what.te}` } })), { text: r.missing }])), staticPage('governments', [...periodLines(), ...moneyLinks.slice(2), { text: { en: 'Debt, income and interest', te: 'అప్పు, ఆదాయం, వడ్డీ' }, href: P('money') }]),
     staticPage('claims', clinks),
-    { ...staticPage('news', [{ text: { en: `${NEWS_DATA.items.length} items from the ${districts.length} district papers. ${HW.from_en} to ${HW.to_en}, newest first. Each has its own date and source.`, te: `${districts.length} జిల్లా పత్రికల నుంచి ${NEWS_DATA.items.length} అంశాలు. ${HW.from_te} నుంచి ${HW.to_te} వరకు, తాజావి ముందు. ప్రతిదానికీ దాని తేదీ, మూలం ఉన్నాయి.` } }]),
+    { ...staticPage('news', [{ text: { en: `${NEWS_DATA.items.length} items: the ${districts.length} district papers and the whole state. ${HW.from_en} to ${HW.to_en}, newest first. Each has its own date and source.`, te: `${districts.length} జిల్లా పత్రికలు, రాష్ట్రమంతటి నుంచి ${NEWS_DATA.items.length} అంశాలు. ${HW.from_te} నుంచి ${HW.to_te} వరకు, తాజావి ముందు. ప్రతిదానికీ దాని తేదీ, మూలం ఉన్నాయి.` } }]),
       notice: EDITION.status === 'draft' ? { en: 'A person has not yet checked these items line by line. Every item names its official source.', te: 'ఈ అంశాలను ఇంకా ఒక వ్యక్తి లైన్ లైన్‌గా సరిచూడలేదు. ప్రతి అంశం తన అధికారిక మూలాన్ని చూపుతుంది.' } : undefined,
       sections: newsSections(), lastmod: HW.to <= TODAY ? HW.to : TODAY },
     staticPage('papers', paperLinks), staticPage('tenders'), staticPage('updates'), staticPage('helplines'), staticPage('words'),

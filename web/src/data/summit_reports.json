@@ -1,7 +1,7 @@
 {
  "_about": "What was reported about one investment summit, report by report, before the state publishes its own paper. Every figure here is copied as printed, with the report, its date, who it names as the speaker, and a short quote. Nothing is added up or worked out. scripts/test_summit_reports.mjs holds every entry to these rules. When the state publishes its own total, the summit's own record (backend/seed/summits_seed.json) changes to it and this file stays as the record of what was reported first.",
  "ps2026": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-21",
   "headline": {
    "en": "The Chief Minister told reporters that 109 MoUs worth ₹9,02,434 crore were signed at the summit on 12 and 13 November. With 194 MoUs from regional meetings in October, he put the total at 303 MoUs worth ₹9,88,957 crore. These are promises, not money spent, and no state paper has published them yet.",
    "te": "నవంబర్ 12, 13 తేదీల్లో జరిగిన సదస్సులో ₹9,02,434 కోట్ల విలువైన 109 ఎంఓయూలు జరిగాయని ముఖ్యమంత్రి విలేకరులకు చెప్పారు. అక్టోబర్‌లో జరిగిన ప్రాంతీయ సమావేశాల 194 ఎంఓయూలతో కలిపి మొత్తం 303 ఎంఓయూలు, ₹9,88,957 కోట్లు అని ఆయన చెప్పారు. ఇవి హామీలు, ఖర్చు చేసిన డబ్బు కాదు. ఏ రాష్ట్ర పత్రంలోనూ ఇవి ఇంకా ప్రచురించలేదు."
@@ -495,6 +495,30 @@
      "te": "మంగళవారం నవంబర్ 10 మంత్రివర్గ సమావేశంపై విలేకరి"
     },
     "quote": "M/s Epack Data Centre Solutions Pvt Ltd secured the approval to set up a manufacturing unit"
+   },
+   {
+    "id": "sf_sipb25",
+    "outlet": "The South First",
+    "date": "2026-12-18",
+    "kind": "press",
+    "url": "https://thesouthfirst.com/andhrapradesh/andhra-investment-promotion-board-approves-19-projects-naidu-orders-continuous-monitoring/",
+    "speaker": {
+     "en": "The reporter, on the State Investment Promotion Board meeting of 18 December",
+     "te": "డిసెంబర్ 18 రాష్ట్ర పెట్టుబడుల ప్రోత్సాహక మండలి సమావేశంపై విలేకరి"
+    },
+    "quote": "Andhra Investment Promotion Board approves 19 projects; Naidu orders continuous monitoring"
+   },
+   {
+    "id": "uni_sipb25",
+    "outlet": "UNI",
+    "date": "2026-12-18",
+    "kind": "press",
+    "url": "https://www.uniindia.com/south-india/project-approvals-ap-sipb/281567",
+    "speaker": {
+     "en": "The reporter, on the State Investment Promotion Board meeting of 18 December",
+     "te": "డిసెంబర్ 18 రాష్ట్ర పెట్టుబడుల ప్రోత్సాహక మండలి సమావేశంపై విలేకరి"
+    },
+    "quote": "AP: SIPB approves 19 projects worth Rs 1,20,826 Crore"
    }
   ],
   "figures": [
@@ -2268,6 +2292,10 @@
   ],
   "pipeline_notes": [
    {
+    "en": "The state investment board has met twice since the summit, the papers report. On 24 November it cleared proposals worth ₹88,392 crore, and on 18 December 19 projects worth ₹1,20,826 crore with 7,926 direct jobs. Of the second figure, ₹1,03,018 crore is one data centre plan in Anakapalli. The reports do not say which of these were among the summit’s MoUs.",
+    "te": "సదస్సు తర్వాత రాష్ట్ర పెట్టుబడుల మండలి రెండుసార్లు సమావేశమైందని పత్రికలు రాశాయి. నవంబర్ 24న ₹88,392 కోట్ల ప్రతిపాదనలకు, డిసెంబర్ 18న 7,926 ప్రత్యక్ష ఉద్యోగాలు వచ్చే ₹1,20,826 కోట్ల 19 ప్రాజెక్టులకు ఆమోదం తెలిపింది. రెండో అంకెలో ₹1,03,018 కోట్లు అనకాపల్లిలోని ఒక్క డేటా సెంటర్ ప్రణాళికవే. వీటిలో ఏవి సదస్సు ఎంఓయూల్లో ఉన్నాయో నివేదికలు చెప్పలేదు."
+   },
+   {
     "en": "The same number, 303, is both this summit's MoU count and the count of projects grounded or getting there since June 2024. None of the reports says whether that is a coincidence.",
     "te": "303 అనే అదే సంఖ్య ఈ సదస్సు ఎంఓయూల లెక్క, 2024 జూన్ నుంచి పని మొదలైన లేదా మొదలవుతున్న ప్రాజెక్టుల లెక్క కూడా. అది యాదృచ్ఛికమో కాదో ఏ నివేదికా చెప్పలేదు."
    },
@@ -2295,8 +2323,8 @@
    }
   ],
   "official_check": {
-   "en": "Checked on 1 December 2026: the two Press Information Bureau releases from the summit (12 and 13 November) give no summit total, and no state paper with the total, a list of the MoUs, or the decisions of the investment board (24 November) or the Cabinet (10 and 27 November) has been found. The Hans India of 25 November says the government did not release the board's decisions because the election code for local body polls is in force. Every summit figure on this page is therefore a news report, and is marked so.",
-   "te": "2026 డిసెంబర్ 1న సరిచూశాం: సదస్సు నుంచి వచ్చిన రెండు ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో ప్రకటనలు (నవంబర్ 12, 13) సదస్సు మొత్తం ఇవ్వలేదు; మొత్తం, ఎంఓయూల జాబితా, పెట్టుబడుల మండలి (నవంబర్ 24) లేదా మంత్రివర్గం (నవంబర్ 10, 27) నిర్ణయాలు ఉన్న రాష్ట్ర పత్రం దొరకలేదు. స్థానిక సంస్థల ఎన్నికల నియమావళి అమల్లో ఉన్నందున మండలి నిర్ణయాలను ప్రభుత్వం విడుదల చేయలేదని నవంబర్ 25 నాటి ద హన్స్ ఇండియా పేర్కొంది. అందుకే ఈ పేజీలోని సదస్సు అంకెలన్నీ వార్తా నివేదికలవి, అలాగే గుర్తించాం."
+   "en": "Checked on 1 December 2026 and searched for again on 21 December: the two Press Information Bureau releases from the summit (12 and 13 November) give no summit total, and no state paper with the total, a list of the MoUs, or the decisions of the investment board (24 November and 18 December) or the Cabinet (10 and 27 November) has been found. The Hans India of 25 November says the government did not release the board's decisions because the election code for local body polls is in force. Every summit figure on this page is therefore a news report, and is marked so.",
+   "te": "2026 డిసెంబర్ 1న సరిచూశాం, డిసెంబర్ 21న మళ్లీ వెతికాం: సదస్సు నుంచి వచ్చిన రెండు ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో ప్రకటనలు (నవంబర్ 12, 13) సదస్సు మొత్తం ఇవ్వలేదు; మొత్తం, ఎంఓయూల జాబితా, పెట్టుబడుల మండలి (నవంబర్ 24, డిసెంబర్ 18) లేదా మంత్రివర్గం (నవంబర్ 10, 27) నిర్ణయాలు ఉన్న రాష్ట్ర పత్రం దొరకలేదు. స్థానిక సంస్థల ఎన్నికల నియమావళి అమల్లో ఉన్నందున మండలి నిర్ణయాలను ప్రభుత్వం విడుదల చేయలేదని నవంబర్ 25 నాటి ద హన్స్ ఇండియా పేర్కొంది. అందుకే ఈ పేజీలోని సదస్సు అంకెలన్నీ వార్తా నివేదికలవి, అలాగే గుర్తించాం."
   },
   "sectors": [
    {

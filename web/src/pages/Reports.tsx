@@ -41,7 +41,7 @@ export default function ReportsHub() {
 export function ReportPage({ slug }: { slug: string }) {
   const { lang, tr } = useLang()
   const r = reportBySlug.get(slug)
-  const x = r ? summitReport(r.summit) : null
+  const x = r?.summit ? summitReport(r.summit) : null
   useTitle(r ? r.title : null, lang)
   if (!r || !x) {
     return (

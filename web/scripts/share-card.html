@@ -51,7 +51,9 @@ body.te #big{line-height:1.5}
 /* the place card */
 #place{position:absolute;left:64px;right:64px;top:112px;height:394px;display:flex;flex-direction:column;justify-content:center;gap:26px}
 #pt{flex:none;height:290px;display:flex;align-items:flex-end;overflow:hidden;padding-bottom:.14em;font-weight:700;letter-spacing:-.03em;line-height:1.05;text-wrap:balance}
-body.te #pt{line-height:1.3}
+body.te #pt{line-height:1.3;padding-top:.2em}
+/* Telugu vowel signs stand above the line: the space on top keeps them from being shaved by the box */
+#pt .t{width:100%}
 #pl{font-size:38px;line-height:1.3;color:#3F3F48;flex:none}
 </style>
 </head>
@@ -102,12 +104,18 @@ function fit(el, max, min, css = {}) {
   el.removeAttribute('style')   // nothing from the picture drawn before may carry over
   Object.assign(el.style, css)
   el.style.fontSize = s + 'px'
-  const over = () => el.scrollHeight > el.clientHeight + Math.max(3, s * 0.08) || el.scrollWidth > el.clientWidth + 6
+  // #pt stands its words on the bottom edge, so words that do not fit run out at the TOP, and scrollHeight does not count
+  // what is above a box. Its words are in a block of their own (.t), and that block is measured instead. Until December
+  // 2026 it was not, and two cards in five of that kind went out with the first line of the headline cut off.
+  const words = el.querySelector(':scope > .t')
+  const room = () => { const c = getComputedStyle(el); return el.clientHeight - parseFloat(c.paddingBottom) - parseFloat(c.paddingTop) }
+  const over = () => (words ? words.offsetHeight > room() + 2 || words.scrollWidth > el.clientWidth + 6 : el.scrollHeight > el.clientHeight + Math.max(3, s * 0.08) || el.scrollWidth > el.clientWidth + 6)
   while (over() && s > min) { s -= 2; el.style.fontSize = s + 'px' }
   if (!over()) return true
   const lh = parseFloat(getComputedStyle(el).lineHeight)
-  const lines = Math.max(1, Math.floor(el.clientHeight / lh))
-  el.style.display = '-webkit-box'; el.style.webkitBoxOrient = 'vertical'; el.style.webkitLineClamp = String(lines)
+  const lines = Math.max(1, Math.floor((words ? room() : el.clientHeight) / lh)), box = words ?? el
+  box.style.display = '-webkit-box'; box.style.webkitBoxOrient = 'vertical'; box.style.webkitLineClamp = String(lines)
+  if (words) words.style.overflow = 'hidden'
   return false
 }
 
@@ -123,7 +131,7 @@ window.draw = function (spec, poster) {
   $('place').hidden = spec.kind !== 'place'
   const ok = []
   if (spec.kind === 'place') {
-    $('pt').textContent = spec.title
+    $('pt').innerHTML = `<div class="t">${esc(spec.title)}</div>`
     $('pl').textContent = spec.line
     ok.push(fit($('pt'), 92, 36))
   } else {

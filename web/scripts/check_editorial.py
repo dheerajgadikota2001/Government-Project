@@ -3,8 +3,10 @@
 A lead story is written by a person (or drafted by an agent and read by a person), so this
 script does not judge the writing. It checks the things a reader must be able to trust:
 
-1. Every story points at an item we actually gathered for that district (its url), in
-   ../backend/seed/district_happenings_seed.json.
+1. Every story points at an item we actually gathered for that district (its url): in
+   ../backend/seed/district_happenings_seed.json, or in ../backend/seed/news_on_air.json when the
+   broadcaster's headline names a place in it. State-wide stories (editorial/state.json) point at a
+   News On AIR item or at a paper listed in data-inputs/state_sources.json, and always keep their text.
 2. The quote is really in that item's text, or in the official text named by quote_file, kept
    under editorial/sources/ (scripts/fetch_quote_sources.py). The 25 October stories whose
    source is a PIB release are the one exception: PIB now refuses automated reads, so their
@@ -12,7 +14,8 @@ script does not judge the writing. It checks the things a reader must be able to
    gathering's copy of the release, and editorial/verified_before.json records each quote's
    fingerprint. A story listed there passes only while its url and quote are unchanged.
 3. Every number in the headline, body and meaning lines appears in the quote, the item title
-   or the item date. No number of our own making gets through: no sums, differences, shares.
+   or the item date (for one row of a table: also over the table's own columns). No number of our own
+   making gets through: no sums, differences, shares.
 4. No party names, no politicians' names, no em dash, en dash or double dash.
 5. A Telugu name that ends in a virama gets a ZWNJ before the suffix "లో" (warning only).
 
@@ -32,6 +35,9 @@ POOL = ED / 'pool'
 SOURCES = ED / 'sources'
 BEFORE = ED / 'verified_before.json'
 SEED = SITE.parent / 'backend' / 'seed' / 'district_happenings_seed.json'
+AIR = SITE.parent / 'backend' / 'seed' / 'news_on_air.json'
+STATE_SOURCES = SITE / 'data-inputs' / 'state_sources.json'
+STATE = 'Andhra Pradesh'     # the district field of editorial/state.json
 # The October gathering's raw folder, if an unpacked copy is on disk. Read only as a last resort.
 GATHER = Path(os.environ.get('AP_GATHER', SITE.parent / 'gather/district_happenings'))
 RAW = GATHER / 'raw'
@@ -113,6 +119,8 @@ def check(slug: str, by_url: dict, before: dict) -> tuple[list[str], list[str]]:
         hay = ' '.join(norm(x.get('title', '') + ' ' + (x.get('summary') or '') + ' '
                             + ((x.get('meta') or {}).get('listing_description') or '')) for x in srcs)
         q = st.get('quote', '')
+        if district == STATE and not st.get('quote_file'):
+            errs.append(f'{tag}: a state-wide story keeps its official text; quote_file is missing')
         if norm(q) not in hay and st.get('quote_file'):
             text = source_text(st['quote_file'])
             if text is not None:
@@ -126,6 +134,11 @@ def check(slug: str, by_url: dict, before: dict) -> tuple[list[str], list[str]]:
         allowed = nums(q) | nums(st.get('date', ''))
         for x in srcs:
             allowed |= nums(x.get('title', '')) | nums(x.get('date', ''))
+            # A quote that is one row of a table may name the years printed over its columns, and only where the row's
+            # own numbers are the ones this reader stored for this district from that table.
+            head = (x.get('meta') or {}).get('table_head')
+            if head and nums(q) <= nums(x.get('summary') or ''):
+                allowed |= nums(' '.join(head))
         allowed |= {str(int(x)) for x in (st.get('date') or '0-0-0').split('-') if x.isdigit()}
         for k in TEXT_FIELDS:
             v = st.get(k) or ''
@@ -148,11 +161,21 @@ def check(slug: str, by_url: dict, before: dict) -> tuple[list[str], list[str]]:
     return errs, warns
 
 
-def main() -> int:
-    items = json.loads(SEED.read_text(encoding='utf-8'))['rows']
+def gathered() -> dict:
+    """(district, url) -> the items gathered there. The one list of what a story may point at."""
     by_url: dict = {}
-    for i in items:
+    for i in json.loads(SEED.read_text(encoding='utf-8'))['rows']:
         by_url.setdefault((i['district'], i['url']), []).append(i)
+    for i in json.loads(AIR.read_text(encoding='utf-8'))['items']:
+        for d in [*i['districts'], STATE]:
+            by_url.setdefault((d, i['url']), []).append({'title': i['title'], 'date': i['date']})
+    for i in json.loads(STATE_SOURCES.read_text(encoding='utf-8'))['items']:
+        by_url.setdefault((STATE, i['url']), []).append({'title': i['title'], 'date': i['date']})
+    return by_url
+
+
+def main() -> int:
+    by_url = gathered()
     before = json.loads(BEFORE.read_text())['quotes'] if BEFORE.exists() else {}
     # Every district has a pool file; editorial/ also holds standard.json and verified_before.json.
     slugs = sys.argv[1:] or sorted(p.stem for p in POOL.glob('*.json'))

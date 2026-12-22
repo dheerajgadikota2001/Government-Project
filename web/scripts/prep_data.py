@@ -249,9 +249,18 @@ water = {
     ],
 }
 
-# Newspaper reports, the first ten read on 17 October 2026 and p11 on 1 December 2026. Summaries are ours, in
+# Newspaper reports: the first ten read on 17 October 2026, p11 on 1 December, p12 and p13 on 21 December. Summaries are ours, in
 # plain words. Their figures are claims: they never feed a government figure. Newest first.
 press = [
+    {'id': 'p12', 'paper': 'The Hans India', 'date': '2026-12-19',
+     'url': 'https://www.thehansindia.com/andhra-pradesh/polavaram-project-works-will-be-completed-by-may-asserts-nimmala-1153201',
+     'summary': 'The state’s Water Resources Minister said the works would be finished by the end of May 2027, the paper reports. He put civil works at about 90%, Gap-1 of the main dam at 55% and Gap-2 at 58%. He said 61 of 75 pending resettlement colonies are complete, and 22,402 of 35,037 first-phase families have moved.',
+     'figures': [{'kind': 'deadline', 'label': 'Completion', 'target': '2027-05', 'prec': 'month'}]},
+    {'id': 'p13', 'paper': 'IANS, via NewKerala', 'date': '2026-12-09',
+     'url': 'https://www.newkerala.com/news/a/chandrababu-naidu-asks-officials-complete-polavaram-project-april-814.htm',
+     'summary': 'Officials told a review that first-phase civil works stood at 90.3%, land acquisition at 96.7% and resettlement at 93.1%, the news agency reports. The state’s Chief Minister asked for all works to be finished by April 2027. An October report in this list gave resettlement as 51.9%. Neither report explains the difference.',
+     'figures': [{'kind': 'progress', 'label': 'First-phase civil works, December 2026', 'pct': 90.3, 'date': '2026-12'},
+                 {'kind': 'deadline', 'label': 'All works, as asked in December 2026', 'target': '2027-04', 'prec': 'month'}]},
     {'id': 'p11', 'paper': 'M9 News', 'date': '2026-11-22',
      'url': 'https://www.m9.news/politics/polavaram-project-june-2027-completion/',
      'summary': 'Gap-1 of the main dam is 584 metres long, with about 6 of 12.83 lakh cubic metres of work left; Gap-2 is nearly 1.7 km long, with nearly 33 of 61.52 lakh cubic metres left, the site reports. The Gap-2 clay reach designs have in-principle approval, and final clearance from the Central Water Commission was expected by the end of November. We found no report of that clearance by 1 December.',
@@ -335,6 +344,8 @@ POL_TE = {
     # newspaper figures
     'Physical progress, September 2026': 'భౌతిక పురోగతి, 2026 సెప్టెంబర్',
     'Gap II embankments': 'గ్యాప్ II కట్టలు',
+    'First-phase civil works, December 2026': 'మొదటి దశ సివిల్ పనులు, 2026 డిసెంబర్',
+    'All works, as asked in December 2026': 'పనులన్నీ, 2026 డిసెంబర్‌లో కోరినట్లు',
     'First phase, dedicated to the nation': 'మొదటి దశ, జాతికి అంకితం',
     'Works complete, as the Chief Minister put it in July 2026': 'పూర్తయిన పనులు, 2026 జూలైలో ముఖ్యమంత్రి చెప్పినట్లు',
     'Completion': 'పూర్తి',
@@ -346,6 +357,8 @@ POL_TE = {
     'Complete, as reported in November 2019': 'పూర్తయినది, 2019 నవంబర్‌లో రాసినట్లు',
 }
 PRESS_TE = {
+    'p12': 'పనులు 2027 మే నెలాఖరుకు పూర్తవుతాయని రాష్ట్ర జలవనరుల మంత్రి చెప్పారని పత్రిక రాసింది. సివిల్ పనులు సుమారు 90%, ప్రధాన డ్యామ్ గ్యాప్-1 పనులు 55%, గ్యాప్-2 పనులు 58% అయ్యాయని ఆయన చెప్పారు. పెండింగ్‌లో ఉన్న 75 పునరావాస కాలనీల్లో 61 పూర్తయ్యాయని, మొదటి దశలోని 35,037 కుటుంబాల్లో 22,402 తరలాయని చెప్పారు.',
+    'p13': 'మొదటి దశ సివిల్ పనులు 90.3%, భూసేకరణ 96.7%, పునరావాసం 93.1% అయ్యాయని సమీక్షలో అధికారులు చెప్పారని వార్తా సంస్థ రాసింది. పనులన్నీ 2027 ఏప్రిల్ నాటికి పూర్తి చేయాలని రాష్ట్ర ముఖ్యమంత్రి కోరారు. ఈ జాబితాలోని అక్టోబర్ వార్త పునరావాసం 51.9% అని చెప్పింది. తేడా ఎందుకో ఏ వార్తా వివరించలేదు.',
     'p11': 'ప్రధాన డ్యామ్ గ్యాప్-1 పొడవు 584 మీటర్లు; 12.83 లక్షల క్యూబిక్ మీటర్ల పనిలో సుమారు 6 మిగిలి ఉంది. గ్యాప్-2 పొడవు దాదాపు 1.7 కి.మీ.; 61.52 లక్షల క్యూబిక్ మీటర్లలో దాదాపు 33 మిగిలి ఉంది అని ఆ సైట్ రాసింది. గ్యాప్-2 క్లే రీచ్ డిజైన్లకు సూత్రప్రాయ ఆమోదం వచ్చింది; కేంద్ర జల సంఘం తుది అనుమతి నవంబర్ చివరికి వస్తుందని ఆశించారు. డిసెంబర్ 1 నాటికి ఆ అనుమతి వచ్చినట్లు ఏ నివేదికా మాకు కనిపించలేదు.',
     'p1': 'కేంద్ర జలశక్తి మంత్రిత్వ శాఖలో అక్టోబర్ 12 సమీక్ష కోసం చేసిన ప్రెజెంటేషన్, 2026 సెప్టెంబర్ నాటికి భౌతిక పురోగతి 90.1%, భూసేకరణ 95.6%, పునరావాసం 51.9% అని చూపిందని ఆ పత్రిక రాసింది. ది న్యూ ఇండియన్ ఎక్స్‌ప్రెస్‌ను ఆధారంగా పేర్కొంది.',
     'p2': 'నలుగురు అంతర్జాతీయ నిపుణులు ఎర్త్ కమ్ రాక్ ఫిల్ (మట్టి, రాళ్ల) డ్యామ్ పనులను పరిశీలించారని పత్రిక రాసింది. అక్టోబర్ 17 వరకు వారు పనులను పర్యవేక్షించాల్సి ఉంది.',
@@ -395,7 +408,7 @@ polavaram = {
     'money': money,
     'water': water,
     'press': press,
-    'press_read_on': '2026-12-01',
+    'press_read_on': '2026-12-21',
 }
 dump('polavaram', polavaram)
 
@@ -499,11 +512,13 @@ dump('meta', meta)
 #  2. lists that name private people (merit, selection, application, seniority
 #     and accreditation lists). The notices about the same posts stay.
 # Titles only were read to decide this; no PDF was opened.
-ROLL = re.compile(r'(-?\bAC\b[\s-]*(PART)?[\s-]*\d+)|(\bPart\s*-?\s*\d+)|(\bP\.?\s?S\.?\s*No\.?\s*\d+)|electoral|voter|polling|draft roll|final roll|special intensive|no\s*mapping', re.I)
+ROLL = re.compile(r'(-?\bAC\b[\s-]*(PART)?[\s-]*\d+)|(\bPart\s*-?\s*\d+)|(\bP\.?\s?S\.?\s*No\.?\s*\d+)|electoral|voter|polling|draft roll|final roll|special intensive|no\s*mapping|^\s*S0?1(\s|[-_]|A\d)|\be-?roll', re.I)
 # A title that is only an Assembly constituency's number and name ("20-Bhimili", "25- GAJUWAKA"):
 # 14 such files from the Visakhapatnam collectorate in August 2026, some marked "NO MAPPING",
 # the wording of an electoral roll revision. Found on 18 Oct 2026 while reviewing the preview.
-AC_TITLE = re.compile(r'^\s*\d{1,3}\s*-\s*[A-Za-z][A-Za-z .()]*$')
+# And the final roll of the 2026 revision, from 22 December 2026: "S01 PALAKONDA-240", the constituency and part.
+# The backend reader refuses the same shapes (is_electoral_document in app/scrapers/district_documents.py).
+AC_TITLE = re.compile(r'^\s*\d{1,3}\s*-\s*[A-Za-z][A-Za-z .()]*$|^\s*(?:\d{1,3}\s*[-. ]\s*)?[A-Z][A-Z .()]{3,}\s*-\s*\d{1,3}\s*$')
 NAMES = re.compile(r'merit|selection list|provisional list|statement showing the applications|accredi|seniority list', re.I)
 docs = load(f'{LIVE}/documents_all.json')['items']
 roll_like = [d for d in docs if d.get('department', '').endswith('District Collectorate') and (ROLL.search(d['title']) or AC_TITLE.match(d['title']))]
@@ -516,7 +531,12 @@ print(f'papers: {len(docs)} in the register, {len(roll_like)} voter-roll-like an
 # press accreditation list (YSR Kadapa) and one seniority list (East Godavari). Checked by hand on 18 Oct 2026.
 # 232 roll-like: 119 Parvathipuram Manyam and 99 Srikakulam (constituency, part or polling-station
 # numbers), and 14 Visakhapatnam files titled only by Assembly constituency.
-assert len(roll_like) == 232 and len(name_lists) == 21, 'the left-out sets changed: re-check by hand before publishing'
+# The final roll of the 2026 revision comes in by the thousand from 22 December 2026, so its own shape has no fixed
+# count. The first one (record 2478) was opened on 21 December to be sure: a voter list, 29 pages, names inside.
+FINAL_ROLL = re.compile(r'^\s*S0?1(\s|[-_]|A\d)|\be-?roll', re.I)
+earlier = [d for d in roll_like if not FINAL_ROLL.search(d['title'])]
+print(f'papers: {len(roll_like) - len(earlier)} of those voter lists are parts of the final 2026 roll')
+assert len(earlier) == 232 and len(name_lists) == 21, 'the left-out sets changed: re-check by hand before publishing'
 
 def doc_row(d):
     return {'id': d['id'], 't': d['title'], 'k': d['document_type'], 'y': d.get('year'),
@@ -657,7 +677,7 @@ JP_SEED = WEB.parent / 'backend' / 'seed' / 'jobs_prices_seed.json'
 if JP_SEED.exists():
     jp = load(JP_SEED)
     dump('jobs_prices', {
-        'read_on': jp['read_on'], 'sources': jp['sources'],
+        'read_on': jp['read_on'], 'jobs_read_on': jp['jobs'].get('read_on', jp['read_on']), 'sources': jp['sources'],
         'jobs': [p for p in jp['jobs']['points'] if p['place'] == 'andhra_pradesh' or p['sex'] == 'person'],
         'prices': [p for p in jp['prices']['points'] if p['inflation'] is not None],
     })

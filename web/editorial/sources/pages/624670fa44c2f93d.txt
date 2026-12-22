@@ -1,0 +1,6 @@
+source: https://newsonair.gov.in/andhra-pradesh-to-showcase-indigenously-designed-quantum-chip-at-quantum-leap-day-event/
+read: 2026-12-21 by scripts/fetch_quote_sources.py, headline and body from the site's data feed
+
+Andhra Pradesh to showcase indigenously designed quantum chip at Quantum Leap Day event
+2026-12-21
+Andhra Pradesh will showcase an indigenously designed quantum chip today at an event in Vijayawada. Chief Minister N. Chandrababu Naidu will receive the packaged processor at the Quantum Leap Day event. He will also flag off export orders for quantum systems developed in Amaravati for customers in the United States and Europe. The event is being organised by Amaravati Quantum Valley, the state government’s quantum technology hub. An open quantum foundry will be announced in Amaravati to enable Indian startups and researchers to manufacture quantum chips within the country. The state will also showcase locally developed control and power systems for quantum computers. The event will also see the launch of Bharat Quantum OS, an open-source project to develop India’s own quantum operating system. Seven specialised research hubs will also be unveiled. Andhra University will receive a quantum system for research, while land will be handed over for a NIELIT Quantum and AI University in Amaravati.

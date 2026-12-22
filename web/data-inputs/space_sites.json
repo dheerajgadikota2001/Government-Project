@@ -1,0 +1,94 @@
+{
+ "sites": [
+  {
+   "slug": "polavaram",
+   "project": 613,
+   "centre": [
+    81.657,
+    17.285
+   ],
+   "width_m": 7200
+  },
+  {
+   "slug": "amaravati",
+   "project": 4,
+   "centre": [
+    80.515,
+    16.52
+   ],
+   "width_m": 12000
+  },
+  {
+   "slug": "bhogapuram",
+   "project": 2,
+   "centre": [
+    83.505,
+    17.975
+   ],
+   "width_m": 6400
+  },
+  {
+   "slug": "ramayapatnam",
+   "project": 5,
+   "centre": [
+    80.0634,
+    15.0164
+   ],
+   "width_m": 4800
+  },
+  {
+   "slug": "machilipatnam",
+   "project": 6,
+   "centre": [
+    81.2196,
+    16.2155
+   ],
+   "width_m": 6400
+  },
+  {
+   "slug": "mulapeta",
+   "project": 7,
+   "centre": [
+    84.3328,
+    18.5355
+   ],
+   "width_m": 5200
+  },
+  {
+   "slug": "kadapa-steel",
+   "project": 8,
+   "centre": [
+    78.4095,
+    14.76
+   ],
+   "width_m": 6400
+  },
+  {
+   "slug": "veligonda",
+   "project": 622,
+   "centre": [
+    79.17,
+    15.77
+   ],
+   "width_m": 14000
+  },
+  {
+   "slug": "gandikota",
+   "project": 628,
+   "centre": [
+    78.262,
+    14.812
+   ],
+   "width_m": 9000
+  },
+  {
+   "slug": "odalarevu",
+   "project": 519,
+   "centre": [
+    81.97,
+    16.418
+   ],
+   "width_m": 4000
+  }
+ ]
+}

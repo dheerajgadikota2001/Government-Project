@@ -1,0 +1,6 @@
+source: https://newsonair.gov.in/%e2%82%b9600-crore-road-projects-planned-in-tirupati-district-over-next-six-months-nitin-gadkari/
+read: 2026-12-21 by scripts/fetch_quote_sources.py, headline and body from the site's data feed
+
+₹600 crore road projects planned in Tirupati district over next six months: Nitin Gadkari
+2026-12-13
+Union Minister for Road Transport and Highways Nitin Gadkari has announced road development works worth 600 crore rupees in Tirupati district of Andhra Pradesh in the next six months. He also assured the completion of the Tirupati Greenway project and direct road connectivity between the national highway and Mohan Babu University. Mr. Gadkari made the announcement during his visit to Mohan Babu University at Chandragiri today. He inaugurated the newly established administrative secretariat and interacted with students. Mr Gadkari urged them to focus on innovation, research and hard work, and encouraged research in emerging fields such as Artificial Intelligence, robotics and biofuels.

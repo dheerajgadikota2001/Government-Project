@@ -1,0 +1,6 @@
+source: https://newsonair.gov.in/govt-approves-%e2%82%b9694-crore-for-upgradation-of-47-km-nuzvid-laxmipuram-highway-in-andhra-pradesh/
+read: 2026-12-21 by scripts/fetch_quote_sources.py, headline and body from the site's data feed
+
+Govt approves ₹694 crore for upgradation of 47-km Nuzvid-Laxmipuram highway in Andhra Pradesh
+2026-12-03
+The Government has approved 694 crore rupees for the rehabilitation and upgradation of the 47-kilometre Nuzvid-Laxmipuram section of National Highway -216H to a two-lane highway with paved shoulders in Andhra Pradesh. Minister of Road Transport and Highways Nitin Gadkari said that the project will improve the interconnectivity of four National Highways – NH-216, NH-165, NH-16 and NH-30 and seven State Highways. He said, the project will provide better connectivity to Machilipatnam Port, Vijayawada Airport, Machilipatnam, Gudivada and Nuzvid (DFC) Railway Stations and National Waterway-four (Eluru Canal). Mr Gadkari noted that it will also enhance connectivity to key industrial and economic centres with boost tourism to Machilipatnam Beach.

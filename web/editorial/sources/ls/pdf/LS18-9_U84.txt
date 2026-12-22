@@ -1,0 +1,78 @@
+source: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU84_CnUjlB.pdf?source=lsapps
+read: 2026-12-21 by scripts/fetch_quote_sources.py, pdftotext -raw
+
+GOVERNMENT OF INDIA
+MINISTRY OF ENVIRONMENT, FOREST AND CLIMATE CHANGE
+LOK SABHA
+UNSTARRED QUESTION NO. 84
+TO BE ANSWERED ON 21.12.2026
+Conservation Works undertaken across Andhra Pradesh
+84. DR. D. PURANDESWARI:
+Will the Minister of ENVIRONMENT, FOREST AND CLIMATE CHANGE be pleased to
+state:
+(a) the Central financial assistance and conservation works undertaken to protect coastal
+mangrove ecosystems, marine biodiversity and vital freshwater wetlands across Andhra
+Pradesh;
+(b) the progress achieved under community tree plantation drives and compensatory
+afforestation funds in expanding green cover across coastal and interior districts of the State;
+(c) the steps taken with State Pollution Control Boards to expand real time ambient air
+monitoring, industrial emission compliance and safe construction waste recycling across
+growing industrial hubs of Andhra Pradesh;
+(d) the wildlife habitat protection and human wildlife conflict reduction initiatives funded
+across forest fringe villages of the State; and
+(e) the school eco club programmes promoting sustainable lifestyle habits among youth
+across Andhra Pradesh?
+ANSWER
+MINISTER OF STATE IN THE MINISTRY OF ENVIRONMENT, FOREST AND
+CLIMATE CHANGE
+(SHRI KIRTI VARDHAN SINGH)
+(a) The Ministry of Environment, Forest and Climate Change supports the conservation
+and restoration of mangroves, wetlands and biodiversity through various schemes and
+initiatives, including the National Plan for Conservation of Aquatic Ecosystems (NPCA) and
+Mangrove Initiative for Shoreline Habitats and Tangible Incomes (MISHTI). These schemes
+envisage activities relating to ecological restoration, habitat conservation and biodiversity
+protection, subject to the respective scheme guidelines and approval of proposals. Under
+NPCA, an amount of ₹2.50 crore has so far been released for the conservation and
+management of Kolleru Lake, a Ramsar Site in Andhra Pradesh. Under MISHTI, ₹13.077
+crore has been released to Andhra Pradesh through National CAMPA for mangrove
+restoration and plantation over an area of 1,464.5 hectares across six districts, namely
+Bapatla, Kakinada, Eluru, Krishna, Dr. B.R. Ambedkar Konaseema and Tirupati. The total
+proposed outlay under the State's plan is ₹21.04 crore over five years.
+(b) The Ministry promotes afforestation, tree plantation and ecological restoration
+through various schemes and initiatives, including the Green India Mission, Compensatory
+Afforestation Fund Management and Planning Authority (CAMPA) and Nagar Van Yojana
+(NVY), in coordination with the State Governments. Under the Green India Mission, eco-
+restoration activities covering 1,433 hectares have been taken up in Andhra Pradesh. Under
+CAMPA, compensatory afforestation covering 3,471.88 hectares and other afforestation
+activities covering 16,069 hectares have been undertaken during 2020–21 to 2024–25.
+Further, under the Ek Ped Maa Ke Naam campaign, launched on 5 June 2024, 14.46 crore
+saplings have been planted in Andhra Pradesh. Additionally, 73 Nagar Vans have been
+approved under Nagar Van Yojana in the State.
+(c) The Central Pollution Control Board (CPCB) and the Andhra Pradesh Pollution
+Control Board (APPCB) monitor ambient air quality and industrial pollution in the State
+under the applicable environmental laws, rules and standards. Ambient air quality is
+monitored under the National Ambient Air Quality Monitoring Programme and through other
+monitoring networks. Industrial units are regulated by the concerned Pollution Control
+Boards under the applicable environmental laws and prescribed emission standards. Online
+Continuous Emission Monitoring Systems (OCEMS) are also used for monitoring emissions
+from industrial units, wherever applicable. Construction and Demolition Waste Management
+Rules provide the regulatory framework for segregation, collection, transportation, processing
+and recycling of construction and demolition waste.
+(d) The Centrally Sponsored Scheme of Development of Wildlife Habitats, inter alia,
+covers activities relating to wildlife habitat improvement, protection of wildlife habitats and
+mitigation of human-wildlife conflict. Implementation of site-specific interventions is
+undertaken by the concerned State agencies in accordance with approved plans and
+applicable scheme provisions. No funds have been allocated to the State of Andhra Pradesh
+under the relevant scheme during the last five years.
+(e) The Ministry implements the Environment Education Programme (EEP), a
+component of the Central Sector Scheme of Environment Education, Awareness, Research
+and Skill Development (EEARSD), to promote environmental awareness and sustainable
+lifestyle practices among children and youth through experiential learning and hands-on
+activities. During FY 2025–26, the Andhra Pradesh National Green Corps, the implementing
+agency under EEP, conducted 434 activities involving 1.24 lakh students and youth through
+school and college eco-clubs. An amount of ₹3.70 crore was sanctioned, against which ₹2.77
+crore was released, and expenditure of approximately ₹2.772 crore was reported during the
+year. The activities included waste-to-wealth initiatives, plastic-free campaigns, water
+conservation awareness, nature walks, eco-craft workshops and reuse of waste materials.
+*****
+

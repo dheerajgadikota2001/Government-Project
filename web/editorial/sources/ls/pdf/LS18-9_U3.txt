@@ -1,0 +1,1122 @@
+source: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU3_zqmt6g.pdf?source=lsapps
+read: 2026-12-21 by scripts/fetch_quote_sources.py, pdftotext -raw
+
+GOVERNMENT OF INDIA
+MINISTRY OF SKILL DEVELOPMENT AND ENTREPRENEURSHIP
+LOK SABHA
+UNSTARRED QUESTION NO- 3
+ANSWERED ON 21.12.2026
+ESTABLISHMENT OF NEW NSTIs
+3. SHRI APPALANAIDU KALISETTI
+Will the Minister of SKILL DEVELOPMENT AND ENTREPRENEURSHIP be pleased to
+state:
+(a) the number of National Skill Training Institutes (NSTIs) including NSTIs for women along
+with the funds allocated, released and utilised during the last five years, year and State-wise;
+(b) whether the Government proposes to establish new NSTIs;
+(c) if so, the number of proposals received for setting up new NSTIs and their status, indicating
+the number of proposals approved, rejected and pending during the last five years, year and State-
+wise;
+(d) whether the State Government of Andhra Pradesh has submitted any proposal for the
+establishment of an NSTI and if so, the details thereof;
+(e) the number of courses currently offered by the existing NSTIs;
+(f) whether the Government proposes to expand the existing courses or introduce additional
+courses, particularly for women and if so, the details thereof; and
+(g) the number of seats sanctioned and the number of trainees admitted and trained during the
+last five years, year-wise, State-wise, institute-wise, course-wise, gender-wise and category-wise?
+ANSWER
+THE MINISTER OF STATE (INDEPENDENT CHARGE) IN THE MINISTRY OF SKILL
+DEVELOPMENT AND ENTREPRENEURSHIP
+(SHRI JAYANT CHAUDHARY)
+(a) The National Skill Training Institutes (NSTIs) are Central Field Institutions under Directorate
+General of Training (DGT), Ministry of Skill Development & Entrepreneurship (MSDE). At present,
+the institutional network comprises 33 NSTIs, including 14 General NSTIs and 19 NSTIs exclusively
+for women and 04 Extension Centers.
+The detail of funds allocated, released and utilised during the last five years, year and State-wise
+is placed at Annexure-I.
+(b)& (c) In addition to the existing NSTIs, proposals for setting up new NSTIs are under
+consideration. During the last five years, a total of nine proposals for the establishment of new
+NSTIs were taken up, of which 02 (01 at Vizag-Andhra Pradesh and 01 at Naya-Raipur-
+Chhattisgarh) have received in-principle approval.
+(d) Yes. The proposal for establishment of a new NSTI in Andhra Pradesh has received in-
+principle approval of the Department of Expenditure (DoE) vide OM No. 74(02)/PFC-II/2024 dated
+28.10.2025 (Copy Attached). The State Government of Andhra Pradesh has allotted 7 acres of
+land free of cost for the proposed institute at Visakhapatnam. Further, the boundary wall of the
+allotted land has been constructed by the Government of India. The proposal is under further
+processing.
+(e) The detail of courses being offered by NSTIs is annexed at Annexure- II
+(f) The expansion and upgradation of existing courses and introduction of new courses is a
+continuous and demand-driven process, guided by emerging industry requirements, technological
+advancements and labour market needs.
+At present, the Directorate General of Training (DGT) offers 170 NSQF-compliant trades under
+Craftsmen Training Scheme (CTS), including 32 new-age/Future Skills courses in emerging
+sectors. Further, 55 courses are offered under the Craft Instructor Training Scheme (CITS),
+mapped with 133 CTS trades, for developing a pool of trained and qualified instructors.
+All these courses, including new-age/Future Skills courses, are open to women candidates, subject
+to the prescribed entry qualifications and admission criteria. DGT periodically reviews and
+upgrades existing courses and introduces new courses, as required, to enhance skill development
+and employment opportunities, including those for women.
+(g) The detail of number of seats sanctioned and the number of trainees admitted and trained
+during the last five years is annexed at Annexure-III.
+ANNEXURES REFERRED TO IN REPLY TO PART (a) TO (g) OF LOK SABHA UNSTARRED QUESTION NO. 3 ANSWERED ON 21.12.2026
+Annexure-I
+The detail of funds allocated, released and utilised during the last five years (Rs. in Thousand)
+S
+No.
+Name of DDO
+2021-2022 2022-2023 2023-2024 2024-2025 2025-2026 2026-2027
+Allocat
+ed/Rele
+ased
+Utilized
+Allocated/
+Released
+Utilized
+Allocated/
+Released
+Utilized
+Allocated/
+Released
+Utilized
+Allocated/
+Released
+Utilized
+Allocated/
+Released
+Utilized as
+on 15-12-26
+1
+RDSDE Kolkata
+(NSTI Howrah &
+NSTI (w) Kolkata
+208565 186530 200299 195077 220931 211817 219557 206116 226256 197114 191306 134576
+2
+RDSDE Kanpur
+(NSTI (Kanpur ))
+398550 379661 505659 137988 94776 90588 128572 124676 177265 169063 140350 88569
+3
+RDSDE Jammu
+J&K (NSTI (W)
+Jammu & Ext
+Centre Srinagar
+33580 32098 43664 41537 36338 34475 41767 40407 45079 42703 37924 25926
+4
+RDSDE Ranchi
+Jharkhand ( Ext
+centre (W) Ranchi )
+8480 8138 8663 8081 7693 7020 12043 10874 14960 13741 14254 8587
+5
+NSTI Ludhiana/
+RDSDE Punjab
+71332 67105 108937 82957 116158 112820 139054 120929 148493 131865 112186 73769
+6
+NSTI Dehradun/
+RDSDE Uttrakhand
+104125 101947 67827 63746 70143 68390 61912 60395 73246 68889 70690 48915
+7 NSTI Jamshedpur 21477 18481 15417 15095 13974 13241 15227 13417 25369 23847 32976 23109
+8 NSTI Haldwani 34280 24844 56152 55909 100063 99371 159165 152821 83918 79171 49459 26338
+9 NSTI Jodhpur 25080 24139 32815 32209 25561 24506 30202 28343 26454 25270 27396 20118
+10
+NSTI Bhubneswar
+/RDSDE Odisha
+47546 35489 59546 59015 141905 139356 255600 252267 143426 142494 45944 34243
+11 NSTI-W, Noida 73714 72054 73166 67495 66899 64900 74589 68916 83927 79924 109369 70819
+12
+NSTI(W)
+Jaipur/RDSDE
+Rajasthan
+62263 53553 70850 66691 61697 57950 60797 58963 66210 62983 65288 40878
+13 NSTI-W, Allahabad 40788 32939 57568 54488 42317 39504 40506 38553 57962 56960 43188 28914
+14 NSTI-W, Mohali 11223 11048 12733 12131 10638 9880 22625 21266 33444 32533 29699 22720
+15
+NSTI (W)
+Shimla/RDSDE
+Himachal Pradesh
+64996 64000 96079 95424 57367 56247 83265 71282 78519 76248 24032 22640
+16
+NSTI for Women
+Agartala,
+Anandnagar
+120091 95572 45707 44236 33838 30560 52907 45319 40752 35076 22585 15362
+17
+NSTI(W)
+Patna/RDSDE Bihar
+14322 14162 15859 15018 12897 11889 16988 14716 35040 16094 131724 22308
+18 NSTI-W, Panipat 37033 35643 67324 42380 63439 60401 65677 55756 47247 45911 32296 24068
+19 NSTI-W, Tura 21150 17635 21699 20197 20366 18195 38458 32560 27974 24865 24958 16949
+20
+NSTI Bengaluru &
+NSTI (W) Bengaluru
+/RDSDE Karnataka
+147105 142618 190044 132405 142900 136231 140622 125610 108484 104377 146680 78310
+21 NSTI Calicut 53332 45258 31389 29432 35565 33316 36758 35907 38281 37208 75213 54718
+22 NSTI-W, Trichy 10808 10196 37171 20332 81995 71786 102528 101647 69774 65910 59193 38081
+23
+NSTI-W
+Trivandrum/RDSDE
+Kerala
+38915 35755 37944 36381 46262 44033 42336 40593 55288 45132 59346 34625
+24 NSTI Hyderabad 176816 152334 166406 159091 164482 157959 164053 158004 190165 185351 210463 133866
+25
+RDSDE Chennai
+(NSTI Chennai)
+146420 140830 196390 191623 190842 174457 207656 180023 174595 167438 238127 127532
+26
+RDSDE Mumbai
+(NSTI Mumbai &
+NSTI (W) Mumbai
+121224 119843 231172 158811 246743 242845 185425 163117 164708 154088 147618 97517
+27 NSTI -W, Indore 35489 34706 35856 34106 36557 34951 58074 41009 72398 70697 68346 38920
+28 NSTI -W, Vadodara 28414 27980 81839 59144 50851 47705 30923 29595 38610 37639 36571 26177
+29 NSTI -W,Goa 7259 6402 6927 6646 6005 5212 6688 6544 8059 6789 7011 4595
+Annexure-II(a)
+Details of CITS courses being offered in NSTIs/ IToTs with intake capacity:
+Sl. No. Trade
+Intake capacity
+2026-27
+1. Aeronautical Structure and Equipment Fitter 25
+2. Architectural Draughtsman 25
+3. Catering and Hospitality 25
+4. Computer Aided Embroidery & Designing 50
+5. Computer Hardware and Networking Maintenance 250
+6. Computer Software Application 1975
+7. Cosmetology 1150
+8. Desktop Publishing operator 25
+9. Draughtsman Civil 500
+10. Draughtsman Mechanical 225
+11. Dress Making 525
+12. Electrician 3075
+13. Electrician - Power Distribution 50
+14. Electronics Mechanic 1125
+15. Fashion Design & Technology 850
+16. Fitter 2500
+17. Foundryman 25
+18. Fruits and Vegetable processing 25
+19. Information Technology 100
+20. Instrument Mechanic 100
+21. Interior Design & Decoration 50
+22. Machinist and Operator Advanced Machine Tools 300
+23. Machinist Grinder 25
+24. Mechanic Agriculture Machinery 25
+25. Mechanic Diesel 700
+26. Mechanic Machine Tool Maintenance 25
+27. Mechanic Motor Vehicle 875
+28. Mechanic Refrigeration and Air-Conditioning 400
+29. Mechanic Tractor 100
+30. Office Management 325
+31. Painting Technology 150
+32. Plumber 375
+33. Reading of Drawing and Arithmetic - RODA 150
+34. Secretarial Practice (Hindi) 250
+35. Sewing Technology 725
+36. Sheet Metal Worker 25
+37. Surface Ornamentation Techniques 125
+38. Surveyor 25
+Sl. No. Trade
+Intake capacity
+2026-27
+39. Tool & Die Maker 50
+40. Turner 525
+41. Welder 1250
+42. Wood Work Technician 225
+Total 19325
+Annexure-II(b)
+Details of CTS courses being offered in NSTIs with intake capacity
+Sl.NO Trade
+2026-27
+Total seats
+1 5G Network 24
+2 Artificial Intelligence 816
+3 Bamboo Works 24
+4 Catering & Hospitality 20
+5 Computer Aided Embroidery & Designing 108
+6 Computer hardware and networking maintenance 24
+7 Computer Operator & Programming Assistant 456
+8 Cosmetology 432
+9 Cyber Security Assistant 72
+10 Desktop Publishing Operator 96
+11 Dress Making 200
+12 Drone Pilot (Junior) 24
+13 Drone Technician 120
+14 Fashion Design & Technology 384
+15 Floriculture & Landscaping 24
+16 Food Production (General) 48
+17 Food& Beverages Services Assistant 40
+18 Front Office Assistant 24
+19 Fruits & Vegetables Processing 48
+20 Industrial Internet of Things (IIoT) Technician 20
+21 IoT Technician (Smart Agriculture) 48
+22 IoT Technician (Smart City) 24
+23 IoT Technician (Smart Health Care) 48
+24 Secretarial Practice (English) 192
+25 Stenographer Secretarial Assistant (English) 24
+26 Stenographer Secretarial Assistant (Hindi) 72
+27 Additive Manufacturing Technician (3D Printing) 100
+28 Aeronautical Structure and Equipment Fitter 40
+29 Architectural Draughtsman 96
+30 Draughtsman Civil 72
+31 Electrician - Power Distribution 20
+32 Electronics Mechanic 144
+33 Foundryman 24
+34 Green Hydrogen Production Technician 20
+35 Industrial Robotics & Digital Manufacturing technician 40
+36 Information Technology Support Executive 72
+37 Interior Design & Decoration 44
+38 Machinist 40
+39 Machinist Grinder 20
+Sl.NO Trade
+2026-27
+Total seats
+40 Mechanic Electric Vehicle 48
+41 Nuclear Power Plant Technician 24
+42 Plumber 48
+43 Refrigeration and Air Conditioning 48
+44 Semiconductor Technician 120
+45 Small Hydro Power Plant Technician 20
+46 Solar Technician (Electrical) 220
+47 Technician Electronic System Design & Repair 48
+48 Technician Mechatronics 24
+49 Technician Medical Electronics 24
+50 Turner 40
+51 Welder 20
+52 Wind Plant Technician 20
+Total 4848
+Annexure-III (a)
+Number of trainees trained under the CITS State/UT wise from session 2019-20:
+Sl. No. State/UT
+Trainees Trained
+2019-20 2020-21 2021-22 2022-23 2023-24 2024-25 2025-26
+1 Andhra Pradesh * 20 18 11 44
+2 Bihar 15 18 19 88 45 35 45
+3 Chhattisgarh * 98 85 73 97
+4 Goa * 17 23 19 21 31
+5 Gujarat 134 109 99 169 169 138 190
+6 Haryana 931 859 899 961 961 862 1240
+7 Himachal Pradesh 145 94 88 301 301 259 266
+8 Jammu and Kashmir * 22 25 87 87 125 155
+9 Jharkhand 48 48 38 43 43 28 62
+10 Karnataka 271 364 264 233 233 168 272
+11 Kerala 178 168 76 67 67 58 132
+12 Madhya Pradesh 227 307 211 19 174 233 378
+13 Maharashtra 629 654 520 615 463 360 475
+14 Meghalaya 34 32 22 29 16 16 65
+15 Odisha 189 257 263 362 219 171 200
+16 Puducherry * 18 10 #
+17 Punjab 1089 1190 1449 982 1238 1183 1640
+18 Rajasthan 648 648 554 1695 1604 1236 1601
+19 Tamil Nadu 729 851 599 527 328 267 389
+20 Telangana 408 426 344 458 404 348 471
+21 Tripura * 30 45 23 56
+22 Uttar Pradesh 1630 1741 1893 1839 1893 1911 2638
+23 Uttarakhand 482 521 449 423 449 445 526
+24 West Bengal 776 796 476 624 476 452 565
+Total 8563 9123 8177 9917 9337 8423 11538
+(*) Not Started.
+(#) Discontinued.
+Annexure-III (b)
+Number of trainees trained under the CTS State/UT wise from session 2022-23:
+Session No. of NSTIs with
+enrolment
+Trainees enrolled Male Female Trainees passed
+2022-23 27 1,960 240 1,720 1,601
+2023-24 31 2,650 580 2,070 1,774
+2024-25 32 2,478 498 1,980 1,892
+2025-26 32 2,998 682 2,316 Result awaited
+2026-27 32 3,370 886 2,484 Training in progress
+Annexure-III (c)
+Institute-wise trainees enrolled (CTS) in NSTIs, sessions 2022-23 to 2026-27
+Sl. NSTI State/UT 2022-23
+Total
+2022-23
+Female
+2023-24
+Total
+2023-24
+Female
+2024-25
+Total
+2024-25
+Female
+2025-26
+Total
+2025-26
+Female
+2026-27
+Total
+2026-27
+Female
+1 NSTI Ext. centre Vizag Andhra Pradesh – – – – – – – – 6 4
+2 NATIONAL SKILL TRAINING
+INSTITUTE(W), Patna
+Bihar 60 60 43 43 71 65 71 66 – –
+3 National Skill Training Institute(Women)
+Goa
+Goa 20 20 24 24 14 14 15 15 – –
+4 National Skill Training Institute
+(Women), Vadodara
+Gujarat 164 164 179 179 178 178 204 204 212 212
+5 National Skill Training
+Institute(Women), Panipat
+Haryana 164 164 181 181 163 163 181 181 152 152
+6 NATIONAL SKILL TRAINING
+INSTITUTE (W), Shimla
+Himachal
+Pradesh
+47 43 31 31 36 36 45 45 50 50
+7 NSTI Srinagar Extension Centre Jammu And
+Kashmir
+23 14 24 24 23 21 22 14 24 5
+8 NSTI (W) Extension Centre Ranchi Jharkhand – – – – – – – – 61 61
+9 National Skill Training
+Institute,Jamshedpur
+Jharkhand – – – – – – – – 20 5
+10 National Skill Training Institute
+(Women), Bangalore
+Karnataka – – 68 63 79 76 62 62 115 115
+11 National Skill Training Institute
+(NSTI)(CampusI),Bengaluru
+Karnataka – – – – 13 2 39 5 93 10
+12 National Skill Training
+Institute(Women), Trivandrum
+Kerala 139 139 207 207 174 174 244 244 202 202
+13 National Skill Training
+Institute,KOZHIKODE
+Kerala 40 – 68 3 108 12 100 6 174 29
+14 NSTI Extension Centre,Leh Ladakh 19 1 20 9 16 5 18 2 19 6
+15 National Skill Training Institute(W),
+Indore
+Madhya
+Pradesh
+94 94 154 132 136 136 165 165 157 157
+16 National Skill Training Institute
+(Women), Mumbai
+Maharashtra 89 89 106 106 97 97 59 59 41 41
+17 National Skill Training Institute,Mumbai Maharashtra 35 5 61 9 46 7 49 7 71 8
+18 National Skill Training Institute
+(Women), Tura
+Meghalaya 148 148 155 155 128 126 144 144 106 106
+19 National Skill Training
+Institute,Bhubaneswar
+Odisha 18 4 13 – 19 4 17 2 37 9
+20 National Skill Training
+Institute,Ludhiana
+Punjab – – 16 – 27 3 57 8 52 16
+21 National Skill Training Institue,Jodhpur Rajasthan 20 3 20 – 35 13 38 7 44 17
+22 National Skill Training
+Institute(Women), Jaipur
+Rajasthan 155 155 158 156 175 175 204 204 240 240
+23 National Skill Training Institute
+(Women), Trichy
+Tamil Nadu 34 34 25 25 23 23 32 32 144 144
+24 National Skill Training Institute,
+Chennai
+Tamil Nadu – – 37 4 48 10 31 7 74 17
+25 National Skill Training
+Institute(Women),Vidyanagar,Hyderaba
+d
+Telangana 28 12 57 36 87 56 85 62 120 80
+26 National Skill Training Institute,
+Vidyanagar campus, Hyderabad
+Telangana 14 2 47 – 55 3 83 2 80 2
+27 National Skill Training
+Institute,Ramanthapur,Hyderabad
+Telangana 23 1 147 19 75 10 135 32 175 37
+28 NATIONAL SKILL TRAINING
+INSTITUTE (W),Agartala
+Tripura 66 66 43 43 15 15 37 37 49 49
+29 National Skill Training Insitute(Women),
+Noida
+Uttar Pradesh 218 218 234 234 235 235 245 245 236 236
+30 National Skill training Institute(W),
+Allahabad
+Uttar Pradesh 182 179 250 248 187 187 256 256 256 256
+31 National skill Training Institute, Kanpur Uttar Pradesh – – 52 6 45 16 62 23 94 29
+32 National Skill Training
+Institute,Dehradun
+Uttarakhand 17 – 20 2 19 5 19 4 44 6
+33 National Skill Training
+Institute,Haldwani
+Uttarakhand 16 1 13 – 12 – 59 12 54 15
+34 NATIONAL SKILL TRAINING
+INSTITUTE(NSTI),KOLKATA
+West Bengal 37 14 82 16 40 14 80 24 – –
+35 National Skill Training Institute
+(Women), Kolkata
+West Bengal 90 90 115 115 99 99 140 140 168 168
+Total 1,960 1,720 2,650 2,070 2,478 1,980 2,998 2,316 3,370 2,484
+Annexure-III (d)
+Institute and trade-wise seats and trainees enrolled (CTS) in NSTIs, session 2026-27 (gender and category-wise)
+Sl. NSTI (State/UT) Trade Seats Enrolled Male Female Gen OBC SC ST
+1 NSTI Ext. centre Vizag (Andhra Pradesh) Draughtsman (Civil) 24 6 2 4 1 3 2 0
+2 NATIONAL SKILL TRAINING
+INSTITUTE(W), Patna (Bihar)
+Artificial Intelligence
+Programming Assistant
+24 0 0 0 0 0 0 0
+3 NATIONAL SKILL TRAINING
+INSTITUTE(W), Patna (Bihar)
+Cosmetology 24 0 0 0 0 0 0 0
+4 NATIONAL SKILL TRAINING
+INSTITUTE(W), Patna (Bihar)
+Electronics Mechanic 24 0 0 0 0 0 0 0
+5 NATIONAL SKILL TRAINING
+INSTITUTE(W), Patna (Bihar)
+Fashion Design & Technology 24 0 0 0 0 0 0 0
+6 National Skill Training Institute(Women)
+Goa (Goa)
+Cosmetology 24 0 0 0 0 0 0 0
+7 National Skill Training Institute (Women),
+Vadodara (Gujarat)
+Artificial Intelligence
+Programming Assistant
+24 24 0 24 13 4 5 2
+8 National Skill Training Institute (Women),
+Vadodara (Gujarat)
+Computer Aided Embroidery
+And Designing
+24 24 0 24 17 5 1 1
+9 National Skill Training Institute (Women),
+Vadodara (Gujarat)
+Computer Operator and
+Programming Assistant
+24 48 0 48 24 11 8 5
+10 National Skill Training Institute (Women),
+Vadodara (Gujarat)
+Cosmetology 24 24 0 24 8 10 4 2
+11 National Skill Training Institute (Women),
+Vadodara (Gujarat)
+Cyber Security Assistant 24 24 0 24 19 2 2 1
+12 National Skill Training Institute (Women),
+Vadodara (Gujarat)
+Desk Top Publishing Operator 24 24 0 24 13 6 1 4
+13 National Skill Training Institute (Women),
+Vadodara (Gujarat)
+Dress Making 20 20 0 20 16 1 2 1
+14 National Skill Training Institute (Women),
+Vadodara (Gujarat)
+Electronics Mechanic 24 0 0 0 0 0 0 0
+15 National Skill Training Institute (Women),
+Vadodara (Gujarat)
+Fashion Design & Technology 24 24 0 24 13 4 2 5
+16 National Skill Training Institute (Women),
+Vadodara (Gujarat)
+Secretarial Practice (English) 24 0 0 0 0 0 0 0
+17 National Skill Training Institute(Women),
+Panipat (Haryana)
+Computer Aided Embroidery
+And Designing
+24 13 0 13 4 8 1 0
+18 National Skill Training Institute(Women),
+Panipat (Haryana)
+Computer Operator and
+Programming Assistant
+24 21 0 21 8 6 7 0
+19 National Skill Training Institute(Women),
+Panipat (Haryana)
+Cosmetology 48 48 0 48 8 22 18 0
+20 National Skill Training Institute(Women),
+Panipat (Haryana)
+Fashion Design & Technology 24 21 0 21 6 10 5 0
+21 National Skill Training Institute(Women),
+Panipat (Haryana)
+Fruit and Vegetable Processor 24 4 0 4 1 1 2 0
+22 National Skill Training Institute(Women),
+Panipat (Haryana)
+Secretarial Practice (English) 24 22 0 22 7 10 5 0
+23 National Skill Training Institute(Women),
+Panipat (Haryana)
+Stenographer & Secretarial
+Assistant (Hindi)
+24 23 0 23 5 6 12 0
+24 NATIONAL SKILL TRAINING INSTITUTE
+(W), Shimla (Himachal Pradesh)
+Desk Top Publishing Operator 24 13 0 13 7 1 5 0
+25 NATIONAL SKILL TRAINING INSTITUTE
+(W), Shimla (Himachal Pradesh)
+Fashion Design & Technology 24 19 0 19 17 0 2 0
+26 NATIONAL SKILL TRAINING INSTITUTE
+(W), Shimla (Himachal Pradesh)
+Food & Beverages Services
+Assistant
+20 0 0 0 0 0 0 0
+27 NATIONAL SKILL TRAINING INSTITUTE
+(W), Shimla (Himachal Pradesh)
+Stenographer & Secretarial
+Assistant (English)
+24 18 0 18 6 1 11 0
+28 NSTI Srinagar Extension Centre (Jammu
+And Kashmir)
+Artificial Intelligence
+Programming Assistant
+24 24 19 5 22 1 0 1
+29 NSTI (W) Extension Centre Ranchi
+(Jharkhand)
+Artificial Intelligence
+Programming Assistant
+48 41 0 41 5 14 5 17
+30 NSTI (W) Extension Centre Ranchi
+(Jharkhand)
+Cosmetology 48 20 0 20 3 6 1 10
+31 National Skill Training
+Institute,Jamshedpur (Jharkhand)
+INDUSTRIAL ROBOTICS AND
+DIGITAL MANUFACTURING
+TECHNICIAN
+40 20 15 5 8 7 3 2
+32 National Skill Training Institute (Women),
+Bangalore (Karnataka)
+Artificial Intelligence
+Programming Assistant
+24 19 0 19 7 6 6 0
+33 National Skill Training Institute (Women),
+Bangalore (Karnataka)
+Computer Operator and
+Programming Assistant
+24 18 0 18 6 5 7 0
+34 National Skill Training Institute (Women),
+Bangalore (Karnataka)
+Cyber Security Assistant 24 0 0 0 0 0 0 0
+35 National Skill Training Institute (Women),
+Bangalore (Karnataka)
+Desk Top Publishing Operator 24 8 0 8 4 1 3 0
+36 National Skill Training Institute (Women),
+Bangalore (Karnataka)
+Dress Making 40 37 0 37 13 10 13 1
+37 National Skill Training Institute (Women),
+Bangalore (Karnataka)
+Electronics Mechanic 24 0 0 0 0 0 0 0
+38 National Skill Training Institute (Women),
+Bangalore (Karnataka)
+Fashion Design & Technology 48 33 0 33 3 18 11 1
+39 National Skill Training
+Institute(NSTI)(Campus-I),Bengaluru
+(Karnataka)
+Aeronautical Structure and
+Equipment Fitter
+48 18 17 1 2 8 4 4
+40 National Skill Training
+Institute(NSTI)(Campus-I),Bengaluru
+(Karnataka)
+Artificial Intelligence
+Programming Assistant
+48 32 23 9 15 4 10 3
+41 National Skill Training
+Institute(NSTI)(Campus-I),Bengaluru
+(Karnataka)
+Nuclear Power Plant
+Technician
+48 19 19 0 6 6 7 0
+42 National Skill Training
+Institute(NSTI)(Campus-I),Bengaluru
+(Karnataka)
+Semiconductor Technician 24 4 4 0 3 0 1 0
+43 National Skill Training
+Institute(NSTI)(Campus-I),Bengaluru
+(Karnataka)
+Solar Technician (Electrical) 20 20 20 0 2 15 3 0
+44 National Skill Training Institute(Women),
+Trivandrum (Kerala)
+Additive Manufacturing
+Technician (3D Printing)
+20 0 0 0 0 0 0 0
+45 National Skill Training Institute(Women),
+Trivandrum (Kerala)
+Architectural Draughtsman 24 17 0 17 3 8 6 0
+46 National Skill Training Institute(Women),
+Trivandrum (Kerala)
+Artificial Intelligence
+Programming Assistant
+24 24 0 24 5 13 6 0
+47 National Skill Training Institute(Women),
+Trivandrum (Kerala)
+Computer Operator and
+Programming Assistant
+48 48 0 48 9 26 13 0
+48 National Skill Training Institute(Women),
+Trivandrum (Kerala)
+Desk Top Publishing Operator 24 24 0 24 1 14 9 0
+49 National Skill Training Institute(Women),
+Trivandrum (Kerala)
+Dress Making 20 20 0 20 1 15 4 0
+50 National Skill Training Institute(Women),
+Trivandrum (Kerala)
+Electronics Mechanic 24 22 0 22 3 11 8 0
+51 National Skill Training Institute(Women),
+Trivandrum (Kerala)
+IoT Technician (Smart City) 24 24 0 24 6 13 5 0
+52 National Skill Training Institute(Women),
+Trivandrum (Kerala)
+Secretarial Practice (English) 24 23 0 23 2 12 9 0
+53 National Skill Training
+Institute,KOZHIKODE (Kerala)
+Artificial Intelligence
+Programming Assistant
+48 48 33 15 5 38 5 0
+54 National Skill Training
+Institute,KOZHIKODE (Kerala)
+Computer Operator and
+Programming Assistant
+24 24 17 7 5 16 3 0
+55 National Skill Training
+Institute,KOZHIKODE (Kerala)
+Drone Technician 24 21 19 2 2 16 2 1
+56 National Skill Training
+Institute,KOZHIKODE (Kerala)
+Electrician Power Distribution 40 20 17 3 5 13 2 0
+57 National Skill Training
+Institute,KOZHIKODE (Kerala)
+IoT Technician (Smart
+healthcare)
+24 24 22 2 4 19 1 0
+58 National Skill Training
+Institute,KOZHIKODE (Kerala)
+Solar Technician (Electrical) 20 19 19 0 1 14 4 0
+59 National Skill Training
+Institute,KOZHIKODE (Kerala)
+Welder 20 18 18 0 1 13 4 0
+60 NSTI Extension Centre,Leh (Ladakh) Solar Technician (Electrical) 20 19 13 6 2 0 0 17
+61 National Skill Training Institute(W), Indore
+(Madhya Pradesh)
+Artificial Intelligence
+Programming Assistant
+24 24 0 24 9 9 3 3
+62 National Skill Training Institute(W), Indore
+(Madhya Pradesh)
+Computer Operator and
+Programming Assistant
+24 22 0 22 1 8 13 0
+63 National Skill Training Institute(W), Indore
+(Madhya Pradesh)
+Cosmetology 24 24 0 24 3 13 4 4
+64 National Skill Training Institute(W), Indore
+(Madhya Pradesh)
+Dress Making 40 39 0 39 7 15 12 5
+65 National Skill Training Institute(W), Indore
+(Madhya Pradesh)
+Secretarial Practice (English) 24 24 0 24 2 14 8 0
+66 National Skill Training Institute(W), Indore
+(Madhya Pradesh)
+Stenographer & Secretarial
+Assistant (Hindi)
+24 24 0 24 1 12 7 4
+67 National Skill Training Institute (Women),
+Mumbai (Maharashtra)
+Artificial Intelligence
+Programming Assistant
+24 18 0 18 4 5 9 0
+68 National Skill Training Institute (Women),
+Mumbai (Maharashtra)
+Computer Operator and
+Programming Assistant
+48 23 0 23 15 6 2 0
+69 National Skill Training Institute (Women),
+Mumbai (Maharashtra)
+Fashion Design & Technology 24 0 0 0 0 0 0 0
+70 National Skill Training Institute,Mumbai
+(Maharashtra)
+Additive Manufacturing
+Technician (3D Printing)
+20 12 12 0 4 6 2 0
+71 National Skill Training Institute,Mumbai
+(Maharashtra)
+Artificial Intelligence
+Programming Assistant
+48 26 20 6 13 4 9 0
+72 National Skill Training Institute,Mumbai
+(Maharashtra)
+MECHANIC ELECTRIC
+VEHICLE
+24 23 21 2 10 5 6 2
+73 National Skill Training Institute,Mumbai
+(Maharashtra)
+Solar Technician (Electrical) 20 10 10 0 4 6 0 0
+74 National Skill Training Institute (Women),
+Tura (Meghalaya)
+Computer Operator and
+Programming Assistant
+48 28 0 28 2 0 0 26
+75 National Skill Training Institute (Women),
+Tura (Meghalaya)
+Cosmetology 24 18 0 18 3 0 1 14
+76 National Skill Training Institute (Women),
+Tura (Meghalaya)
+Dress Making 20 13 0 13 0 0 0 13
+77 National Skill Training Institute (Women),
+Tura (Meghalaya)
+Fashion Design & Technology 48 29 0 29 1 1 0 27
+78 National Skill Training Institute (Women),
+Tura (Meghalaya)
+Secretarial Practice (English) 24 18 0 18 1 0 0 17
+79 National Skill Training
+Institute,Bhubaneswar (Odisha)
+Additive Manufacturing
+Technician (3D Printing)
+20 0 0 0 0 0 0 0
+80 National Skill Training
+Institute,Bhubaneswar (Odisha)
+Artificial Intelligence
+Programming Assistant
+24 15 8 7 13 1 1 0
+81 National Skill Training
+Institute,Bhubaneswar (Odisha)
+Drone Technician 24 11 9 2 8 3 0 0
+82 National Skill Training
+Institute,Bhubaneswar (Odisha)
+Solar Technician (Electrical) 20 11 11 0 6 2 2 1
+83 National Skill Training Institute,Ludhiana
+(Punjab)
+Additive Manufacturing
+Technician (3D Printing)
+20 20 20 0 5 5 9 1
+84 National Skill Training Institute,Ludhiana
+(Punjab)
+Artificial Intelligence
+Programming Assistant
+24 24 12 12 15 8 1 0
+85 National Skill Training Institute,Ludhiana
+(Punjab)
+Drone Technician 24 0 0 0 0 0 0 0
+86 National Skill Training Institute,Ludhiana
+(Punjab)
+Floriculture & Landscaping 24 4 0 4 4 0 0 0
+87 National Skill Training Institute,Ludhiana
+(Punjab)
+Turner 20 4 4 0 2 1 1 0
+88 National Skill Training Institue,Jodhpur
+(Rajasthan)
+Artificial Intelligence
+Programming Assistant
+24 24 9 15 8 10 5 1
+89 National Skill Training Institue,Jodhpur
+(Rajasthan)
+Solar Technician (Electrical) 20 20 18 2 4 10 4 2
+90 National Skill Training Institute(Women),
+Jaipur (Rajasthan)
+Artificial Intelligence
+Programming Assistant
+24 24 0 24 11 5 5 3
+91 National Skill Training Institute(Women),
+Jaipur (Rajasthan)
+Computer Aided Embroidery
+And Designing
+24 19 0 19 7 3 9 0
+92 National Skill Training Institute(Women),
+Jaipur (Rajasthan)
+Computer Operator and
+Programming Assistant
+24 24 0 24 4 7 11 2
+93 National Skill Training Institute(Women),
+Jaipur (Rajasthan)
+Cosmetology 48 48 0 48 12 11 17 8
+94 National Skill Training Institute(Women),
+Jaipur (Rajasthan)
+Dress Making 40 40 0 40 9 7 18 6
+95 National Skill Training Institute(Women),
+Jaipur (Rajasthan)
+Fashion Design & Technology 48 48 0 48 12 17 14 5
+96 National Skill Training Institute(Women),
+Jaipur (Rajasthan)
+Interior Design & Decoration 24 13 0 13 4 5 3 1
+97 National Skill Training Institute(Women),
+Jaipur (Rajasthan)
+Stenographer & Secretarial
+Assistant (Hindi)
+24 24 0 24 3 8 11 2
+98 National Skill Training Institute (Women),
+Trichy (Tamil Nadu)
+Artificial Intelligence
+Programming Assistant
+48 48 0 48 19 14 15 0
+99 National Skill Training Institute (Women),
+Trichy (Tamil Nadu)
+Computer Hardware &
+Network Maintenance
+24 24 0 24 4 13 7 0
+100 National Skill Training Institute (Women),
+Trichy (Tamil Nadu)
+Electronics Mechanic 24 0 0 0 0 0 0 0
+101 National Skill Training Institute (Women),
+Trichy (Tamil Nadu)
+Fashion Design & Technology 48 48 0 48 3 26 18 1
+102 National Skill Training Institute (Women),
+Trichy (Tamil Nadu)
+Fruit and Vegetable Processor 24 24 0 24 1 17 6 0
+103 National Skill Training Institute, Chennai
+(Tamil Nadu)
+Artificial Intelligence
+Programming Assistant
+24 24 12 12 4 13 6 1
+104 National Skill Training Institute, Chennai
+(Tamil Nadu)
+Cyber Security Assistant 24 24 20 4 1 15 8 0
+105 National Skill Training Institute, Chennai
+(Tamil Nadu)
+Green Hydrogen Production
+Technician
+20 10 9 1 1 7 2 0
+106 National Skill Training Institute, Chennai
+(Tamil Nadu)
+Industrial Internet Of Things
+Technician
+20 5 5 0 0 3 2 0
+107 National Skill Training Institute, Chennai
+(Tamil Nadu)
+Semiconductor Technician 24 11 11 0 3 7 1 0
+108 National Skill Training
+Institute(Women),Vidyanagar,Hyderabad
+(Telangana)
+Architectural Draughtsman 24 24 7 17 4 15 2 3
+109 National Skill Training
+Institute(Women),Vidyanagar,Hyderabad
+(Telangana)
+Artificial Intelligence
+Programming Assistant
+48 48 13 35 13 16 17 2
+110 National Skill Training
+Institute(Women),Vidyanagar,Hyderabad
+(Telangana)
+Information Technology 24 24 7 17 3 12 8 1
+111 National Skill Training
+Institute(Women),Vidyanagar,Hyderabad
+(Telangana)
+IoT Technician (Smart
+Agriculture)
+24 24 13 11 3 9 9 3
+112 National Skill Training Institute,
+Vidyanagar campus, Hyderabad
+(Telangana)
+Additive Manufacturing
+Technician (3D Printing)
+20 20 18 2 2 8 8 2
+113 National Skill Training Institute,
+Vidyanagar campus, Hyderabad
+(Telangana)
+Draughtsman (Civil) 24 20 20 0 3 7 6 4
+114 National Skill Training Institute,
+Vidyanagar campus, Hyderabad
+(Telangana)
+Machinist 20 20 20 0 2 9 7 2
+115 National Skill Training Institute,
+Vidyanagar campus, Hyderabad
+(Telangana)
+Solar Technician (Electrical) 20 20 20 0 2 10 6 2
+116 National Skill Training
+Institute,Ramanthapur,Hyderabad
+(Telangana)
+Artificial Intelligence
+Programming Assistant
+48 48 31 17 11 22 12 3
+117 National Skill Training
+Institute,Ramanthapur,Hyderabad
+(Telangana)
+Drone Pilot ( Junior) 24 13 13 0 2 7 4 0
+118 National Skill Training
+Institute,Ramanthapur,Hyderabad
+(Telangana)
+Drone Technician 24 23 19 4 4 12 7 0
+119 National Skill Training
+Institute,Ramanthapur,Hyderabad
+(Telangana)
+Semiconductor Technician 48 43 33 10 7 24 7 5
+120 National Skill Training
+Institute,Ramanthapur,Hyderabad
+(Telangana)
+TECHNICIAN MEDICAL
+ELECTRONICS
+24 24 18 6 4 11 8 1
+121 National Skill Training
+Institute,Ramanthapur,Hyderabad
+(Telangana)
+Technician Electronics System
+Design and Repair
+24 24 24 0 2 16 4 2
+122 NATIONAL SKILL TRAINING INSTITUTE
+(W),Agartala (Tripura)
+Bamboo Works 24 0 0 0 0 0 0 0
+123 NATIONAL SKILL TRAINING INSTITUTE
+(W),Agartala (Tripura)
+Cosmetology 24 13 0 13 6 0 4 3
+124 NATIONAL SKILL TRAINING INSTITUTE
+(W),Agartala (Tripura)
+Dress Making 20 20 0 20 4 1 3 12
+125 NATIONAL SKILL TRAINING INSTITUTE
+(W),Agartala (Tripura)
+Secretarial Practice (English) 24 16 0 16 5 2 1 8
+126 National Skill Training Insitute(Women),
+Noida (Uttar Pradesh)
+Architectural Draughtsman 24 0 0 0 0 0 0 0
+127 National Skill Training Insitute(Women),
+Noida (Uttar Pradesh)
+Artificial Intelligence
+Programming Assistant
+48 48 0 48 33 9 6 0
+128 National Skill Training Insitute(Women),
+Noida (Uttar Pradesh)
+Computer Aided Embroidery
+And Designing
+24 23 0 23 14 3 6 0
+129 National Skill Training Insitute(Women),
+Noida (Uttar Pradesh)
+Computer Operator and
+Programming Assistant
+48 42 0 42 28 6 8 0
+130 National Skill Training Insitute(Women),
+Noida (Uttar Pradesh)
+Cosmetology 48 47 0 47 34 4 9 0
+131 National Skill Training Insitute(Women),
+Noida (Uttar Pradesh)
+Drone Technician 24 0 0 0 0 0 0 0
+132 National Skill Training Insitute(Women),
+Noida (Uttar Pradesh)
+Fashion Design & Technology 48 43 0 43 31 7 5 0
+133 National Skill Training Insitute(Women),
+Noida (Uttar Pradesh)
+Front Office Assistant 24 0 0 0 0 0 0 0
+134 National Skill Training Insitute(Women),
+Noida (Uttar Pradesh)
+Interior Design & Decoration 24 21 0 21 14 2 5 0
+135 National Skill Training Insitute(Women),
+Noida (Uttar Pradesh)
+Secretarial Practice (English) 24 12 0 12 8 2 2 0
+136 National Skill training Institute(W),
+Allahabad (Uttar Pradesh)
+Artificial Intelligence
+Programming Assistant
+24 24 0 24 8 12 4 0
+137 National Skill training Institute(W),
+Allahabad (Uttar Pradesh)
+Catering & Hospitality
+Assistant
+20 17 0 17 4 7 6 0
+138 National Skill training Institute(W),
+Allahabad (Uttar Pradesh)
+Computer Operator and
+Programming Assistant
+48 48 0 48 14 28 6 0
+139 National Skill training Institute(W),
+Allahabad (Uttar Pradesh)
+Cosmetology 48 47 0 47 10 29 8 0
+140 National Skill training Institute(W),
+Allahabad (Uttar Pradesh)
+Dress Making 40 40 0 40 6 24 10 0
+141 National Skill training Institute(W),
+Allahabad (Uttar Pradesh)
+Fashion Design & Technology 24 24 0 24 3 15 6 0
+142 National Skill training Institute(W),
+Allahabad (Uttar Pradesh)
+Food Production (General) 24 13 0 13 5 4 4 0
+143 National Skill training Institute(W),
+Allahabad (Uttar Pradesh)
+Secretarial Practice (English) 24 20 0 20 7 12 1 0
+144 National Skill training Institute(W),
+Allahabad (Uttar Pradesh)
+Technician Electronics System
+Design and Repair
+48 23 0 23 2 19 2 0
+145 National skill Training Institute, Kanpur
+(Uttar Pradesh)
+Aeronautical Structure and
+Equipment Fitter
+24 20 18 2 6 9 3 2
+146 National skill Training Institute, Kanpur
+(Uttar Pradesh)
+Architectural Draughtsman 24 24 10 14 5 11 8 0
+147 National skill Training Institute, Kanpur
+(Uttar Pradesh)
+Artificial Intelligence
+Programming Assistant
+24 24 15 9 11 9 4 0
+148 National skill Training Institute, Kanpur
+(Uttar Pradesh)
+Food & Beverages Services
+Assistant
+20 3 2 1 1 0 2 0
+149 National skill Training Institute, Kanpur
+(Uttar Pradesh)
+REFRIGERATION AND AIR
+CONDITIONING TECHNICIAN
+24 10 10 0 2 7 1 0
+150 National skill Training Institute, Kanpur
+(Uttar Pradesh)
+Solar Technician (Electrical) 20 13 10 3 8 5 0 0
+151 National Skill Training Institute,Dehradun
+(Uttarakhand)
+Artificial Intelligence
+Programming Assistant
+24 24 20 4 14 5 5 0
+152 National Skill Training Institute,Dehradun
+(Uttarakhand)
+Solar Technician (Electrical) 20 20 18 2 8 5 3 4
+153 National Skill Training Institute,Haldwani
+(Uttarakhand)
+Artificial Intelligence
+Programming Assistant
+24 24 12 12 7 15 2 0
+154 National Skill Training Institute,Haldwani
+(Uttarakhand)
+Small Hydro Power Plant
+Technician
+20 16 14 2 9 2 5 0
+155 National Skill Training Institute,Haldwani
+(Uttarakhand)
+Solar Technician (Electrical) 20 14 13 1 6 5 3 0
+156 National Skill Training Institute (Women),
+Kolkata (West Bengal)
+Artificial Intelligence
+Programming Assistant
+48 41 0 41 26 6 7 2
+157 National Skill Training Institute (Women),
+Kolkata (West Bengal)
+Computer Aided Embroidery
+And Designing
+24 15 0 15 10 0 4 1
+158 National Skill Training Institute (Women),
+Kolkata (West Bengal)
+Computer Operator and
+Programming Assistant
+48 40 0 40 26 0 13 1
+159 National Skill Training Institute (Women),
+Kolkata (West Bengal)
+Cosmetology 24 48 0 48 28 7 10 3
+160 National Skill Training Institute (Women),
+Kolkata (West Bengal)
+Fashion Design & Technology 24 24 0 24 16 2 5 1
+Total 4,520 3,370 886 2,484 1,071 1,227 778 294
+Annexure-III (e)
+Years wise pass out trainees under CITS last Five Years
+Sl.
+No.
+State
+2021-22 2022-23 2023-24 2024-25 2025-26
+Wome
+n SC ST OBC
+Wome
+n SC ST OBC
+Wome
+n SC ST OBC Women SC ST OBC Women SC ST OBC
+1 Andhra Pradesh 0 0 0 0 3 3 1 11 1 4 0 12 1 0 1 5 10 11 2 25
+2 Bihar 19 3 2 13 75 15 3 50 45 9 1 26 35 7 0 20 45 12 3 24
+3 Chhattisgarh 0 0 0 0 21 21 11 53 17 21 8 54 17 14 15 40 34 25 17 66
+4 Goa 17 2 0 6 23 7 0 8 19 7 0 7 21 8 0 7 31 6 2 9
+5 Gujarat 99 20 8 31 93 24 9 33 169 40 9 79 136 31 7 57 190 39 13 101
+6 Haryana 286 211 21 396 343 241 19 381 395 233 25 375 365 185 7 375 424 296 13 559
+7 Himachal Pradesh 57 28 0 21 97 68 8 62 98 83 10 50 102 82 14 62 116 73 10 70
+8 Jammu & Kashmir 25 7 0 7 48 16 1 29 69 26 6 16 101 33 8 37 123 27 14 60
+9 Jharkhand 0 3 4 22 10 5 9 26 3 7 10 22 3 3 7 16 31 8 20 49
+10 Karnataka 85 71 6 128 95 70 11 173 82 59 13 101 55 43 10 69 105 73 20 129
+11 Kerala 22 19 2 43 21 24 2 51 11 17 0 34 11 14 3 26 43 33 2 71
+12 Madhya Pradesh 115 44 18 106 151 64 15 102 135 46 9 81 144 53 18 116 187 67 23 233
+13 Maharashtra 132 130 27 268 167 133 47 295 165 126 36 219 102 80 23 185 152 100 36 283
+14 Meghalaya 22 7 5 6 26 5 3 13 14 2 7 0 16 1 8 4 65 5 40 53
+15 Odisha 15 30 15 132 34 47 31 199 27 29 12 95 28 30 21 91 48 37 30 136
+16 Puducherry 4 3 0 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+17 Punjab 299 291 58 703 269 254 31 436 417 334 45 506 406 325 30 519 485 389 41 834
+18 Rajasthan 271 114 37 269 628 353 152 821 531 361 168 788 500 282 120 591 636 340 158 950
+19 Tamil Nadu 119 149 27 297 116 139 32 277 78 91 16 154 46 65 11 131 82 97 37 232
+20 Telangana 53 80 28 192 116 101 29 257 125 98 35 203 124 86 30 167 202 103 49 301
+21 Tripura 0 0 0 0 2 8 1 16 31 14 6 10 13 8 4 5 36 17 5 24
+22 Uttar Pradesh 1015 361 54 889 1102 399 76 869 1175 442 76 947 1207 450 50 961 1543 587 106 1467
+23 Uttarakhand 99 97 22 198 144 103 20 198 135 112 23 186 140 111 20 190 168 127 32 280
+24 West Bengal 185 143 17 301 213 138 37 326 171 104 40 244 158 86 31 262 212 105 60 344
+Grand Total 2939 1813 351 4031 3797 2238 548 4686 3913 2265 555 4209 3731 1997 438 3936 4968 2577 733 6300
+*****
+

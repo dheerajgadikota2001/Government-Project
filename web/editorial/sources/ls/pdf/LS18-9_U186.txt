@@ -1,0 +1,74 @@
+source: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU186_wi0XJR.pdf?source=lsapps
+read: 2026-12-21 by scripts/fetch_quote_sources.py, pdftotext -raw
+
+GOVERNMENT OF INDIA
+MINISTRY OF FINANCE
+DEPARTMENT OF REVENUE
+LOK SABHA
+UNSTARRED QUESTION NO. 186
+ANSWERED ON MONDAY, 21 DECEMBER, 2026/ AGRAHAYANA 30, 1948 (SAKA)
+GST Collections of Andhra Pradesh
+186: Shri P V Midhun Reddy:
+Will the Minister of FINANCE be pleased to state:
+(a) whether the Government is aware that Andhra Pradesh's gross GST revenue significantly
+underperformed the national average from FY 2021-22 to FY 2025-26, including a growth of only
+4 per cent during April-October, 2024 and year-on-year declines of 5 per cent in August, 2024 and
+6 per cent in December, 2024, if so, the details thereof;
+(b) the actual State GST collections of Andhra Pradesh during the financial year 2024-25 and the
+trends during the financial year 2025-26 against the State Government's projected growth of 20
+per cent; and
+(c) whether the Government has assessed the underlying reasons for this deceleration in GST
+revenue, particularly the reported closure of regional MSMEs in granite polishing and aquaculture
+and the impact of changes in welfare expenditure on consumption demand and if so, the details
+thereof?
+ANSWER
+THE MINISTER OF STATE IN MINISTRY OF FINANCE
+(SHRI PANKAJ CHAUDHARY)
+(a) The growth in Gross GST Revenue [Gross SGST + IGST Settlement to SGST] of Andhra
+Pradesh and for all the States combined during the relevant periods is as follows:
+Gross GST Revenue of the States (in Rs. Crores)
+Andhra
+Pradesh Growth %
+All States
+Combined Growth %
+FY 2025-26 34301 3% 1029131 6%
+FY 2024-25 33301 5% 973853 11%
+FY 2023-24 31606 14% 874223 17%
+FY 2022-23 27815 21% 747747 25%
+FY 2021-22 22966 600214
+Gross GST Revenue of the States (in Rs.
+Crores.)
+Growth
+%
+Total Total
+Andhra
+Pradesh
+Apr-Oct
+23 18488
+Apr-Oct
+24 19171 4%
+All States
+Combined
+Apr-Oct
+23 497562
+Apr-Oct
+24 555227 12%
+Andhra
+Pradesh Aug-23 2603 Aug-24 2616 0%
+All States
+Combined Aug-23 67202 Aug-24 75358 12%
+Andhra
+Pradesh Dec-23 2529 Dec-24 2507 -1%
+All States
+Combined Dec-23 71587 Dec-24 75355 5%
+(b) The actual Gross SGST collection in the State of Andhra Pradesh during the FY 2024-25 and
+FY 2025-26 is as follows:
+Year
+Gross SGST (in
+crores)
+% Growth
+FY 2024-25 14,488
+FY 2025-26 15,211 5%
+(c) No such study has been conducted by the Government.
+*****
+

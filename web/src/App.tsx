@@ -24,6 +24,8 @@ const StateFacts = lazy(() => import('@/pages/StateFacts'), (m) => m.default)
 const Investments = lazy(() => import('@/pages/Investments'), (m) => m.default)
 const ReportsHub = lazy(() => import('@/pages/Reports'), (m) => m.default)
 const ReportPage = lazy(() => import('@/pages/Reports'), (m) => m.ReportPage)
+const LenderReport = lazy(() => import('@/pages/LenderReport'), (m) => m.default)
+const SpaceReport = lazy(() => import('@/pages/SpaceReport'), (m) => m.default)
 const Claims = lazy(() => import('@/pages/Claims'), (m) => m.default)
 const Papers = lazy(() => import('@/pages/Papers'), (m) => m.default)
 const Updates = lazy(() => import('@/pages/Papers'), (m) => m.Updates)
@@ -74,7 +76,9 @@ function Router() {
     case 'state-facts': body = <StateFacts />; break
     case 'investments': body = <Investments />; break
     case 'reports': body = <ReportsHub />; break
-    case 'report': body = <ReportPage slug={r.arg!} />; break
+    // Two reports have a page of their own, so a reader of one never downloads the summit's figures. test:space holds
+    // these names to src/lib/reports.ts.
+    case 'report': body = r.arg === 'world-bank-loans' ? <LenderReport /> : r.arg === 'satellite-pictures' ? <SpaceReport /> : <ReportPage slug={r.arg!} />; break
     case 'governments': body = <Periods />; break
     case 'claims': body = <Claims />; break
     case 'claim': body = <Claims focus={r.arg} />; break

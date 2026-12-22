@@ -1,0 +1,518 @@
+source: https://mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf
+read: 2026-12-21 by scripts/fetch_quote_sources.py, pdftotext -raw
+
+Page 1 of 11
+This Press Release is embargoed against publication, telecast or circulation on internet till 4:00 PM of 14th December, 2026.
+2026
+2026
+GOVERNMENT OF INDIA
+MINISTRY OF STATISTICS AND PROGRAMME IMPLEMENTATION
+NATIONAL STATISTICS OFFICE
+Dated 14th December, 2026
+23 Agrahayana, Saka 1948
+PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR NOVEMBER, 2026
+I. Key Statistics
+A. National Level Indices
+• Year-on-year inflation rate based on All India Consumer Price Index (CPI) with base year 2024 for the
+month of November, 2026 over November, 2025 is 6.17%(Provisional). Corresponding inflation rates for rural
+and urban are 6.74% and 5.46%, respectively.
+October, 2026 (Final) November, 2026 (Provisional)
+Rural Urban Combined Rural Urban Combined
+Inflation
+(%)
+CPI
+(General)
+6.63 5.42 6.09 6.74 5.46 6.17
+CFPI 9.09 8.68 8.94 9.20 8.75 9.04
+Index
+CPI
+(General)
+110.73 109.22 110.06 111.18 109.50 110.43
+CFPI 113.22 113.25 113.23 113.95 113.79 113.89
+• Food Inflation: - Year-on-year inflation rate based on All India Consumer Food Price Index (CFPI) for the
+month of November, 2026 over November, 2025 is 9.04% (Provisional). Corresponding inflation rates for rural
+and urban are 9.20% and 8.75%, respectively.
+Highlights
+Retail inflation based on Consumer Price Index in November, 2026 is 6.17%
+Year on year food inflation, based on Consumer Food Price Index, in November, 2026 is 9.04%
+Page 2 of 11
+This Press Release is embargoed against publication, telecast or circulation on internet till 4:00 PM of 14th December, 2026.
+2026
+2026
+• At National level, division wise inflation for the month of November, 2026 in the Combined sector may
+be seen from the graph below-
+6.09
+8.94
+6.17
+9.04
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+CPI based Inflation Food Inflation
+CPI based inflation and Food inflation
+Oct-26 Nov-26
+6.87
+10.73
+3.86
+2.98
+3.42
+5.98
+2.47
+4.60
+3.22
+5.70
+5.15
+8.64
+0 2 4 6 8 10 12
+Personal care, social protection and…
+Restaurants and accommodation…
+Education services
+Recreation, sport and culture
+Information and communication
+Transport
+Health
+Furnishings, household equipment…
+Housing, water, electricity, gas and…
+Clothing and footwear
+Paan, tobacco and intoxicants
+Food and beverages
+National Level Division wise Inflation Rate (%)
+Page 3 of 11
+This Press Release is embargoed against publication, telecast or circulation on internet till 4:00 PM of 14th December, 2026.
+2026
+2026
+• Top 5 key items with low inflation at All India combined level in November, 2026 are given in table
+below:
+• Top 5 key items with high inflation at All India combined level in November, 2026 are given in
+table below:
+S.No. Item Weight Inflation (%)
+October, 2026
+Inflation (%)
+November, 2026
+1 Onion 0.7006 116.18 117.87
+2 Garlic 0.3738 60.75 65.84
+3 Lemon 0.1367 47.29 42.48
+4 Ginger 0.2556 48.28 36.01
+5 Sugar 0.4966 26.95 32.64
+S.No. Item Weight Inflation (%)
+October, 2026
+Inflation (%)
+November, 2026
+1 Tomato 0.4961 5.81 -19.23
+2 Cauliflower 0.2330 -10.59 -18.00
+3 Potato 0.7549 -14.25 -16.73
+4 Lady’s Finger 0.2488 -1.92 -13.03
+5 Brinjal 0.2912 -3.34 -13.00
+Page 4 of 11
+This Press Release is embargoed against publication, telecast or circulation on internet till 4:00 PM of 14th December, 2026.
+2026
+2026
+B. State level Indices
+Top five States (having more than 50 lakh population as per Census 2011) with high headline and food
+Inflation in November, 2026 are given below-
+II.
+7.84
+7.41 7.28 7.02 6.74
+0.00
+1.00
+2.00
+3.00
+4.00
+5.00
+6.00
+7.00
+8.00
+9.00
+Karnataka Tamil
+Nadu
+Odisha Andhra
+Pradesh
+Madhya
+Pradesh
+States/UTs with high Inflation
+13.82
+12.89 12.72
+10.60 10.37
+0.00
+2.00
+4.00
+6.00
+8.00
+10.00
+12.00
+14.00
+16.00
+States/UTs with high Food Inflation
+Response Rate- Real time price data are collected from selected 1407 urban Markets (including
+online markets) and 1465 villages covering all States/UTs through personal visits by field staff of
+Field Operations Division of NSO, MoSPI on a weekly roster. During November 2026, the response
+rate was 100% in both rural and urban markets.
+CPI for December 2026 will be released on 12th January, 2027 (Tuesday) or the next working day
+in case of 12th being a holiday.
+State and Item wise indices for November, 2026 may be downloaded from eSankhyiki portal of
+MoSPI- https://esankhyiki.mospi.gov.in/
+State-level item indices available on the portal should be interpreted and used with caution, as the
+indices for some items may have been compiled using thin samples of price quotations.
+Indices at all levels and inflation rates are compiled using the actual index values without rounding
+off. However, the indices published are rounded off to two decimal places. Therefore, higher-level
+indices, if calculated from the published figures may observe minute differences.
+The reference period for price reporting for petrol, diesel and LPG prices are 15th of the
+corresponding month.
+Page 5 of 11
+This Press Release is embargoed against publication, telecast or circulation on internet till 4:00 PM of 14th December, 2026.
+2026
+2026
+III. Annexures
+Annexure Title
+I All India General (Rural, Urban and Combined) division wise indices and inflation for
+November, 2026 (Provisional)
+II All India General (Rural, Urban and Combined) group wise indices and inflation for
+November, 2026 (Provisional)
+III State/UT wise general index and inflation in November, 2026 (Provisional)
+IV All India Combined (General) level index and inflation
+Page 6 of 11
+This Press Release is embargoed against publication, telecast or circulation on internet till 4:00 PM of 14th December, 2026.
+2026
+2026
+Annexure- I
+All India General (Rural, Urban and Combined) division wise indices and inflation for November,
+2026 (Provisional)
+Division
+code
+Division name Weights
+Index Inflation
+Rural Urban Comb. Rural Urban Comb.
+(i) (ii) (iii) (iv) (v) (vi) (vii) (viii) (ix)
+01 Food and beverages 36.75 113.55 113.25 113.44 8.83 8.31 8.64
+02 Paan, tobacco and
+intoxicants
+2.99 109.20 109.66 109.34 4.92 5.68 5.15
+03 Clothing and
+footwear
+6.38 112.99 109.26 111.57 6.41 4.52 5.70
+04 Housing, water,
+electricity, gas and
+other fuels
+17.66 106.16 104.40 105.05 4.17 2.66 3.22
+05 Furnishings,
+household
+equipment and
+routine household
+maintenance
+4.47 108.17 106.52 107.46 5.15 3.86 4.60
+06 Health 6.10 105.86 106.69 106.18 2.39 2.59 2.47
+07 Transport 8.80 106.74 106.31 106.55 6.12 5.82 5.98
+08 Information and
+communication
+3.61 107.08 106.43 106.79 3.46 3.38 3.42
+09 Recreation, sport
+and culture
+1.52 107.18 106.08 106.63 3.64 2.33 2.98
+10 Education services 3.33 107.96 110.13 109.27 3.20 4.28 3.86
+11 Restaurants and
+accommodation
+services
+3.35 116.15 116.99 116.60 11.07 10.44 10.73
+13 Personal care, social
+protection and
+miscellaneous goods
+and services
+5.04 122.11 120.73 121.51 7.46 6.09 6.87
+All India 100.00 111.18 109.50 110.43 6.74 5.46 6.17
+Note: Comb.: Combined
+Page 7 of 11
+This Press Release is embargoed against publication, telecast or circulation on internet till 4:00 PM of 14th December, 2026.
+2026
+2026
+Annexure- II
+All India General (Rural, Urban and Combined) group wise indices and inflation for November, 2026
+(Provisional)
+S.No.
+Group
+code
+Group name Weights
+Index Inflation
+Rural Urban Comb. Rural Urban Comb.
+(i) (ii) (iii) (iv) (v) (vi) (vii) (viii) (ix) (x)
+1. 01.1 Food 34.78 113.95 113.79 113.89 9.20 8.75 9.04
+2. 01.2 Beverages 1.77 104.95 104.59 104.79 1.13 1.25 1.18
+3. 01.3
+Services for
+processing
+primary goods for
+food
+0.20 110.57 110.94 110.68 4.59 4.69 4.62
+4. 02.1
+Alcoholic
+beverages
+1.45 108.00 106.56 107.53 2.26 1.49 2.01
+5. 02.3 Paan and tobacco 1.54 110.26 112.89 111.03 7.37 10.15 8.18
+6. 03.1 Clothing 5.53 113.52 109.96 112.17 6.57 4.69 5.86
+7. 03.2 Footwear 0.85 109.51 104.84 107.67 5.34 3.42 4.60
+8. 04.1
+Actual rental
+payments made
+for housing
+10.88 105.18 104.43 104.60 2.91 2.40 2.51
+9. 04.3
+Maintenance,
+repair and
+security of the
+dwelling
+1.19 109.92 109.20 109.66 5.01 4.76 4.92
+10. 04.4
+Water supply and
+miscellaneous
+services relating
+to the dwelling
+0.23 102.49 104.93 104.19 1.33 2.87 2.41
+11. 04.5
+Electricity, gas
+and other fuels
+5.36 106.12 103.24 104.98 5.00 3.27 4.32
+12. 05.1
+Furniture,
+furnishings, and
+loose carpets
+0.43 111.13 109.08 110.34 6.54 5.28 6.06
+13. 05.2
+Household
+textiles
+0.36 111.74 108.06 110.35 6.21 4.15 5.45
+14. 05.3
+Household
+appliances
+0.74 107.89 104.83 106.47 6.56 4.44 5.58
+15. 05.4
+Glassware,
+tableware and
+household
+utensils
+0.56 114.60 110.78 113.14 8.97 6.28 7.95
+16. 05.5
+Tools and
+equipment for
+house and garden
+0.24 100.22 100.52 100.32 1.07 2.82 1.64
+17. 05.6
+Goods and
+services for
+routine
+2.15 106.09 106.03 106.06 3.53 2.93 3.25
+Page 8 of 11
+This Press Release is embargoed against publication, telecast or circulation on internet till 4:00 PM of 14th December, 2026.
+2026
+2026
+S.No.
+Group
+code
+Group name Weights
+Index Inflation
+Rural Urban Comb. Rural Urban Comb.
+(i) (ii) (iii) (iv) (v) (vi) (vii) (viii) (ix) (x)
+household
+maintenance
+18. 06.1
+Medicines and
+health products
+3.90 106.74 106.57 106.68 2.62 2.37 2.53
+19. 06.2
+Outpatient care
+services
+1.10 103.99 107.31 105.34 2.09 3.22 2.55
+20. 06.3
+Inpatient care
+services
+0.49 105.34 107.73 106.33 1.96 3.03 2.41
+21. 06.4
+Other health
+services
+0.61 103.85 105.33 104.41 1.76 2.44 2.02
+22. 07.1
+Purchase of
+vehicles
+1.18 100.68 98.92 99.78 3.54 2.29 2.91
+23. 07.2
+Operation of
+personal
+transport
+equipment
+5.04 107.57 107.67 107.62 7.55 7.62 7.58
+24. 07.3
+Passenger
+transport services
+2.57 107.58 107.49 107.55 4.52 3.95 4.28
+25. 07.4
+Transport
+services for goods
+0.01 115.06 115.27 115.19 7.26 7.24 7.25
+26. 08.1
+Information and
+communication
+equipment
+0.79 106.41 105.60 106.04 8.97 8.73 8.86
+27. 08.3
+Information and
+communication
+services
+2.82 107.26 106.67 107.00 2.09 1.91 2.01
+28. 09.1
+Recreational
+durables
+0.00 101.30 101.37 101.35 3.44 0.13 1.10
+29. 09.2
+Other recreational
+goods
+0.12 109.82 109.12 109.54 5.44 4.19 4.92
+30. 09.3
+Garden products
+and pets
+0.16 121.51 119.07 120.21 8.87 6.31 7.50
+31. 09.4
+Recreational
+services
+0.29 109.03 103.64 105.79 6.42 1.81 3.66
+32. 09.5 Cultural goods 0.01 105.72 107.46 106.59 3.70 3.79 3.75
+33. 09.6 Cultural services 0.17 107.08 107.21 107.16 4.05 3.44 3.68
+34. 09.7
+Newspapers,
+books and
+stationery
+0.76 103.73 103.35 103.56 1.49 0.89 1.22
+35. 10.1
+Early childhood
+and primary
+education
+1.58 110.55 111.68 111.25 4.22 5.46 4.99
+36. 10.2
+Secondary
+education
+0.60 109.67 111.79 111.02 4.02 4.68 4.44
+37. 10.4 Higher education 0.51 103.60 108.28 106.63 1.41 2.37 2.04
+Page 9 of 11
+This Press Release is embargoed against publication, telecast or circulation on internet till 4:00 PM of 14th December, 2026.
+2026
+2026
+S.No.
+Group
+code
+Group name Weights
+Index Inflation
+Rural Urban Comb. Rural Urban Comb.
+(i) (ii) (iii) (iv) (v) (vi) (vii) (viii) (ix) (x)
+38. 10.5
+Education not
+defined by level
+0.64 104.45 105.09 104.77 1.67 2.03 1.85
+39. 11.1
+Food and
+beverage serving
+services
+3.33 116.22 117.03 116.65 11.12 10.47 10.77
+40. 11.2
+Accommodation
+services
+0.02 105.33 107.63 106.36 3.26 3.75 3.48
+41. 13.1 Personal care 3.46 107.21 107.64 107.39 2.82 2.66 2.75
+42. 13.2
+Other personal
+effects
+1.39 162.21 154.45 158.77 16.72 12.82 15.01
+43. 13.9 Other services 0.18 105.51 103.44 104.70 3.32 1.82 2.74
+Note: Comb.: Combined
+Page 10 of 11
+This Press Release is embargoed against publication, telecast or circulation on internet till 4:00 PM of 14th December, 2026.
+2026
+2026
+Annexure-III
+State/UT wise general index and inflation in November, 2026 (Provisional)
+S.No. State Weights
+CPI Inflation
+Rural Urban Combined Rural Urban Combd.
+(i) (ii) (iii) (iv) (v) (vi) (vii) (viii) (ix)
+1. Andaman And
+Nicobar Islands 0.06 112.76 108.58 110.71 4.73 2.66 3.73
+2. Andhra Pradesh 4.32 110.76 109.58 110.30 7.73 5.90 7.02
+3. Arunachal Pradesh 0.14 107.70 106.86 107.49 4.62 3.58 4.35
+4. Assam 2.07 109.27 106.44 108.68 5.33 3.56 4.97
+5. Bihar 6.37 110.39 108.28 110.09 6.20 5.73 6.14
+6. Chandigarh 0.23 -- 109.41 109.41 -- 5.66 5.66
+7. Chhattisgarh 1.29 109.28 107.45 108.65 5.41 4.39 5.06
+8. Goa 0.25 108.22 108.07 108.12 5.04 5.27 5.19
+9. Gujarat 5.31 109.26 108.80 108.99 5.56 5.26 5.38
+10. Haryana 3.12 110.74 108.79 109.76 6.02 4.19 5.11
+11. Himachal Pradesh 0.66 109.70 109.45 109.66 4.68 4.15 4.60
+12. Jammu And
+Kashmir
+1.10 110.11 109.19 109.85 5.16 5.32 5.21
+13. Jharkhand 1.84 111.11 107.90 110.02 6.39 5.33 6.03
+14. Karnataka 6.29 113.18 111.26 112.21 8.59 7.10 7.84
+15. Kerala 4.37 111.93 110.02 110.88 6.49 5.40 5.89
+16. Ladakh 0.02 111.65 109.09 111.01 6.63 5.08 6.25
+17. Lakshadweep 0.01 109.99 110.06 110.04 6.14 5.14 5.41
+18. Madhya Pradesh 4.70 111.71 109.65 110.90 7.39 5.75 6.74
+19. Maharashtra 10.59 111.93 109.34 110.36 7.04 5.42 6.05
+20. Manipur 0.25 107.24 107.10 107.20 5.42 3.33 4.74
+21. Meghalaya 0.23 108.38 105.96 107.74 4.08 2.89 3.77
+22. Mizoram 0.11 106.43 104.70 105.44 3.10 2.58 2.80
+23. Nagaland 0.17 110.21 106.70 108.86 4.65 3.74 4.30
+24. NCT of Delhi 2.29 107.04 106.77 106.78 4.69 3.53 3.56
+25. Odisha 2.55 111.47 108.84 110.76 7.83 5.77 7.28
+26. Puducherry 0.17 114.06 113.23 113.48 9.63 8.90 9.13
+27. Punjab 2.87 111.49 110.18 110.89 5.88 5.91 5.89
+28. Rajasthan 5.84 111.38 109.38 110.67 6.80 4.89 6.12
+29. Sikkim 0.11 110.80 109.67 110.41 6.11 4.63 5.60
+30. Tamil Nadu 8.00 112.62 111.18 111.81 8.29 6.73 7.41
+31. Telangana 4.14 113.02 111.66 112.24 7.29 6.22 6.68
+32. The Dadra And
+Nagar Haveli And
+Daman And Diu
+0.07 109.37 111.21 110.75 5.11 6.88 6.44
+33. Tripura 0.41 107.11 106.60 106.99 4.53 4.01 4.41
+34. Uttar Pradesh 12.53 111.35 109.23 110.68 6.80 5.02 6.24
+35. Uttarakhand 1.00 111.05 108.04 109.95 6.01 4.81 5.58
+36. West Bengal 6.50 110.19 108.51 109.45 5.75 4.58 5.23
+--: No rural market in Chandigarh
+Page 11 of 11
+This Press Release is embargoed against publication, telecast or circulation on internet till 4:00 PM of 14th December, 2026.
+2026
+2026
+Annexure-IV
+All India Combined (General) level index and inflation
+Month
+Index Inflation (%)
+Rural Urban Combined Rural Urban Combined
+(i) (ii) (iii) (iv) (v) (vi) (vii)
+Jan-25 101.81 101.49 101.67
+Feb-25 101.33 101.30 101.32
+Mar-25 101.34 101.47 101.39
+Apr-25 101.49 101.71 101.58
+May-25 101.78 102.06 101.90
+Jun-25 102.39 102.66 102.51
+Jul-25 103.34 103.36 103.35
+Aug-25 103.84 103.60 103.74
+Sep-25 103.80 103.66 103.74
+Oct-25 103.85 103.61 103.74
+Nov-25 104.16 103.83 104.01
+Dec-25 104.19 103.98 104.10
+Jan-26 104.59 104.28 104.45 2.73 2.75 2.74
+Feb-26 104.74 104.36 104.57 3.37 3.02 3.21
+Mar-26 105.02 104.62 104.84 3.63 3.11 3.40
+Apr-26 105.28 104.92 105.12 3.74 3.16 3.48
+May-26 106.11 105.66 105.91 4.25 3.53 3.93
+Jun-26 107.24 106.69 107.00 4.74 3.93 4.38
+Jul-26 108.34 107.45 107.95 4.84 3.96 4.45
+Aug-26 109.28 108.07 108.74 5.24 4.31 4.83
+Sep-26 110.11 108.71 109.49 6.08 4.88 5.54
+Oct-26 110.73 109.22 110.06 6.63 5.42 6.09
+Nov-26* 111.18 109.50 110.43 6.74 5.46 6.17
+*Index and Inflation for the month of November, 2026 are provisional.
+

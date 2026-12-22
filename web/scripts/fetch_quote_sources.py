@@ -8,7 +8,9 @@ editorial/sources/<quote_file>, the same relative path the lead already names.
 
 - Lok Sabha answers (sansad.in PDFs): pdftotext, trying -raw, the default and -layout, and keeping the
   first one whose text holds the quote. The mode is written in the file's first lines.
+- World Bank papers (documents.worldbank.org PDFs): the same.
 - Collectorate pages (S3WaaS): the page's main region as plain text.
+- News On AIR reports: the headline and body as the site's own data feed gives them (its robots.txt allows it).
 - PIB refuses automated readers (HTTP 403 from its edge network since November 2026). Those are not
   fetched another way; they are listed, and check_editorial falls back to editorial/verified_before.json.
 
@@ -29,6 +31,7 @@ import subprocess
 import sys
 import tempfile
 import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -47,10 +50,30 @@ def item_text(rows: list) -> str:
     return ' '.join(norm(r['title'] + ' ' + (r.get('summary') or '') + ' ' + ((r.get('meta') or {}).get('listing_description') or '')) for r in rows)
 
 
-def get(url: str) -> bytes:
+def get(url: str, tries: int = 3) -> bytes:
+    """The bytes at url. A dropped connection is tried again; an answer that says no (403, 404) is taken as given."""
     req = urllib.request.Request(url, headers={'User-Agent': UA})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read()
+    for n in range(tries):
+        try:
+            with urllib.request.urlopen(req, timeout=90) as r:
+                return r.read()
+        except urllib.error.HTTPError:
+            raise
+        except OSError:
+            if n == tries - 1:
+                raise
+            time.sleep(20 * (n + 1))
+    raise AssertionError
+
+
+def air_text(url: str) -> str:
+    """One News On AIR report: its headline and body, from the site's own data feed."""
+    slug = url.rstrip('/').split('/')[-1]
+    got = json.loads(get(f'https://www.newsonair.gov.in/wp-json/wp/v2/posts?slug={slug}&_fields=date,title,content'))
+    if len(got) != 1:
+        raise ValueError(f'{len(got)} reports under this address')
+    plain = lambda t: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', t))).strip()
+    return f"{plain(got[0]['title']['rendered'])}\n{got[0]['date'][:10]}\n{plain(got[0]['content']['rendered'])}"
 
 
 def pdf_text(data: bytes, quotes: list[str]) -> tuple[str, str] | None:
@@ -120,8 +143,9 @@ def main() -> int:
         if not a.write:
             print('missing', url[:100], len(leads))
             continue
+        air = 'newsonair.gov.in' in url
         try:
-            data = get(url)
+            data = air_text(url) if air else get(url)
         except Exception as e:  # noqa: BLE001
             failed.append(f'{url[:90]}: {type(e).__name__} {e}')
             continue
@@ -137,7 +161,7 @@ def main() -> int:
                 got = whole or pdf_text(data, [st['quote']])
                 text, how = got if got else (None, None)
             else:
-                text, how = page_text(data), 'main region of the page as text'
+                text, how = (data, "headline and body from the site's data feed") if air else (page_text(data), 'main region of the page as text')
                 if norm(st['quote']) not in norm(text):
                     text = None
             if text is None:

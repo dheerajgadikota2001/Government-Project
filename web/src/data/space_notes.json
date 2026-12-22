@@ -1,0 +1,230 @@
+{
+ "_about": "Our own reading of the satellite pictures in space.json, written by eye from the first and the newest picture of each place. scripts/test_space.mjs checks the set. Words like \"not there in the picture of December 2024\" were checked against that picture.",
+ "read_on": "2026-12-22",
+ "sites": [
+  {
+   "slug": "polavaram",
+   "project": 613,
+   "name": {
+    "en": "Polavaram dam",
+    "te": "పోలవరం ఆనకట్ట"
+   },
+   "where": {
+    "en": "Godavari river, Polavaram district",
+    "te": "గోదావరి నది, పోలవరం జిల్లా"
+   },
+   "then": {
+    "en": "The river runs in its old bed, past a great bank of sand. The wide dry pit on the left was dug for the spillway.",
+    "te": "నది తన పాత దారిలో, పెద్ద ఇసుక దిబ్బ పక్కగా పారుతోంది. ఎడమ వైపు ఉన్న వెడల్పాటి పొడి గుంత స్పిల్‌వే కోసం తవ్వినది."
+   },
+   "now": {
+    "en": "The river goes through the spillway, the thin line across the water on the left. The old bed is closed by two outer banks. Between them a wide bank now runs right across the gap. It is not there in the picture of December 2024.",
+    "te": "నది ఎడమ వైపు నీటికి అడ్డంగా కనిపించే సన్నని గీత, అంటే స్పిల్‌వే గుండా పారుతోంది. పాత దారిని రెండు బయటి గట్లు మూసేశాయి. వాటి మధ్య ఇప్పుడు ఒక వెడల్పాటి గట్టు ఈ చివర నుంచి ఆ చివరకు ఉంది. డిసెంబర్ 2024 చిత్రంలో అది లేదు."
+   },
+   "ask": {
+    "en": "The main dam is planned between the two outer banks. How much of it is done is in the government papers on the project page, not in this picture.",
+    "te": "ప్రధాన ఆనకట్టను రెండు బయటి గట్ల మధ్య కట్టాలి. అందులో ఎంత పూర్తయిందో ఈ చిత్రం చెప్పదు; ప్రాజెక్టు పేజీలోని ప్రభుత్వ పత్రాలు చెబుతాయి."
+   }
+  },
+  {
+   "slug": "veligonda",
+   "project": 622,
+   "name": {
+    "en": "Veligonda reservoir",
+    "te": "వెలిగొండ జలాశయం"
+   },
+   "where": {
+    "en": "Between two hill ranges, Prakasam and Markapuram districts",
+    "te": "రెండు కొండల వరుసల మధ్య, ప్రకాశం, మార్కాపురం జిల్లాలు"
+   },
+   "then": {
+    "en": "A dry valley with fields and villages. The pale marks in the gaps of the hills are the dams that close the valley.",
+    "te": "పొలాలు, ఊళ్లు ఉన్న పొడి లోయ. కొండల సందుల్లో లేత రంగు గుర్తులు లోయను మూసే ఆనకట్టలు."
+   },
+   "now": {
+    "en": "A long lake fills the valley behind the hills. There is no lake in the picture of January 2025, so it filled after that.",
+    "te": "కొండల వెనుక లోయ నిండా పొడవాటి సరస్సు ఉంది. జనవరి 2025 చిత్రంలో సరస్సు లేదు; కాబట్టి అది ఆ తర్వాతే నిండింది."
+   },
+   "ask": {
+    "en": "The picture shows water. It does not show where the water came from, or whether it has reached any field.",
+    "te": "చిత్రం నీటిని చూపుతుంది. ఆ నీరు ఎక్కడి నుంచి వచ్చిందో, ఏ పొలానికైనా చేరిందో చూపదు."
+   }
+  },
+  {
+   "slug": "amaravati",
+   "project": 4,
+   "name": {
+    "en": "Amaravati capital city",
+    "te": "అమరావతి రాజధాని"
+   },
+   "where": {
+    "en": "Krishna river, Guntur district",
+    "te": "కృష్ణా నది, గుంటూరు జిల్లా"
+   },
+   "then": {
+    "en": "Long straight roads are already cut across brown fields, with villages between them and a few building sites.",
+    "te": "గోధుమ రంగు పొలాల మీదుగా పొడవాటి తిన్నని రోడ్లు అప్పటికే వేశారు. మధ్యలో ఊళ్లు, కొన్ని భవన నిర్మాణ స్థలాలు ఉన్నాయి."
+   },
+   "now": {
+    "en": "Small streets now fill most of the squares between the long roads. These are plot layouts. A new bridge crosses the river on the right.",
+    "te": "పొడవాటి రోడ్ల మధ్య గళ్లలో ఎక్కువ భాగం ఇప్పుడు చిన్న వీధులు నిండాయి. ఇవి ప్లాట్ల లేఅవుట్లు. కుడి వైపు నదిపై కొత్త వంతెన ఉంది."
+   },
+   "ask": {
+    "en": "Streets cut in the soil are not finished roads. The audited accounts say what has been paid on each contract.",
+    "te": "మట్టిలో వేసిన వీధులు పూర్తయిన రోడ్లు కావు. ఏ కాంట్రాక్టుకు ఎంత చెల్లించారో ఆడిట్ లెక్కలు చెబుతాయి."
+   }
+  },
+  {
+   "slug": "bhogapuram",
+   "project": 2,
+   "name": {
+    "en": "Bhogapuram airport",
+    "te": "భోగాపురం విమానాశ్రయం"
+   },
+   "where": {
+    "en": "Vizianagaram district",
+    "te": "విజయనగరం జిల్లా"
+   },
+   "then": {
+    "en": "Fields, groves and small tanks. No airport.",
+    "te": "పొలాలు, తోటలు, చిన్న చెరువులు. విమానాశ్రయం లేదు."
+   },
+   "now": {
+    "en": "A runway with its white landing marks, a terminal with aircraft stands, and approach roads. The bare red ground around it is still being worked or left open.",
+    "te": "తెల్లని గుర్తులతో రన్‌వే, విమానాలు నిలిచే చోట్లతో టెర్మినల్, దారి రోడ్లు. చుట్టూ ఉన్న ఎర్రటి ఖాళీ నేలలో పని సాగుతోంది, లేదా అది ఖాళీగా ఉంది."
+   }
+  },
+  {
+   "slug": "ramayapatnam",
+   "project": 5,
+   "name": {
+    "en": "Ramayapatnam port",
+    "te": "రామాయపట్నం ఓడరేవు"
+   },
+   "where": {
+    "en": "Bay of Bengal coast, Prakasam and Nellore side",
+    "te": "బంగాళాఖాతం తీరం, ప్రకాశం, నెల్లూరు వైపు"
+   },
+   "then": {
+    "en": "A straight, empty beach with fish ponds behind it.",
+    "te": "వెనుక చేపల చెరువులతో, ఖాళీగా ఉన్న తిన్నని తీరం."
+   },
+   "now": {
+    "en": "Two walls of stone reach into the sea and shelter a harbour. Behind a long white quay, the pale yellow ground is new land filled in from the sea.",
+    "te": "రాళ్లతో కట్టిన రెండు గోడలు సముద్రంలోకి వెళ్లి ఓడరేవుకు రక్షణగా ఉన్నాయి. పొడవాటి తెల్లని ధక్కా వెనుక లేత పసుపు నేల సముద్రాన్ని పూడ్చి చేసిన కొత్త భూమి."
+   },
+   "ask": {
+    "en": "The picture shows small vessels at work. It does not show whether cargo is being handled.",
+    "te": "చిత్రంలో పని చేస్తున్న చిన్న పడవలు కనిపిస్తాయి. సరుకు ఎగుమతి, దిగుమతి మొదలైందో లేదో కనిపించదు."
+   }
+  },
+  {
+   "slug": "machilipatnam",
+   "project": 6,
+   "name": {
+    "en": "Machilipatnam port",
+    "te": "మచిలీపట్నం ఓడరేవు"
+   },
+   "where": {
+    "en": "Bay of Bengal coast, Krishna district",
+    "te": "బంగాళాఖాతం తీరం, కృష్ణా జిల్లా"
+   },
+   "then": {
+    "en": "A bare, salty shore with fields behind it. Nothing is built.",
+    "te": "వెనుక పొలాలతో ఉప్పు నేల తీరం. కట్టడం ఏదీ లేదు."
+   },
+   "now": {
+    "en": "A deep basin is dug into the shore, the dark water in the middle. A long stone wall curves out to sea, and storage yards are laid out behind.",
+    "te": "తీరంలో లోతైన రేవు తవ్వారు; మధ్యలో ముదురు రంగు నీరు అదే. పొడవాటి రాతి గోడ వంపు తిరిగి సముద్రంలోకి వెళ్లింది. వెనుక నిల్వ స్థలాలు సిద్ధం చేశారు."
+   }
+  },
+  {
+   "slug": "mulapeta",
+   "project": 7,
+   "name": {
+    "en": "Mulapeta port",
+    "te": "మూలపేట ఓడరేవు"
+   },
+   "where": {
+    "en": "Bay of Bengal coast, Srikakulam district",
+    "te": "బంగాళాఖాతం తీరం, శ్రీకాకుళం జిల్లా"
+   },
+   "then": {
+    "en": "A long sandy beach with trees behind it.",
+    "te": "వెనుక చెట్లతో పొడవాటి ఇసుక తీరం."
+   },
+   "now": {
+    "en": "Two stone walls make a harbour, with a quay along the shore. Inland, a large yard and a road are laid out on bare ground.",
+    "te": "రెండు రాతి గోడలు ఓడరేవును ఏర్పరిచాయి; తీరం వెంట ధక్కా ఉంది. లోపల ఖాళీ నేలపై పెద్ద స్థలం, రోడ్డు వేశారు."
+   }
+  },
+  {
+   "slug": "kadapa-steel",
+   "project": 8,
+   "name": {
+    "en": "Kadapa steel plant site",
+    "te": "కడప ఉక్కు కర్మాగారం స్థలం"
+   },
+   "where": {
+    "en": "Near Sunnapurallapalle, Jammalamadugu, YSR Kadapa district",
+    "te": "సున్నపురాళ్లపల్లె దగ్గర, జమ్మలమడుగు, వైఎస్ఆర్ కడప జిల్లా"
+   },
+   "then": {
+    "en": "Bare red ground. The old earthworks and sheds on the left were already there.",
+    "te": "ఖాళీ ఎర్ర నేల. ఎడమ వైపు పాత తవ్వకాలు, షెడ్లు అప్పటికే ఉన్నాయి."
+   },
+   "now": {
+    "en": "The old earthworks look the same. A new patch of ground is cleared on the right. It is not there in the picture of November 2024. We see cleared ground, not a plant.",
+    "te": "పాత తవ్వకాలు అలాగే ఉన్నాయి. కుడి వైపు కొత్తగా కొంత నేల చదును చేశారు. నవంబర్ 2024 చిత్రంలో అది లేదు. కనిపిస్తున్నది చదును చేసిన నేల, కర్మాగారం కాదు."
+   }
+  },
+  {
+   "slug": "gandikota",
+   "project": 628,
+   "name": {
+    "en": "Gandikota reservoir",
+    "te": "గండికోట జలాశయం"
+   },
+   "where": {
+    "en": "Penna river, YSR Kadapa district",
+    "te": "పెన్నా నది, వైఎస్ఆర్ కడప జిల్లా"
+   },
+   "then": {
+    "en": "Water stands behind the dam. Below it, the river’s gorge is mostly dry and green with weeds.",
+    "te": "ఆనకట్ట వెనుక నీరు ఉంది. దిగువన నది లోయ చాలా వరకు ఎండిపోయి పిచ్చి మొక్కలతో పచ్చగా ఉంది."
+   },
+   "now": {
+    "en": "Water stands behind the dam and also fills the gorge below it. New bare ground has been cut on the hill at the top left.",
+    "te": "ఆనకట్ట వెనుక, దిగువ లోయలో కూడా నీరు నిండి ఉంది. ఎడమ పైన కొండ మీద కొత్తగా నేల తవ్వారు."
+   },
+   "ask": {
+    "en": "This is one reservoir on a long canal scheme. Water in it on one day does not say how many fields the scheme reaches.",
+    "te": "ఇది పొడవాటి కాలువ పథకంలో ఒక జలాశయం మాత్రమే. ఒక రోజు నీరు ఉండటం వల్ల ఎన్ని పొలాలకు నీరు అందుతుందో తెలియదు."
+   }
+  },
+  {
+   "slug": "odalarevu",
+   "project": 519,
+   "name": {
+    "en": "Odalarevu gas terminal",
+    "te": "ఓడలరేవు గ్యాస్ టెర్మినల్"
+   },
+   "where": {
+    "en": "Where the Godavari meets the sea, Konaseema district",
+    "te": "గోదావరి సముద్రంలో కలిసే చోట, కోనసీమ జిల్లా"
+   },
+   "then": {
+    "en": "The terminal already stands, with bare building ground beside it.",
+    "te": "టెర్మినల్ అప్పటికే ఉంది; పక్కన ఖాళీ నిర్మాణ స్థలం కనిపిస్తుంది."
+   },
+   "now": {
+    "en": "The building ground is filled with plant and round tanks. Fish ponds have spread along the shore, and short stone walls stand on the beach.",
+    "te": "ఆ నిర్మాణ స్థలం ఇప్పుడు యంత్రాలు, గుండ్రటి ట్యాంకులతో నిండింది. తీరం వెంట చేపల చెరువులు పెరిగాయి; బీచ్‌లో చిన్న రాతి గోడలు ఉన్నాయి."
+   },
+   "ask": {
+    "en": "The wells of this project are far out at sea, on the sea bed. No satellite picture shows them.",
+    "te": "ఈ ప్రాజెక్టు బావులు సముద్రంలో చాలా దూరంగా, సముద్రపు అడుగున ఉన్నాయి. ఏ ఉపగ్రహ చిత్రమూ వాటిని చూపదు."
+   }
+  }
+ ]
+}

@@ -1,0 +1,2057 @@
+source: https://documents.worldbank.org/curated/en/099081826051541610/pdf/P507508-4c390e84-3c1d-4600-86de-ee7fd31f6a38.pdf
+read: 2026-12-21 by hand from the World Bank’s documents site, pdftotext -raw then -layout, one page after another (form feeds kept)
+
+===== pdftotext -raw =====
+The World Bank Implementation Status & Results Report
+Amaravati Integrated Urban Development Program (P507508)
+Aug 18, 2026 Page 1 of 21
+Official Use Only
+Amaravati Integrated Urban Development Program (P507508)
+SOUTH ASIA | India | Urban, Subnational Finance, Tourism, and Disaster Management Global Practice | Requesting Unit:
+SACIN (347) | Responsible Unit: ISAU1 (9353)
+IBRD/IDA | Program-for-Results Financing | FY 2025 | Team Leader(s): Qingyun Shen
+Seq No: 4 | Archived on 18-Aug-2026 | ISR08818 | Created by: Qingyun Shen on 27-Jul-2026 | Modified by: Qingyun Shen
+on 16-Aug-2026
+1. PROJECT DEVELOPMENT OBJECTIVE
+1.1 Development Objective
+Original Development Objective (Approved as part of Approval package on 19-Dec-2024)
+To strengthen the institutional framework and infrastructure planning and delivery for inclusive and sustainable urban
+growth in Amaravati.
+2. OVERALL RATINGS
+Name Previous Current
+Progress towards achievement of PDO Satisfactory Satisfactory
+Overall Implementation Progress (IP) Satisfactory Satisfactory
+Overall Risk Rating Substantial Substantial
+3. KEY ISSUES & STATUS
+3.1 Implementation Status and Key Decisions
+The Program Implementation is in good progress, with a total disbursement of US$380 million (49%) up to date against
+the confirmed achievements under the three Results Areas. Most of the Year 1 targets have been achieved timely,
+notably with good progress on Program management, private investor attraction, jobs and skill training for residents, as
+well as implementation of civil works towards the delivery of resilient infrastructure and services in Amaravati Capital
+City.
+Public
+Disclosure
+Authorized
+Public
+Disclosure
+Authorized
+Public
+Disclosure
+Authorized
+Public
+Disclosure
+Authorized
+The World Bank Implementation Status & Results Report
+Amaravati Integrated Urban Development Program (P507508)
+Aug 18, 2026 Page 2 of 21
+Official Use Only
+4. DATA ON FINANCIAL PERFORMANCE
+4.1 Disbursements (by loan)
+Loan/Credit/TF Status Original Revised Cancelled Disbursed Undisbursed Historical
+Disbursed
+% Disbursed
+IBRD-97610 Effective 800.00 766.20 0.00 377.87 388.34 0.00 49.32%
+4.2 Key Dates (by loan)
+Loan/Credit/TF Status Approval Signing Effectiveness Orig. Closing Rev. Closing
+IBRD-97610 Effective 19-Dec-2024 26-Dec-2024 22-Jan-2025 31-Dec-2029 31-Dec-2029
+4.3 Program Action Plan
+Action Description
+Update RPF and prepare RAPs for packages within the PEF, following GoAP’s RPF and LARR
+2013 Act
+Source DLI# Responsibility Timing Timing Value Status
+Environmental and
+Social Systems
+NA APCRDA and ADCL Other
+RPF by January
+31, 2025; RAPs
+before Award of
+contracts
+Completed
+Completion
+Measurement
+RPF revised, disclosed, and G.O. issued. RAP prepared/updated and disclosed
+Comments
+RPF revised, disclosed, and government order. issued. RAPs finalized and published on
+APCRDA website for LPS, trunk, AGC and flood works and landless families.
+Action Description Prepare SOPs to strengthen EMPs, GRM, communication, and information disclosure
+Source DLI# Responsibility Timing Timing Value Status
+The World Bank Implementation Status & Results Report
+Amaravati Integrated Urban Development Program (P507508)
+Aug 18, 2026 Page 3 of 21
+Official Use Only
+Environmental and
+Social Systems
+NA APCRDA and ADCL Other
+Within five
+months after
+Program
+Effectiveness
+Completed
+Completion
+Measurement
+SOPs prepared and adopted
+Comments SOPs have been finalized and adopted.
+Action Description
+Conduct social audits of the Land Assembly process and livelihood impacts for Amaravati, at
+Program baseline, mid, and end term, focused on the process, the impacts on landowners,
+landless, and Program affected persons, and livelihood impacts
+Source DLI# Responsibility Timing Timing Value Status
+Environmental and
+Social Systems
+NA APCRDA and ADCL Other
+Baseline - by
+June 30, 2025,
+Midterm – three
+months before
+Program mid-
+term review, and
+End term – three
+months before
+Program closure
+In Progress
+Completion
+Measurement
+Social Audits completed as per the scope specified in the ESSA and consistent with the TORs
+as agreed with WB/ADB; findings and recommendations from the audit shall be addressed
+during Program Implementation and reported in Program Reports
+Comments
+APRCDA submitted finalized Baseline Social Audit report on December 13, 2025 as per
+agreed revised timelines. APCRDA adopted an action plan based on Audit recommendations.
+Next steps involve implementation of action plan and second mid-term audit.
+Action Description Appoint an implementation support NGO
+Source DLI# Responsibility Timing Timing Value Status
+Environmental and
+Social Systems
+NA APCRDA Other
+Three months
+after Program
+Effectiveness
+Completed
+Completion
+Measurement
+NGOs appointed and functional
+Comments Bapuji Rural Enlightenment and Development Society (BREDS) was appointed in April 2025
+The World Bank Implementation Status & Results Report
+Amaravati Integrated Urban Development Program (P507508)
+Aug 18, 2026 Page 4 of 21
+Official Use Only
+Action Description
+Ensure that the Supervisory Committee and the Implementation Committee are reactivated
+and supported to meet on at least a semi-annual basis
+Source DLI# Responsibility Timing Timing Value Status
+Environmental and
+Social Systems
+NA APCRDA Other
+Three months
+after Program
+Effectiveness
+Completed
+Completion
+Measurement
+Summary of the meetings of the two Committees and the follow up actions taken by
+APCRDA and ADCL are included in the Progress reports and made public
+Comments
+The NGT Implementation Committee meeting was held on January 21, 2025, and minutes
+were shared with the WB team. The Supervisory committee meeting was conducted on April
+9, 2025 and minutes were shared on April 30, 2025
+Action Description
+Prepare common tender documents for Works and RFP for consultancy with quality criteria
+and E&S clauses to ensure E&S, OHS, ESHS, GBV, and SEA compliance and risk mitigation,
+and Bank’s ACG for PforR
+Source DLI# Responsibility Timing Timing Value Status
+Environmental and
+Social Systems
+NA APCRDA and ADCL Other
+31-Jan-2025 or
+before tendering
+through the
+Program,
+whichever is
+earlier
+Completed
+Completion
+Measurement
+Prepared common tender documents for Works and RFP for consultancy satisfactory to the
+Bank and displays them on the APCRDA and ADCL websites
+Comments Common tender documents are published on APCRDA and ADCL websites
+Action Description Appoint a chartered accounting firm for Program audit
+Source DLI# Responsibility Timing Timing Value Status
+Fiduciary Systems NA APCRDA Due Date 30-Jun-2025 Completed
+Completion
+Measurement
+External and internal auditors appointed
+Comments External and internal auditors appointed for APCRDA and ADCL
+The World Bank Implementation Status & Results Report
+Amaravati Integrated Urban Development Program (P507508)
+Aug 18, 2026 Page 5 of 21
+Official Use Only
+Action Description
+Establish a Fiduciary complaint-handling mechanism at APCRDA and ADCL to redress
+procurement, FM, and corruption-related complaints
+Source DLI# Responsibility Timing Timing Value Status
+Fiduciary Systems NA APCRDA and ADCL Other
+Mechanism
+established within
+three months of
+Program
+Effectiveness,
+regular reporting
+starts July 2025
+Completed
+Completion
+Measurement
+Mechanism established and the nodal officer displayed on the official website. Semi-annual
+reports submitted using the formats provided in the POM regularly
+Comments
+Mechanism is established, with nodal officers appointed for both APCRDA and ADCL and
+displayed on the official website. First semi-annual report submitted.
+Action Description Report on Fiduciary Key Performance Indicators (KPI)
+Source DLI# Responsibility Timing Timing Value Status
+Fiduciary Systems NA APCRDA and ADCL Recurrent Semi-Annually Completed
+Completion
+Measurement
+Consolidated semi-annual Fiduciary KPI reported, using the formats provided in the POM
+starting in July 2025
+Comments
+The semi-annual reports submitted by APCRDA for the period July to December includes
+fiduciary KPIs.
+Action Description
+Develop operational guidelines of an early warning system for comprehensive disaster risk
+management
+Source DLI# Responsibility Timing Timing Value Status
+Technical NA APCRDA Due Date 31-Dec-2025
+Revised
+Date
+Completion
+Measurement
+Operational guidelines approved by GoAP and published on APCRDA website, included flood
+monitoring mechanisms
+Comments
+A consultant has been onboarded by APCRDA to develop the DRM plan. This Action has been
+formally extended to December 31, 2026 instead of
+December 31, 2025
+The World Bank Implementation Status & Results Report
+Amaravati Integrated Urban Development Program (P507508)
+Aug 18, 2026 Page 6 of 21
+Official Use Only
+Action Description
+Appoint a consulting firm to review road safety design, recommend design adjustments and
+establish compliance with IRC Codes or an iRAP rating for the revised design
+Source DLI# Responsibility Timing Timing Value Status
+Technical NA APCRDA and ADCL Due Date 30-Jun-2025 Completed
+Completion
+Measurement
+Design review covers intersections, crossing and access points, adjustment meeting
+applicable IRC codes or at least a 3-iRAP rating
+Comments
+Central Road Research Institute (CRRI) has been appointed on June 18, 2025 to accomplish
+those tasks
+Action Description Adopt water and wastewater connection and tariff policy
+Source DLI# Responsibility Timing Timing Value Status
+Technical NA APCRDA Due Date 31-Dec-2025
+Revised
+Date
+Completion
+Measurement
+Water and wastewater connection and tariff policy adopted and published
+Comments This Action has been formally extended to December 31, 2026 instead of December 31, 2025
+5. KEY DATES
+Key Events Planned Actual
+Approval 19-Dec-2024 19-Dec-2024
+Effectiveness 22-Jan-2025 22-Jan-2025
+Operation Closing/Cancellation 31-Dec-2029
+6. SYSTEMATIC OPERATIONS RISK-RATING TOOL
+Risk Category
+Rating at Approval
+Approval Package -
+19 Dec 2024
+Last Approved Rating
+ISR Seq. 03 - 19 Feb
+2026
+Proposed Rating
+Political and Governance Substantial Substantial Substantial
+Macroeconomic Substantial Substantial Substantial
+The World Bank Implementation Status & Results Report
+Amaravati Integrated Urban Development Program (P507508)
+Aug 18, 2026 Page 7 of 21
+Official Use Only
+Sector Strategies and Policies Moderate Moderate Moderate
+Technical Design of Project or Program Substantial Substantial Substantial
+Institutional Capacity for Implementation and
+Sustainability
+Substantial Moderate Moderate
+Fiduciary Substantial Substantial Substantial
+Environment and Social Substantial Substantial Substantial
+Stakeholders High High High
+Overall Substantial Substantial Substantial
+The World Bank Implementation Status & Results Report
+Amaravati Integrated Urban Development Program (P507508)
+Aug 18, 2026 Page 8 of 21
+Official Use Only
+7. RESULTS
+7.1 PDO Indicators by PDO Outcomes
+Strengthened Governance and Financing Framework
+Baseline Actual (Previous) Actual (Current) Closing Period
+Indicator Name
+Value Month/Year Value Date Value Date Value Month/Year
+No Oct/2024 0 Oct/2025 0 Aug/2026 Yes Dec/2029
+Institutional mechanisms for
+green and resilient service
+delivery established
+(Yes/No) DLI
+Comments on
+achieving targets
+APCRDA has hired an international consulting firm consortium (led by Deloitte and CPR) for
+developing the urban governance frameworks as part of year2 workplan. The Inception
+Report is due by Mid August 2026 for further discussion with the Task Team.
+0 Oct/2024 0 Oct/2025 17,000,000 Aug/2026 300,000,000 Dec/2029
+Private capital financing
+mobilized (Amount
+(USD)) DLI
+Comments on
+achieving targets
+Primarily through land monetization, as confirmed with evidence from IVA report #4.
+Inclusive Socioeconomic Growth and Community Development
+Baseline Actual (Previous) Actual (Current) Closing Period
+Indicator Name
+Value Month/Year Value Date Value Date Value Month/Year
+Number of beneficiaries
+employed (Number of
+people) CRI
+0 Oct/2024 978 Oct/2025 102 Aug/2026 40,000 Dec/2029
+Of which, for women
+(Number)
+0 Oct/2024 422 Oct/2025 71 Aug/2026 15,000 Nov/2029
+Of which, for youth
+(Number)
+0 Oct/2024 540 Oct/2025 26 Aug/2026 7,800 Dec/2029
+Resilient Infrastructure and Sustainable Service Delivery
+Indicator Name Baseline Actual (Previous) Actual (Current) Closing Period
+The World Bank Implementation Status & Results Report
+Amaravati Integrated Urban Development Program (P507508)
+Aug 18, 2026 Page 9 of 21
+Official Use Only
+Value Month/Year Value Date Value Date Value Month/Year
+0 Oct/2024 0 Oct/2025 0 Aug/2026 45,000 Dec/2029
+People provided with safely
+managed water (Number of
+people) CRI
+Comments on
+achieving targets
+Will be updated after infrastructure is built.
+0 Oct/2024 0 Jan/2025 0 Jan/2025 22,500 Dec/2029
+People provided with
+safely managed water -
+Female (Number of
+people) CRI
+Comments on
+achieving targets
+Will be updated after infrastructure is built.
+0 Oct/2024 0 Oct/2025 0 Aug/2026 9,000 Dec/2029
+People provided with
+safely managed water -
+Youth (Number of
+people) CRI
+Comments on
+achieving targets
+Will be updated after infrastructure is built.
+0 Oct/2024 0 Oct/2025 0 Aug/2026 100,000 Dec/2029
+Direct users that benefit from
+improved access to
+sustainable transport
+infrastructure and services
+(Number of people) CRI
+Comments on
+achieving targets
+Will be updated after infrastructure is built.
+0 Oct/2024 0 Oct/2025 0 Jan/2025 50,000 Dec/2029
+Direct users that
+benefit from improved
+access to sustainable
+transport infrastructure
+and services - Female
+(Number of people)
+CRI
+Comments on
+achieving targets
+Will be updated after infrastructure is built.
+Direct users that
+benefit from improved
+access to sustainable
+transport infrastructure
+and services - Youth
+0 Oct/2024 0 Oct/2025 0 Oct/2025 20,000 Dec/2029
+The World Bank Implementation Status & Results Report
+Amaravati Integrated Urban Development Program (P507508)
+Aug 18, 2026 Page 10 of 21
+Official Use Only
+(Number of people)
+CRI
+0 Oct/2024 0 Oct/2025 0 Aug/2026 100,000 Dec/2029
+People benefiting from
+climate resilient
+infrastructure (Number of
+people) CRI
+Comments on
+achieving targets
+Will be updated after infrastructure is built.
+0 Oct/2024 0 Jan/2025 0 Jan/2025 50,000 Dec/2029
+People benefiting from
+climate resilient
+infrastructure - Female
+(Number of people)
+CRI
+Comments on
+achieving targets
+Will be updated after infrastructure is built.
+0 Oct/2024 0 Oct/2025 0 Aug/2026 20,000 Dec/2029
+People benefiting from
+climate resilient
+infrastructure - Youth
+(Number of people)
+CRI
+Comments on
+achieving targets
+Will be updated after infrastructure is built.
+0 Oct/2024 0 Oct/2025 0 Aug/2026 45,000 Dec/2029
+People provided with safely
+managed sanitation (Number
+of people) CRI
+Comments on
+achieving targets
+Will be updated after infrastructure is built.
+0 Oct/2024 0 Oct/2025 0 Aug/2026 22,500 Dec/2029
+People provided with
+safely managed
+sanitation - Female
+(Number of people)
+CRI
+Comments on
+achieving targets
+Will be updated after infrastructure is built.
+0 Oct/2024 0 Oct/2025 0 Aug/2026 9,000 Dec/2029
+People provided with
+safely managed
+sanitation - Youth
+(Number of people)
+CRI
+Comments on
+achieving targets
+Will be updated after infrastructure is built.
+The World Bank Implementation Status & Results Report
+Amaravati Integrated Urban Development Program (P507508)
+Aug 18, 2026 Page 11 of 21
+Official Use Only
+7.2 Intermediate Results Indicators by Results Areas
+RA1: Strengthened Governance and Financing Framework
+Baseline Actual (Previous) Actual (Current) Closing Period
+Indicator Name
+Value Month/Year Value Date Value Date Value Month/Year
+Operational systems and
+mechanisms established and
+strengthened for Program
+delivery (Text) DLI
+No ESMU,
+audits
+overdue,
+incomplete
+accounting
+manual, and
+no digital
+platform for
+procurement
+Oct/2024 ESMU in place,
+Internal and
+external
+auditors
+appointed
+Dec/2025 ESMU in place,
+Internal and
+external
+auditors
+appointed
+Aug/2026 Yes Nov/2029
+No Oct/2024 0 Oct/2025 Yes Aug/2026 Yes Dec/2029
+Land and service cost
+recovery systems developed,
+approved and monetization
+institutional mechanism
+made operational (Yes/No)
+Comments on
+achieving targets
+Land Monetization Strategy has been developed and approved by Board of APCRDA and
+some aspects of the same has been operational too. The Financial Strategy is currently being
+finalized.
+0 Oct/2024 0 Oct/2025 0 Aug/2026 3 Nov/2029
+PPP transactions processed
+based on multi-year PPP plan
+(Number)
+Comments on
+achieving targets
+APCRDA is finalizing priority PPP projects that can be bid out, which includes PPPs for District
+Cooling System and Joint Development.
+RA2: Inclusive Socioeconomic Growth and Community Development
+Baseline Actual (Previous) Actual (Current) Closing Period
+Indicator Name
+Value Month/Year Value Date Value Date Value Month/Year
+0 Mar/2025 0 Oct/2025 7 Aug/2026 20 Dec/2029
+The World Bank Implementation Status & Results Report
+Amaravati Integrated Urban Development Program (P507508)
+Aug 18, 2026 Page 12 of 21
+Official Use Only
+Anchor investors attracted by
+Amaravati (Number)
+Comments on
+achieving targets
+Seven investors attracted with at least US$5 million investment each, as per IVA report #4.
+Total private capital enabled
+(Amount (USD))
+0 Mar/2025 0 Oct/2025 146,750,000 Aug/2026 900,000,000 Dec/2029
+Beneficiaries trained in job
+skills for priority economic
+sectors (Number)
+0 Mar/2025 6,520 Dec/2025 9,254 Aug/2026 17,000 Dec/2029
+Of which, for women
+(Number)
+0 Mar/2025 3,590 Oct/2025 5,058 Aug/2026 10,100 Dec/2029
+Of which, for youth in
+the labor force aged
+15-24 years old
+(Number)
+0 Mar/2025 5,124 Oct/2025 7,602 Aug/2026 3,400 Dec/2029
+Policies and programs
+operationalized for increased
+access to green and resilient
+affordable housing in
+Amaravati (Text) DLI
+Indicative
+housing
+strategy as
+defined in the
+Detailed
+Master Plan
+Mar/2025 0 Oct/2025 0 Aug/2026 Adopted
+Comprehensive
+Housing Plan,
+operationalized
+Affordable
+Housing
+Shelter Fund,
+and increased
+provision of
+green and
+resilient
+affordable
+housing from
+both public and
+private sector
+investments.
+Dec/2029
+The World Bank Implementation Status & Results Report
+Amaravati Integrated Urban Development Program (P507508)
+Aug 18, 2026 Page 13 of 21
+Official Use Only
+Comments on
+achieving targets
+Draft Housing Plan approved by APCRDA internally, currently pending state housing
+department and public comments before finalization and adoption.
+0 Mar/2025 0 Oct/2025 0 Aug/2026 3,200 Dec/2029
+Households with access to
+new affordable housing
+options in Amaravati
+(Number)
+Comments on
+achieving targets
+Will be updated after infrastructure is built
+No Mar/2025 Yes Oct/2025 Yes Aug/2026 Yes Dec/2029
+Full participatory system in
+place with gender focus to
+develop communities
+(Yes/No) DLI
+Comments on
+achieving targets
+Gender specialist appointed, CAC revived and 3 meetings conducted in 2025; CAC has a total
+of 23 members of which 4 are from universities, 1 from APCRDA, 11 from farmer/ local
+groups and 7 women. Community participation has been strengthened through creation and
+working of 70 Village Organizations and 2,450 SHGs. The Village Organizations General Body
+meetings are conducted quarterly to share updates on work progress, identify skill
+requirements, educate and mobilize members for job melas, promote entrepreneurial
+development trainings and collect grievances from members. The SHG groups have gender
+committees within them to ensure inclusive and effective women participation and conduct
+awareness programs on POSH, SEA/ SH and GBV related issues. The 8 RWAs have been
+formed- Ananthavaram, Mandadam, Inavolu, Dondapadu, Thulluru, Nidamarru, Nowluru,
+Penumaka covering a total of 157 blocks. The RWAs have a total of 314 members with 50%
+women members.
+Beneficiaries trained and
+employed (Number) DLI
+0 Oct/2024 0 Jan/2025 0 Jan/2025 12,000 Dec/2029
+Of which, women
+(Number)
+0 Oct/2024 422 Oct/2025 71 Aug/2026 7,000 Dec/2029
+Of which, youth in the
+labor force trained and
+employed who are
+aged between 15-24
+years (Number)
+0 Oct/2024 540 Oct/2025 540 Aug/2026 2,400 Dec/2029
+RA3: Sustainable Infrastructure and Resilient Service Delivery
+The World Bank Implementation Status & Results Report
+Amaravati Integrated Urban Development Program (P507508)
+Aug 18, 2026 Page 14 of 21
+Official Use Only
+Baseline Actual (Previous) Actual (Current) Closing Period
+Indicator Name
+Value Month/Year Value Date Value Date Value Month/Year
+People using digitally
+enabled services (new
+services) (Number of people)
+CRI
+0 Oct/2024 0 Oct/2025 0 Aug/2026 34,000 Dec/2029
+People using digitally
+enabled services (new
+services) - Female
+(Number of people)
+CRI
+0 Oct/2024 0 Oct/2025 0 Aug/2026 17,000 Nov/2029
+People using digitally
+enabled services (new
+services) - Youth
+(Number of people)
+CRI
+0 Oct/2024 0 Oct/2025 0 Aug/2026 6,800 Dec/2029
+0 Oct/2024 0 Oct/2025 0 Oct/2025 390 Dec/2029
+Delivery of climate-informed
+trunk and neighborhood
+infrastructure (Kilometers)
+Comments on
+achieving targets
+Will be updated after infrastructure is built
+0 Oct/2024 0 Oct/2025 0 Aug/2026 390 Dec/2029
+Delivery of non-motorized
+transport infrastructure
+(Kilometers)
+Comments on
+achieving targets
+Will be updated after infrastructure is built
+0 Oct/2024 0 Oct/2025 0 Aug/2026 50 Dec/2029
+Delivery of dedicated bus
+lanes/bus rapid transport
+(BRT) lanes (Kilometers)
+Comments on
+achieving targets
+Will be updated after infrastructure is built
+0 Oct/2024 0 Oct/2025 0 Aug/2026 3,315 Dec/2029
+Area with new/improved
+drainage to reduce flood
+risks (Hectare (Ha))
+Comments on
+achieving targets
+Will be updated after infrastructure is built
+The World Bank Implementation Status & Results Report
+Amaravati Integrated Urban Development Program (P507508)
+Aug 18, 2026 Page 15 of 21
+Official Use Only
+0 Oct/2024 0 Oct/2025 15.41 Aug/2026 574 Dec/2029
+Climate-informed Main
+infrastructure delivered
+(Text) DLI
+Comments on
+achieving targets
+15.41 km of flood works has been completed as per the first four IVA reports.
+0 Oct/2024 0 Oct/2025 0 Aug/2026 10,000 Dec/2029
+Urban space with improved
+access to resilient
+infrastructure and
+sustainable services, green
+transport, and recreational
+space (Number) DLI
+Comments on
+achieving targets
+Will be updated after infrastructure is built
+7.3 Disbursement Linked Indicators (DLI)
+Actual (Previous) Actual (Current)
+PBC Name Baseline
+Value Date Value Date
+Closing Period
+1:Operational
+systems and
+mechanisms
+established and
+strengthened for
+Program delivery
+(Text)
+Partially achieved
+Value
+No ESMU, audits
+overdue, incomplete
+accounting manual,
+and no digital
+platform for
+procurement
+PgMC has
+onboarded 52 staff
+which is considered
+sufficient for
+handling current
+operations and is
+ramping up staffing
+as per the need for
+the program. ESMU
+is established with
+42 staff against
+requirement of 33 .
+IVA report
+15-Dec-2025
+PgMC has onboarded
+52 staff which is
+considered sufficient
+for handling current
+operations and is
+ramping up staffing
+as per the need for
+the program. ESMU
+is established with 42
+staff against
+requirement of 33 .
+IVA report submitted
+for disbursement
+10-Aug-2026
+The World Bank Implementation Status & Results Report
+Amaravati Integrated Urban Development Program (P507508)
+Aug 18, 2026 Page 16 of 21
+Official Use Only
+submitted for
+disbursement
+linked to DLR 1.2(i).
+The ICT platform
+specifications have
+been outlined and
+it will be developed
+by January 2026
+APCRDA has
+appointed internal
+and external
+auditors as per the
+requirement by
+June 30, 2025.
+Program Audit
+report submitted.
+Prior years audit
+reports of ADCL and
+APCRDA still due.
+linked to DLR 1.2(i).
+The ICT platform
+specifications have
+been outlined and
+developed. APCRDA
+has appointed
+internal and external
+auditors as per the
+requirement by June
+30, 2025. Program
+Audit report
+submitted.
+Allocated
+Amount
+0.00 0.00
+DLI allocation 49,000,000.00
+2:Institutional
+mechanisms for
+green and resilient
+service delivery
+established
+(Yes/No)
+Not Due
+Value No
+No, APCRDA
+identifying range of
+options for a new
+urban governance
+and institutional
+framework, for
+02-Oct-2025
+No, APCRDA is
+identifying a range of
+options for a new
+urban governance
+and institutional
+framework, for which
+it has recently
+10-Aug-2026
+(DLR2.3) Services
+delivery
+arrangements for
+water, sewerage,
+drainage and
+storm water
+management
+have been
+The World Bank Implementation Status & Results Report
+Amaravati Integrated Urban Development Program (P507508)
+Aug 18, 2026 Page 17 of 21
+Official Use Only
+which it will secure
+experts.
+appointed a
+consulting firm.
+operationalized
+through a ring-
+fenced
+department or a
+utility under
+Companies Act, or
+a corporate entity
+(US$15 m)
+Allocated
+Amount
+0.00 15,000,000.00
+DLI allocation 40,000,000.00
+3:Private capital
+financing mobilized
+(Amount (USD))
+Not Due
+Value 0
+An Economic
+Development Unit
+focusing on
+promoting
+investments in
+Amaravati has been
+created within the
+Andhra Pradesh
+Economic
+Development Board
+(APEDB) by June
+2025. APCRDA has
+started identifying
+potential anchor
+investors and are in
+discussions with
+them for
+02-Oct-2025
+US$ 17 million
+primarily through
+land monetization
+and as verified upto
+IVA report #4.
+10-Aug-2026
+(DLR3.3) Same as
+Year 1
+The World Bank Implementation Status & Results Report
+Amaravati Integrated Urban Development Program (P507508)
+Aug 18, 2026 Page 18 of 21
+Official Use Only
+investment
+proposals.
+Allocated
+Amount
+0.00 10,000,000.00
+DLI allocation 50,000,000.00
+Value 0
+374, APCRDA has
+been coordinating
+trainings as per the
+need of the city
+with APSSDC. They
+are also conducting
+monthly Job melas,
+currently 374
+selections have
+happened with 122
+women (33%) till
+June 30,2025
+374, APCRDA has
+been coordinating
+trainings as per the
+need of the city with
+APSSDC. They are
+also conducting
+monthly Job melas,
+currently 374
+selections have
+happened with 122
+women (33%) till
+June 30,2025
+Same as Year 2
+4:Beneficiaries
+trained and
+employed (Number)
+Partially achieved
+Allocated
+Amount
+0.00
+30-Jun-2025
+0.00
+10-Aug-2026
+11,000,000.00
+DLI allocation 65,000,000.00
+5:Policies and
+programs
+operationalized for
+increased access to
+green and resilient
+affordable housing
+in Amaravati (Text)
+Partially achieved
+Value
+Indicative housing
+strategy as defined in
+the Detailed Master
+Plan
+Options for a green
+and resilient
+affordable housing
+plan for Amaravati,
+mandatory
+affordable housing
+reservations for
+private
+developments, and
+02-Oct-2025
+Options for a green
+and resilient
+affordable housing
+plan for Amaravati,
+mandatory
+affordable housing
+reservations for
+private
+developments, and
+10-Aug-2026 Same as Year 4
+The World Bank Implementation Status & Results Report
+Amaravati Integrated Urban Development Program (P507508)
+Aug 18, 2026 Page 19 of 21
+Official Use Only
+the establishment
+of an Amaravati
+Affordable Housing
+Shelter Fund
+(AAHSF) are under
+discussion.
+the establishment of
+an Amaravati
+Affordable Housing
+Shelter Fund (AAHSF)
+are under discussion.
+Allocated
+Amount
+0.00 14,000,000.00
+DLI allocation 49,000,000.00
+6:Full participatory
+system in place with
+gender focus to
+develop
+communities
+(Yes/No)
+Achieved
+Value No
+APCRDA hired a
+Gender Specialist in
+the ESMU. A citizen
+advisory committee
+has been setup
+with representation
+of women, youth
+and other interest
+groups such as
+farmers, business
+leaders,
+civic/community
+leaders,
+educational
+institutions,
+academia, think
+tanks, and NGOs
+representing
+landless
+populations and
+workers. 66 Gender
+02-Oct-2025
+APCRDA hired a
+Gender Specialist in
+the ESMU. A citizen
+advisory committee
+has been setup with
+representation of
+women, youth and
+other interest groups
+such as farmers,
+business leaders,
+civic/community
+leaders, educational
+institutions,
+academia, think
+tanks, and NGOs
+representing landless
+populations and
+workers. 66 Gender
+committee meetings
+held in June with 430
+women participants;
+10-Aug-2026 Same as Year 1
+The World Bank Implementation Status & Results Report
+Amaravati Integrated Urban Development Program (P507508)
+Aug 18, 2026 Page 20 of 21
+Official Use Only
+committee
+meetings held in
+June with 430
+women
+participants; 66 VO
+meetings with 2072
+women. d) 8 RWAs
+formed; 50%
+women in the
+general body, 43%
+in committees; and
+e) GRM active via
+Parish Karam portal
+and PGRS; 1186
+grievances
+received, 1179
+resolved.
+66 VO meetings with
+2072 women. d) 8
+RWAs formed; 50%
+women in the
+general body, 43% in
+committees; and e)
+GRM active via Parish
+Karam portal and
+PGRS; 2874
+grievances received,
+1975 resolved.
+Allocated
+Amount
+0.00 0.00 5,000,000.00
+DLI allocation 25,000,000.00
+7:Climate-informed
+Main infrastructure
+delivered (Text)
+Partially achieved
+Value 0
+85, INR 58.081
+billion (US$ 650
+million in trunk and
+flood protection
+infrastructure has
+reached
+commencement
+date with 14 works
+initiated. IVA report
+02-Oct-2025
+A total of 15.41km of
+flood mitigation
+works has been
+completed and
+confirmed by IVA
+reports #2, #3, and
+#4.
+10-Aug-2026
+(DLR7.2) Same as
+Year 3
+The World Bank Implementation Status & Results Report
+Amaravati Integrated Urban Development Program (P507508)
+Aug 18, 2026 Page 21 of 21
+Official Use Only
+submitted and
+cleared.
+Allocated
+Amount
+0.00 31,000,000.00
+DLI allocation 345,000,000.00
+Value 0
+0, APCRDA has
+added design and
+quality
+specifications in bid
+documents.
+APCRDA to include
+the specifications
+and KPIs for trunk
+and public
+infrastructure
+including their
+monitoring/
+verification
+protocols in the
+PIOM.
+0, APCRDA has added
+design and quality
+specifications in bid
+documents. APCRDA
+to include the
+specifications and
+KPIs for trunk and
+public infrastructure
+including their
+monitoring/
+verification protocols
+in the PIOM.
+Same formula as
+Year 1
+8:Urban space with
+improved access to
+resilient
+infrastructure and
+sustainable services,
+green transport,
+and recreational
+space (Number)
+Not Due
+Allocated
+Amount
+0.00
+28-Mar-2025 10-Aug-2026
+91,000,000.00
+DLI allocation 175,000,000.00
+
+===== pdftotext -layout =====
+Public Disclosure Authorized
+
+
+                                            The World Bank                                                          Implementation Status & Results Report
+                                            Amaravati Integrated Urban Development Program (P507508)
+
+
+
+                               Amaravati Integrated Urban Development Program (P507508)
+
+                               SOUTH ASIA | India | Urban, Subnational Finance, Tourism, and Disaster Management Global Practice | Requesting Unit:
+                               SACIN (347) | Responsible Unit: ISAU1 (9353)
+                               IBRD/IDA | Program-for-Results Financing | FY 2025 | Team Leader(s): Qingyun Shen
+
+                               Seq No: 4 | Archived on 18-Aug-2026 | ISR08818 | Created by: Qingyun Shen on 27-Jul-2026 | Modified by: Qingyun Shen
+                               on 16-Aug-2026
+Public Disclosure Authorized
+
+
+
+
+                               1. PROJECT DEVELOPMENT OBJECTIVE
+
+
+                                 1.1 Development Objective
+                                   Original Development Objective (Approved as part of Approval package on 19-Dec-2024)
+                               To strengthen the institutional framework and infrastructure planning and delivery for inclusive and sustainable urban
+                               growth in Amaravati.
+
+
+                               2. OVERALL RATINGS
+
+                                 Name                                             Previous                              Current
+Public Disclosure Authorized
+
+
+
+
+                                 Progress towards achievement of PDO              Satisfactory                         Satisfactory
+
+                                 Overall Implementation Progress (IP)             Satisfactory                         Satisfactory
+
+                                 Overall Risk Rating                              Substantial                          Substantial
+
+
+
+
+                                3. KEY ISSUES & STATUS
+
+
+                                 3.1 Implementation Status and Key Decisions
+                                   The Program Implementation is in good progress, with a total disbursement of US$380 million (49%) up to date against
+Public Disclosure Authorized
+
+
+
+
+                                   the confirmed achievements under the three Results Areas. Most of the Year 1 targets have been achieved timely,
+                                   notably with good progress on Program management, private investor attraction, jobs and skill training for residents, as
+                                   well as implementation of civil works towards the delivery of resilient infrastructure and services in Amaravati Capital
+                                   City.
+
+
+
+
+                                 Aug 18, 2026                            Official Use Only                                                        Page 1 of 21
+           The World Bank                                                                      Implementation Status & Results Report
+           Amaravati Integrated Urban Development Program (P507508)
+
+
+
+
+4. DATA ON FINANCIAL PERFORMANCE
+
+
+4.1 Disbursements (by loan)
+
+
+Loan/Credit/TF Status            Original        Revised     Cancelled      Disbursed Undisbursed         Historical        % Disbursed
+                                                                                                          Disbursed
+
+IBRD-97610       Effective          800.00       766.20              0.00     377.87           388.34            0.00              49.32%
+
+
+
+4.2 Key Dates (by loan)
+
+
+Loan/Credit/TF     Status             Approval             Signing             Effectiveness         Orig. Closing      Rev. Closing
+
+IBRD-97610         Effective        19-Dec-2024            26-Dec-2024         22-Jan-2025           31-Dec-2029        31-Dec-2029
+
+
+4.3 Program Action Plan
+
+                               Update RPF and prepare RAPs for packages within the PEF, following GoAP’s RPF and LARR
+  Action Description
+                               2013 Act
+  Source                       DLI#                Responsibility             Timing               Timing Value          Status
+                                                                                                   RPF by January
+  Environmental and                                                                                31, 2025; RAPs
+                               NA                  APCRDA and ADCL            Other                                      Completed
+  Social Systems                                                                                   before Award of
+                                                                                                   contracts
+  Completion                   RPF revised, disclosed, and G.O. issued. RAP prepared/updated and disclosed
+  Measurement
+                               RPF revised, disclosed, and government order. issued. RAPs finalized and published on
+  Comments                     APCRDA website for LPS, trunk, AGC and flood works and landless families.
+
+
+  Action Description           Prepare SOPs to strengthen EMPs, GRM, communication, and information disclosure
+  Source                       DLI#                Responsibility            Timing               Timing Value           Status
+
+
+
+
+Aug 18, 2026                                 Official Use Only                                                                Page 2 of 21
+           The World Bank                                                         Implementation Status & Results Report
+           Amaravati Integrated Urban Development Program (P507508)
+
+
+
+                                                                                     Within five
+  Environmental and                                                                  months after
+                           NA               APCRDA and ADCL        Other                                  Completed
+  Social Systems                                                                     Program
+                                                                                     Effectiveness
+  Completion               SOPs prepared and adopted
+  Measurement
+
+  Comments                 SOPs have been finalized and adopted.
+
+
+                            Conduct social audits of the Land Assembly process and livelihood impacts for Amaravati, at
+  Action Description        Program baseline, mid, and end term, focused on the process, the impacts on landowners,
+                            landless, and Program affected persons, and livelihood impacts
+  Source                    DLI#             Responsibility         Timing             Timing Value        Status
+                                                                                       Baseline - by
+                                                                                       June 30, 2025,
+                                                                                       Midterm – three
+                                                                                       months before
+  Environmental and
+                            NA               APCRDA and ADCL        Other              Program mid-        In Progress
+  Social Systems
+                                                                                       term review, and
+                                                                                       End term – three
+                                                                                       months before
+                                                                                       Program closure
+                            Social Audits completed as per the scope specified in the ESSA and consistent with the TORs
+  Completion                as agreed with WB/ADB; findings and recommendations from the audit shall be addressed
+  Measurement               during Program Implementation and reported in Program Reports
+
+                            APRCDA submitted finalized Baseline Social Audit report on December 13, 2025 as per
+  Comments                  agreed revised timelines. APCRDA adopted an action plan based on Audit recommendations.
+                            Next steps involve implementation of action plan and second mid-term audit.
+
+
+  Action Description       Appoint an implementation support NGO
+  Source                   DLI#             Responsibility         Timing            Timing Value         Status
+                                                                                     Three months
+  Environmental and
+                           NA               APCRDA                 Other             after Program        Completed
+  Social Systems
+                                                                                     Effectiveness
+  Completion               NGOs appointed and functional
+  Measurement
+
+  Comments                 Bapuji Rural Enlightenment and Development Society (BREDS) was appointed in April 2025
+
+
+Aug 18, 2026                           Official Use Only                                                       Page 3 of 21
+           The World Bank                                                          Implementation Status & Results Report
+           Amaravati Integrated Urban Development Program (P507508)
+
+
+
+
+                           Ensure that the Supervisory Committee and the Implementation Committee are reactivated
+  Action Description
+                           and supported to meet on at least a semi-annual basis
+  Source                   DLI#             Responsibility        Timing              Timing Value        Status
+                                                                                      Three months
+  Environmental and
+                           NA               APCRDA                Other               after Program       Completed
+  Social Systems
+                                                                                      Effectiveness
+
+  Completion               Summary of the meetings of the two Committees and the follow up actions taken by
+  Measurement              APCRDA and ADCL are included in the Progress reports and made public
+
+                           The NGT Implementation Committee meeting was held on January 21, 2025, and minutes
+  Comments                 were shared with the WB team. The Supervisory committee meeting was conducted on April
+                           9, 2025 and minutes were shared on April 30, 2025
+
+
+                           Prepare common tender documents for Works and RFP for consultancy with quality criteria
+  Action Description       and E&S clauses to ensure E&S, OHS, ESHS, GBV, and SEA compliance and risk mitigation,
+                           and Bank’s ACG for PforR
+  Source                   DLI#             Responsibility            Timing          Timing Value        Status
+                                                                                      31-Jan-2025 or
+                                                                                      before tendering
+  Environmental and                                                                   through the
+                           NA               APCRDA and ADCL           Other                               Completed
+  Social Systems                                                                      Program,
+                                                                                      whichever is
+                                                                                      earlier
+
+  Completion               Prepared common tender documents for Works and RFP for consultancy satisfactory to the
+  Measurement              Bank and displays them on the APCRDA and ADCL websites
+
+  Comments                 Common tender documents are published on APCRDA and ADCL websites
+
+
+  Action Description       Appoint a chartered accounting firm for Program audit
+  Source                   DLI#             Responsibility            Timing           Timing Value       Status
+  Fiduciary Systems        NA               APCRDA                    Due Date         30-Jun-2025        Completed
+  Completion               External and internal auditors appointed
+  Measurement
+
+  Comments                 External and internal auditors appointed for APCRDA and ADCL
+
+
+
+
+Aug 18, 2026                           Official Use Only                                                       Page 4 of 21
+           The World Bank                                                         Implementation Status & Results Report
+           Amaravati Integrated Urban Development Program (P507508)
+
+
+
+                           Establish a Fiduciary complaint-handling mechanism at APCRDA and ADCL to redress
+  Action Description
+                           procurement, FM, and corruption-related complaints
+  Source                   DLI#             Responsibility        Timing             Timing Value         Status
+                                                                                     Mechanism
+                                                                                     established within
+                                                                                     three months of
+  Fiduciary Systems        NA               APCRDA and ADCL       Other              Program              Completed
+                                                                                     Effectiveness,
+                                                                                     regular reporting
+                                                                                     starts July 2025
+
+  Completion               Mechanism established and the nodal officer displayed on the official website. Semi-annual
+  Measurement              reports submitted using the formats provided in the POM regularly
+
+                           Mechanism is established, with nodal officers appointed for both APCRDA and ADCL and
+  Comments                 displayed on the official website. First semi-annual report submitted.
+
+
+  Action Description       Report on Fiduciary Key Performance Indicators (KPI)
+  Source                   DLI#             Responsibility        Timing              Timing Value        Status
+  Fiduciary Systems        NA               APCRDA and ADCL       Recurrent           Semi-Annually       Completed
+
+  Completion               Consolidated semi-annual Fiduciary KPI reported, using the formats provided in the POM
+  Measurement              starting in July 2025
+
+                           The semi-annual reports submitted by APCRDA for the period July to December includes
+  Comments                 fiduciary KPIs.
+
+
+                           Develop operational guidelines of an early warning system for comprehensive disaster risk
+  Action Description
+                           management
+  Source                   DLI#              Responsibility         Timing             Timing Value       Status
+                                                                                                          Revised
+  Technical                NA                APCRDA                 Due Date           31-Dec-2025
+                                                                                                          Date
+
+  Completion               Operational guidelines approved by GoAP and published on APCRDA website, included flood
+  Measurement              monitoring mechanisms
+
+                           A consultant has been onboarded by APCRDA to develop the DRM plan. This Action has been
+                           formally extended to December 31, 2026 instead of
+  Comments
+                           December 31, 2025
+
+
+
+Aug 18, 2026                           Official Use Only                                                       Page 5 of 21
+           The World Bank                                                         Implementation Status & Results Report
+           Amaravati Integrated Urban Development Program (P507508)
+
+
+
+                           Appoint a consulting firm to review road safety design, recommend design adjustments and
+  Action Description
+                           establish compliance with IRC Codes or an iRAP rating for the revised design
+  Source                   DLI#             Responsibility           Timing             Timing Value       Status
+  Technical                NA               APCRDA and ADCL          Due Date           30-Jun-2025        Completed
+
+  Completion               Design review covers intersections, crossing and access points, adjustment meeting
+  Measurement              applicable IRC codes or at least a 3-iRAP rating
+
+                           Central Road Research Institute (CRRI) has been appointed on June 18, 2025 to accomplish
+  Comments                 those tasks
+
+
+  Action Description       Adopt water and wastewater connection and tariff policy
+  Source                   DLI#             Responsibility           Timing             Timing Value       Status
+                                                                                                           Revised
+  Technical                NA               APCRDA                   Due Date           31-Dec-2025
+                                                                                                           Date
+  Completion               Water and wastewater connection and tariff policy adopted and published
+  Measurement
+
+  Comments                 This Action has been formally extended to December 31, 2026 instead of December 31, 2025
+
+
+
+
+5. KEY DATES
+
+
+Key Events                                                 Planned                           Actual
+
+Approval                                                   19-Dec-2024                       19-Dec-2024
+
+Effectiveness                                              22-Jan-2025                       22-Jan-2025
+
+Operation Closing/Cancellation                             31-Dec-2029
+
+
+6. SYSTEMATIC OPERATIONS RISK-RATING TOOL
+
+                                               Rating at Approval        Last Approved Rating
+Risk Category                                  Approval Package -        ISR Seq. 03 - 19 Feb    Proposed Rating
+                                               19 Dec 2024               2026
+
+Political and Governance                       Substantial              Substantial            Substantial
+
+Macroeconomic                                  Substantial              Substantial            Substantial
+
+Aug 18, 2026                           Official Use Only                                                        Page 6 of 21
+            The World Bank                                                      Implementation Status & Results Report
+            Amaravati Integrated Urban Development Program (P507508)
+
+
+
+
+Sector Strategies and Policies                   Moderate             Moderate              Moderate
+
+Technical Design of Project or Program           Substantial          Substantial           Substantial
+
+Institutional Capacity for Implementation and
+                                                 Substantial          Moderate              Moderate
+Sustainability
+
+Fiduciary                                        Substantial          Substantial           Substantial
+
+Environment and Social                           Substantial          Substantial           Substantial
+
+Stakeholders                                     High                 High                  High
+
+Overall                                          Substantial          Substantial           Substantial
+
+
+
+
+Aug 18, 2026                             Official Use Only                                                   Page 7 of 21
+               The World Bank                                                                                                       Implementation Status & Results Report
+               Amaravati Integrated Urban Development Program (P507508)
+
+
+
+ 7. RESULTS
+
+
+  7.1 PDO Indicators by PDO Outcomes
+
+
+ Strengthened Governance and Financing Framework
+                                                Baseline                        Actual (Previous)                Actual (Current)                    Closing Period
+          Indicator Name
+                                          Value        Month/Year              Value           Date             Value          Date               Value        Month/Year
+ Institutional mechanisms for      No                     Oct/2024      0                    Oct/2025     0                  Aug/2026       Yes                 Dec/2029
+ green and resilient service           Comments on                          APCRDA has hired an international consulting firm consortium (led by Deloitte and CPR) for
+ delivery established                  achieving targets                    developing the urban governance frameworks as part of year2 workplan. The Inception
+ (Yes/No) DLI                                                               Report is due by Mid August 2026 for further discussion with the Task Team.
+ Private capital financing         0                      Oct/2024      0                    Oct/2025     17,000,000         Aug/2026       300,000,000         Dec/2029
+ mobilized (Amount                     Comments on                          Primarily through land monetization, as confirmed with evidence from IVA report #4.
+ (USD)) DLI                            achieving targets
+ Inclusive Socioeconomic Growth and Community Development
+                                                Baseline                        Actual (Previous)                Actual (Current)                    Closing Period
+          Indicator Name
+                                          Value        Month/Year              Value           Date             Value          Date               Value        Month/Year
+ Number of beneficiaries         0                  Oct/2024            978                  Oct/2025     102                Aug/2026       40,000              Dec/2029
+ employed (Number of
+ people) CRI
+       Of which, for women       0                  Oct/2024            422                  Oct/2025     71                 Aug/2026       15,000             Nov/2029
+       (Number)
+       Of which, for youth       0                  Oct/2024            540                  Oct/2025     26                 Aug/2026       7,800               Dec/2029
+       (Number)
+ Resilient Infrastructure and Sustainable Service Delivery
+          Indicator Name                       Baseline                         Actual (Previous)                Actual (Current)                    Closing Period
+
+
+Aug 18, 2026                                        Official Use Only                                                                                                 Page 8 of 21
+               The World Bank                                                                                                    Implementation Status & Results Report
+               Amaravati Integrated Urban Development Program (P507508)
+
+
+
+                                           Value       Month/Year               Value            Date             Value         Date          Value       Month/Year
+ People provided with safely        0                   Oct/2024         0                     Oct/2025      0                Aug/2026   45,000            Dec/2029
+ managed water (Number of               Comments on                          Will be updated after infrastructure is built.
+ people) CRI                            achieving targets
+       People provided with         0                   Oct/2024         0                     Jan/2025      0                Jan/2025   22,500            Dec/2029
+       safely managed water -           Comments on                          Will be updated after infrastructure is built.
+       Female (Number of                achieving targets
+       people) CRI
+       People provided with         0                   Oct/2024         0                     Oct/2025      0                Aug/2026   9,000             Dec/2029
+       safely managed water -           Comments on                          Will be updated after infrastructure is built.
+       Youth (Number of                 achieving targets
+       people) CRI
+ Direct users that benefit from     0                   Oct/2024         0                     Oct/2025      0                Aug/2026   100,000           Dec/2029
+ improved access to                     Comments on                          Will be updated after infrastructure is built.
+ sustainable transport                  achieving targets
+ infrastructure and services
+ (Number of people) CRI
+       Direct users that            0                   Oct/2024         0                     Oct/2025      0                Jan/2025   50,000            Dec/2029
+       benefit from improved            Comments on                          Will be updated after infrastructure is built.
+       access to sustainable            achieving targets
+       transport infrastructure
+       and services - Female
+       (Number of people)
+         CRI
+
+         Direct users that          0                   Oct/2024         0                     Oct/2025      0                Oct/2025   20,000            Dec/2029
+         benefit from improved
+         access to sustainable
+         transport infrastructure
+         and services - Youth
+
+
+Aug 18, 2026                                         Official Use Only                                                                                          Page 9 of 21
+               The World Bank                                                                                                   Implementation Status & Results Report
+               Amaravati Integrated Urban Development Program (P507508)
+
+
+         (Number of people)
+         CRI
+
+ People benefiting from            0                   Oct/2024         0                     Oct/2025      0                Aug/2026   100,000           Dec/2029
+ climate resilient                     Comments on                          Will be updated after infrastructure is built.
+ infrastructure (Number of             achieving targets
+ people) CRI
+       People benefiting from      0                   Oct/2024         0                     Jan/2025      0                Jan/2025   50,000            Dec/2029
+       climate resilient               Comments on                          Will be updated after infrastructure is built.
+       infrastructure - Female         achieving targets
+       (Number of people)
+         CRI
+
+         People benefiting from    0                   Oct/2024         0                     Oct/2025      0                Aug/2026   20,000            Dec/2029
+         climate resilient             Comments on                          Will be updated after infrastructure is built.
+         infrastructure - Youth        achieving targets
+         (Number of people)
+         CRI
+
+
+ People provided with safely       0                   Oct/2024         0                     Oct/2025      0                Aug/2026   45,000            Dec/2029
+ managed sanitation (Number            Comments on                          Will be updated after infrastructure is built.
+ of people) CRI                        achieving targets
+         People provided with      0                   Oct/2024         0                     Oct/2025      0                Aug/2026   22,500            Dec/2029
+         safely managed                Comments on                          Will be updated after infrastructure is built.
+         sanitation - Female           achieving targets
+         (Number of people)
+         CRI
+
+         People provided with      0                   Oct/2024         0                     Oct/2025      0                Aug/2026   9,000             Dec/2029
+         safely managed                Comments on                          Will be updated after infrastructure is built.
+         sanitation - Youth            achieving targets
+         (Number of people)
+         CRI
+
+
+
+
+Aug 18, 2026                                        Official Use Only                                                                                         Page 10 of 21
+               The World Bank                                                                                                    Implementation Status & Results Report
+               Amaravati Integrated Urban Development Program (P507508)
+
+
+
+
+  7.2 Intermediate Results Indicators by Results Areas
+
+
+ RA1: Strengthened Governance and Financing Framework
+                                                Baseline                    Actual (Previous)                 Actual (Current)                    Closing Period
+          Indicator Name
+                                          Value        Month/Year          Value            Date             Value           Date              Value        Month/Year
+                                   No ESMU,            Oct/2024     ESMU in place,       Dec/2025      ESMU in place,      Aug/2026      Yes                 Nov/2029
+                                   audits                           Internal and                       Internal and
+                                   overdue,                         external                           external
+ Operational systems and
+                                   incomplete                       auditors                           auditors
+ mechanisms established and
+                                   accounting                       appointed                          appointed
+ strengthened for Program
+                                   manual, and
+ delivery (Text) DLI
+                                   no digital
+                                   platform for
+                                   procurement
+ Land and service cost             No                  Oct/2024     0                    Oct/2025      Yes                 Aug/2026      Yes                 Dec/2029
+ recovery systems developed,           Comments on                      Land Monetization Strategy has been developed and approved by Board of APCRDA and
+ approved and monetization             achieving targets                some aspects of the same has been operational too. The Financial Strategy is currently being
+ institutional mechanism                                                finalized.
+ made operational (Yes/No)
+ PPP transactions processed        0                   Oct/2024     0                    Oct/2025      0                   Aug/2026      3                   Nov/2029
+ based on multi-year PPP plan          Comments on                      APCRDA is finalizing priority PPP projects that can be bid out, which includes PPPs for District
+ (Number)                              achieving targets                Cooling System and Joint Development.
+ RA2: Inclusive Socioeconomic Growth and Community Development
+                                                Baseline                    Actual (Previous)                 Actual (Current)                    Closing Period
+          Indicator Name
+                                          Value        Month/Year          Value            Date             Value           Date              Value        Month/Year
+                                   0                   Mar/2025     0                    Oct/2025      7                   Aug/2026      20                  Dec/2029
+
+
+Aug 18, 2026                                        Official Use Only                                                                                           Page 11 of 21
+               The World Bank                                                                                                 Implementation Status & Results Report
+               Amaravati Integrated Urban Development Program (P507508)
+
+
+
+ Anchor investors attracted by         Comments on                      Seven investors attracted with at least US$5 million investment each, as per IVA report #4.
+ Amaravati (Number)                    achieving targets
+ Total private capital enabled     0                   Mar/2025     0                    Oct/2025     146,750,000        Aug/2026      900,000,000        Dec/2029
+ (Amount (USD))
+ Beneficiaries trained in job      0                   Mar/2025     6,520                Dec/2025     9,254              Aug/2026      17,000             Dec/2029
+ skills for priority economic
+ sectors (Number)
+         Of which, for women       0                   Mar/2025     3,590                Oct/2025     5,058              Aug/2026      10,100             Dec/2029
+         (Number)
+         Of which, for youth in    0                   Mar/2025     5,124                Oct/2025     7,602              Aug/2026      3,400              Dec/2029
+         the labor force aged
+         15-24 years old
+         (Number)
+                                   Indicative          Mar/2025     0                    Oct/2025     0                  Aug/2026      Adopted            Dec/2029
+                                   housing                                                                                             Comprehensive
+                                   strategy as                                                                                         Housing Plan,
+                                   defined in the                                                                                      operationalized
+                                   Detailed                                                                                            Affordable
+                                   Master Plan                                                                                         Housing
+ Policies and programs
+                                                                                                                                       Shelter Fund,
+ operationalized for increased
+                                                                                                                                       and increased
+ access to green and resilient
+                                                                                                                                       provision of
+ affordable housing in
+                                                                                                                                       green and
+ Amaravati (Text) DLI
+                                                                                                                                       resilient
+                                                                                                                                       affordable
+                                                                                                                                       housing from
+                                                                                                                                       both public and
+                                                                                                                                       private sector
+                                                                                                                                       investments.
+
+
+Aug 18, 2026                                        Official Use Only                                                                                         Page 12 of 21
+               The World Bank                                                                                               Implementation Status & Results Report
+               Amaravati Integrated Urban Development Program (P507508)
+
+
+                                       Comments on                      Draft Housing Plan approved by APCRDA internally, currently pending state housing
+                                       achieving targets                department and public comments before finalization and adoption.
+ Households with access to         0                   Mar/2025     0                     Oct/2025      0               Aug/2026     3,200             Dec/2029
+ new affordable housing                Comments on                      Will be updated after infrastructure is built
+ options in Amaravati                  achieving targets
+ (Number)
+                                   No                  Mar/2025     Yes                   Oct/2025      Yes             Aug/2026     Yes               Dec/2029
+                                       Comments on                      Gender specialist appointed, CAC revived and 3 meetings conducted in 2025; CAC has a total
+                                       achieving targets                of 23 members of which 4 are from universities, 1 from APCRDA, 11 from farmer/ local
+                                                                        groups and 7 women. Community participation has been strengthened through creation and
+                                                                        working of 70 Village Organizations and 2,450 SHGs. The Village Organizations General Body
+ Full participatory system in
+                                                                        meetings are conducted quarterly to share updates on work progress, identify skill
+ place with gender focus to
+                                                                        requirements, educate and mobilize members for job melas, promote entrepreneurial
+ develop communities
+                                                                        development trainings and collect grievances from members. The SHG groups have gender
+ (Yes/No) DLI
+                                                                        committees within them to ensure inclusive and effective women participation and conduct
+                                                                        awareness programs on POSH, SEA/ SH and GBV related issues. The 8 RWAs have been
+                                                                        formed- Ananthavaram, Mandadam, Inavolu, Dondapadu, Thulluru, Nidamarru, Nowluru,
+                                                                        Penumaka covering a total of 157 blocks. The RWAs have a total of 314 members with 50%
+                                                                        women members.
+ Beneficiaries trained and      0                   Oct/2024    0                         Jan/2025      0               Jan/2025     12,000            Dec/2029
+ employed (Number)     DLI
+
+      Of which, women           0                   Oct/2024    422                       Oct/2025      71              Aug/2026     7,000             Dec/2029
+      (Number)
+      Of which, youth in the    0                   Oct/2024    540                       Oct/2025      540             Aug/2026     2,400             Dec/2029
+      labor force trained and
+      employed who are
+      aged between 15-24
+      years (Number)
+ RA3: Sustainable Infrastructure and Resilient Service Delivery
+
+
+Aug 18, 2026                                        Official Use Only                                                                                       Page 13 of 21
+               The World Bank                                                                                                     Implementation Status & Results Report
+               Amaravati Integrated Urban Development Program (P507508)
+
+
+                                                Baseline                    Actual (Previous)                  Actual (Current)                    Closing Period
+          Indicator Name
+                                          Value        Month/Year          Value            Date             Value           Date               Value        Month/Year
+ People using digitally            0                   Oct/2024     0                     Oct/2025      0                 Aug/2026        34,000             Dec/2029
+ enabled services (new
+ services) (Number of people)
+ CRI
+
+         People using digitally    0                   Oct/2024     0                     Oct/2025      0                 Aug/2026        17,000            Nov/2029
+         enabled services (new
+         services) - Female
+         (Number of people)
+         CRI
+
+         People using digitally    0                   Oct/2024     0                     Oct/2025      0                 Aug/2026        6,800              Dec/2029
+         enabled services (new
+         services) - Youth
+         (Number of people)
+         CRI
+
+
+ Delivery of climate-informed      0                   Oct/2024     0                     Oct/2025      0                  Oct/2025       390                Dec/2029
+ trunk and neighborhood                Comments on                      Will be updated after infrastructure is built
+ infrastructure (Kilometers)           achieving targets
+ Delivery of non-motorized         0                   Oct/2024     0                     Oct/2025      0                 Aug/2026        390                Dec/2029
+ transport infrastructure              Comments on                      Will be updated after infrastructure is built
+ (Kilometers)                          achieving targets
+ Delivery of dedicated bus         0                   Oct/2024     0                     Oct/2025      0                 Aug/2026        50                 Dec/2029
+ lanes/bus rapid transport             Comments on                      Will be updated after infrastructure is built
+ (BRT) lanes (Kilometers)              achieving targets
+ Area with new/improved            0                   Oct/2024     0                     Oct/2025      0                 Aug/2026        3,315              Dec/2029
+ drainage to reduce flood              Comments on                      Will be updated after infrastructure is built
+ risks (Hectare (Ha))                  achieving targets
+
+Aug 18, 2026                                        Official Use Only                                                                                           Page 14 of 21
+               The World Bank                                                                                                      Implementation Status & Results Report
+               Amaravati Integrated Urban Development Program (P507508)
+
+
+
+ Climate-informed Main             0                   Oct/2024     0                     Oct/2025      15.41                   Aug/2026     574             Dec/2029
+ infrastructure delivered              Comments on                      15.41 km of flood works has been completed as per the first four IVA reports.
+ (Text) DLI                            achieving targets
+ Urban space with improved         0                   Oct/2024     0                     Oct/2025      0                       Aug/2026     10,000          Dec/2029
+ access to resilient                   Comments on                      Will be updated after infrastructure is built
+ infrastructure and                    achieving targets
+ sustainable services, green
+ transport, and recreational
+ space (Number) DLI
+
+
+
+  7.3 Disbursement Linked Indicators (DLI)
+
+
+                                                                              Actual (Previous)                           Actual (Current)
+                 PBC Name                         Baseline                                                                                               Closing Period
+                                                                           Value                Date                    Value                Date
+                                                                PgMC has                                        PgMC has onboarded
+                                                                onboarded 52 staff                              52 staff which is
+ 1:Operational                                                  which is considered                             considered sufficient
+ systems and                                                    sufficient for                                  for handling current
+                                            No ESMU, audits
+ mechanisms                                                     handling current                                operations and is
+                                            overdue, incomplete
+ established and                                                operations and is                               ramping up staffing
+                                            accounting manual,
+                          Value                                 ramping up staffing         15-Dec-2025         as per the need for    10-Aug-2026
+ strengthened for                           and no digital
+ Program delivery                                               as per the need for                             the program. ESMU
+                                            platform for
+ (Text)                                                         the program. ESMU                               is established with 42
+                                            procurement
+                                                                is established with                             staff against
+ Partially achieved
+                                                                42 staff against                                requirement of 33 .
+                                                                requirement of 33 .                             IVA report submitted
+                                                                IVA report                                      for disbursement
+
+
+Aug 18, 2026                                        Official Use Only                                                                                            Page 15 of 21
+               The World Bank                                                                                          Implementation Status & Results Report
+               Amaravati Integrated Urban Development Program (P507508)
+
+
+                                                                submitted for                         linked to DLR 1.2(i).
+                                                                disbursement                          The ICT platform
+                                                                linked to DLR 1.2(i).                 specifications have
+                                                                The ICT platform                      been outlined and
+                                                                specifications have                   developed. APCRDA
+                                                                been outlined and                     has appointed
+                                                                it will be developed                  internal and external
+                                                                by January 2026                       auditors as per the
+                                                                APCRDA has                            requirement by June
+                                                                appointed internal                    30, 2025. Program
+                                                                and external                          Audit report
+                                                                auditors as per the                   submitted.
+                                                                requirement by
+                                                                June 30, 2025.
+                                                                Program Audit
+                                                                report submitted.
+                                                                Prior years audit
+                                                                reports of ADCL and
+                                                                APCRDA still due.
+                          Allocated
+                                         0.00                                                                                              0.00
+                          Amount
+ DLI allocation                                                 49,000,000.00
+
+ 2:Institutional                                                                                                                           (DLR2.3) Services
+                                                                                                      No, APCRDA is
+ mechanisms for                                                 No, APCRDA                                                                 delivery
+                                                                                                      identifying a range of
+ green and resilient                                            identifying range of                                                       arrangements for
+                                                                                                      options for a new
+ service delivery                                               options for a new                                                          water, sewerage,
+                          Value          No                                             02-Oct-2025   urban governance       10-Aug-2026
+ established                                                    urban governance                                                           drainage and
+                                                                                                      and institutional
+ (Yes/No)                                                       and institutional                                                          storm water
+                                                                                                      framework, for which
+                                                                framework, for                                                             management
+ Not Due                                                                                              it has recently
+                                                                                                                                           have been
+
+Aug 18, 2026                                     Official Use Only                                                                                   Page 16 of 21
+               The World Bank                                                                                           Implementation Status & Results Report
+               Amaravati Integrated Urban Development Program (P507508)
+
+
+                                                                which it will secure                 appointed a                            operationalized
+                                                                experts.                             consulting firm.                       through a ring-
+                                                                                                                                            fenced
+                                                                                                                                            department or a
+                                                                                                                                            utility under
+                                                                                                                                            Companies Act, or
+                                                                                                                                            a corporate entity
+                                                                                                                                            (US$15 m)
+                          Allocated
+                                         0.00                                                                                               15,000,000.00
+                          Amount
+ DLI allocation                                                 40,000,000.00
+
+                                                                An Economic
+                                                                Development Unit
+                                                                focusing on
+                                                                promoting
+                                                                investments in
+                                                                Amaravati has been
+                                                                created within the                   US$ 17 million
+ 3:Private capital
+                                                                Andhra Pradesh                       primarily through
+ financing mobilized                                                                                                                        (DLR3.3) Same as
+                          Value          0                      Economic               02-Oct-2025   land monetization       10-Aug-2026
+ (Amount (USD))                                                                                                                             Year 1
+                                                                Development Board                    and as verified upto
+ Not Due
+                                                                (APEDB) by June                      IVA report #4.
+                                                                2025. APCRDA has
+                                                                started identifying
+                                                                potential anchor
+                                                                investors and are in
+                                                                discussions with
+                                                                them for
+
+
+
+Aug 18, 2026                                     Official Use Only                                                                                    Page 17 of 21
+               The World Bank                                                                                          Implementation Status & Results Report
+               Amaravati Integrated Urban Development Program (P507508)
+
+
+                                                                investment
+                                                                proposals.
+                          Allocated
+                                         0.00                                                                                              10,000,000.00
+                          Amount
+ DLI allocation                                                 50,000,000.00
+
+                                                                374, APCRDA has                      374, APCRDA has
+                                                                been coordinating                    been coordinating
+                                                                trainings as per the                 trainings as per the
+                                                                need of the city                     need of the city with
+                                                                with APSSDC. They                    APSSDC. They are
+ 4:Beneficiaries                                                are also conducting                  also conducting
+                          Value          0                                                                                                 Same as Year 2
+ trained and                                                    monthly Job melas,                   monthly Job melas,
+                                                                currently 374          30-Jun-2025   currently 374           10-Aug-2026
+ employed (Number)
+ Partially achieved                                             selections have                      selections have
+                                                                happened with 122                    happened with 122
+                                                                women (33%) till                     women (33%) till
+                                                                June 30,2025                         June 30,2025
+                          Allocated
+                                         0.00                                                        0.00                                  11,000,000.00
+                          Amount
+ DLI allocation                                                 65,000,000.00
+
+ 5:Policies and                                                 Options for a green                  Options for a green
+ programs                                                       and resilient                        and resilient
+ operationalized for                                            affordable housing                   affordable housing
+                                         Indicative housing
+ increased access to                                            plan for Amaravati,                  plan for Amaravati,
+                                         strategy as defined in
+                          Value                                 mandatory              02-Oct-2025   mandatory               10-Aug-2026   Same as Year 4
+ green and resilient                     the Detailed Master
+ affordable housing                                             affordable housing                   affordable housing
+                                         Plan
+ in Amaravati (Text)                                            reservations for                     reservations for
+                                                                private                              private
+ Partially achieved
+                                                                developments, and                    developments, and
+
+Aug 18, 2026                                     Official Use Only                                                                                   Page 18 of 21
+               The World Bank                                                                                         Implementation Status & Results Report
+               Amaravati Integrated Urban Development Program (P507508)
+
+
+                                                                the establishment                    the establishment of
+                                                                of an Amaravati                      an Amaravati
+                                                                Affordable Housing                   Affordable Housing
+                                                                Shelter Fund                         Shelter Fund (AAHSF)
+                                                                (AAHSF) are under                    are under discussion.
+                                                                discussion.
+                          Allocated
+                                         0.00                                                                                             14,000,000.00
+                          Amount
+ DLI allocation                                                 49,000,000.00
+
+                                                                APCRDA hired a                       APCRDA hired a
+                                                                Gender Specialist in                 Gender Specialist in
+                                                                the ESMU. A citizen                  the ESMU. A citizen
+                                                                advisory committee                   advisory committee
+                                                                has been setup                       has been setup with
+                                                                with representation                  representation of
+                                                                of women, youth                      women, youth and
+ 6:Full participatory                                           and other interest                   other interest groups
+ system in place with                                           groups such as                       such as farmers,
+ gender focus to                                                farmers, business                    business leaders,
+ develop                  Value          No                     leaders,               02-Oct-2025   civic/community       10-Aug-2026    Same as Year 1
+ communities                                                    civic/community                      leaders, educational
+ (Yes/No)                                                       leaders,                             institutions,
+ Achieved                                                       educational                          academia, think
+                                                                institutions,                        tanks, and NGOs
+                                                                academia, think                      representing landless
+                                                                tanks, and NGOs                      populations and
+                                                                representing                         workers. 66 Gender
+                                                                landless                             committee meetings
+                                                                populations and                      held in June with 430
+                                                                workers. 66 Gender                   women participants;
+
+Aug 18, 2026                                     Official Use Only                                                                                  Page 19 of 21
+               The World Bank                                                                                          Implementation Status & Results Report
+               Amaravati Integrated Urban Development Program (P507508)
+
+
+                                                                committee                             66 VO meetings with
+                                                                meetings held in                      2072 women. d) 8
+                                                                June with 430                         RWAs formed; 50%
+                                                                women                                 women in the
+                                                                participants; 66 VO                   general body, 43% in
+                                                                meetings with 2072                    committees; and e)
+                                                                women. d) 8 RWAs                      GRM active via Parish
+                                                                formed; 50%                           Karam portal and
+                                                                women in the                          PGRS; 2874
+                                                                general body, 43%                     grievances received,
+                                                                in committees; and                    1975 resolved.
+                                                                e) GRM active via
+                                                                Parish Karam portal
+                                                                and PGRS; 1186
+                                                                grievances
+                                                                received, 1179
+                                                                resolved.
+                          Allocated
+                                         0.00                                                         0.00                                 5,000,000.00
+                          Amount
+ DLI allocation                                                 25,000,000.00
+
+                                                                85, INR 58.081
+                                                                billion (US$ 650                      A total of 15.41km of
+                                                                million in trunk and                  flood mitigation
+ 7:Climate-informed
+                                                                flood protection                      works has been
+ Main infrastructure                                                                                                                       (DLR7.2) Same as
+                          Value          0                      infrastructure has      02-Oct-2025   completed and         10-Aug-2026
+ delivered (Text)                                                                                                                          Year 3
+                                                                reached                               confirmed by IVA
+ Partially achieved
+                                                                commencement                          reports #2, #3, and
+                                                                date with 14 works                    #4.
+                                                                initiated. IVA report
+
+
+Aug 18, 2026                                     Official Use Only                                                                                   Page 20 of 21
+               The World Bank                                                                                         Implementation Status & Results Report
+               Amaravati Integrated Urban Development Program (P507508)
+
+
+                                                                submitted and
+                                                                cleared.
+                          Allocated
+                                         0.00                                                                                             31,000,000.00
+                          Amount
+ DLI allocation                                                 345,000,000.00
+
+                                                                0, APCRDA has
+                                                                added design and
+                                                                                                      0, APCRDA has added
+                                                                quality
+                                                                                                      design and quality
+                                                                specifications in bid
+                                                                                                      specifications in bid
+ 8:Urban space with                                             documents.
+                                                                                                      documents. APCRDA
+ improved access to                                             APCRDA to include
+                                                                                                      to include the
+ resilient                                                      the specifications
+                                                                                                      specifications and                  Same formula as
+ infrastructure and       Value          0                      and KPIs for trunk
+                                                                                                      KPIs for trunk and                  Year 1
+ sustainable services,                                          and public              28-Mar-2025   public infrastructure 10-Aug-2026
+ green transport,                                               infrastructure
+                                                                                                      including their
+ and recreational                                               including their
+                                                                                                      monitoring/
+ space (Number)                                                 monitoring/
+                                                                                                      verification protocols
+ Not Due                                                        verification
+                                                                                                      in the PIOM.
+                                                                protocols in the
+                                                                PIOM.
+                          Allocated
+                                         0.00                                                                                             91,000,000.00
+                          Amount
+ DLI allocation                                                 175,000,000.00
+
+
+
+
+Aug 18, 2026                                     Official Use Only                                                                                  Page 21 of 21
+

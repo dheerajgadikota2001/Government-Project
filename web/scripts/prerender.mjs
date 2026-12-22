@@ -233,6 +233,7 @@ function section(x, lang) {
   if (x.only && x.only !== lang) return ''
   const parts = [`<h2>${esc(x.heading[lang])}</h2>`]
   if (x.lede) parts.push(`<p>${esc(x.lede[lang])}</p>`)
+  for (const g of x.pictures ?? []) parts.push(`<figure><img src="${esc(g.src)}" alt="${esc(g.alt[lang])}" width="1200" height="900" loading="lazy" decoding="async"><figcaption>${esc(g.alt[lang])}</figcaption></figure>`)
   if (x.table && x.table.rows.length) {
     parts.push(`<table><thead><tr>${x.table.head.map((h) => `<th scope="col">${esc(h[lang])}</th>`).join('')}</tr></thead><tbody>${x.table.rows.map((r) => `<tr>${r.map((c) => `<td>${cellHtml(c, lang)}</td>`).join('')}</tr>`).join('')}</tbody></table>`)
   }

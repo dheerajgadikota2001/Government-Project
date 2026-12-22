@@ -1,0 +1,1147 @@
+source: https://documents.worldbank.org/curated/en/099111026080019900/pdf/P507508-ef1cda7c-872d-48cc-be50-3fd8c6262b97.pdf
+read: 2026-12-21 by hand from the World Bank’s documents site, pdftotext -raw then -layout, one page after another (form feeds kept)
+
+===== pdftotext -raw =====
+Flat No FF-3, H.No.40-6-2,
+SAGAR & ASSOCIATES Goteti Apartment, Kandari Hotel Street,
+Krishna Nagar, Vijayawada 520 010
+CHARTEREDACCOUNTANTS MOB: 9848199705, Website: sagarca.com
+INDIA
+E-Mail: sagarandassociates@yahoo.co.in
+GST No: TS - 36AAJFS7295N1Z8
+AP - 37AAJFS7295N2Z5
+Independent Auditor's Report
+To,
+The Commissioner & Program Director (AISCCDP & AIUDP),
+Andhra Pradesh Capital Region Development Authority (APCRDA),
+2nd, 3rd and 5th Floors, APCRDA Project office,
+Rayapudi Post, Tulluru Mandal, Amaravati,
+Guntur District, Andhra Pradesh - 522237.
+Report on the Audit of the Program Financial Statements
+Opinion
+We have audited the accompanying General purpose financial statements of Amaravati
+Inclusive and Sustainable Capital City Development Program (funded by Asian Development
+Bank funded loan no-4573-IND) - (referred to as "AISCCDP") and Amaravati Integrated Urban
+Development Program (funded by World Bank funded loan no-9761-IN) - (referred to as
+"AIUDP") for the Financial Year 2025-2026 implemented by APCRDA and ADCL. These financial
+statements comprise of the Statement of Sources and Applications of Funds and the
+Reconciliation of Claims to Total Applications of Funds for the year ended 31st March, 2026
+provided in Consolidated Source and Use of Funds (component wise) and notes to these
+financial statements, including a summary of significant accounting policies (collectively
+referred to as the "Program Financial Statements").
+In our opinion, the aforesaid General purpose Program Financial Statements give a true and
+fair view of the receipts and disbursements of the Program for the year ended on March 31,
+2026 and the expenditure of the Program for the year ended on March 31, 2026, in accordance
+with the financial reporting provisions of Section 5.09 of the General Conditions of the World
+Bank read with the Loan Agreement and Program Agreement both dated 26th December, 2024.
+Basis for Opinion
+We conducted our audit in accordance with the Standards on Auditing (SAs) issued by Institute
+of Chartered Accountants of India (ICAl). Our responsibilities under those standards are
+further described in the Auditor's Responsibilities for the Audit of the Financial Statements
+section of our report. We are independent of the implementing agency in accordance with
+the ICAl's Code of Ethics for undertaking this assignment, and we have fulfilled our ethical
+responsibilities in accordance with ICAl's Code of Ethics. We believe that the audit evidence
+we have obtained is sufficient and appropriate to provide a basis for our opinion.
+ASS
+H.NO 6-3-244/5, Sarada Devi Street, Prem Nagar, Hfyderabad-- 500 004, Tel.: +040-23303371, +040-23395588
+B.O.: Ground Floor, Plot No.92, 1st Street, Sri Srinivasa Nagar, Near Accord School, Chiguruwada,
+Tirupati Rural Mandal, Tirupati, Andhra Pradesh -- 517 507
+B.0.: H.No.47-11-27/51, 2nd Floor, Arunodaya Complex, 1st Lane, Dwarakanagar, Visakhapatnam -- 530 016
+B.O.: No. 4, Poes Road, 4th Street, Teynampet, Chennai -- 600 018
+Public
+Disclosure
+Authorized
+Public
+Disclosure
+Authorized
+Public
+Disclosure
+Authorized
+Public
+Disclosure
+Authorized
+SAGAR & ASSOCIATES CONTINUATION SHEET
+Chartered Accountants
+Responsibilities of Management and those charged with Governance for the Program
+Financial Statements
+The Management of the implementing agency is responsible for the preparation and fair
+presentation of the Program Financial Statements in accordance with the financial reporting
+framework described to these financial statements, and for such internal control as
+management determines is necessary to enable the preparation of Program Financial
+Statements that are free from material misstatement, whether due to fraud or error.
+The Management and those charged with governance are responsible for overseeing the
+implementing agency's financial reporting process.
+Auditor's Responsibilities for the Audit of the Program Financial Statements
+Our objectives are to obtain reasonable assurance about whether the Program Financial
+Statements as a whole are free from material misstatement, whether due to fraud or error,
+and to issue an auditor's report that includes our opinion. Reasonable assurance is a high level
+of assurance but is not a guarantee that an audit conducted in accordance with the Standards
+of Auditing will always detect a material misstatement when it exists. Misstatements can arise
+from fraud or error and are considered material if, individually or in the aggregate, they could
+reasonably be expected to influence the economic decisions of users taken on the basis of
+these financial statements.
+As. part of an audit in accordance with Standard of Auditing, we exercise professional
+judgment and maintain professional scepticism throughout the audit. We also:
+Identify and assess the risks of material misstatement of the Program Financial
+Statements, whether due to fraud or error, design and perform audit procedures
+responsive to those risks, and obtain audit evidence that is sufficient and appropriate
+to provide a basis for our opinion. The risk of not detecting a material misstatement
+resulting from fraud is higher than for one resulting from error, as fraud may involve
+collusion, forgery, intentional omissions, misrepresentations, or the override of internal
+control.
+Obtain an understanding of internal control relevant to the audit in order to design audit
+procedures that are appropriate in the circumstances.
+Evaluate the appropriateness of accounting policies used and the reasonableness of
+accounting estimates and related disclosures made by management.
+Evaluate the overall presentation, structure and content of the Program Financial
+Statements, including the disclosures and whether these financial statements present
+the Program operations and underlying transactions and events in a manner that
+achieves fair presentation in accordance with the financial reporting provisions
+described in material accounting policies attached to the Program Financial Statements.
+Communicate with those charged with governance regarding, among other matters, the
+planned scope and timing of the audit and significant audit findings, including any
+significant deficiencies in internal control that we identify during our audit.
+SAGAR & ASSOCIATES CONTINUATION SHEET
+Chartered Accountants
+Provide those charged with governance with a statement that we have complied with
+relevant ethical requirements regarding independence, and to communicate with them
+all relationships and other matters that may reasonably be thought to bear on our
+independence, and where applicable, related safeguards.
+Report on Other Legal and Regulatory Requirements
+Further to our opinion on the Program Financial Statements, we further report that:
+a) We have sought and obtained all the information and explanations which to the best of
+our knowledge and belief were necessary for the purposes of our audit;
+b) In our opinion, proper books of accounts have been kept by the implementing agency
+for Program purposes as far as appears from our examination of those books;
+c) The Program Financial Statements dealt with by this report is in agreement with the
+books of accounts;
+d) The Program funds were utilized for the purposes for which they were provided;
+e) Expenditures, including assets created under the Program, shown in the PFS are eligible
+for financing under the Program Financing Agreements;
+f) Procurement has been carried out in line with the agreed procedures as detailed in the
+Operations Manual/Procurement Manual/Program Implementation Plan/Legal
+Agreements; and
+g) The Program has an adequate internal financial control system (including IT controls),
+and such controls were operating effectively as at March 31, 2026 and the Program
+complies with the provisions on financial management contained in the Operations
+Manual/ Program Implementation Plan/ Financial Management Manual, in all material
+aspects.
+For Sagar & Associates
+Chartered Accountants
+FRN. 003510
+TerVidya Sagar Babu
+Partner
+M. No. 027357
+UDIN: 26027357OLJQHA3393
+Place: Vijayawada
+Date: 28-09-2026.
+Name of the Program: Amaravati Inclusive and Sustainable Capital City Development Program
+Consolidated Source and Use of funds (Component wise) (Amount in INR Crores)
+Expenditure from Non
+Eligible Cumulative Previous
+Particulars 01.04.2025 to claimable for
+Figure Year
+Expenditure
+31.03.2026 the year
+Sources 3)=1-2
+2
+1
+Opening Bank Balance (if any)
+Add: Own Funds 77.14] 77.14 117.81 40.67
+Ad: Amount received during the year from Government of AP 3,500.00 3,500.00 3,500.00
+Add: Interest
+Total Sources (1) 3,577.14 3,617.81 40.67
+3,577.14]
+Expenditure by Agency:
+APCRDA and ADCL
+Institutional Strengthing and capacity buildng activites-Procurement of
+consultancies, goods, systems, and equipment (including training, capacity 51.74 51.74 56.98 5.24
+building, and technical assistance activities)
+40.16 40.16 75.59
+Program Management Cost-Incremental operational cost of the Program IAs 35.43
+Truck Infrastructure-Capital investments and O&M of trunk infrastructure 1,151.27[ 1,151.27 1,151.27
+(including road, water, electricity, drainage, sanitation, and public transport)
+Neighourhood Level Infrastructure- Capital investments and O&M of municipal 676.67 676.67 676.67
+infrastructure and basic services for the LPS parcels
+Green and resilient Govt Housing- Capital investments and O&M of public 380.19 380.19 380.19
+administrative buildings and affordable housing in the priority areas
+Total Expenditure (2) 2,300.03] 2,300.03 2,340.70 40.67
+Closing Balance (if any) (1-2) 1,277.11[ 1,277.11]
+1,277.11[
+Place: Amavavati
+Foci
+Datt: 28109/2026
+Charered Acounants
+RN: 003510S
+Aroup Director (F&A)
+APCRDa. AMaravaT Vijayawada
+(V. Vidyasagar Bab
+Partner
+.NO07357
+UDN: 2602735tOlTaHa 2393
+Source and Use of funds - Implementing Agency: APCRDA
+Name of the Program: Amaravati Inclusive and Sustainable Capital City Development Program
+(in INR crores)
+Expenditure Cumulative from
+Previous
+Particulars from 01.04.2025 Program
+year
+to 31.03.2026 beginning
+Sources of Funds
+Opening Bank Balance (f any)
+30.72
+Add: Own Funds 45.71 76.43
+Add: Fund drawn from Government of AP 3,500.00] 3,500.00[
+Add: Interest received if any
+Total Sources 3,545.71 3,576.43] 30.72]
+Uses of Funds
+Budget heads used for the Program
+Expenditure by Agency:
+Institutional Strengthing and capacity buildng activites-Procurement of consultancies,
+goods, systems, and equipment (including training, capacity building, and technical 20.31[ 22.53 2.22
+assistance activities)
+Program Management Cost-Incremental operational cost of the Program IAs 25.40 53.90[ 28.50
+Neighourhood Level Infrastructure- Capital investments and O&M of Trunk
+Infrastructure(Incl Roads, Water, Electricity, Drainage, Sanitation and Public Transport)]
+Neighourhood Level Infrastructure- Capital investments and O&M of municipal
+644.25 644.25]
+infrastructure and basic services for the LPS parcels
+Green and resilient Govt Housing- Capital investments and O&M of public
+380.19 380.19
+administrative buildings and affordable housing in the priority areas
+Transfer to ADCL 1,504.40[ 1,504.40[
+Total Uses 2,574.55] 2,605.27[ 30.72
+tAs7.16]
+Closing Bank Balance (if any) 971.16
+Chrered Ccountants
+sad
+ERN003510S
+Haonpasl
+Group Dir&blaf(F&A) Ang
+(Vijayawada)
+APCRDA, AMARAVATI
+ya Ba
+Partner
+M.N7357
+Source and Use of funds - Implementing Agency: ADCL
+Name of the Program: Amaravati Inclusive and Sustainable Capital City Development Program
+(In INR crores)
+Expenditure from Cumulative
+Particulars 01.04.2025 to from Program Previous Year
+31.03.2026 beginning
+Sources of Funds
+Opening Bank Balance (if any)
+Ad: Own Funds 41.38
+31.43] 9.95
+Add: Fund drawn from APCRDA 1,504.40] 1,504.40
+Ad: Interest received if any
+1,535.83 9.95
+Total Sources 1,545.78
+Uses of Funds
+Program Expenditure
+Institutional Strengthing and capacity buildng activites-Procurement of consultancies, goods,
+31.43 34.45 3.02
+systems, and equipment (including training, capacity building, and technical assistance
+[activities)
+21.69 6.93
+14.76
+Program Management Cost-Incremental operational cost of the Program IAs
+1,151.27 1,151.27
+Neighourhood Level Infrastructure- Capital investments and O&M of Trunk infrastructure
+Neighourhood Level Infrastructure- Capital investments and O&M of municipal infrastructure 32.42 32.42
+and basic services for the LPS parcels
+Green and resilient Govt Housing- Capital investments and O&M of public administrative
+buildings and ffordable housing in the priority areas
+1,229.89 1,239.84 9.95
+Total uses
+Closing Bank Balance (if any) 305.95 305.95]
+Fo Aocates
+Cherd Acountnts
+FRN: 003510S
+4qsa8al
+Group Dire&o(F&A) A
+3(Vijayawada
+APCRDA, AMARAVATI
+V.Vidyasagar Bab
+Partner
+M. No:027357
+Format for calculation of contractual payments
+Amounts to be claimed for contracts on net basis.
+Particulars Amount in INR
+Expenditure incurred (Gross Bil) 2,352.51
+Less: retention money deducted -48.07
+Less: Statutory taxes deducted -104.37
+Less: advance adjusted -68.99
+Less: Liquidated Damages adjusted -0.50
+2,130.58
+Amount paid to contractors
+Add: Statutory taxes remitted 104.37
+Add: Retention money paid to contractors
+Add: Advance paid to contactors
+Amounteligibl for claims from cotractual 2,234.94
+payments
+Schedule of packages and contracts under the Program Amount in. Crs
+Amount paid
+Value of Cumulative
+during the peiod
+amount paid Paid from
+Package no and name Contact no and contractor name contract (INR. from 01.04.2025 to
+Crores) 31.03.2026 (INR. (INR. Crores)
+Crores)
+M/s BSR Infratech India Limited 71.46 71.46 APCRDA
+LPS Zone - 1A 350.19
+85.10 35.10APCRDA
+LPS Zone - 1B 468.37
+M/s BSR Infratech India Limited
+M/s BSR Infratech india Limited 74.51 aPcrda
+PS Zone -2A 418.63 74.51
+72.29 72.25APCRDA
+LPS Zone - 2B M/s BSR Infratech India Limited 432.37
+PS Zone - 3A M/s R V R Projects Private Limited 72.17
+393.32 72.17|APCRDA
+50.73 APcrda
+50.73
+M/s Megha Engineering & Infrastructures Ltd. 313.68
+LPS Zone - 3B
+M/s R V R Projects Private Limited 71.61
+483.37 71.61 APCRDA
+LPS Zone - 5B
+PS Zone - 5D M/s BSR Infratech India Limited 93.24 93.24APCRDA
+470.42
+53.14
+M/s Megha Engineering & Infrastructures Ltd. 394.01 53.14 APCRDA
+LPS Zone - 6
+Multistorey apartment for GO TY-1 & TY-2 and 101.01
+514.41 101.01 Apcrda
+Group D Employees M/s. Shapoorji & Pallonji Co Ltd
+Multistorey apartment for MLA & AIS including 452.30 169.18
+External Infra works M/s. NCC LIMITED
+47D
+Multistorey apartment for NGO Phase - 1B
+50Sas
+including External Infra works (for 9 towers) M/s Larsen & Toypro Limited p47.91
+cco
+RN3510S
+Charte
+yagan
+Group Ditcior (F&A) Vijayawa
+Me APCRDA, AMArAVAT: (V. Vidyasagar Babu)
+Pariner..-
+Multistorey apartment for NGO Phase-1A
+517.10
+M/s Larsen & Toubro Limited 39.12
+including External Infra works (for 12 towers)
+194.73 22.98[
+Multistorey Apartments for GO TY-1, GO TY-II &
+Apcrda
+Group - D - Phase-II(External Infrastructure) M/s. Shapoorji & Pallonji Co Ltd 22.98
+12.06APCRDA
+12.06
+PMC/DPR/Other procurement of Consultancies
+Total(APCRDA) 5,908.97| 1,036.51] 1,036.51
+M/s R V R Projects Private Limited
+Arterial Road E9 63.13
+436.09 63.13ADCL
+Arterial Road N12 461.33 66.33 66.33 ADCL
+M/s. NCC LIMITED
+M/s. NCC LIMITED 342.16 64.55 64.55 ADCL
+Arterial Road N15
+Construction of STPs in five locations (Zone -
+274.76 32.42[
+M/s Megha Engineering & Infrastructures Ltd.
+1,2,3,5,6) (Total 90 MLD) 32.42 AdCl
+M/s Megha Engineering & Infrastructures Ltd. 26.18
+443.76 26.18ADCL
+Flood Pumping Station at Undavalli
+N6 - Utilities only 37.61
+M/s Megha Engineering & Infrastructures Ltd. 190.57 37.61 ADCL
+487.41 56.42
+56.42
+M/s. NCC LIMITED ADCL
+Reservoir - Neerukonda Reservoir - 0.40 TMC
+Sub-arterial Road E14 M/s Megha Engineering & Infrastructures Ltd. 252.35 31.13 31.13ADCL
+Sub-arteria Rad E3 (PH-1) M/s. NCC LIMITED 80.97 80.97ADCL
+379.43
+Sub-arterial Road E6 66.73
+337.29
+M/s R V R Projects Private Limited 66.73ADCL
+M/ R V R Projects Private Limited 55.43 55.43 ADCL
+Sub-arterial Road E8 387.83
+Sub-arterial Road N11 M/s R V R Projects Private Limited 37.06
+282.64 37.06ADCL
+Sub-arterial Road N18 26.25 26.25 ADCL
+M/s BSR Infratech India Limited 67.70 [
+M/s BSR Infratechindia Limited
+Sub-arterial Road N9 85.82
+398.01 85.82 ADCL
+Vaagu & Reservoir - Gravity Canal - 7.83 Km;
+315.40 160.67
+160.67 Adcl
+Krishnayapalem Reservoir - 0.10 TMC M/s MVRIPL
+Vaagu & Reservoir - Palavagu - 16.70 Km;
+[Kondaveetivagu - 23.60 Km; Sakhamuru Reservoir] 480.65 152.82
+0.03 TMC 152.82 AdCl
+M/s MVRIPL
+54.42 54.42 ADCL
+WDCs-Water Distribution Centres M/s. NCC LIMITED 376.81
+WTP (Water Treatment Plant) 85.74[ 35.74ADCL
+M/s. NCC LIMITED 411.54
+1,183.68 1,183.68
+6,325.73
+PMC/DPR/Other procurement of Consultancies 14.76[ 14.76ADCL
+Total(ADCL) 1,198.44 1,198.44
+12234.7o[
+Total(APCRDA +ADCL) 2,234.94 2,234.94
+For a Acate
+Chred Acounants
+FN00351S
+Group Direto(F&A)
+28 (Vijayawada)
+Sve fqoapa
+APCRDA, AMArAVAT: 0
+0
+(V. Vidyasagar Babu)
+Pariner
+.NO07357
+SCHEDULE OF SIGNIFICANT ACCOUNTING POLICIES AND NOTES TO ACCOUNTS
+SIGNIFICANT ACCOUNTING POLICIES
+CONVENTION
+A.
+The financial statements of the Program are prepared in accordance with the cash basis of accounting followed by Government of India Accounting
+Standards
+FIXED ASSETS
+B.
+The Fixed Assets are taken under revenue head for the Program at cost but capitalized in the General A/c of respective agencies, which comprises
+of purchase price (net of rebates and discounts) duties, levies (net of duty drawbacks and subsidies) and any attibutable cost of bringing the assets
+to their working condition.
+The entities are following a policy of charging depreciation on the fixed assets. For the Program financial statements, no depreciation is charged.
+NOTES TO ACCOUNTS
+1. The World Bank and Asian Development Bank disbursed Rs. 5110.01 Crores (advances of INR. 3535.15 Crores and Re-imbursements of Rs.
+1574.86 Crores) to the Government of India as on 31-03-2026.
+Date on which
+Amount (in INR
+amount Credited to
+Particulars Date of Disbursement
+Crores) Gol(CAAA Account)
+World Bank(9761-IN) 11/03/2025 1,801.3112/03/2025
+Asian Development Bank (4573-
+[26/03/2025 For Sagar&Associates
+1,733.84 [
+|27/03/2025
+IND)
+Chrered Acounnts ASS
+12/11/2025
+World Bank (9761-IN) 788.37 |13/11/2025 FRN:003510S
+Asian Development Bank (4573- [13/11/2025 786.59 14/11/2025 cl9s
+IND)
+Total 5,110.11 (V. Vidyasagar Bbu)
+Partner
+M. No: 027357
+Group Dweeto(F&A)
+we
+APCrDa. AMarAvAti
+2. during the Financial year 2025-26 an amount of Rs. 3,500 Cror Andhra Pradesh as against the sanctioned budget
+ron
+of Rs.6000 Crores.
+[Amount Received from GoAP]
+Date of Receipt
+[(in Rs. Crores)
+4/06/2025 2,100.00
+26/02/2026 1,400.00
+Total 3,500.00
+Interest on programe funds are not applicable as amounts are kept in PD account in State Treasury and amounts are released just in time
+3.
+Previous Year figures have been regrouped and reclassified wherever necessary.
+4.
+As this is a PforR/RBL the overall program expenditure will be reconciled to the overall disbursements from the IBRD and ADB and
+5.
+adjustments, if any will be carried out in the last year of the Program.
+During FY April 2025- Mar 2026, the overall Program expenditure was INR 2300.03 Crores
+6. which is morethan the disburser nt of Rs. 1574.96
+crores for achievement of following DLIs during the FY 2025-26
+Date of Receipt pf Amount in
+DlI No
+Disbursing by Rs. Crores
+Amount in JPY
+Amount
+1.2 & 7.1 Asian Development Bank 14/11/2025 1372.19 786.59
+1.2 & 7.1 World Bank 13/11/2025] 1372.19 788.37
+For Sagar & Associates
+Chartered Accountants
+FRN: 003510S
+aeal
+Group DirectoF&A) AO Vijayawada
+APCRDA. AMArAVATI
+(V. Vidyasagar Babu)
+Partner
+M. No: 027357
+Statement of Budget vs Actual of Program Expenditure
+[Overall budget for
+Overall budget for the
+the Project ( Actual Expenditure
+jct(omponent wis in[cr(wis
+Details of Expenditure for FY 2025-26
+$Millions
+n Rs. Crores
+Institutional Strengthing and
+capacity buildng activites-
+Procurement of consultancies,
+57.00 481.07[ 51.74
+[goods, systems, and equipment
+[(including training, capacity
+building, and technical
+assistance activities)
+Program Management Cost-
+27.80 234.63 40.16
+Incremental operational cost of
+the Program IAs
+Neighourhood Level
+[Infrastructure- Capital
+883.00 7,452.42 1,151.27
+investments and O&M of Trunk
+infrastructure
+Neighourhood Level
+Infrastructure- Capital 474.00 4,000.51 676.67
+investments and O&M of
+municipal infrastructure and
+basic services for the LPS parcels]
+Green and resilient Govt Housing
+Capital investments and O&M of For Sagar & Associates
+332.00 2,802.04 380.19
+[public administrative buildings Chartered Accountants
+&ASSOC
+FRN: 003510S
+and affordable housing in the
+gaaa
+[priority areas Vijayawada]
+0
+2,300.03
+14,970.68
+1,773.80 0
+(V. Vidyasagar Babu).
+Partner
+Group Dire&r(F&A)
+Me M. No: 027357
+APCRDA, AMARAVATI
+Annexure 57 Procurement Annexure -- Status of Procurement and contract management audit
+Name of the Agency: Andhra Pradesh Capital region Development Authority
+Part A: Contract review form
+Area of Review
+Number of contracts issued during the year 14
+Value of contracts issued during the year Rs.5,908.96 Crores
+No contract awarded to any World Bank and ADB debarred firm under the
+NA
+program.
+The amount of Bank financing disbursed does not exceed the total amount
+of expenditure under the RBL program, while taking into account financing
+NA
+rom other sources and excluding expenditure pertaining to procurement
+from ADB non- member countries (unless universal procurement applies);
+and (ii) works costing more than $75 Million or more per contract;
+All necessary supporting documents, records, and accounts have been
+NA
+kept in respect of all program expenditure.
+Fosoca
+Chaered Acounants
+FRN:003510S
+Aaoapab
+GroupDirecorFA)
+Vijayawac
+28 APcrda. AMaravat: iyagar Bau
+Partner
+M.NO07357
+Name of the Agency: Amaravati Development Corporation Limited
+Part A: Contract review form
+Area of Review
+Number of contracts issued during the year 18
+Value of contracts issued during the year Rs.6,325.73 Crores
+No contract awarded to any World Bank and ADB debarred firm under the
+NA
+program.
+The amount of Bank financing disbursed does not exceed the total amount
+of expenditure under the RBL program, while taking into account financing
+NA
+from other sources and excluding expenditure pertaining to procurement
+from ADB non- member countries (unless universal procurement applies);
+and(ii) works costing more than $75 Million or more per contract;
+All necessary supporting documents, records, and accounts have been NA
+[kept in respect of all program expenditure.
+For Sagar & Associates
+Chartered Accountants
+FRN: 003510S
+Group DirectorF&A} aoafa
+we (Vijayawada
+APCRDA, AMArAVAT! X
+(V. Vidyasagar Babd)
+Partner
+M. No: 027357
+
+===== pdftotext -layout =====
+                                                                                                                  Flat No FF-3, H.No.40-6-2,
+Public Disclosure Authorized
+
+
+                                       SAGAR & ASSOCIATES                                                         Goteti Apartment, Kandari Hotel Street,
+                                                                                                                  Krishna Nagar, Vijayawada 520 010
+                                       CHARTEREDACCOUNTANTS                                                       MOB: 9848199705, Website: sagarca.com
+                               INDIA
+                                                                                                                  E-Mail: sagarandassociates@yahoo.co.in
+                                                                                                                  GST No: TS - 36AAJFS7295N1Z8
+                                                                                                                          AP - 37AAJFS7295N2Z5
+
+
+
+                                                                   Independent Auditor's Report
+
+
+
+                                 To,
+                                 The Commissioner & Program Director (AISCCDP & AIUDP),
+                                 Andhra Pradesh Capital Region Development Authority (APCRDA),
+                                 2nd, 3rd and 5th Floors, APCRDA Project office,
+Public Disclosure Authorized
+
+
+
+
+                                 Rayapudi Post, Tulluru Mandal, Amaravati,
+                                 Guntur District, Andhra Pradesh - 522237.
+
+
+                                                   Report on the Audit of the Program Financial Statements
+
+                                 Opinion
+
+                                 We have audited the accompanying General purpose financial statements of Amaravati
+                                 Inclusive and Sustainable Capital City Development Program (funded by Asian Development
+                                 Bank funded loan no-4573-IND) - (referred to as "AISCCDP") and Amaravati Integrated Urban
+                                  Development Program (funded by World Bank funded loan no-9761-IN) - (referred to as
+                                  "AIUDP") for the Financial Year 2025-2026 implemented by APCRDA and ADCL. These financial
+                                  statements comprise of the Statement of Sources and Applications of Funds and the
+                                 Reconciliation of Claims to Total Applications of Funds for the year ended 31st March, 2026
+                                 provided in Consolidated Source and Use of Funds (component wise) and notes to these
+Public Disclosure Authorized
+
+
+
+
+                                 financial statements, including a summary of significant accounting policies (collectively
+                                 referred to as the "Program Financial Statements").
+                                 In our opinion, the aforesaid General purpose Program Financial Statements give a true and
+                                 fair view of the receipts and disbursements of the Program for the year ended on March 31,
+                                 2026 and the expenditure of the Program for the year ended on March 31, 2026, in accordance
+                                 with the financial reporting provisions of Section 5.09 of the General Conditions of the World
+                                  Bank read with the Loan Agreement and Program Agreement both dated 26th December, 2024.
+
+
+                                  Basis for Opinion
+
+                                 We conducted our audit in accordance with the Standards on Auditing (SAs) issued by Institute
+                                 of Chartered Accountants of India (ICAl). Our responsibilities under those standards are
+                                 further described in the Auditor's Responsibilities for the Audit of the Financial Statements
+Public Disclosure Authorized
+
+
+
+
+                                 section of our report. We are independent of the implementing agency in accordance with
+                                  the ICAl's Code of Ethics for undertaking this assignment, and we have fulfilled our ethical
+                                  responsibilities in accordance with ICAl's Code of Ethics. We believe that the audit evidence
+                                  we have obtained is sufficient and appropriate to provide a basis for our opinion.
+                                                                                      ASS
+
+
+
+
+                                   H.NO 6-3-244/5, Sarada Devi Street, Prem Nagar, Hfyderabad-- 500 004, Tel.: +040-23303371, +040-23395588
+                                         B.O.: Ground Floor, Plot No.92, 1st Street, Sri Srinivasa Nagar, Near Accord School, Chiguruwada,
+                                                            Tirupati Rural Mandal, Tirupati, Andhra Pradesh -- 517 507
+                                    B.0.: H.No.47-11-27/51, 2nd Floor, Arunodaya Complex, 1st Lane, Dwarakanagar, Visakhapatnam -- 530 016
+                                                        B.O.: No. 4, Poes Road, 4th Street, Teynampet, Chennai -- 600 018
+SAGAR & ASSOCIATES                                                                CONTINUATION SHEET
+Chartered Accountants
+
+
+
+   Responsibilities of Management and those charged with Governance for the Program
+   Financial Statements
+
+   The Management of the implementing agency is responsible for the preparation and fair
+   presentation of the Program Financial Statements in accordance with the financial reporting
+   framework described to these financial statements, and for such internal control as
+   management determines is necessary to enable the preparation of Program Financial
+   Statements that are free from material misstatement, whether due to fraud or error.
+
+   The Management and those charged with governance are responsible for overseeing the
+   implementing agency's financial reporting process.
+
+
+
+   Auditor's Responsibilities for the Audit of the Program Financial Statements
+
+   Our objectives are to obtain reasonable assurance about whether the Program Financial
+   Statements as a whole are free from material misstatement, whether due to fraud or error,
+   and to issue an auditor's report that includes our opinion. Reasonable assurance is a high level
+   of assurance but is not a guarantee that an audit conducted in accordance with the Standards
+   of Auditing will always detect a material misstatement when it exists. Misstatements can arise
+   from fraud or error and are considered material if, individually or in the aggregate, they could
+   reasonably be expected to influence the economic decisions of users taken on the basis of
+   these financial statements.
+
+   As. part of an audit in accordance with Standard of Auditing, we exercise professional
+   judgment and maintain professional scepticism throughout the audit. We also:
+
+        Identify and assess the risks of material misstatement of the Program Financial
+        Statements, whether due to fraud or error, design and perform audit procedures
+        responsive to those risks, and obtain audit evidence that is sufficient and appropriate
+        to provide a basis for our opinion. The risk of not detecting a material misstatement
+         resulting from fraud is higher than for one resulting from error, as fraud may involve
+         collusion, forgery, intentional omissions, misrepresentations, or the override of internal
+        control.
+
+        Obtain an understanding of internal control relevant to the audit in order to design audit
+        procedures that are appropriate in the circumstances.
+
+        Evaluate the appropriateness of accounting policies used and the reasonableness of
+        accounting estimates and related disclosures made by management.
+
+        Evaluate the overall presentation, structure and content of the Program Financial
+        Statements, including the disclosures and whether these financial statements present
+        the Program operations and underlying transactions and events in a manner that
+        achieves fair presentation in accordance with the financial reporting provisions
+         described in material accounting policies attached to the Program Financial Statements.
+
+         Communicate with those charged with governance regarding, among other matters, the
+         planned scope and timing of the audit and significant audit findings, including any
+         significant deficiencies in internal control that we identify during our audit.
+SAGAR & ASSOCIATES                                                               CONTINUATION SHEET
+Chartered Accountants
+
+
+
+        Provide those charged with governance with a statement that we have complied with
+        relevant ethical requirements regarding independence, and to communicate with them
+        all relationships and other matters that may reasonably be thought to bear on our
+        independence, and where applicable, related safeguards.
+
+
+   Report on Other Legal and Regulatory Requirements
+
+   Further to our opinion on the Program Financial Statements, we further report that:
+     a) We have sought and obtained all the information and explanations which to the best of
+        our knowledge and belief were necessary for the purposes of our audit;
+
+     b) In our opinion, proper books of accounts have been kept by the implementing agency
+        for Program purposes as far as appears from our examination of those books;
+
+     c) The Program Financial Statements dealt with by this report is in agreement with the
+        books of accounts;
+
+     d) The Program funds were utilized for the purposes for which they were provided;
+
+     e) Expenditures, including assets created under the Program, shown in the PFS are eligible
+        for financing under the Program Financing Agreements;
+
+     f) Procurement has been carried out in line with the agreed procedures as detailed in the
+         Operations Manual/Procurement Manual/Program Implementation Plan/Legal
+         Agreements; and
+
+     g) The Program has an adequate internal financial control system (including IT controls),
+        and such controls were operating effectively as at March 31, 2026 and the Program
+        complies with the provisions on financial management contained in the Operations
+        Manual/ Program Implementation Plan/ Financial Management Manual, in all material
+         aspects.
+
+
+
+   For Sagar & Associates
+   Chartered Accountants
+    FRN. 003510
+
+
+
+
+       TerVidya Sagar Babu
+   Partner
+   M. No. 027357
+    UDIN: 26027357OLJQHA3393
+   Place: Vijayawada
+    Date: 28-09-2026.
+                             Name of the Program: Amaravati Inclusive and Sustainable Capital City Development Program
+                                   Consolidated Source and Use of funds (Component wise) (Amount in INR Crores)
+                                                                    Expenditure from      Non
+                                 Particulars                          01.04.2025 to claimable for      Eligible                           Cumulative Previous
+                                                                                   31.03.2026          the year
+                                                                                                                      Expenditure          Figure     Year
+                                  Sources                                              1                  2           3)=1-2
+Opening Bank Balance (if any)
+ Add: Own Funds                                                                               77.14]                             77.14         117.81      40.67
+Ad: Amount received during the year from Government of AP                                  3,500.00                           3,500.00        3,500.00
+Add: Interest
+Total Sources (1)                                                                          3,577.14]                          3,577.14        3,617.81     40.67
+Expenditure by Agency:
+APCRDA and ADCL
+ Institutional Strengthing and capacity buildng activites-Procurement of
+ consultancies, goods, systems, and equipment (including training, capacity                  51.74                              51.74          56.98        5.24
+building, and technical assistance activities)
+Program Management Cost-Incremental operational cost of the Program IAs                      40.16                              40.16           75.59      35.43
+Truck Infrastructure-Capital investments and O&M of trunk infrastructure                   1,151.27[                          1,151.27       1,151.27
+(including road, water, electricity, drainage, sanitation, and public transport)
+Neighourhood Level Infrastructure- Capital investments and O&M of municipal                 676.67                             676.67         676.67
+infrastructure and basic services for the LPS parcels
+Green and resilient Govt Housing- Capital investments and O&M of public                     380.19                             380.19          380.19
+administrative buildings and affordable housing in the priority areas
+Total Expenditure (2)                                                                      2,300.03]                          2,300.03       2,340.70     40.67
+Closing Balance (if any) (1-2)                                                             1,277.11[                          1,277.11[      1,277.11]
+Place: Amavavati
+Datt: 28109/2026                                                                                        Foci
+                                                                                                        Charered Acounants
+                                                                                                         RN: 003510S
+                                                 Aroup Director (F&A)
+                                                 APCRDa. AMaravaT                                                                                   Vijayawada
+
+                                                                                                         (V. Vidyasagar Bab
+                                                                                                         Partner
+                                                                                                        .NO07357
+
+                                                                                                 UDN: 2602735tOlTaHa 2393
+                                  Source and Use of funds - Implementing Agency: APCRDA
+                 Name of the Program: Amaravati Inclusive and Sustainable Capital City Development Program
+                                                                                                                           (in INR crores)
+                                                                                                Expenditure Cumulative from
+                                                                                                                            Previous
+                                      Particulars                                            from 01.04.2025  Program
+                                                                                                                             year
+                                                                                               to 31.03.2026  beginning
+Sources of Funds
+Opening Bank Balance (f any)
+Add: Own Funds                                                                                             45.71       76.43            30.72
+Add: Fund drawn from Government of AP                                                                   3,500.00]   3,500.00[
+Add: Interest received if any
+Total Sources                                                                                           3,545.71    3,576.43]           30.72]
+Uses of Funds
+Budget heads used for the Program
+Expenditure by Agency:
+Institutional Strengthing and capacity buildng activites-Procurement of consultancies,
+goods, systems, and equipment (including training, capacity building, and technical                       20.31[       22.53             2.22
+assistance activities)
+Program Management Cost-Incremental operational cost of the Program IAs                                   25.40       53.90[            28.50
+Neighourhood Level Infrastructure- Capital investments and O&M of Trunk
+Infrastructure(Incl Roads, Water, Electricity, Drainage, Sanitation and Public Transport)]
+Neighourhood Level Infrastructure- Capital investments and O&M of municipal
+                                                                                                         644.25      644.25]
+infrastructure and basic services for the LPS parcels
+Green and resilient Govt Housing- Capital investments and O&M of public
+                                                                                                         380.19      380.19
+administrative buildings and affordable housing in the priority areas
+Transfer to ADCL                                                                                        1,504.40[   1,504.40[
+Total Uses                                                                                              2,574.55]   2,605.27[           30.72
+Closing Bank Balance (if any)                                                                  sad    tAs7.16]        971.16
+                                                                                             Chrered Ccountants
+                                                                                             ERN003510S
+                                              Group Dir&blaf(F&A)
+                                              APCRDA, AMARAVATI
+                                                                                               Ang   Haonpasl            (Vijayawada)
+                                                                                             ya Ba
+                                                                                              Partner
+                                                                                             M.N7357
+                                          Source and Use of funds - Implementing Agency: ADCL
+                        Name of the Program: Amaravati Inclusive and Sustainable Capital City Development Program
+                                                                                                                                     (In INR crores)
+                                                                                                Expenditure from Cumulative
+                                          Particulars                                             01.04.2025 to from Program Previous Year
+                                                                                                  31.03.2026         beginning
+ Sources of Funds
+ Opening Bank Balance (if any)
+Ad: Own Funds                                                                                              31.43]            41.38             9.95
+Add: Fund drawn from APCRDA                                                                              1,504.40]       1,504.40
+Ad: Interest received if any
+Total Sources                                                                                            1,535.83        1,545.78              9.95
+Uses of Funds
+Program Expenditure
+Institutional Strengthing and capacity buildng activites-Procurement of consultancies, goods,
+systems, and equipment (including training, capacity building, and technical assistance                   31.43              34.45            3.02
+[activities)
+ Program Management Cost-Incremental operational cost of the Program IAs                                   14.76             21.69            6.93
+ Neighourhood Level Infrastructure- Capital investments and O&M of Trunk infrastructure                  1,151.27        1,151.27
+Neighourhood Level Infrastructure- Capital investments and O&M of municipal infrastructure                 32.42             32.42
+ and basic services for the LPS parcels
+ Green and resilient Govt Housing- Capital investments and O&M of public administrative
+buildings and ffordable housing in the priority areas                                                                                         9.95
+ Total uses                                                                                              1,229.89        1,239.84
+Closing Bank Balance (if any)                                                                             305.95          305.95]
+
+
+                                                                                                         Fo  Aocates
+                                                                                                         Cherd Acountnts
+                                                                                                         FRN: 003510S
+                                              Group Dire&o(F&A)                                                4qsa8al                             3(Vijayawada
+                                                                                                                                                                  A
+
+                                              APCRDA, AMARAVATI
+                                                                                                          V.Vidyasagar Bab
+                                                                                                          Partner
+                                                                                                          M. No:027357
+                         Format for calculation of contractual payments
+                        Amounts to be claimed for contracts on net basis.
+Particulars                                              Amount in INR
+Expenditure incurred (Gross Bil)                                                         2,352.51
+Less: retention money deducted                                                             -48.07
+Less: Statutory taxes deducted                                                            -104.37
+Less: advance adjusted                                                                         -68.99
+Less: Liquidated Damages adjusted                                                           -0.50
+Amount paid to contractors                                                               2,130.58
+Add: Statutory taxes remitted                                                                  104.37
+Add: Retention money paid to contractors
+Add: Advance paid to contactors
+Amounteligibl for claims from cotractual
+ payments
+                                                                                         2,234.94
+
+                                      Schedule of packages and contracts under the Program                               Amount in. Crs
+                                                                                                                          Amount paid
+                                                                                                          Value of during the peiod Cumulative
+            Package no and name                         Contact no and contractor name                  contract (INR. from 01.04.2025 to amount paid Paid from
+                                                                                                          Crores)       31.03.2026 (INR. (INR. Crores)
+                                                                                                                             Crores)
+LPS Zone - 1A                                   M/s BSR Infratech India Limited                               350.19                 71.46      71.46 APCRDA
+LPS Zone - 1B                                    M/s BSR Infratech India Limited                              468.37                 85.10      35.10APCRDA
+PS Zone -2A                                     M/s BSR Infratech india Limited                               418.63                 74.51      74.51 aPcrda
+LPS Zone - 2B                                   M/s BSR Infratech India Limited                               432.37                 72.29      72.25APCRDA
+PS Zone - 3A                                    M/s R V R Projects Private Limited                             393.32                72.17       72.17|APCRDA
+LPS Zone - 3B                                   M/s Megha Engineering & Infrastructures Ltd.                  313.68                 50.73      50.73 APcrda
+LPS Zone - 5B                                   M/s R V R Projects Private Limited                            483.37                 71.61       71.61 APCRDA
+PS Zone - 5D                                    M/s BSR Infratech India Limited                               470.42                 93.24      93.24APCRDA
+LPS Zone - 6                                    M/s Megha Engineering & Infrastructures Ltd.                  394.01                 53.14      53.14 APCRDA
+Multistorey apartment for GO TY-1 & TY-2 and                                                                  514.41                           101.01
+Group D Employees                               M/s. Shapoorji & Pallonji Co Ltd                                                     101.01         Apcrda
+Multistorey apartment for MLA & AIS including                                                                 452.30
+External Infra works                            M/s. NCC LIMITED                                                                     169.18
+ Multistorey apartment for NGO Phase - 1B
+including External Infra works (for 9 towers)   M/s Larsen & Toypro Limited                                   50Sas            cco
+                                                                                                                                     p47.91
+                                                                                                                                                47D
+                                                                                                                    Charte
+
+                                                                                                                    RN3510S
+                                                     Group Ditcior (F&A)                                                yagan                                   Vijayawa
+                                Me                  APCRDA, AMArAVAT:                                               (V. Vidyasagar Babu)
+                                                                                                                    Pariner..-
+ Multistorey apartment for NGO Phase-1A
+                                                                                                    517.10
+ including External Infra works (for 12 towers)    M/s Larsen & Toubro Limited                                        39.12
+  Multistorey Apartments for GO TY-1, GO TY-II &                                                   194.73                              22.98[
+ Group - D - Phase-II(External Infrastructure)      M/s. Shapoorji & Pallonji Co Ltd                                  22.98                 Apcrda
+ PMC/DPR/Other procurement of Consultancies                                                                           12.06            12.06APCRDA
+                                            Total(APCRDA)                                         5,908.97|       1,036.51]          1,036.51
+ Arterial Road E9                                  M/s R V R Projects Private Limited              436.09             63.13            63.13ADCL
+Arterial Road N12                                   M/s. NCC LIMITED                               461.33             66.33            66.33 ADCL
+ Arterial Road N15                                  M/s. NCC LIMITED                               342.16             64.55            64.55 ADCL
+ Construction of STPs in five locations (Zone -
+                                                                                                   274.76                              32.42[AdCl
+1,2,3,5,6) (Total 90 MLD)                          M/s Megha Engineering & Infrastructures Ltd.                       32.42
+ Flood Pumping Station at Undavalli                M/s Megha Engineering & Infrastructures Ltd.    443.76             26.18            26.18ADCL
+N6 - Utilities only                                M/s Megha Engineering & Infrastructures Ltd.    190.57             37.61            37.61 ADCL
+ Reservoir - Neerukonda Reservoir - 0.40 TMC        M/s. NCC LIMITED                               487.41             56.42            56.42 ADCL
+Sub-arterial Road E14                              M/s Megha Engineering & Infrastructures Ltd.    252.35             31.13            31.13ADCL
+Sub-arteria Rad E3 (PH-1)                          M/s. NCC LIMITED                                379.43             80.97            80.97ADCL
+Sub-arterial Road E6                               M/s R V R Projects Private Limited              337.29             66.73            66.73ADCL
+Sub-arterial Road E8                               M/ R V R Projects Private Limited               387.83             55.43            55.43 ADCL
+Sub-arterial Road N11                              M/s R V R Projects Private Limited              282.64             37.06            37.06ADCL
+Sub-arterial Road N18                              M/s BSR Infratech India Limited                  67.70 [           26.25            26.25 ADCL
+Sub-arterial Road N9                               M/s BSR Infratechindia Limited                  398.01             85.82            85.82 ADCL
+Vaagu & Reservoir - Gravity Canal - 7.83 Km;
+Krishnayapalem Reservoir - 0.10 TMC                M/s MVRIPL                                      315.40           160.67            160.67Adcl
+Vaagu & Reservoir - Palavagu - 16.70 Km;
+[Kondaveetivagu - 23.60 Km; Sakhamuru Reservoir]                                                   480.65                             152.82
+0.03 TMC                                           M/s MVRIPL                                                      152.82                   AdCl
+WDCs-Water Distribution Centres                    M/s. NCC LIMITED                                 376.81            54.42            54.42 ADCL
+WTP (Water Treatment Plant)                        M/s. NCC LIMITED                                411.54          85.74[             35.74ADCL
+                                                                                                  6,325.73       1,183.68            1,183.68
+PMC/DPR/Other procurement of Consultancies                                                                            14.76[           14.76ADCL
+                                             Total(ADCL)                                                         1,198.44            1,198.44
+                                         Total(APCRDA +ADCL)                                      12234.7o[       2,234.94           2,234.94
+
+
+                                                                                                              For a Acate
+                                                                                                              Chred Acounants
+                                                                                                              FN00351S
+28                                                        Group Direto(F&A)                                                                         (Vijayawada)
+                                  Sve                     APCRDA, AMArAVAT:                                       0
+                                                                                                                      fqoapa
+                                                                                                                              0
+                                                                                                              (V. Vidyasagar Babu)
+                                                                                                              Pariner
+                                                                                                              .NO07357
+                                SCHEDULE OF SIGNIFICANT ACCOUNTING POLICIES AND NOTES TO ACCOUNTS
+
+                                                      SIGNIFICANT ACCOUNTING POLICIES
+ A.CONVENTION
+
+The financial statements of the Program are prepared in accordance with the cash basis of accounting followed by Government of India Accounting
+Standards
+ B. FIXED ASSETS
+
+The Fixed Assets are taken under revenue head for the Program at cost but capitalized in the General A/c of respective agencies, which comprises
+of purchase price (net of rebates and discounts) duties, levies (net of duty drawbacks and subsidies) and any attibutable cost of bringing the assets
+to their working condition.
+
+The entities are following a policy of charging depreciation on the fixed assets. For the Program financial statements, no depreciation is charged.
+
+                                                              NOTES TO ACCOUNTS
+
+1. The World Bank and Asian Development Bank disbursed Rs. 5110.01 Crores (advances of INR. 3535.15 Crores and Re-imbursements of Rs.
+1574.86 Crores) to the Government of India as on 31-03-2026.
+
+
+                                                                   Amount (in INR        Date on which
+Particulars                        Date of Disbursement                                  amount Credited to
+                                                                  Crores)                Gol(CAAA Account)
+World Bank(9761-IN)              11/03/2025                                    1,801.3112/03/2025
+Asian Development Bank (4573-
+IND)                          [26/03/2025                                      1,733.84|27/03/2025
+                                                                                        [                         For Sagar&Associates                  ASS
+
+World Bank (9761-IN)          12/11/2025                                         788.37 |13/11/2025
+                                                                                                                   Chrered Acounnts
+                                                                                                                   FRN:003510S
+Asian Development Bank (4573- [13/11/2025                                       786.59 14/11/2025                      cl9s
+IND)
+Total                                                                         5,110.11                              (V. Vidyasagar Bbu)
+                                                                                                                    Partner
+                                                                                                                   M. No: 027357
+                     we                   Group Dweeto(F&A)
+                                          APCrDa. AMarAvAti
+ 2. during the Financial year 2025-26 an amount of Rs. 3,500 Cror              ron
+                                                                                                 Andhra Pradesh as against the sanctioned budget
+ of Rs.6000 Crores.
+
+
+Date of Receipt                    [Amount Received from GoAP]
+                                   [(in Rs. Crores)
+4/06/2025                                                 2,100.00
+26/02/2026                                                1,400.00
+Total                                                     3,500.00
+
+
+3. Interest on programe funds are not applicable as amounts are kept in PD account in State Treasury and amounts are released just in time
+
+
+ 4.
+      Previous Year figures have been regrouped and reclassified wherever necessary.
+ 5.   As this is a PforR/RBL the overall program expenditure will be reconciled to the overall disbursements from the IBRD and ADB and
+adjustments, if any will be carried out in the last year of the Program.
+
+6.    During FY April 2025- Mar 2026, the overall Program expenditure was INR 2300.03 Croreswhich is morethan the disburser     nt of Rs. 1574.96
+crores for achievement of following DLIs during the FY 2025-26
+
+                                                                    Date of Receipt pf                      Amount in
+DlI No                                                                                                      Rs. Crores
+                                  Disbursing by                     Amount               Amount in JPY
+1.2 & 7.1                         Asian Development Bank                     14/11/2025               1372.19    786.59
+1.2 & 7.1                         World Bank                                 13/11/2025]              1372.19    788.37
+
+                                                                                             For Sagar & Associates
+                                                                                             Chartered Accountants
+                                                                                              FRN: 003510S
+                                       Group DirectoF&A)                                           AO aeal                                     Vijayawada
+                                      APCRDA. AMArAVATI
+                                                                                             (V. Vidyasagar Babu)
+                                                                                              Partner
+                                                                                              M. No: 027357
+                              Statement of Budget vs Actual of Program Expenditure
+                                                               [Overall budget for
+                                   Overall budget for the
+Details of Expenditure                                        the Project (          Actual Expenditure
+                                   jct(omponent
+                                    $Millions   wis in[cr(wis for FY 2025-26
+                                                             n Rs. Crores
+Institutional Strengthing and
+capacity buildng activites-
+Procurement of consultancies,
+[goods, systems, and equipment                          57.00                 481.07[             51.74
+[(including training, capacity
+building, and technical
+assistance activities)
+Program Management Cost-
+ Incremental operational cost of                        27.80              234.63                 40.16
+the Program IAs
+Neighourhood Level
+[Infrastructure- Capital
+investments and O&M of Trunk                          883.00             7,452.42              1,151.27
+infrastructure
+
+
+Neighourhood Level
+Infrastructure- Capital                                474.00            4,000.51                676.67
+ investments and O&M of
+municipal infrastructure and
+basic services for the LPS parcels]
+
+Green and resilient Govt Housing
+Capital investments and O&M of                        332.00             2,802.04               380.19    For Sagar & Associates
+[public administrative buildings                                                                          Chartered Accountants
+and affordable housing in the                                                                             FRN: 003510S              &ASSOC
+[priority areas                                                                                              gaaa
+                                                                                                               0                   Vijayawada]
+                                                     1,773.80          14,970.68               2,300.03         0
+                                                                                                          (V. Vidyasagar Babu).
+                                                                                                          Partner
+                    Me                Group Dire&r(F&A)                                                   M. No: 027357
+                                      APCRDA, AMARAVATI
+     Annexure 57 Procurement Annexure -- Status of Procurement and contract management audit
+     Name of the Agency: Andhra Pradesh Capital region Development Authority
+     Part A: Contract review form
+
+ Area of Review
+ Number of contracts issued during the year                                                           14
+ Value of contracts issued during the year                                                     Rs.5,908.96 Crores
+ No contract awarded to any World Bank and ADB debarred firm under the
+                                                                                                      NA
+     program.
+
+     The amount of Bank financing disbursed does not exceed the total amount
+     of expenditure under the RBL program, while taking into account financing
+      rom other sources and excluding expenditure pertaining to procurement                           NA
+     from ADB non- member countries (unless universal procurement applies);
+     and (ii) works costing more than $75 Million or more per contract;
+
+     All necessary supporting documents, records, and accounts have been
+                                                                                                      NA
+     kept in respect of all program expenditure.
+
+
+                                                                                 Fosoca
+                                                                                 Chaered Acounants
+                                                                                 FRN:003510S
+                                                                                   Aaoapab                          Vijayawac
+
+28                                        GroupDirecorFA)
+                                          APcrda. AMaravat:                      iyagar Bau
+                                                                                  Partner
+                                                                                 M.NO07357
+Name of the Agency: Amaravati Development Corporation Limited
+Part A: Contract review form
+Area of Review
+Number of contracts issued during the year                                                          18
+Value of contracts issued during the year                                              Rs.6,325.73 Crores
+No contract awarded to any World Bank and ADB debarred firm under the
+program.                                                                                            NA
+The amount of Bank financing disbursed does not exceed the total amount
+of expenditure under the RBL program, while taking into account financing
+from other sources and excluding expenditure pertaining to procurement                             NA
+from ADB non- member countries (unless universal procurement applies);
+and(ii) works costing more than $75 Million or more per contract;
+All necessary supporting documents, records, and accounts have been                                NA
+[kept in respect of all program expenditure.
+
+
+                                                                            For Sagar & Associates
+                                                                            Chartered Accountants
+                                                                            FRN: 003510S
+                                    Group DirectorF&A}                        aoafa                         (Vijayawada
+                   we               APCRDA, AMArAVAT!                                       X
+                                                                            (V. Vidyasagar Babd)
+                                                                            Partner
+                                                                            M. No: 027357
+

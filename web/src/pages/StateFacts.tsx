@@ -1,7 +1,7 @@
 import * as React from 'react'
 import { useLang } from '@/lib/i18n'
 import { href } from '@/lib/route'
-import { facts } from '@/lib/data-facts'
+import { facts, NEWER_EDITION } from '@/lib/data-facts'
 import { periods } from '@/lib/data-periods'
 import { crore, croreTe, num, STAGE_WORDS } from '@/lib/format'
 import { Page, PageHead } from '@/components/shell'
@@ -55,6 +55,7 @@ export default function StateFacts() {
       <PageHead eyebrow={tr('State facts', 'రాష్ట్ర గణాంకాలు')} q={{ en: 'Andhra Pradesh, by the numbers', te: 'అంకెల్లో ఆంధ్రప్రదేశ్' }}
         lede={tr(`${facts.indicators.length} indicators in ${facts.groups.length} groups, ${num(yearly, 0)} yearly figures, each copied as printed. ${withEst} indicators include estimates, drawn hollow. Tap a card for its full series, explained.`,
           `${facts.groups.length} వర్గాల్లో ${facts.indicators.length} సూచికలు, ${num(yearly, 0)} వార్షిక సంఖ్యలు, ప్రతిదీ ముద్రించినట్లే. ${withEst} సూచికల్లో అంచనాలు ఉన్నాయి; వాటిని ఖాళీగా చూపాం. పూర్తి వరుస, వివరణ కోసం కార్డును నొక్కండి.`)}>
+        <p className="mt-4 max-w-3xl rounded-xl border border-border bg-muted/50 px-4 py-3 text-[14px] leading-relaxed text-foreground/85" lang={lang === 'te' ? 'te' : undefined}>{tr(NEWER_EDITION.en, NEWER_EDITION.te)}</p>
         <div className="mt-5"><ListenButton /></div>
       </PageHead>
       <section className="mt-8">

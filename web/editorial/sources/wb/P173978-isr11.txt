@@ -1,0 +1,2129 @@
+source: https://documents.worldbank.org/curated/en/099122126082532904/pdf/P173978-6b349cd4-eb1d-4de2-9888-f46ece12fc8a.pdf
+read: 2026-12-21 by hand from the World Bank’s documents site, pdftotext -raw then -layout, one page after another (form feeds kept)
+
+===== pdftotext -raw =====
+The World Bank Implementation Status & Results Report
+Supporting Andhra's Learning Transformation (P173978)
+Dec 21, 2026 Page 1 of 20
+Official Use Only
+Supporting Andhra's Learning Transformation (P173978)
+SOUTH ASIA | India | Education Global Practice | Requesting Unit: SACIN (347) | Responsible Unit: HSAED (9256)
+IBRD/IDA | Program-for-Results Financing | FY 2021 | Team Leader: Cristelle Alexandra Ahunvin Kouame
+Seq No: 11 | Archived on 21-Dec-2026 | ISR09090 | Created by: Cristelle Alexandra Ahunvin Kouame on 06-Sep-2026 |
+Modified by: Cristelle Alexandra Ahunvin Kouame on 17-Dec-2026
+1. PROJECT DEVELOPMENT OBJECTIVE
+1.1 Development Objective
+Original Development Objective (Approved as part of Approval package on 17-Jun-2021)
+The PDO is to improve learning outcomes, quality of teaching practices and school management in basic education
+2. OVERALL RATINGS
+Name Previous Current
+Progress towards achievement of PDO Satisfactory Satisfactory
+Overall Implementation Progress (IP) Moderately Satisfactory Satisfactory
+Overall Risk Rating Moderate Moderate
+3. KEY ISSUES & STATUS
+3.1 Implementation Status and Key Decisions
+Implementation of the Supporting Andhra's Learning Transformation (SALT) Program is Satisfactory. Twelve of the 15 Results Framework
+indicators have met or exceeded their end targets, including all three Program Development Objective (PDO) indicators, which have been
+independently verified. The remaining three indicators are expected to meet their end targets by Program closing. The share of Grade 4
+students performing below grade level in mathematics declined by 6.95 percentage points, against a target reduction of 3 percentage
+points. Teaching and school management performance gaps narrowed by 36.36 percent and 42.20 percent, respectively, exceeding their
+targets of 10 percent and 20 percent.
+Implementation is substantially complete across all three results areas. SALT has contributed to strengthening key elements of Andhra
+Pradesh’s education system, including foundational literacy and numeracy through structured pedagogy, targeted remediation, and closer
+coordination between Anganwadi centers and early-grade education. The Program has supported the expansion of professional
+development for government-school teachers and school headmasters, strengthened competency-based learning assessments to inform
+Public
+Disclosure
+Authorized
+Public
+Disclosure
+Authorized
+Public
+Disclosure
+Authorized
+Public
+Disclosure
+Authorized
+The World Bank Implementation Status & Results Report
+Supporting Andhra's Learning Transformation (P173978)
+Dec 21, 2026 Page 2 of 20
+Official Use Only
+instruction and remediation, and promoted the use of digital tools for classroom observation, teacher feedback, professional development,
+and student learning assessments. SALT has also contributed to improving learning environments in 27,026 schools and 567 resource
+centers for children with special needs, strengthening school leadership and education management systems, and increasing parental
+participation in school management through social audits. The introduction of Personalized Adaptive Learning (PAL) in 700 residential
+schools and its integration into the State’s Learning Excellence in Andhra Pradesh (LEAP) program further support the continuation of
+these efforts beyond project closing.
+4. DATA ON FINANCIAL PERFORMANCE
+4.1 Disbursements (by loan)
+Loan/Credit/TF Status Original Revised Cancelled Disbursed Undisbursed Historical
+Disbursed
+% Disbursed
+IBRD-92590 Effective 250.00 212.88 37.12 196.15 16.73 0.00 92.14%
+4.2 Key Dates (by loan)
+Loan/Credit/TF Status Approval Signing Effectiveness Orig. Closing Rev. Closing
+IBRD-92590 Effective 17-Jun-2021 18-Nov-2021 09-Feb-2022 31-Dec-2026 31-Dec-2026
+4.3 Program Action Plan
+Action Description
+Establishment of Sustainable Schools Unit (SSU) at the SIS for Samagra Shiksha for E&S
+Management
+Source DLI# Responsibility Timing Timing Value Status
+Environmental and
+Social Systems
+NA DoSE, GoAP Due Date 31-Mar-2022 Completed
+Completion
+Measurement
+Establishment of SSU with qualified staff, scope of work including preparation of E&S
+guidance and monitoring the implementation of E&S actions (with Nodal E&S persons at
+District and School level) and reporting protocols, as in Annex 3 of ESSA
+Comments SSU has been setup and notified in line with the requirements under the PAP item.
+Action Description Grade and subject wise, competency based learning standards defined
+The World Bank Implementation Status & Results Report
+Supporting Andhra's Learning Transformation (P173978)
+Dec 21, 2026 Page 3 of 20
+Official Use Only
+Source DLI# Responsibility Timing Timing Value Status
+Technical NA DoSE, GoAP Due Date 31-Dec-2021 Completed
+Completion
+Measurement
+Official document published/notified by the DoSE, GoAP
+Comments
+The PAP item has been completed and the learning standards have been used for the
+baseline student learning achievement survey used to report on student learning proficiency
+for one of the three PDO indicators.
+Action Description Provision of a standardized package of TLM across early grade classrooms, and Anganwadis
+Source DLI# Responsibility Timing Timing Value Status
+Technical NA DoSE, GoAP Due Date 29-Jul-2022 Completed
+Completion
+Measurement
+To be verified by IVA based on field based verification across 170 randomly selected primary
+schools and 170 randomly selected Aanganwadis.
+Comments
+Across 26 districts, 35,493 schools received TLM kits (26,000 FLN and 9,493 Jaadui Pitara),
+while 4,370 schools are receiving BaLA posters. Achievements verified by the IVA.
+Action Description State EMIS developed and operationalized
+Source DLI# Responsibility Timing Timing Value Status
+Technical NA DoSE, GoAP Due Date 31-Dec-2024 Completed
+Completion
+Measurement
+MIS made accessible to IVA for verification
+Comments
+DoSE has consolidated all modules under the single integrated EMIS platform, the LEAP App.
+IVA to verify achievements by Project closing.
+Action Description School based E&S recommendations included in School Performance Evaluation tool
+Source DLI# Responsibility Timing Timing Value Status
+Environmental and
+Social Systems
+NA DoSE, GoAP Due Date 31-Mar-2022 Completed
+Completion
+Measurement
+Official notification from GoAP
+Comments
+The draft school performance evaluation tool incorporating the E&S recommendations has
+been developed and deployed for use. Baseline data collection using the tool has been
+collected and analysis of data is in progress.
+The World Bank Implementation Status & Results Report
+Supporting Andhra's Learning Transformation (P173978)
+Dec 21, 2026 Page 4 of 20
+Official Use Only
+Action Description
+Establishment of a web-based Grievance Redressal/ Beneficiary Feedback Mechanism for
+continuous stakeholder engagement.
+Source DLI# Responsibility Timing Timing Value Status
+Environmental and
+Social Systems
+NA DoSE, GoAP Recurrent Semi-Annually In Progress
+Completion
+Measurement
+Functional online portal to receive feedback, queries and complaints from parents, students,
+teachers and administration. Functionality of the GRM will be monitored as per the
+Stakeholder Engagement Plan.
+Comments
+A web-based GRM has been established for continuous stakeholder engagement and
+remains fully operational.
+Action Description Measure Fiduciary Key Performance Indicators (KPIs)
+Source DLI# Responsibility Timing Timing Value Status
+Fiduciary Systems NA DoSE, GoAP Recurrent Semi-Annually In Progress
+Completion
+Measurement
+Share monitoring report with the Bank semi-annually
+Comments The World Bank continues to receive semi-annual reports in the agreed format.
+Action Description Establishment of a procurement related complaint handling mechanism
+Source DLI# Responsibility Timing Timing Value Status
+Fiduciary Systems NA DoSE, GoAP Due Date 31-Dec-2021 Completed
+Completion
+Measurement
+Based on a government notification, a complaint and appeal handling system setup with:
+interface; business process; documentation procedures; and a unit for receiving &
+monitoring complaints until resolution, & communicating resolution to complainant
+Comments
+Based on a government notification, a complaint and appeal handling system setup with:
+interface; business process; documentation procedures; and a unit for receiving &
+monitoring complaints until resolution, & communicating resolution to complainant
+Action Description
+Semi-annual reports collating allegation of fraud and corruption, complaints received, and
+investigations on the program activities.
+Source DLI# Responsibility Timing Timing Value Status
+Fiduciary Systems NA DoSE, GoAP Recurrent Semi-Annually In Progress
+Completion
+Measurement
+Semi-annual report shared with the World Bank
+The World Bank Implementation Status & Results Report
+Supporting Andhra's Learning Transformation (P173978)
+Dec 21, 2026 Page 5 of 20
+Official Use Only
+Comments The World Bank continues to receive semi-annual reports in the agreed format.
+Action Description Adequate disclosure of procurement information
+Source DLI# Responsibility Timing Timing Value Status
+Fiduciary Systems NA DoSE, GoAP Recurrent Continuous In Progress
+Completion
+Measurement
+Publish annual procurement plan at the beginning of each FY on the program’s website and
+update it periodically; and (b) publish contract award information within 2 weeks from
+signing of contract through the e-procurement platform and Program website
+Comments
+Both the annual procurement plan and periodic updates to it continue to be published on
+DoSE's website. Contract award information are also available on the appropriate
+government website.
+Action Description Adequate disclosure of financial information
+Source DLI# Responsibility Timing Timing Value Status
+Fiduciary Systems NA DoSE, GoAP Recurrent Yearly In Progress
+Completion
+Measurement
+Program AWPB, and annual audited financial statement published on the program website
+Comments
+The Government of Andhra Pradesh has published SALT's AWPB for FY 2025-26. The Audit
+Report for Samagra Shiksha and SALT are disclosed on the Government's website.
+Action Description Strengthened internal audit and audit framework
+Source DLI# Responsibility Timing Timing Value Status
+Fiduciary Systems NA DoSE, GoAP Recurrent Yearly In Progress
+Completion
+Measurement
+Terms of Reference and/or scope for internal audit and audit strengthened to cover
+procurement cycle and include risk based audits
+Comments Reports under the strengthened audit scope continue to be received on time.
+Action Description
+Development of a strategy to monitor and improve learning outcomes in the 66 ITDA blocks
+of AP. This will be developed and rolled-out in collaboration with the Tribal Welfare
+Department of GoAP.
+Source DLI# Responsibility Timing Timing Value Status
+Environmental and
+Social Systems
+NA DoSE, GoAP Due Date 31-Mar-2022 Completed
+The World Bank Implementation Status & Results Report
+Supporting Andhra's Learning Transformation (P173978)
+Dec 21, 2026 Page 6 of 20
+Official Use Only
+Completion
+Measurement
+Development of a strategy that outlines a) M&E mechanism to regularly monitor attendance
+and transition rates and learning outcomes of ST students and b) specific measures to
+improve parental engagement and capacity of PCs in ST Blocks.
+Comments The strategy document has been prepared and approved by competent state authorities.
+Action Description Augment and maintain adequate financial management staff
+Source DLI# Responsibility Timing Timing Value Status
+Fiduciary Systems NA DoSE, GoAP Recurrent Yearly In Progress
+Completion
+Measurement
+Reduce vacancies to less than 10% at each level and share with the World Bank an annual
+report on financial management staff at state/ district/ mandal levels
+Comments
+As of December 2, 2026, the were no vacancies: all 20 sanctioned State- and 75 district-level
+finance positions were filled.
+5. KEY DATES
+Key Events Planned Actual
+Approval 17-Jun-2021 17-Jun-2021
+Effectiveness 09-Feb-2022 09-Feb-2022
+Mid-Term Review No. 01 16-Sep-2024 18-Nov-2024
+Operation Closing/Cancellation 31-Dec-2026
+6. SYSTEMATIC OPERATIONS RISK-RATING TOOL
+Risk Category
+Rating at Approval
+Approval Package -
+17 Jun 2021
+Last Approved Rating
+ISR Seq. 010 - 08 Apr
+2026
+Proposed Rating
+Political and Governance Moderate Moderate Moderate
+Macroeconomic Substantial Substantial Substantial
+Sector Strategies and Policies Moderate Moderate Moderate
+Technical Design of Project or Program Substantial Moderate Moderate
+The World Bank Implementation Status & Results Report
+Supporting Andhra's Learning Transformation (P173978)
+Dec 21, 2026 Page 7 of 20
+Official Use Only
+Institutional Capacity for Implementation and
+Sustainability
+Substantial Moderate Moderate
+Fiduciary Moderate Moderate Moderate
+Environment and Social Moderate Moderate Low
+Stakeholders Moderate Moderate Moderate
+Overall Substantial Moderate Moderate
+The World Bank Implementation Status & Results Report
+Supporting Andhra's Learning Transformation (P173978)
+Dec 21, 2026 Page 8 of 20
+Official Use Only
+7. RESULTS
+7.1 PDO Indicators by PDO Outcomes
+To improve learning outcomes, quality of teaching practices and school management in basic education
+Baseline Actual (Previous) Actual (Current) Closing Period
+Indicator Name
+Value Month/Year Value Date Value Date Value Month/Year
+Based on a
+SLSA, baseline
+to be
+established in
+Year 1
+Mar/2021 All targets
+achieved since
+Year 3
+Apr/2026 Boys: −7.32
+pp; Girls: −6.53
+pp; SC: −4.85
+pp; ST: −7.42
+pp.
+Dec/2026 3 percentage
+point decrease
+each for Boys,
+Girls, SC, and
+ST
+Mar/2026
+Decrease in the percentage
+of Grade 4 students below
+grade-level proficiency in
+Mathematics (Text)
+Comments on
+achieving targets
+Results are based on SLAS 2024. SLAS 2026 was administered on August 28, 2026, and data
+processing is ongoing. Updated results will be reported in the final ISR.
+Improved teaching practices
+measured according to a
+standardized tool with a
+focus on gender equity
+(Text)
+Baseline to be
+established in
+Year 1
+Mar/2021 All targets
+achieved
+except Year 4.
+Year 4 target is
+partially
+achieved: 30%
+(out of 50%)
+Apr/2026 Year 4: 41% of
+teachers
+improved their
+scores on the
+gender-related
+tool (target:
+50%). Year 5:
+Average
+teacher-
+performance
+gap reduced
+by 36.36%
+(target: 10%).
+Dec/2026 Performance
+gap for
+average
+teacher
+performance
+on the
+standardized
+tool reduced
+by 10 percent
+Mar/2026
+The World Bank Implementation Status & Results Report
+Supporting Andhra's Learning Transformation (P173978)
+Dec 21, 2026 Page 9 of 20
+Official Use Only
+Comments on
+achieving targets
+The PDO 2 end target was exceeded and independently verified. The slightly lower Year 4
+gender-related result reflects two methodological factors: (i) a High score requires specific
+gender-responsive practices to be demonstrated during the observed lesson, which may not
+always occur; and (ii) the scoring methodology allows scores to decline when these practices
+are not observed, potentially understating improvements in teaching practices.
+Baseline to be
+established in
+Year 1
+Mar/2021 Year 5 target is
+partially
+achieved
+(remains the
+additional 9% )
+Apr/2026 Year 4: 48% of
+schools
+improved their
+scores on the
+gender-related
+tool (target:
+50%). Year 5:
+Average
+school-
+performance
+gap reduced
+by 42.20%
+(target: 20%).
+Dec/2026 Performance
+gap for
+average school
+performance
+score on the
+standardized
+tool reduced
+by 20 percent
+Mar/2026
+Improved school
+management measured
+according to a standardized
+tool with a focus on gender
+equity (Text)
+Comments on
+achieving targets
+The PDO 3 end target was exceeded and IVA-verified. The Year 4 shortfall reflects changes in
+the denominator due to school consolidation; improvement exceeded 50% among schools
+present at both baseline and endline.
+7.2 Intermediate Results Indicators by Results Areas
+Results Area I: Strengthened Foundational Learning
+Baseline Actual (Previous) Actual (Current) Closing Period
+Indicator Name
+Value Month/Year Value Date Value Date Value Month/Year
+The World Bank Implementation Status & Results Report
+Supporting Andhra's Learning Transformation (P173978)
+Dec 21, 2026 Page 10 of 20
+Official Use Only
+Initiative to
+upgrade
+infrastructure
+and facilities
+initiated across
+15,000 schools.
+Likely to be
+completed by
+July 2021
+Mar/2021 27,026 Apr/2026 27,026 Dec/2026 No Target Mar/2026
+School learning environment
+enhanced with minor repairs,
+essential facilities, furniture,
+and electrical fixtures
+(Text)
+Comments on
+achieving targets
+The target was exceeded by 26 schools.
+Improved teacher capacity to
+support early grade
+education and preparatory
+schooling (Text)
+No long-term
+term in-service
+training
+program
+available for
+Early Grade
+teachers
+Mar/2021 Year 2 target is
+overachieved :
+100% of early
+grade teachers
+have
+completed 15
+days of
+training. Year
+3 target is
+partially
+achieved:
+100% of early
+grade teachers
+have
+completed 5
+days of
+training (out
+of 15 days).
+Year 4 and 5
+Apr/2026 Year 3: 34,000
+teachers
+(100%)
+completed 20
+days of training.
+Year 5: 34,000
+teachers
+(100%)
+completed 60
+days of training.
+Dec/2026 75 percent of
+early grade
+(including
+preparatory
+grades in tribal
+schools)
+teachers
+complete 60
+days training
+program
+Mar/2026
+The World Bank Implementation Status & Results Report
+Supporting Andhra's Learning Transformation (P173978)
+Dec 21, 2026 Page 11 of 20
+Official Use Only
+targets are
+pending.
+Comments on
+achieving targets
+The target was exceeded, with the State reaching all 34,000 early-grade teachers.
+No long-term
+in-service
+training
+program
+available for
+Anganwadi
+workers
+Mar/2021 All Anganwadi
+workers have
+completed 6
+days of
+training
+Apr/2026 57% of
+Anganwadi
+workers
+completed the
+120-day
+training (target:
+75%).
+Dec/2026 75 percent of
+Anganwadi
+workers
+complete 120
+days of
+training
+Mar/2026
+Improved capacity of
+Anganwadi workers to
+provide Early Childhood
+Education (Text)
+Comments on
+achieving targets
+Target not yet achieved. Training is ongoing in coordination with the Department of Women
+Development and Child Welfare, with completion expected under the closing plan. Updated
+results will be reported in the final ISR.
+Results Area II: Improved Quality of Teacher-Student Interactions
+Baseline Actual (Previous) Actual (Current) Closing Period
+Indicator Name
+Value Month/Year Value Date Value Date Value Month/Year
+System of need
+based teacher
+training yet to
+be
+operationalized
+Mar/2021 35% (out of
+50%, the end
+target) have
+received need-
+based training
+Apr/2026 41% of teachers
+completed
+need-based
+training (end
+target: 65%).
+Dec/2026 50 percent
+teachers
+provided with
+access to need
+based teacher
+training
+Mar/2026
+Improved availability of need
+based in-service training
+(Text)
+Comments on
+achieving targets
+Target not yet achieved. Training will continue until project closing, with results to be
+verified by the IVA and reported in the final ISR.
+Improved academic support
+for CwSN (Text)
+CWSN
+Resource
+Centers require
+Mar/2021 567 CwSN
+centres have
+been
+Apr/2026 567 CwSN
+centres have
+been
+Dec/2026 No Target Mar/2026
+The World Bank Implementation Status & Results Report
+Supporting Andhra's Learning Transformation (P173978)
+Dec 21, 2026 Page 12 of 20
+Official Use Only
+considerable
+repair; and
+SCERT has
+limited
+experience of
+Inclusive
+Education
+refurbished
+and are
+operational
+refurbished and
+are operational
+Comments on
+achieving targets
+The target was exceeded by 67 centers.
+Increased use of diagnostic
+assessment tools for
+provision of remedial
+support (Text)
+SAC in process
+of initiating a
+system of
+periodic
+diagnostic
+assessment
+with
+standardized
+test items and
+corresponding
+teacher
+resource book
+for remedial
+support
+Mar/2021 All targets
+have been
+achieved
+Apr/2026 All targets have
+been achieved
+Dec/2026 No Target Mar/2026
+Improved access to
+Personalized Adaptive
+Learning (PAL) in residential
+schools catering to girls and
+tribal students (Text)
+State
+government
+yet to test and
+assess at scale
+the possible
+impact of PAL
+Mar/2021 Year 1: All
+students from
+700 schools
+are provided
+wirh PAL (of
+which 68% are
+girls). Year 2
+Apr/2026 Year 1: 145,040
+students (68%
+girls) across 700
+residential
+schools
+provided access
+to PAL. Year 2:
+Dec/2026 SCERT
+Assessment
+Cell led
+evaluation of
+PAL
+intervention
+completed
+Mar/2026
+The World Bank Implementation Status & Results Report
+Supporting Andhra's Learning Transformation (P173978)
+Dec 21, 2026 Page 13 of 20
+Official Use Only
+on student
+learning levels
+and 3 (not
+achieved given
+activity started
+in Year 4).
+Year 4/5: will
+be provided in
+the next ISR
+54% of
+students (66%
+of girls)
+completed 35
+unique PAL
+sessions. Year
+3: 70% of
+students (43%
+of girls)
+completed 7
+unique PAL
+sessions. Year
+4: Not
+applicable;
+implementation
+deferred to
+school year
+2027–28, after
+project closing.
+Year 5: PAL
+evaluated in
+July 2025 by
+the University
+of Chicago’s
+Development
+Innovation Lab.
+Students in PAL
+schools
+achieved
+cumulative
+learning gains
+The World Bank Implementation Status & Results Report
+Supporting Andhra's Learning Transformation (P173978)
+Dec 21, 2026 Page 14 of 20
+Official Use Only
+2.3 times those
+of students in
+non-PAL
+schools.
+Comments on
+achieving targets
+PAL rollout was delayed by software adjustments, with Year 2 corresponding to school year
+2024–25. Implementation has progressed steadily since launch. Year 3 results will be
+updated in the final ISR, although the target may only be met by April 2027, after project
+closing. The State has a perpetual software arrangement and plans to continue PAL
+implementation beyond closing.
+Results Area III: Strengthened Institutional Capacity and Community Engagement for Service Delivery
+Baseline Actual (Previous) Actual (Current) Closing Period
+Indicator Name
+Value Month/Year Value Date Value Date Value Month/Year
+State is yet to
+initiate a
+structured
+professional
+development
+program for
+school leaders
+Mar/2021 30% (out of
+75%; end
+target) of
+school leaders
+demonstrate
+at least 4 (of
+12)
+competencies
+on the pre-
+defined
+framework
+Apr/2026 92% of school
+leaders
+demonstrated
+at least 4 of 12
+competencies
+(end target:
+75%).
+Dec/2026 75 percent of
+school leaders
+demonstrate
+at least 4 (of
+12)
+competencies
+on the pre-
+defined
+framework
+Mar/2026
+Increased number of school
+leaders demonstrating key
+leadership competencies
+(Text)
+Comments on
+achieving targets
+Target exceeded by 17 percentage points.
+Improved planning,
+management and
+implementation capacity at
+state and district level
+System of
+AWPB, and for
+measuring
+quality of
+Mar/2021 Year 3 target is
+partially
+achieved. Year
+4 : 95.6%
+Apr/2026 Year 3: Target
+achieved. The
+LEAP app
+integrates the
+Dec/2026 75 percent of
+recipients of
+need-based
+teacher
+Mar/2026
+The World Bank Implementation Status & Results Report
+Supporting Andhra's Learning Transformation (P173978)
+Dec 21, 2026 Page 15 of 20
+Official Use Only
+service
+provision to be
+mainstreamed;
+State
+Education MIS
+to be
+developed
+budget
+utilization;
+Year 5 target is
+on track.
+Education
+Management
+Information
+System (EMIS)
+and other key
+education
+management
+applications.
+Year 4: Budget
+utilization
+reached 96%.
+Year 5: 78% of
+need-based
+teacher training
+recipients and
+93% of school
+leadership
+training
+recipients rated
+the training
+satisfactory.
+training and
+school
+leadership
+training report
+the same to be
+of satisfactory
+quality
+educational institutions
+(Text)
+Comments on
+achieving targets
+Target achieved. Year 5 results will be updated in the final ISR to reflect the latest
+information.
+Improved knowledge of
+DRM, school safety, and
+climate change amongst
+decentralized education
+functionaries and school
+leaders (Text)
+State has
+created a cadre
+of master
+trainers but is
+yet to initiate a
+state-wide
+Mar/2021 Year 2 target is
+partially
+achieved (23%
+out of 30%)
+Year 3 and 4
+targets are
+pending
+Apr/2026 Year 3: 72% of
+school leaders
+completed
+training on
+disaster risk
+management
+(DRM), school
+Dec/2026 No Target Mar/2026
+The World Bank Implementation Status & Results Report
+Supporting Andhra's Learning Transformation (P173978)
+Dec 21, 2026 Page 16 of 20
+Official Use Only
+training
+program
+safety, and
+climate change
+(target: 90%).
+Comments on
+achieving targets
+Training is ongoing. Final results will be reported in the final ISR.
+Social audit monitoring
+mechanism expanded to to
+promote prevention and
+monitoring of on-campus
+harassment and early
+marriage amongst girl
+students (Text)
+Limited
+capacity and
+understanding
+amongst
+Parents
+Committees
+and panchayat
+representatives
+about risks of
+SRGBV and/or
+early marriage.
+Mar/2021 All targets
+have been met
+Sep/2025 All targets have
+been met
+Dec/2026 At least 5
+blocks adopt a
+revised social
+audit
+monitoring
+mechanism
+that integrates
+preventive
+and redressal
+measures on
+SRGBV and
+risks of early
+marriage
+amongst
+adolescent
+girls.
+Mar/2026
+Corporate Indicators (Education Global Practice)
+Baseline Actual (Previous) Actual (Current) Closing Period
+Indicator Name
+Value Month/Year Value Date Value Date Value Month/Year
+0.00 Mar/2021 8,373,576 Apr/2026 3,590,000 Dec/2026 3,750,000.00 Mar/2026
+Students benefiting from
+direct interventions to
+enhance learning (Number)
+Comments on
+achieving targets
+Source: UDISE. Figures cover government and government-aided schools only, correcting
+earlier inclusion of private schools. Enrollment is below target, partly reflecting a declining
+school-age population.
+The World Bank Implementation Status & Results Report
+Supporting Andhra's Learning Transformation (P173978)
+Dec 21, 2026 Page 17 of 20
+Official Use Only
+Students benefiting
+from direct
+interventions to
+enhance learning -
+Female (Number)
+0.00 4,065,573 1,915,224 1,927,500.00
+0.00 Mar/2021 2 Apr/2026 3 Dec/2026 3.00 Mar/2026
+Large-scale
+primary/secondary learning
+assessments completed
+(Number)
+Comments on
+achieving targets
+Three State-Level Achievement Surveys (SLAS) were conducted during the Project.
+7.3 Disbursement Linked Indicators (DLI)
+Actual (Previous) Actual (Current)
+PBC Name Baseline
+Value Date Value Date
+Closing Period
+Value
+Baseline to be
+established in Year 1
+All DLRs have been
+achieved.
+Preparatory work
+for SLAS 2026 is
+ongoing.
+All DLRs have been
+achieved. Boys: −7.32
+pp; Girls: −6.53 pp;
+SC: −4.85 pp; ST:
+−7.42 pp.
+An additional two
+percentage point
+decrease over
+baseline
+1:Decrease in the
+percentage of
+Grade 4 students
+below grade-level
+proficiency in
+Mathematics (Text)
+Achieved
+Allocated
+Amount
+0.00
+07-Apr-2026
+0.00
+02-Dec-2026
+8,000,000.00
+DLI allocation 19,500,000.00
+2:Improved
+teaching practices
+measured according
+Value
+Baseline score to be
+established in Year 1
+All DLRs have been
+achieved.
+07-Apr-2026
+All DLRs were
+achieved and
+independently
+verified, with the
+average teacher-
+02-Dec-2026
+Performance gap
+for average
+teacher
+performance on
+the standardized
+The World Bank Implementation Status & Results Report
+Supporting Andhra's Learning Transformation (P173978)
+Dec 21, 2026 Page 18 of 20
+Official Use Only
+performance gap
+reduced by 36%.
+tool reduced by
+up to an
+additional 5
+percent
+to a standardized
+tool (Text)
+Achieved
+Allocated
+Amount
+0.00 0.00 9,000,000.00
+DLI allocation 20,750,000.00
+Value
+Baseline score to be
+established in Year 1
+Social audit
+completed,
+Performance score
+to be reported by
+June 2026.
+All DLRs were
+achieved and
+independently
+verified, with the
+average school-
+performance gap
+reduced by 42%.
+Performance gap
+for average school
+performance
+score on the
+standardized tool
+reduced by up to
+an additional 10
+percent
+3:Improved school
+management as
+measured by a
+standardized tool
+(Text)
+Achieved
+Allocated
+Amount
+0.00
+07-Apr-2026
+0.00
+02-Dec-2026
+9,000,000.00
+DLI allocation 20,750,000.00
+4:Schools and
+CWSN resource
+centers provided
+with standardized
+package of essential
+facilities, furniture,
+electrical fixtures,
+and repairs (Text)
+Value
+Schools and CwSN
+Resource Centers in
+need of considerable
+repair; Work initiated
+in 15,715 schools
+(likely to be
+completed by July
+2021)
+Standardized
+package delivered
+in 27,026 (out of
+30,000) schools and
+567 (out of 500)
+CwSN resource
+centers.
+07-Apr-2026
+All DLRs were
+achieved and
+verified, with 27,026
+schools and 567
+CwSN resource
+centers receiving
+standardized
+infrastructure
+packages.
+02-Dec-2026 No Target
+The World Bank Implementation Status & Results Report
+Supporting Andhra's Learning Transformation (P173978)
+Dec 21, 2026 Page 19 of 20
+Official Use Only
+Achieved Allocated
+Amount
+0.00 0.00 0.00
+DLI allocation 107,500,000.00
+Value
+No long-term training
+program available
+100% of early grade
+teachers have
+received 20 days of
+training.
+All DLRs were
+achieved and
+verified, with 100%
+of early-grade
+teachers completing
+60 days of training.
+At least 75% of
+early and
+preparatory
+Grade teachers
+complete 60-day
+training program
+coordinated by
+SCERT
+5:Improved teacher
+capacity to support
+early grade
+education and
+preparatory
+schooling (Text)
+Achieved
+Allocated
+Amount
+0.00
+07-Apr-2026
+0.00
+02-Dec-2026
+3,000,000.00
+DLI allocation 15,000,000.00
+Value
+Need based teacher
+training not available
+Year 5 DLR is
+partially achieved
+(additional 5% out
+of 20%)
+41% of teachers
+(against 65%) have
+received need-based
+training.
+Up to an
+additional 20%
+teachers receive
+need based
+teacher training
+from the SCERT
+and DIETs
+6:Improved
+coverage under
+need based in-
+service training
+(Text)
+Partially achieved
+Allocated
+Amount
+0.00
+07-Apr-2026
+0.00
+02-Dec-2026
+7,000,000.00
+DLI allocation 20,000,000.00
+7:Increased use of
+diagnostic
+assessment tools
+for provision of
+Value
+Students have limited
+access to
+opportunities for
+home based learning;
+All DLRs achieved,
+with Year 5 DLR
+being overachieved.
+07-Apr-2026
+All DLRs were
+achieved and
+verified, with three
+assessments
+02-Dec-2026 No Target
+The World Bank Implementation Status & Results Report
+Supporting Andhra's Learning Transformation (P173978)
+Dec 21, 2026 Page 20 of 20
+Official Use Only
+and SAC in process of
+initiating diagnostic
+assessments with
+standardized test
+items and
+corresponding
+teacher resource
+books for remedial
+support
+managed by the SAC
+and all assessments
+tech-enabled.
+remedial support
+(Text)
+Achieved
+Allocated
+Amount
+0.00 0.00 0.00
+DLI allocation 15,000,000.00
+Value
+State is yet to initiate
+a holistic professional
+development
+program for
+decentralized
+education
+functionaries and
+school leaders
+Year 3 DLR is
+partially achieved
+(23% out of 90%).
+Year 4 DLR is
+partially achieved
+(an additional 5%
+out of 50%). Year 5
+DLR is pending
+Year 3 DLR partially
+achieved (72%
+against a 90% target).
+All other DLRs
+achieved and
+verified, with 92% of
+school leaders
+demonstrating at
+least 4 of 12
+competencies (end
+target: 75%).
+Up to an
+additional 50% of
+trainees
+demonstrate at
+least 4 (of 12)
+competencies on
+the pre-defined
+framework
+8:Increased number
+of school leaders
+demonstrating key
+leadership
+competencies (Text)
+Partially achieved
+Allocated
+Amount
+0.00
+07-Apr-2026
+0.00
+02-Dec-2026
+5,000,000.00
+DLI allocation 10,875,000.00
+
+===== pdftotext -layout =====
+Public Disclosure Authorized
+
+
+                                               The World Bank                                                             Implementation Status & Results Report
+                                               Supporting Andhra's Learning Transformation (P173978)
+
+
+
+                               Supporting Andhra's Learning Transformation (P173978)
+
+                               SOUTH ASIA | India | Education Global Practice | Requesting Unit: SACIN (347) | Responsible Unit: HSAED (9256)
+                               IBRD/IDA | Program-for-Results Financing | FY 2021 | Team Leader: Cristelle Alexandra Ahunvin Kouame
+
+                               Seq No: 11 | Archived on 21-Dec-2026 | ISR09090 | Created by: Cristelle Alexandra Ahunvin Kouame on 06-Sep-2026 |
+                               Modified by: Cristelle Alexandra Ahunvin Kouame on 17-Dec-2026
+Public Disclosure Authorized
+
+
+
+
+                               1. PROJECT DEVELOPMENT OBJECTIVE
+
+
+                                1.1 Development Objective
+                                  Original Development Objective (Approved as part of Approval package on 17-Jun-2021)
+                               The PDO is to improve learning outcomes, quality of teaching practices and school management in basic education
+
+
+                               2. OVERALL RATINGS
+
+                                 Name                                                 Previous                                 Current
+
+                                 Progress towards achievement of PDO                  Satisfactory                            Satisfactory
+Public Disclosure Authorized
+
+
+
+
+                                 Overall Implementation Progress (IP)                 Moderately Satisfactory                 Satisfactory
+
+                                 Overall Risk Rating                                  Moderate                                Moderate
+
+
+
+
+                                3. KEY ISSUES & STATUS
+
+
+                                3.1 Implementation Status and Key Decisions
+                                  Implementation of the Supporting Andhra's Learning Transformation (SALT) Program is Satisfactory. Twelve of the 15 Results Framework
+                                  indicators have met or exceeded their end targets, including all three Program Development Objective (PDO) indicators, which have been
+                                  independently verified. The remaining three indicators are expected to meet their end targets by Program closing. The share of Grade 4
+Public Disclosure Authorized
+
+
+
+
+                                  students performing below grade level in mathematics declined by 6.95 percentage points, against a target reduction of 3 percentage
+                                  points. Teaching and school management performance gaps narrowed by 36.36 percent and 42.20 percent, respectively, exceeding their
+                                  targets of 10 percent and 20 percent.
+
+
+                                  Implementation is substantially complete across all three results areas. SALT has contributed to strengthening key elements of Andhra
+                                  Pradesh’s education system, including foundational literacy and numeracy through structured pedagogy, targeted remediation, and closer
+                                  coordination between Anganwadi centers and early-grade education. The Program has supported the expansion of professional
+                                  development for government-school teachers and school headmasters, strengthened competency-based learning assessments to inform
+
+
+                                Dec 21, 2026                                Official Use Only                                                              Page 1 of 20
+               The World Bank                                                                   Implementation Status & Results Report
+               Supporting Andhra's Learning Transformation (P173978)
+
+
+
+  instruction and remediation, and promoted the use of digital tools for classroom observation, teacher feedback, professional development,
+  and student learning assessments. SALT has also contributed to improving learning environments in 27,026 schools and 567 resource
+  centers for children with special needs, strengthening school leadership and education management systems, and increasing parental
+  participation in school management through social audits. The introduction of Personalized Adaptive Learning (PAL) in 700 residential
+  schools and its integration into the State’s Learning Excellence in Andhra Pradesh (LEAP) program further support the continuation of
+  these efforts beyond project closing.
+
+
+
+
+4. DATA ON FINANCIAL PERFORMANCE
+
+
+4.1 Disbursements (by loan)
+
+
+Loan/Credit/TF Status                Original        Revised     Cancelled   Disbursed Undisbursed         Historical       % Disbursed
+                                                                                                           Disbursed
+
+IBRD-92590           Effective        250.00         212.88          37.12     196.15            16.73           0.00              92.14%
+
+
+
+4.2 Key Dates (by loan)
+
+
+Loan/Credit/TF         Status             Approval             Signing          Effectiveness         Orig. Closing     Rev. Closing
+
+IBRD-92590             Effective        17-Jun-2021            18-Nov-2021      09-Feb-2022           31-Dec-2026       31-Dec-2026
+
+
+4.3 Program Action Plan
+
+                                   Establishment of Sustainable Schools Unit (SSU) at the SIS for Samagra Shiksha for E&S
+  Action Description
+                                   Management
+  Source                           DLI#                Responsibility          Timing               Timing Value         Status
+  Environmental and
+                                   NA                  DoSE, GoAP              Due Date             31-Mar-2022          Completed
+  Social Systems
+                                   Establishment of SSU with qualified staff, scope of work including preparation of E&S
+  Completion
+                                   guidance and monitoring the implementation of E&S actions (with Nodal E&S persons at
+  Measurement
+                                   District and School level) and reporting protocols, as in Annex 3 of ESSA
+  Comments                         SSU has been setup and notified in line with the requirements under the PAP item.
+
+  Action Description               Grade and subject wise, competency based learning standards defined
+
+
+Dec 21, 2026                                    Official Use Only                                                             Page 2 of 20
+               The World Bank                                                         Implementation Status & Results Report
+               Supporting Andhra's Learning Transformation (P173978)
+
+
+
+  Source                        DLI#              Responsibility         Timing            Timing Value        Status
+  Technical                     NA                DoSE, GoAP             Due Date          31-Dec-2021         Completed
+  Completion                    Official document published/notified by the DoSE, GoAP
+  Measurement
+                                The PAP item has been completed and the learning standards have been used for the
+  Comments                      baseline student learning achievement survey used to report on student learning proficiency
+                                for one of the three PDO indicators.
+
+  Action Description            Provision of a standardized package of TLM across early grade classrooms, and Anganwadis
+  Source                        DLI#              Responsibility         Timing            Timing Value        Status
+  Technical                     NA                DoSE, GoAP             Due Date          29-Jul-2022         Completed
+  Completion                    To be verified by IVA based on field based verification across 170 randomly selected primary
+  Measurement                   schools and 170 randomly selected Aanganwadis.
+
+                                Across 26 districts, 35,493 schools received TLM kits (26,000 FLN and 9,493 Jaadui Pitara),
+  Comments                      while 4,370 schools are receiving BaLA posters. Achievements verified by the IVA.
+
+
+  Action Description            State EMIS developed and operationalized
+  Source                        DLI#              Responsibility         Timing            Timing Value        Status
+  Technical                     NA                DoSE, GoAP             Due Date          31-Dec-2024         Completed
+  Completion                    MIS made accessible to IVA for verification
+  Measurement
+                                DoSE has consolidated all modules under the single integrated EMIS platform, the LEAP App.
+  Comments                      IVA to verify achievements by Project closing.
+
+
+  Action Description            School based E&S recommendations included in School Performance Evaluation tool
+  Source                        DLI#              Responsibility         Timing            Timing Value        Status
+  Environmental and
+                                NA                DoSE, GoAP             Due Date          31-Mar-2022         Completed
+  Social Systems
+  Completion                    Official notification from GoAP
+  Measurement
+                                The draft school performance evaluation tool incorporating the E&S recommendations has
+  Comments                      been developed and deployed for use. Baseline data collection using the tool has been
+                                collected and analysis of data is in progress.
+
+
+
+
+Dec 21, 2026                                Official Use Only                                                       Page 3 of 20
+               The World Bank                                                          Implementation Status & Results Report
+               Supporting Andhra's Learning Transformation (P173978)
+
+
+
+                                Establishment of a web-based Grievance Redressal/ Beneficiary Feedback Mechanism for
+  Action Description
+                                continuous stakeholder engagement.
+  Source                        DLI#              Responsibility        Timing              Timing Value        Status
+  Environmental and
+                                NA                DoSE, GoAP            Recurrent           Semi-Annually       In Progress
+  Social Systems
+                                Functional online portal to receive feedback, queries and complaints from parents, students,
+  Completion
+                                teachers and administration. Functionality of the GRM will be monitored as per the
+  Measurement
+                                Stakeholder Engagement Plan.
+                                A web-based GRM has been established for continuous stakeholder engagement and
+  Comments                      remains fully operational.
+
+
+  Action Description            Measure Fiduciary Key Performance Indicators (KPIs)
+  Source                        DLI#             Responsibility         Timing              Timing Value        Status
+  Fiduciary Systems             NA               DoSE, GoAP             Recurrent           Semi-Annually       In Progress
+  Completion                    Share monitoring report with the Bank semi-annually
+  Measurement
+
+  Comments                      The World Bank continues to receive semi-annual reports in the agreed format.
+
+
+  Action Description            Establishment of a procurement related complaint handling mechanism
+  Source                        DLI#              Responsibility         Timing             Timing Value        Status
+  Fiduciary Systems             NA                DoSE, GoAP             Due Date           31-Dec-2021         Completed
+                                Based on a government notification, a complaint and appeal handling system setup with:
+  Completion
+                                interface; business process; documentation procedures; and a unit for receiving &
+  Measurement
+                                monitoring complaints until resolution, & communicating resolution to complainant
+                                Based on a government notification, a complaint and appeal handling system setup with:
+  Comments                      interface; business process; documentation procedures; and a unit for receiving &
+                                monitoring complaints until resolution, & communicating resolution to complainant
+
+
+                                Semi-annual reports collating allegation of fraud and corruption, complaints received, and
+  Action Description
+                                investigations on the program activities.
+  Source                        DLI#             Responsibility         Timing              Timing Value        Status
+  Fiduciary Systems             NA               DoSE, GoAP             Recurrent           Semi-Annually       In Progress
+  Completion                    Semi-annual report shared with the World Bank
+  Measurement
+
+
+Dec 21, 2026                                Official Use Only                                                        Page 4 of 20
+               The World Bank                                                        Implementation Status & Results Report
+               Supporting Andhra's Learning Transformation (P173978)
+
+
+
+  Comments                      The World Bank continues to receive semi-annual reports in the agreed format.
+
+
+  Action Description           Adequate disclosure of procurement information
+  Source                       DLI#              Responsibility        Timing             Timing Value          Status
+  Fiduciary Systems            NA                DoSE, GoAP            Recurrent          Continuous            In Progress
+                               Publish annual procurement plan at the beginning of each FY on the program’s website and
+  Completion
+                               update it periodically; and (b) publish contract award information within 2 weeks from
+  Measurement
+                               signing of contract through the e-procurement platform and Program website
+                               Both the annual procurement plan and periodic updates to it continue to be published on
+  Comments                     DoSE's website. Contract award information are also available on the appropriate
+                               government website.
+
+
+  Action Description            Adequate disclosure of financial information
+  Source                        DLI#             Responsibility         Timing             Timing Value         Status
+  Fiduciary Systems             NA               DoSE, GoAP             Recurrent          Yearly               In Progress
+  Completion                    Program AWPB, and annual audited financial statement published on the program website
+  Measurement
+                                The Government of Andhra Pradesh has published SALT's AWPB for FY 2025-26. The Audit
+  Comments                      Report for Samagra Shiksha and SALT are disclosed on the Government's website.
+
+
+  Action Description            Strengthened internal audit and audit framework
+  Source                        DLI#             Responsibility         Timing             Timing Value         Status
+  Fiduciary Systems             NA               DoSE, GoAP             Recurrent          Yearly               In Progress
+  Completion                    Terms of Reference and/or scope for internal audit and audit strengthened to cover
+  Measurement                   procurement cycle and include risk based audits
+
+  Comments                      Reports under the strengthened audit scope continue to be received on time.
+
+
+                                Development of a strategy to monitor and improve learning outcomes in the 66 ITDA blocks
+  Action Description            of AP. This will be developed and rolled-out in collaboration with the Tribal Welfare
+                                Department of GoAP.
+  Source                        DLI#              Responsibility        Timing            Timing Value          Status
+  Environmental and
+                                NA                DoSE, GoAP            Due Date          31-Mar-2022           Completed
+  Social Systems
+
+
+
+Dec 21, 2026                                Official Use Only                                                        Page 5 of 20
+               The World Bank                                                          Implementation Status & Results Report
+               Supporting Andhra's Learning Transformation (P173978)
+
+
+
+                                Development of a strategy that outlines a) M&E mechanism to regularly monitor attendance
+   Completion
+                                and transition rates and learning outcomes of ST students and b) specific measures to
+   Measurement
+                                improve parental engagement and capacity of PCs in ST Blocks.
+   Comments                     The strategy document has been prepared and approved by competent state authorities.
+
+   Action Description           Augment and maintain adequate financial management staff
+   Source                       DLI#              Responsibility          Timing             Timing Value        Status
+   Fiduciary Systems            NA                DoSE, GoAP              Recurrent          Yearly              In Progress
+   Completion                   Reduce vacancies to less than 10% at each level and share with the World Bank an annual
+   Measurement                  report on financial management staff at state/ district/ mandal levels
+                                As of December 2, 2026, the were no vacancies: all 20 sanctioned State- and 75 district-level
+   Comments                     finance positions were filled.
+
+
+
+
+5. KEY DATES
+
+
+Key Events                                                      Planned                           Actual
+
+Approval                                                        17-Jun-2021                       17-Jun-2021
+
+Effectiveness                                                   09-Feb-2022                       09-Feb-2022
+
+Mid-Term Review No. 01                                          16-Sep-2024                       18-Nov-2024
+
+Operation Closing/Cancellation                                  31-Dec-2026
+
+
+6. SYSTEMATIC OPERATIONS RISK-RATING TOOL
+
+                                                    Rating at Approval        Last Approved Rating
+Risk Category                                       Approval Package -        ISR Seq. 010 - 08 Apr   Proposed Rating
+                                                    17 Jun 2021               2026
+
+Political and Governance                            Moderate                 Moderate               Moderate
+
+Macroeconomic                                       Substantial              Substantial            Substantial
+
+Sector Strategies and Policies                      Moderate                 Moderate               Moderate
+
+Technical Design of Project or Program              Substantial              Moderate               Moderate
+
+
+Dec 21, 2026                                Official Use Only                                                        Page 6 of 20
+               The World Bank                                                 Implementation Status & Results Report
+               Supporting Andhra's Learning Transformation (P173978)
+
+
+
+
+Institutional Capacity for Implementation and
+                                                    Substantial       Moderate            Moderate
+Sustainability
+
+Fiduciary                                           Moderate          Moderate            Moderate
+
+Environment and Social                              Moderate          Moderate            Low
+
+Stakeholders                                        Moderate          Moderate            Moderate
+
+Overall                                             Substantial       Moderate            Moderate
+
+
+
+
+Dec 21, 2026                                Official Use Only                                             Page 7 of 20
+               The World Bank                                                                                                   Implementation Status & Results Report
+               Supporting Andhra's Learning Transformation (P173978)
+
+
+
+ 7. RESULTS
+
+
+  7.1 PDO Indicators by PDO Outcomes
+
+
+ To improve learning outcomes, quality of teaching practices and school management in basic education
+                                              Baseline                        Actual (Previous)              Actual (Current)                   Closing Period
+          Indicator Name
+                                        Value        Month/Year              Value           Date          Value           Date              Value        Month/Year
+                                   Based on a          Mar/2021         All targets        Apr/2026   Boys: −7.32        Dec/2026       3 percentage      Mar/2026
+                                   SLSA, baseline                       achieved since                pp; Girls: −6.53                  point decrease
+ Decrease in the percentage        to be                                Year 3                        pp; SC: −4.85                     each for Boys,
+ of Grade 4 students below         established in                                                     pp; ST: −7.42                     Girls, SC, and
+ grade-level proficiency in        Year 1                                                             pp.                               ST
+ Mathematics (Text)
+                                     Comments on                         Results are based on SLAS 2024. SLAS 2026 was administered on August 28, 2026, and data
+                                     achieving targets                   processing is ongoing. Updated results will be reported in the final ISR.
+                                   Baseline to be      Mar/2021         All targets        Apr/2026   Year 4: 41% of     Dec/2026       Performance       Mar/2026
+                                   established in                       achieved                      teachers                          gap for
+                                   Year 1                               except Year 4.                improved their                    average
+                                                                        Year 4 target is              scores on the                     teacher
+ Improved teaching practices                                            partially                     gender-related                    performance
+ measured according to a                                                achieved: 30%                 tool (target:                     on the
+ standardized tool with a                                               (out of 50%)                  50%). Year 5:                     standardized
+ focus on gender equity                                                                               Average                           tool reduced
+ (Text)                                                                                               teacher-                          by 10 percent
+                                                                                                      performance
+                                                                                                      gap reduced
+                                                                                                      by 36.36%
+                                                                                                      (target: 10%).
+
+
+
+Dec 21, 2026                                        Official Use Only                                                                                          Page 8 of 20
+               The World Bank                                                                                                    Implementation Status & Results Report
+               Supporting Andhra's Learning Transformation (P173978)
+
+
+                                     Comments on                         The PDO 2 end target was exceeded and independently verified. The slightly lower Year 4
+                                     achieving targets                   gender-related result reflects two methodological factors: (i) a High score requires specific
+                                                                         gender-responsive practices to be demonstrated during the observed lesson, which may not
+                                                                         always occur; and (ii) the scoring methodology allows scores to decline when these practices
+                                                                         are not observed, potentially understating improvements in teaching practices.
+                                   Baseline to be      Mar/2021         Year 5 target is   Apr/2026    Year 4: 48% of     Dec/2026       Performance       Mar/2026
+                                   established in                       partially                      schools                           gap for
+                                   Year 1                               achieved                       improved their                    average school
+                                                                        (remains the                   scores on the                     performance
+                                                                        additional 9% )                gender-related                    score on the
+                                                                                                       tool (target:                     standardized
+ Improved school                                                                                       50%). Year 5:                     tool reduced
+ management measured                                                                                   Average                           by 20 percent
+ according to a standardized                                                                           school-
+ tool with a focus on gender                                                                           performance
+ equity (Text)                                                                                         gap reduced
+                                                                                                       by 42.20%
+                                                                                                       (target: 20%).
+                                     Comments on                         The PDO 3 end target was exceeded and IVA-verified. The Year 4 shortfall reflects changes in
+                                     achieving targets                   the denominator due to school consolidation; improvement exceeded 50% among schools
+                                                                         present at both baseline and endline.
+
+
+
+  7.2 Intermediate Results Indicators by Results Areas
+
+
+ Results Area I: Strengthened Foundational Learning
+                                              Baseline                        Actual (Previous)               Actual (Current)                   Closing Period
+          Indicator Name
+                                        Value        Month/Year              Value          Date            Value            Date             Value        Month/Year
+
+
+Dec 21, 2026                                        Official Use Only                                                                                           Page 9 of 20
+               The World Bank                                                                                                   Implementation Status & Results Report
+               Supporting Andhra's Learning Transformation (P173978)
+
+
+                                    Initiative to         Mar/2021         27,026             Apr/2026   27,026              Dec/2026    No Target          Mar/2026
+                                    upgrade
+                                    infrastructure
+ School learning environment        and facilities
+ enhanced with minor repairs,       initiated across
+ essential facilities, furniture,   15,000 schools.
+ and electrical fixtures            Likely to be
+ (Text)                             completed by
+                                    July 2021
+                                     Comments on                            The target was exceeded by 26 schools.
+                                     achieving targets
+                                    No long-term          Mar/2021         Year 2 target is   Apr/2026   Year 3: 34,000      Dec/2026    75 percent of      Mar/2026
+                                    term in-service                        overachieved :                teachers                        early grade
+                                    training                               100% of early                 (100%)                          (including
+                                    program                                grade teachers                completed 20                    preparatory
+                                    available for                          have                          days of training.               grades in tribal
+                                    Early Grade                            completed 15                  Year 5: 34,000                  schools)
+                                    teachers                               days of                       teachers                        teachers
+                                                                           training. Year                (100%)                          complete 60
+ Improved teacher capacity to
+                                                                           3 target is                   completed 60                    days training
+ support early grade
+                                                                           partially                     days of training.               program
+ education and preparatory
+                                                                           achieved:
+ schooling (Text)
+                                                                           100% of early
+                                                                           grade teachers
+                                                                           have
+                                                                           completed 5
+                                                                           days of
+                                                                           training (out
+                                                                           of 15 days).
+                                                                           Year 4 and 5
+
+Dec 21, 2026                                           Official Use Only                                                                                      Page 10 of 20
+               The World Bank                                                                                                       Implementation Status & Results Report
+               Supporting Andhra's Learning Transformation (P173978)
+
+
+                                                                         targets are
+                                                                         pending.
+                                     Comments on                          The target was exceeded, with the State reaching all 34,000 early-grade teachers.
+                                     achieving targets
+                                   No long-term         Mar/2021         All Anganwadi     Apr/2026      57% of               Dec/2026       75 percent of     Mar/2026
+                                   in-service                            workers have                    Anganwadi                           Anganwadi
+                                   training                              completed 6                     workers                             workers
+ Improved capacity of              program                               days of                         completed the                       complete 120
+ Anganwadi workers to              available for                         training                        120-day                             days of
+ provide Early Childhood           Anganwadi                                                             training (target:                   training
+ Education (Text)                  workers                                                               75%).
+                                     Comments on                          Target not yet achieved. Training is ongoing in coordination with the Department of Women
+                                     achieving targets                    Development and Child Welfare, with completion expected under the closing plan. Updated
+                                                                          results will be reported in the final ISR.
+ Results Area II: Improved Quality of Teacher-Student Interactions
+                                              Baseline                         Actual (Previous)                 Actual (Current)                   Closing Period
+          Indicator Name
+                                        Value        Month/Year              Value            Date             Value            Date             Value        Month/Year
+                                   System of need       Mar/2021         35% (out of       Apr/2026      41% of teachers      Dec/2026       50 percent        Mar/2026
+                                   based teacher                         50%, the end                    completed                           teachers
+                                   training yet to                       target) have                    need-based                          provided with
+ Improved availability of need     be                                    received need-                  training (end                       access to need
+ based in-service training         operationalized                       based training                  target: 65%).                       based teacher
+ (Text)                                                                                                                                      training
+                                     Comments on                          Target not yet achieved. Training will continue until project closing, with results to be
+                                     achieving targets                    verified by the IVA and reported in the final ISR.
+                                   CWSN                 Mar/2021         567 CwSN          Apr/2026      567 CwSN             Dec/2026       No Target         Mar/2026
+ Improved academic support
+                                   Resource                              centres have                    centres have
+ for CwSN (Text)
+                                   Centers require                       been                            been
+
+
+Dec 21, 2026                                         Official Use Only                                                                                                Page 11 of 20
+               The World Bank                                                                                                 Implementation Status & Results Report
+               Supporting Andhra's Learning Transformation (P173978)
+
+
+                                   considerable                          refurbished                   refurbished and
+                                   repair; and                           and are                       are operational
+                                   SCERT has                             operational
+                                   limited
+                                   experience of
+                                   Inclusive
+                                   Education
+                                     Comments on                          The target was exceeded by 67 centers.
+                                     achieving targets
+                                   SAC in process       Mar/2021         All targets      Apr/2026     All targets have    Dec/2026    No Target        Mar/2026
+                                   of initiating a                       have been                     been achieved
+                                   system of                             achieved
+                                   periodic
+                                   diagnostic
+ Increased use of diagnostic       assessment
+ assessment tools for              with
+ provision of remedial             standardized
+ support (Text)                    test items and
+                                   corresponding
+                                   teacher
+                                   resource book
+                                   for remedial
+                                   support
+                                   State                Mar/2021         Year 1: All      Apr/2026     Year 1: 145,040     Dec/2026    SCERT            Mar/2026
+ Improved access to                government                            students from                 students (68%                   Assessment
+ Personalized Adaptive             yet to test and                       700 schools                   girls) across 700               Cell led
+ Learning (PAL) in residential     assess at scale                       are provided                  residential                     evaluation of
+ schools catering to girls and     the possible                          wirh PAL (of                  schools                         PAL
+ tribal students (Text)            impact of PAL                         which 68% are                 provided access                 intervention
+                                                                         girls). Year 2                to PAL. Year 2:                 completed
+
+Dec 21, 2026                                         Official Use Only                                                                                      Page 12 of 20
+               The World Bank                                                                                  Implementation Status & Results Report
+               Supporting Andhra's Learning Transformation (P173978)
+
+
+                                   on student                            and 3 (not         54% of
+                                   learning levels                       achieved given     students (66%
+                                                                         activity started   of girls)
+                                                                         in Year 4).        completed 35
+                                                                         Year 4/5: will     unique PAL
+                                                                         be provided in     sessions. Year
+                                                                         the next ISR       3: 70% of
+                                                                                            students (43%
+                                                                                            of girls)
+                                                                                            completed 7
+                                                                                            unique PAL
+                                                                                            sessions. Year
+                                                                                            4: Not
+                                                                                            applicable;
+                                                                                            implementation
+                                                                                            deferred to
+                                                                                            school year
+                                                                                            2027–28, after
+                                                                                            project closing.
+                                                                                            Year 5: PAL
+                                                                                            evaluated in
+                                                                                            July 2025 by
+                                                                                            the University
+                                                                                            of Chicago’s
+                                                                                            Development
+                                                                                            Innovation Lab.
+                                                                                            Students in PAL
+                                                                                            schools
+                                                                                            achieved
+                                                                                            cumulative
+                                                                                            learning gains
+
+Dec 21, 2026                                         Official Use Only                                                                       Page 13 of 20
+               The World Bank                                                                                                     Implementation Status & Results Report
+               Supporting Andhra's Learning Transformation (P173978)
+
+
+                                                                                                       2.3 times those
+                                                                                                       of students in
+                                                                                                       non-PAL
+                                                                                                       schools.
+                                     Comments on                          PAL rollout was delayed by software adjustments, with Year 2 corresponding to school year
+                                     achieving targets                    2024–25. Implementation has progressed steadily since launch. Year 3 results will be
+                                                                          updated in the final ISR, although the target may only be met by April 2027, after project
+                                                                          closing. The State has a perpetual software arrangement and plans to continue PAL
+                                                                          implementation beyond closing.
+ Results Area III: Strengthened Institutional Capacity and Community Engagement for Service Delivery
+                                              Baseline                         Actual (Previous)               Actual (Current)                   Closing Period
+          Indicator Name
+                                        Value        Month/Year              Value            Date           Value           Date              Value        Month/Year
+                                   State is yet to      Mar/2021         30% (out of        Apr/2026   92% of school       Dec/2026        75 percent of    Mar/2026
+                                   initiate a                            75%; end                      leaders                             school leaders
+                                   structured                            target) of                    demonstrated                        demonstrate
+                                   professional                          school leaders                at least 4 of 12                    at least 4 (of
+                                   development                           demonstrate                   competencies                        12)
+ Increased number of school        program for                           at least 4 (of                (end target:                        competencies
+ leaders demonstrating key         school leaders                        12)                           75%).                               on the pre-
+ leadership competencies                                                 competencies                                                      defined
+ (Text)                                                                  on the pre-                                                       framework
+                                                                         defined
+                                                                         framework
+                                     Comments on                          Target exceeded by 17 percentage points.
+                                     achieving targets
+ Improved planning,                System of            Mar/2021         Year 3 target is   Apr/2026   Year 3: Target      Dec/2026        75 percent of    Mar/2026
+ management and                    AWPB, and for                         partially                     achieved. The                       recipients of
+ implementation capacity at        measuring                             achieved. Year                LEAP app                            need-based
+ state and district level          quality of                            4 : 95.6%                     integrates the                      teacher
+
+Dec 21, 2026                                         Official Use Only                                                                                          Page 14 of 20
+               The World Bank                                                                                                        Implementation Status & Results Report
+               Supporting Andhra's Learning Transformation (P173978)
+
+
+ educational institutions          service                                 budget                           Education                          training and
+ (Text)                            provision to be                         utilization;                     Management                         school
+                                   mainstreamed;                           Year 5 target is                 Information                        leadership
+                                   State                                   on track.                        System (EMIS)                      training report
+                                   Education MIS                                                            and other key                      the same to be
+                                   to be                                                                    education                          of satisfactory
+                                   developed                                                                management                         quality
+                                                                                                            applications.
+                                                                                                            Year 4: Budget
+                                                                                                            utilization
+                                                                                                            reached 96%.
+                                                                                                            Year 5: 78% of
+                                                                                                            need-based
+                                                                                                            teacher training
+                                                                                                            recipients and
+                                                                                                            93% of school
+                                                                                                            leadership
+                                                                                                            training
+                                                                                                            recipients rated
+                                                                                                            the training
+                                                                                                            satisfactory.
+                                     Comments on                            Target achieved. Year 5 results will be updated in the final ISR to reflect the latest
+                                     achieving targets                      information.
+                                   State has              Mar/2021         Year 2 target is   Apr/2026      Year 3: 72% of      Dec/2026       No Target             Mar/2026
+ Improved knowledge of
+                                   created a cadre                         partially                        school leaders
+ DRM, school safety, and
+                                   of master                               achieved (23%                    completed
+ climate change amongst
+                                   trainers but is                         out of 30%)                      training on
+ decentralized education
+                                   yet to initiate a                       Year 3 and 4                     disaster risk
+ functionaries and school
+                                   state-wide                              targets are                      management
+ leaders (Text)
+                                                                           pending                          (DRM), school
+
+Dec 21, 2026                                           Official Use Only                                                                                               Page 15 of 20
+               The World Bank                                                                                                        Implementation Status & Results Report
+               Supporting Andhra's Learning Transformation (P173978)
+
+
+                                   training                                                               safety, and
+                                   program                                                                climate change
+                                                                                                          (target: 90%).
+                                     Comments on                          Training is ongoing. Final results will be reported in the final ISR.
+                                     achieving targets
+                                   Limited              Mar/2021         All targets        Sep/2025      All targets have      Dec/2026      At least 5        Mar/2026
+                                   capacity and                          have been met                    been met                            blocks adopt a
+                                   understanding                                                                                              revised social
+                                   amongst                                                                                                    audit
+                                   Parents                                                                                                    monitoring
+ Social audit monitoring
+                                   Committees                                                                                                 mechanism
+ mechanism expanded to to
+                                   and panchayat                                                                                              that integrates
+ promote prevention and
+                                   representatives                                                                                            preventive
+ monitoring of on-campus
+                                   about risks of                                                                                             and redressal
+ harassment and early
+                                   SRGBV and/or                                                                                               measures on
+ marriage amongst girl
+                                   early marriage.                                                                                            SRGBV and
+ students (Text)
+                                                                                                                                              risks of early
+                                                                                                                                              marriage
+                                                                                                                                              amongst
+                                                                                                                                              adolescent
+                                                                                                                                              girls.
+ Corporate Indicators (Education Global Practice)
+                                                Baseline                      Actual (Previous)                   Actual (Current)                   Closing Period
+          Indicator Name
+                                          Value        Month/Year            Value             Date             Value             Date            Value        Month/Year
+                                   0.00                 Mar/2021         8,373,576          Apr/2026      3,590,000             Dec/2026      3,750,000.00      Mar/2026
+ Students benefiting from
+                                     Comments on                          Source: UDISE. Figures cover government and government-aided schools only, correcting
+ direct interventions to
+                                     achieving targets                    earlier inclusion of private schools. Enrollment is below target, partly reflecting a declining
+ enhance learning (Number)
+                                                                          school-age population.
+
+
+Dec 21, 2026                                         Official Use Only                                                                                              Page 16 of 20
+               The World Bank                                                                                                       Implementation Status & Results Report
+               Supporting Andhra's Learning Transformation (P173978)
+
+
+       Students benefiting         0.00                                  4,065,573                        1,915,224                          1,927,500.00
+       from direct
+       interventions to
+       enhance learning -
+       Female (Number)
+ Large-scale                       0.00                 Mar/2021         2                   Apr/2026     3                   Dec/2026       3.00               Mar/2026
+ primary/secondary learning            Comments on                           Three State-Level Achievement Surveys (SLAS) were conducted during the Project.
+ assessments completed                 achieving targets
+ (Number)
+
+
+
+  7.3 Disbursement Linked Indicators (DLI)
+
+
+                                                                                   Actual (Previous)                     Actual (Current)
+                  PBC Name                         Baseline                                                                                                 Closing Period
+                                                                               Value               Date               Value                  Date
+
+ 1:Decrease in the                                                  All DLRs have been                         All DLRs have been
+                                                                                                                                                        An additional two
+ percentage of                                                      achieved.                                  achieved. Boys: −7.32
+                                            Baseline to be                                                                                              percentage point
+ Grade 4 students          Value                                    Preparatory work                           pp; Girls: −6.53 pp;
+                                            established in Year 1                                                                                       decrease over
+ below grade-level                                                  for SLAS 2026 is           07-Apr-2026     SC: −4.85 pp; ST:     02-Dec-2026        baseline
+ proficiency in                                                     ongoing.                                   −7.42 pp.
+ Mathematics (Text)        Allocated
+ Achieved                                   0.00                                                               0.00                                     8,000,000.00
+                           Amount
+ DLI allocation                                                     19,500,000.00
+
+                                                                                                               All DLRs were                            Performance gap
+ 2:Improved                                                                                                    achieved and                             for average
+                                            Baseline score to be    All DLRs have been
+ teaching practices        Value                                                               07-Apr-2026     independently             02-Dec-2026    teacher
+                                            established in Year 1   achieved.
+ measured according                                                                                            verified, with the                       performance on
+                                                                                                               average teacher-                         the standardized
+
+Dec 21, 2026                                         Official Use Only                                                                                              Page 17 of 20
+               The World Bank                                                                                             Implementation Status & Results Report
+               Supporting Andhra's Learning Transformation (P173978)
+
+
+ to a standardized                                                                                   performance gap                          tool reduced by
+ tool (Text)                                                                                         reduced by 36%.                          up to an
+ Achieved                                                                                                                                     additional 5
+                                                                                                                                              percent
+                           Allocated
+                                          0.00                                                       0.00                                     9,000,000.00
+                           Amount
+ DLI allocation                                                   20,750,000.00
+
+                                                                                                                                              Performance gap
+                                                                                                     All DLRs were
+                                                                                                                                              for average school
+                                                                  Social audit                       achieved and
+ 3:Improved school                                                                                                                            performance
+                                                                  completed,                         independently
+ management as                            Baseline score to be                                                                                score on the
+                           Value                                  Performance score                  verified, with the
+ measured by a                            established in Year 1                                                                               standardized tool
+                                                                  to be reported by    07-Apr-2026   average school-           02-Dec-2026
+ standardized tool                                                                                                                            reduced by up to
+                                                                  June 2026.                         performance gap
+ (Text)                                                                                                                                       an additional 10
+                                                                                                     reduced by 42%.
+ Achieved                                                                                                                                     percent
+                           Allocated
+                                          0.00                                                       0.00                                     9,000,000.00
+                           Amount
+ DLI allocation                                                   20,750,000.00
+
+                                                                                                     All DLRs were
+ 4:Schools and                            Schools and CwSN
+                                                                 Standardized                        achieved and
+ CWSN resource                            Resource Centers in
+                                                                 package delivered                   verified, with 27,026
+ centers provided                         need of considerable
+                                                                 in 27,026 (out of                   schools and 567
+ with standardized                        repair; Work initiated
+                           Value                                 30,000) schools and   07-Apr-2026   CwSN resource             02-Dec-2026    No Target
+ package of essential                     in 15,715 schools
+                                                                 567 (out of 500)                    centers receiving
+ facilities, furniture,                   (likely to be
+                                                                 CwSN resource                       standardized
+ electrical fixtures,                     completed by July
+                                                                 centers.                            infrastructure
+ and repairs (Text)                       2021)
+                                                                                                     packages.
+
+
+
+Dec 21, 2026                                      Official Use Only                                                                                     Page 18 of 20
+               The World Bank                                                                                         Implementation Status & Results Report
+               Supporting Andhra's Learning Transformation (P173978)
+
+
+ Achieved                  Allocated
+                                          0.00                                                      0.00                                  0.00
+                           Amount
+ DLI allocation                                                  107,500,000.00
+
+                                                                                                                                          At least 75% of
+                                                                                                    All DLRs were                         early and
+ 5:Improved teacher                                             100% of early grade                 achieved and                          preparatory
+ capacity to support                      No long-term training teachers have                       verified, with 100%                   Grade teachers
+ early grade               Value
+                                          program available     received 20 days of                 of early-grade                        complete 60-day
+ education and                                                  training.             07-Apr-2026   teachers completing    02-Dec-2026    training program
+ preparatory                                                                                        60 days of training.                  coordinated by
+ schooling (Text)                                                                                                                         SCERT
+ Achieved
+                           Allocated
+                                          0.00                                                      0.00                                  3,000,000.00
+                           Amount
+ DLI allocation                                                  15,000,000.00
+
+                                                                                                                                          Up to an
+                                                                                                                                          additional 20%
+ 6:Improved                                                      Year 5 DLR is                      41% of teachers
+                                                                                                                                          teachers receive
+ coverage under                           Need based teacher partially achieved                     (against 65%) have
+                           Value                                                                                                          need based
+ need based in-                           training not available (additional 5% out                 received need-based
+                                                                                      07-Apr-2026                          02-Dec-2026    teacher training
+ service training                                                of 20%)                            training.
+                                                                                                                                          from the SCERT
+ (Text)                                                                                                                                   and DIETs
+ Partially achieved
+                           Allocated
+                                          0.00                                                      0.00                                  7,000,000.00
+                           Amount
+ DLI allocation                                                  20,000,000.00
+
+ 7:Increased use of                       Students have limited                                     All DLRs were
+                                                                All DLRs achieved,
+ diagnostic                               access to                                                 achieved and
+                           Value                                with Year 5 DLR       07-Apr-2026                          02-Dec-2026    No Target
+ assessment tools                         opportunities for                                         verified, with three
+                                                                being overachieved.
+ for provision of                         home based learning;                                      assessments
+
+Dec 21, 2026                                      Official Use Only                                                                                 Page 19 of 20
+               The World Bank                                                                                          Implementation Status & Results Report
+               Supporting Andhra's Learning Transformation (P173978)
+
+
+ remedial support                         and SAC in process of                                        managed by the SAC
+ (Text)                                   initiating diagnostic                                        and all assessments
+ Achieved                                 assessments with                                             tech-enabled.
+                                          standardized test
+                                          items and
+                                          corresponding
+                                          teacher resource
+                                          books for remedial
+                                          support
+                           Allocated
+                                          0.00                                                         0.00                                 0.00
+                           Amount
+ DLI allocation                                                   15,000,000.00
+
+                                                                                                       Year 3 DLR partially
+                                                                                                       achieved (72%
+                                          State is yet to initiate Year 3 DLR is                                                            Up to an
+                                                                                                       against a 90% target).
+                                          a holistic professional partially achieved                                                        additional 50% of
+                                                                                                       All other DLRs
+ 8:Increased number                       development              (23% out of 90%).                                                        trainees
+                                                                                                       achieved and
+ of school leaders                        program for              Year 4 DLR is                                                            demonstrate at
+                           Value                                                                       verified, with 92% of
+ demonstrating key                        decentralized            partially achieved                                                       least 4 (of 12)
+                                                                                         07-Apr-2026   school leaders         02-Dec-2026
+ leadership                               education                (an additional 5%                                                        competencies on
+                                                                                                       demonstrating at
+ competencies (Text)                      functionaries and        out of 50%). Year 5                                                      the pre-defined
+                                                                                                       least 4 of 12
+ Partially achieved                       school leaders           DLR is pending                                                           framework
+                                                                                                       competencies (end
+                                                                                                       target: 75%).
+                           Allocated
+                                          0.00                                                         0.00                                 5,000,000.00
+                           Amount
+ DLI allocation                                                   10,875,000.00
+
+
+
+
+Dec 21, 2026                                      Official Use Only                                                                                  Page 20 of 20
+

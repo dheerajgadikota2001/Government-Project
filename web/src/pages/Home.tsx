@@ -90,14 +90,14 @@ function HeroText({ center }: { center?: boolean }) {
 
 const POPULAR = [[613, 'Polavaram', 'పోలవరం'], [4, 'Amaravati', 'అమరావతి'], [3, 'Visakhapatnam Metro', 'విశాఖ మెట్రో'], [2, 'Bhogapuram airport', 'భోగాపురం విమానాశ్రయం']] as const
 
-// One line in the hero for the newest report, so a reader who came for the summit sees it before scrolling.
+// One line in the hero for the newest report (the first in lib/reports.ts), so a reader meets it before scrolling.
 // Its words are here, not read from the report's data, so the first screen downloads nothing more.
 function NewReport({ center }: { center?: boolean }) {
   const { lang } = useLang()
   return (
-    <a href={href('report-summit-2026')} className={cn('mt-4 flex w-fit max-w-full items-center gap-2 rounded-full border border-foreground/25 bg-card px-3 py-1.5 text-[13.5px] hover:border-foreground/50', center && 'mx-auto')}>
+    <a href={href('report-satellite-pictures')} className={cn('mt-4 flex w-fit max-w-full items-center gap-2 rounded-full border border-foreground/25 bg-card px-3 py-1.5 text-[13.5px] hover:border-foreground/50', center && 'mx-auto')}>
       <span className="shrink-0 rounded-full bg-foreground px-2 py-0.5 text-[11.5px] font-semibold text-background">{lang === 'te' ? 'కొత్తది' : 'New'}</span>
-      <span className="min-w-0" lang={lang === 'te' ? 'te' : undefined}>{lang === 'te' ? 'భాగస్వామ్య సదస్సు 2026: పూర్తి నివేదిక' : 'Partnership Summit 2026: the full report'}</span>
+      <span className="min-w-0" lang={lang === 'te' ? 'te' : undefined}>{lang === 'te' ? 'అంతరిక్షం నుంచి పది పెద్ద పనులు: అప్పుడు, ఇప్పుడు' : 'Ten big works seen from space, then and now'}</span>
     </a>
   )
 }

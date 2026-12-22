@@ -1,0 +1,354 @@
+source: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU184_fiZnVC.pdf?source=lsapps
+read: 2026-12-21 by scripts/fetch_quote_sources.py, pdftotext -raw
+
+GOVERNMENT OF INDIA
+MINISTRY OF SKILL DEVELOPMENT AND ENTREPRENEURSHIP
+LOK SABHA
+UNSTARRED QUESTION NO. 184
+ANSWERED ON – 21.12.2026
+DISTRICT SKILL DEVELOPMENT PLANS IN ANDHRA PRADESH
+184. SHRI G M HARISH BALAYOGI:
+Will the Minister of SKILL DEVELOPMENT AND ENTREPRENEURSHIP be pleased
+to state:
+(a) the details of the District Skill Development Plans prepared and currently under
+implementation in the Amalapuram Lok Sabha Constituency;
+(b) the number of candidates trained, certified and placed under various programmes
+identified through the District Skill Development Plans in the Amalapuram Lok Sabha
+Constituency;
+(c) the details of skill gap assessments conducted, priority sectors identified and
+employment opportunities mapped under the District Skill Development Plans in Andhra
+Pradesh, district-wise;
+(d) the details of industry associations, MSMEs, employers and training institutions
+associated with the preparation and implementation of the District Skill Development Plans
+in Andhra Pradesh;
+(e) the funds allocated, released and utilized for the implementation of the District Skill
+Development Plans in Andhra Pradesh during the last three years, year-wise and district-
+wise; and
+(f) the steps taken/proposed to be taken by the Government to align the District Skill
+Development Plans with local employment opportunities and emerging sectors in the
+Amalapuram Lok Sabha Constituency?
+ANSWER
+THE MINISTER OF STATE (INDEPENDENT CHARGE) IN THE MINISTRY OF SKILL
+DEVELOPMENT AND ENTREPRENEURSHIP
+(SHRI JAYANT CHAUDHARY)
+(a) The Department of Skills Development and Training, Government of Andhra
+Pradesh, has prepared the State Skill Development Plan (SSDP) for 2026-27, drawing upon
+inputs from various sources, including District Skill Development Plans (DSDPs), and
+outlining a comprehensive action plan to address skill development needs across multiple
+sectors.
+The Amalapuram Lok Sabha Constituency covers Dr. B.R. Ambedkar Konaseema and East
+Godavari districts. As per the SSDP shared for FY 2026-27, the district-wise skill demand
+assessment is as follows:
+District Priority Sectors Identified
+Projected Workforce
+Demand as per SSDP
+Dr. B.R. Ambedkar
+Konaseema
+Agriculture and allied activities, Electronics,
+IT/ITeS, Tourism
+8,835
+East Godavari
+Banking, Financial Services and Insurance
+(BFSI), Retail, IT/ITeS, Logistics
+20,550
+Total 29,385
+(b) Ministry of Skill Development & Entrepreneurship (MSDE) is implementing Skill India
+Programme (SIP) comprising three components namely (i) Pradhan Mantri Kaushal Vikas
+Yojana (PMKVY) 4.0, (ii) Pradhan Mantri National Apprenticeship Promotion Scheme (PM
+– NAPS) and (iii) Jan Shikshan Sansthan (JSS).
+PMKVY 4.0 follows a demand-driven approach that takes into account the skill gap studies,
+industry consultations, District Skill Development Plans (DSDPs) and State Skill
+Development Plans (SSDPs). NAPS aims to promote apprenticeship training in the country
+and increase engagement of apprentices in industrial establishments. The JSS aims to
+impart skill development training in non-formal mode to the target beneficiaries at the door
+step of the beneficiaries.
+In the districts falling under the Amalapuram Lok Sabha Constituency, a total of 4,303
+candidates have been trained out of which 2,555 have been certified under PMKVY 4.0
+during the period from FY 2022-23 up to 15.11.2026. This includes 182 candidates trained
+out of which 112 have been certified in Dr. B.R. Ambedkar Konaseema district, and 4,121
+candidates trained and 2,443 certified in East Godavari district. Under PMKVY, placements
+were tracked in the Short-Term Training (STT) component in the first three versions of the
+Scheme - PMKVY 1.0, PMKVY 2.0 and PMKVY 3.0 implemented from FY 2015-16 to FY
+2021-22. Under PMKVY 4.0 which is under implementation since FY 2022-23, the focus is
+to empower trained candidates to choose their varied career path and they are suitably
+oriented for the same through On-Job Training (OJT) embedded industry relevant skill
+courses.
+Further, under PM-NAPS, a total of 6,640 apprentices have been engaged in these districts
+from FY 2018-19 up to 30.11.2026, comprising 609 apprentices in Dr. B.R. Ambedkar
+Konaseema district and 6,031 apprentices in East Godavari district.
+Through the ITI ecosystem, a total of 5,854 candidates have been trained across 15 ITIs in
+Dr. B.R. Ambedkar Konaseema district, while 4,378 candidates have been trained across
+13 ITIs in East Godavari district during the period from FY 2022-23 to FY 2025-26.
+(c) As per the SSDP of Andhra Pradesh for FY 2026-27, approximately 7.63 lakh
+workforce opportunities have been mapped, comprising 1.61 lakh immediate requirements,
+2.51 lakh medium-term requirements and 3.51 lakh long-term requirements. Priority sectors
+include construction, IT/ITeS, agriculture and allied activities, manufacturing, healthcare,
+logistics, renewable energy, food processing and tourism. The district-wise details of
+identified workforce demand and illustrative priority sectors, as per SSDP, is given at
+Annexure I.
+(d) Department of Skills Development and Training, Government of Andhra Pradesh has
+prepared the State Skill Development Plan (SSDP) for FY 2026-27, consolidating District
+Skill Development Plans (DSDPs), covering district-level skill gap assessments, priority
+sectors, job-role requirements and employment opportunities. As per the shared SSDP of
+Andhra Pradesh, the skill development planning framework envisages participation of
+industry associations, Micro, Small and Medium Enterprises (MSMEs), employers,
+educational institutions and Government departments to align training with local economic
+requirements. The State has also mapped employment opportunities arising from industrial
+investments, including those identified through the Confederation of Indian Industry (CII)
+Summit held in November 2025.
+For implementation, the SSDP proposed that the 28 districts can be grouped into broader
+planning zones. These zones help in designing region-level training clusters, common
+employer networks, sector academies, mobile training units, apprenticeship linkages and
+placement drives. The details are given at Annexure II.
+(e) Currently, there is no provision for providing funds for preparation of District Skill
+Development Plans (DSDPs) and State Skill Development Plans (SSDPs) under SIP.
+The district-wise utilisation of funds for conducting skill training under PMKVY 4.0,
+apprenticeship under NAPS and skilling under JSS in the State of Andhra Pradesh from FY
+2023-24 to FY 2025-26 are given at Annexure III, Annexure IV and Annexure V
+respectively.
+(f) District Skill Committees (DSCs) are mandated to formulate District Skill
+Development Plans (DSDPs) to promote decentralized planning for skill development and
+its implementation at the grassroots level. The DSDPs identify sectors with employment
+opportunities and the associated skilling requirements in the district, and map the available
+skill training infrastructure. The respective State Skill Development Missions (SSDMs)
+consolidate these DSDPs into State Skill Development Plans (SSDPs).
+Annexure I
+ANNEXURE REFERRED TO IN REPLY TO PART (c) OF LOK SABHA UNSTARRED
+QUESTION NO. 184 REGARDING DISTRICT SKILL DEVELOPMENT PLANS IN
+ANDHRA PRADESH ANSWERED ON 21.12.2026
+The district-wise details of identified workforce demand and illustrative priority
+sectors, as per SSDP of State of Andhra Pradesh for 2026-27:
+SN. District Priority sectors / employment opportunities
+Total projected
+workforce
+demand
+1. Alluri Sitharama Raju Agriculture, coffee and food processing, tourism 36,092
+2. Anakapalli Electronics, manufacturing, IT/ITeS, textiles 13,790
+3. Ananthapuramu
+Construction, agriculture, automotive,
+renewable energy
+67,715
+4. Annamayya Manufacturing, textiles, construction 15,030
+5. Bapatla Construction, aquaculture, healthcare, tourism 16,627
+6. Chittoor Agriculture, manufacturing, logistics, IT/ITeS 35,690
+7.
+Dr. B.R. Ambedkar
+Konaseema
+Agriculture, electronics, IT/ITeS, tourism 8,835
+8. East Godavari BFSI, retail, IT/ITeS, logistics 20,550
+9. Eluru Construction, healthcare, logistics, agriculture 30,822
+10. Guntur Construction, automotive, healthcare, textiles 46,428
+11. Kakinada IT/ITeS, manufacturing, healthcare, logistics 18,390
+12. Krishna Manufacturing, logistics, agriculture, IT/ITeS 73,230
+13. Kurnool Construction, retail, manufacturing, healthcare 21,495
+14. Markapuram
+Construction, healthcare, renewable energy,
+mining
+11,165
+15. Nandyal
+IT/ITeS, telecom, construction, renewable
+energy
+8,005
+16. NTR Automotive, logistics, construction, healthcare 10,445
+17. Palnadu IT/ITeS, construction, logistics, agriculture 23,542
+18.
+Parvathipuram
+Manyam
+Logistics, healthcare, telecom, tourism 9,930
+19. Polavaram
+Electronics, handicrafts, tourism, food
+processing
+10,065
+20. Prakasam IT/ITeS, construction, logistics, mining 54,270
+21. SPSR Nellore
+Construction, electronics, healthcare,
+renewable energy
+14,330
+22. Sri Sathya Sai
+Agriculture, renewable energy, textiles,
+manufacturing
+34,374
+23. Srikakulam Agriculture, IT/ITeS, healthcare, tourism 12,040
+24. Tirupati Electronics, manufacturing, tourism, healthcare 77,482
+25. Visakhapatnam IT/ITeS, manufacturing, electronics, healthcare 31,116
+26. Vizianagaram IT/ITeS, tourism, logistics, healthcare 16,380
+27. West Godavari Textiles, BFSI, agriculture, healthcare 12,150
+28. YSR Kadapa Electronics, textiles, agriculture, manufacturing 32,552
+Total 7,62,540
+Annexure II
+ANNEXURE REFERRED TO IN REPLY TO PART (d) OF LOK SABHA UNSTARRED
+QUESTION NO. 184 REGARDING DISTRICT SKILL DEVELOPMENT PLANS IN
+ANDHRA PRADESH ANSWERED ON 21.12.2026
+Regional Planning Zones for Skill Development
+Planning Zone Districts Dominant Economic
+Base
+Priority Skill Areas
+North Andhra
+and Tribal Belt
+Srikakulam,
+Vizianagaram,
+Parvathipuram Manyam,
+Visakhapatnam,
+Anakapalli, Alluri
+Sitarama Raju
+Tribal livelihoods,
+tourism, port economy,
+agriculture, handicrafts,
+manufacturing, services
+Tourism, hospitality,
+handicrafts, food
+processing, logistics,
+manufacturing,
+healthcare, IT/ITES, tribal
+livelihood skilling
+Godavari and
+Coastal Delta
+Belt
+Kakinada, East Godavari,
+West Godavari, Dr. B.R.
+Ambedkar Konaseema,
+Eluru, Polavaram
+Delta agriculture,
+aquaculture, coconut,
+food processing,
+port/logistics, tribal and
+rural livelihoods
+Aquaculture, fisheries,
+food processing, cold
+chain, logistics, rural
+enterprise, bamboo,
+healthcare
+Krishna–Guntur
+Growth Belt
+Krishna, NTR, Guntur,
+Bapatla, Palnadu
+Urban services, trade,
+logistics, agriculture,
+handlooms,
+construction,
+aquaculture
+IT/ITES, logistics, retail,
+healthcare, agri-
+processing, handlooms,
+construction, tourism,
+automotive
+Southern
+Coastal and
+Industrial Belt
+SPSR Nellore, Tirupati,
+Chittoor
+Coastal economy,
+industrial corridors,
+electronics, automobile,
+tourism, logistics
+Electronics, EV,
+automobile, logistics,
+aquaculture, tourism,
+hospitality, healthcare,
+manufacturing
+Rayalaseema
+and Mineral-
+Renewable Belt
+YSR Kadapa, Kurnool,
+Nandyal,
+Ananthapuramu, Sri
+Sathya Sai, Annamayya,
+Markapuram, Prakasam
+Agriculture, mining,
+cement, granite,
+renewable energy,
+apparel, tourism, food
+processing
+Renewable energy,
+mining, construction,
+fabrication, agriculture,
+food processing, EV,
+apparel, tourism,
+healthcare
+ing Zone
+Annexure III
+ANNEXURE REFERRED TO IN REPLY TO PART (e) OF LOK SABHA UNSTARRED
+QUESTION NO. 184 REGARDING DISTRICT SKILL DEVELOPMENT PLANS IN
+ANDHRA PRADESH ANSWERED ON 21.12.2026
+The district-wise utilisation of funds under PMKVY 4.0 in the State of Andhra Pradesh
+from FY 2023-24 to FY 2025-26 are as below:
+(Amount: ₹ in crore)
+SN. District Name FY 23-24 FY 24-25 FY 25-26
+1 Alluri Sitharama Raju 0 0.01 0.02
+2 Anakapalli 0.14 0.2 0.13
+3 Anantapur 1.84 0.92 1.25
+4 Annamayya 0.14 0.05 0
+5 Bapatla 0.12 0.15 0.07
+6 Chittoor 2.22 0.85 0.47
+7 East Godavari 1.43 0.9 1.09
+8 Eluru 0.4 0.59 0
+9 Guntur 2.61 1.26 1.32
+10 Kakinada 0.17 0.26 0.17
+11 Krishna 1.79 0.86 1.19
+12 Kurnool 2.5 0.85 0.76
+13 Nandyal 0.11 0.1 0.18
+14 Ntr 0.01 0.02 0.21
+15 Palnadu 0.09 0.19 0
+16 Parvathipuram Manyam 0.04 0.03 0.07
+17 Prakasam 2.98 1.37 0.7
+18 Spsr Nellore 2.18 1.33 0.37
+19 Sri Sathya Sai 0.31 0.52 1.03
+20 Srikakulam 1.53 0.66 0.7
+21 Tirupati 0.41 0.45 0.33
+22 Visakhapatanam 5.15 2.68 5.13
+23 Vizianagaram 1.54 0.59 0.6
+24 West Godavari 1.87 0.46 0.52
+25 Y.S.R. 2.16 0.66 0.7
+Total 31.74 15.96 17.01
+Annexure IV
+ANNEXURE REFERRED TO IN REPLY TO PART (e) OF LOK SABHA UNSTARRED
+QUESTION NO. 184 REGARDING DISTRICT SKILL DEVELOPMENT PLANS IN
+ANDHRA PRADESH ANSWERED ON 21.12.2026
+The district-wise stipend support disbursed under the NAPS in State of Andhra
+Pradesh from FY 2023-24 to FY 2025-26:
+(Amount: ₹ in crore)
+S.No. District Name FY 2023-24 FY 2024-25 FY 2025-26
+1. Alluri Sitharama Raju 0.05 0.10 0.14
+2. Anakapalli 0.22 0.35 0.50
+3. ANANTAPUR 0.91 1.37 1.32
+4. Annamayya 0.14 0.28 0.43
+5. Bapatla 0.09 0.21 0.28
+6. Chittoor 0.98 1.47 1.58
+7. East Godavari 0.94 1.43 1.72
+8. Eluru 0.16 0.32 0.36
+9. Guntur 0.72 1.11 1.17
+10. Kakinada 0.26 0.51 0.69
+11. Konaseema 0.09 0.18 0.28
+12. Krishna 0.91 1.09 1.13
+13. Kurnool 0.85 1.24 1.29
+14. Nandyal 0.21 0.33 0.40
+15. Ntr 0.29 0.61 0.66
+16. Palnadu 0.08 0.18 0.27
+17. Parvathipuram Manyam 0.05 0.11 0.19
+18. Prakasam 0.40 0.65 0.82
+19. SPSR NELLORE 0.29 0.44 0.70
+20. Sri Sathya Sai 0.36 0.46 0.55
+21. Srikakulam 0.51 0.86 1.19
+22. Tirupati 0.60 1.19 1.22
+23. VISAKHAPATANAM 0.83 1.10 1.27
+24. Vizianagaram 0.50 0.82 0.94
+25. West Godavari 0.49 0.85 0.97
+26. Y.s.r. 0.42 1.07 1.90
+Total 11.35 18.33 21.97
+Annexure V
+ANNEXURE REFERRED TO IN REPLY TO PART (e) OF LOK SABHA UNSTARRED
+QUESTION NO. 184 REGARDING DISTRICT SKILL DEVELOPMENT PLANS IN
+ANDHRA PRADESH ANSWERED ON 21.12.2026
+JSS-wise Grants-in-aid released under the Scheme of Jan Shikshan Sansthan (JSS)
+in the State of Andhra Pradesh from FY 2023-24 to FY 2025-26:
+(Amount in ₹)
+SN. JSS FY 2023-24 FY 2024-25 FY 2025-26
+1 JSS Anantpur 5,611,847 4,999,398 5,000,000
+2 JSS Ongole 5,537,720 4,955,484 5,047,990
+3 JSS Tirupati 5,611,878 4,998,660 4,967,500
+4 JSS Vijayawada 5,607,554 4,997,196 4,997,196
+5 JSS Visakhapatnam 5,611,242 4,999,395 4,992,500
+6 JSS Vizianagaram 5,611,311 4,999,463 4,999,994
+Total 33,591,552 29,949,596 30,005,180
+*****
+

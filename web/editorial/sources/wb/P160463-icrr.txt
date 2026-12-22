@@ -1,0 +1,2263 @@
+source: https://documents.worldbank.org/curated/en/099120226125515680/pdf/P160463-2b116f3c-1cbe-4343-895a-8d897ea973dd.pdf
+read: 2026-12-21 by hand from the World Bank’s documents site, pdftotext -raw then -layout, one page after another (form feeds kept)
+
+===== pdftotext -raw =====
+Independent Evaluation Group (IEG) Implementation Completion Report (ICR) Review
+APIIATP (P160463)
+Page 1 of 24
+Report Number: ICRR0025110
+1. Project Data
+Project ID Project Name
+P160463 APIIATP
+Country Practice Area(Lead)
+India Agriculture and Food
+L/C/TF Number(s) Closing Date (Original) Total Project Cost (USD)
+IBRD-89100 31-Oct-2025 26,491,258.40
+Bank Approval Date Closing Date (Actual)
+23-Oct-2018 31-Oct-2025
+IBRD/IDA (USD) Grants (USD)
+Original Commitment 172,200,000.00 0.00
+Revised Commitment 26,491,258.40 0.00
+Actual 26,491,258.40 0.00
+Prepared by Reviewed by ICR Review Coordinator Group
+Hassan Wally Fernando Manibog Ebru Karamete IEGSD (Unit 4)
+2. Project Objectives and Components
+DEVOBJ_TBL
+a. Objectives
+The Project Development Objective (PDO) of the India Andhra Pradesh Integrated Irrigation and Agriculture
+Transformation Project (APIIATP) as articulated in the Loan Agreement (page 4) was identical to the one
+stated in the Project Appraisal Document (PAD, para 23) and aimed to:
+"Enhance agricultural productivity, profitability and climate resilience of smallholder farmers in
+selected districts of Andhra Pradesh."
+Public
+Disclosure
+Authorized
+Public
+Disclosure
+Authorized
+Public
+Disclosure
+Authorized
+Public
+Disclosure
+Authorized
+Independent Evaluation Group (IEG) Implementation Completion Report (ICR) Review
+APIIATP (P160463)
+Page 2 of 24
+Parsing the PDO. The PDO will be parsed based on the following three Objectives:
+Objective 1. To enhance agricultural productivity of smallholder farmers in selected districts of Andhra
+Pradesh.
+Objective 2. To enhance profitability of smallholder farmers in selected districts of Andhra Pradesh.
+Objective 3. To enhance climate resilience of smallholder farmers in selected districts of Andhra Pradesh.
+b. Were the project objectives/key associated outcome targets revised during implementation?
+Yes
+Did the Board approve the revised objectives/key associated outcome targets?
+No
+c. Will a split evaluation be undertaken?
+Yes
+d. Components
+The PDO was supported by the following four components:
+1. Improving Irrigation Agriculture Efficiency (appraisal cost: US$145.9 million, of which IBRD’s
+share was US$102.1 million, actual cost: US$24.20 million, all from IBRD). This component
+was comprised of three sub-components:
+1.1. Capacity strengthening of WUAs to improve operation and maintenance (O&M) of tank systems, water
+budgeting, outreach, and private sector linkages.
+1.2. Rehabilitation and modernization of Small-scale Community Based Irrigation (SSCBI) systems.
+1.3. Targeted interventions to enhance water productivity and irrigation efficiency.
+2. Promoting Climate-Smart Agricultural Practices (appraisal cost: US$76.4 million, of which IBRD’s
+share was US$53.5 million, actual cost: US$2.64 million, all from IBRD). This component
+was comprised of two sub-components:
+2.1. Dissemination and transfer of climate smart agriculture (CSA) technologies, implemented by the
+Agriculture Department in collaboration with national institutions and Support Organizations (SO).
+2.2. Climate-smart aquaculture interventions to increase production and profitability.
+3. Post-harvest Management, Market and Agribusiness Promotion (appraisal cost: US$14 million; of
+which IBRD’s share was US$9.80 million, actual cost: US$.67 million, all from IBRD). This component
+supported post-harvest, market, and agribusiness interventions to reduce losses, improve product quality,
+and strengthen market linkages to enhance the profitability for women and men farmers.
+Independent Evaluation Group (IEG) Implementation Completion Report (ICR) Review
+APIIATP (P160463)
+Page 3 of 24
+4. Project Management and Capacity Building (appraisal cost: US$9.2 million; of which IBRD’s share
+was US$6.4 million, actual cost: US$1.9 million, all from IBRD). This component financed project
+management and coordination through the State Project Management Unit (SPMU) and District Project
+Units, and Monitoring and Evaluation (M&E) activities including external M&E support.
+e. Comments on Project Cost, Financing, Borrower Contribution, and Dates
+Project Cost. The total project cost at appraisal was estimated at US$245.90 million. The actual cost
+according to the ICR Data Sheet (page ii) was US$26.49 million. The difference was due to reduction of
+project’s scope and followed by the cancellation of a substantial amount of the IBRD Loan (see below).
+Financing. This project was financed through Investment Project Financing (IPF) with an International Bank
+for Reconstruction and Development (IBRD) Loan of US$172.2 million (70% of the project total cost). The
+actual amount disbursed was US$26.49 million or 15.3% of the appraisal estimate (ICR Data Sheet, page i).
+In total US$142.94 million from the total Loan amount (almost 85%) were cancelled as the scale of the
+project was reduced.
+Borrower Contribution. The borrower was expected to contribute US$73.70 million of counterpart funds
+representing 30% of the total cost. According to the ICR Data Sheet (page i) the borrower did not contribute
+any counterpart funding and the project activities were fully funded through IBRD.
+Dates. The project was approved on October 23, 2018 and became effective two months later on
+December 27, 2018. The Mid-Term Review (MTR) was conducted on April 19, 2023 which was about four
+years and four months after effectiveness. This Review finds that the MTR was conducted late compared to
+similar World Bank- funded operations. The project closed on its expected closing date on October 31,
+2025.
+The project was restructured twice, both level 2 restructuring, as follows:
+1. On June 24, 2024, when the amount disbursed was US$28.43 million*, in order to cancel US$109.56
+million from the undisbursed Loan amount, cancel interventions that were yet to take off and realign the
+targets in the results framework to reflect the reduced project’s size (Restructuring Paper, para 5).
+2. On May 7, 2025, when the amount disbursed was US$28.43 million*, to cancel US$33.38 million of the
+Loan proceeds due to savings across all four components. Project funds were also reallocated across
+components and the Results Framework was revised. Specifically, the targets for the PDO, and
+intermediate indicators were revised downwards given the reduction in the number of tanks and the overall
+project outlay (Restructuring Paper, para 6).
+* The project team explained that the "US$28.43 million cited in the restructuring documentation represents
+the initial advance made by the Bank in March 2019. The difference reflects the portion of the advance that
+was not ultimately supported as eligible expenditure."
+This Review will assess the outcome of this project based on a split rating methodology because the project
+had a significant reduction in scope, financing, and the PDO outcome targets were revised downward. The
+project initially planned to rehabilitate 1,000 tanks but this was reduced to 400, and eventually only 147
+were completed. This change substantially reduced the scope and coverage of planned interventions and,
+Independent Evaluation Group (IEG) Implementation Completion Report (ICR) Review
+APIIATP (P160463)
+Page 4 of 24
+consequently, the magnitude of expected outputs and outcomes. Specifically, the target for the PDO
+outcome #1 (farmers reached with agricultural assets or services) was reduced from an original target of
+200,000 to 50,000 at the first restructuring then increased to 55,000 with the second restructuring. Also, the
+target for female farmers reached with agricultural assets or services was reduced from an original target of
+50,000 to 18,350 at the first restructuring then increased to 20,000 with the second restructuring. Lastly, the
+target for PDO outcome indicator #2 (Farmers income increased) was increased from an original target of
+INR19,653 to INR28,000 at the second restructuring.
+3. Relevance of Objectives
+Rationale
+Context at Appraisal. At appraisal in 2018, India’s agriculture sector faced slowing productivity growth,
+increasing climate variability, and growing pressure on land and water resources. In Andhra Pradesh (AP),
+agricultural productivity and farm incomes in the selected districts were constrained by unreliable irrigation
+service delivery, high exposure to rainfall variability, and limited adoption of improved production and water
+management practices. The project’s irrigation investments were designed primarily to rehabilitate and
+modernize existing tank command areas, with the aim of improving reliability and efficiency of irrigation and
+drainage services, rather than creating substantial new irrigated areas.
+Previous World Bank Group (WBG) Experience. The WBG has had extensive experience in India
+engaging in irrigation and agriculture projects. This project was specifically informed by the experience of
+the Accelerated Irrigation Benefits program (AIBP), AP Energy and Livelihoods/Wells Project (APWELL),
+the National Hydrology Project, the AP Economic Restructuring Project, and the AP Rural Poverty reduction
+Project (APRPRP). Overall, the WBG was on a strong foundation to design and oversee the implementation
+of this project.
+Consistency with the WBG Strategies. At appraisal, the PDO was in line with the WBG's Country
+Partnership Framework for India (CPF, FY2018–FY2022). Specifically, the CPF focused on resource-
+efficient growth, supporting climate resilient- production through irrigation and drainage investments,
+climate-smart agriculture, and improving post-harvest/market linkages. The PDO was also in line with the
+WBG’s Climate Change Action Plan (CCAP, 2021–2025), through emphasis on climate adaptation in
+agriculture and water management.
+At completion, the PDO continued to be in line with the WBG's CPF for India (CPF, FY2026-FY2031). The
+CPF's strategic direction focused on fostering rural prosperity and resilience. The CPF emphasized the
+need to improve water management, strengthen climate resilience in agriculture, and promote more market-
+oriented rural development. The project's intent to contribute to the afore-mentioned areas through its focus
+on improved water management, climate-smart practices, and market-oriented support. However, the
+project's actual contribution was below appraisal expectations due to significant reduction in scope.
+Consistency with the Government/State Priorities. At appraisal, the PDO was in line with objectives of
+the Government of AP as outlined in the Swarnandhra Vision 2029. The strategy aimed to transform and
+ensure the sustainability of agriculture by working toward the following objectives: (a) increase
+productivity and promote sustainable crop intensification; (b) use water conservation and micro-irrigation to
+mitigate the impact of droughts; (c) improve post-harvest management to reduce waste; and (d) support
+Independent Evaluation Group (IEG) Implementation Completion Report (ICR) Review
+APIIATP (P160463)
+Page 5 of 24
+processing, value addition, and supply chain management. The PDO was also in line with the Government
+of India's vision for all-around development of India and its people which prioritized among other objectives
+the doubling of farmer incomes by 2022. This was to be achieved through measures that raise farm
+productivity (for example, by improved access to irrigation and new production technologies and shifting to
+higher-value commodities) and that bring farmers remunerative prices. It also addresses sustainability
+concerns related to agriculture’s oversized water footprint. At completion, the PDO remained in line with
+State and country priorities especially the need to improve water management, strengthen climate
+resilience in agriculture, and promote more market-oriented rural development.
+Summary of Relevance of Objectives Assessment. The PDO statement was clear and focused but
+pitched a higher level of ambition relative to the implementation capacity. While the PDO continued to be in
+line with the WBG latest CPF and with the priorities of the Government of India and the State of AP, the
+project's scope was significantly reduced under the two restructurings. This reduction in the project's
+physical footprint meant that benefits were concentrated in limited command areas.
+Therefore, Relevance of Objectives is rated Modest due to to its original over-ambitiousness and the actual
+significant reduction in the scope of the project and associated benefits.
+Rating Relevance TBL
+Rating
+Modest
+4. Achievement of Objectives (Efficacy)
+EFFICACY_TBL
+OBJECTIVE 1
+Objective
+To enhance agricultural productivity of smallholder farmers in selected districts of Andhra Pradesh.
+Rationale
+Theory of Change (ToC). The PAD included a results chain but did not present a well-defined ToC. The ICR
+(Figure 1) presented a detailed ToC. To achieve the outcome of enhancing agricultural productivity of
+smallholder farmers, the project supported improving irrigated agriculture efficiency through rehabilitating and
+modernizing priority tank and canal systems, installing flow measurement and water-level monitoring devices,
+preparing and using tank-level crop water budgeting plans, and strengthening Water Users' Associations
+(WUAs) governance and management capacity.
+The successful implementation of the above-mentioned activities was expected to result in the
+following outputs: number of rehabilitated and modernized priority tank and canal systems, number
+of installed flow measurement and water-level monitoring devices, number of tank-level crop water budgeting
+plans prepared, and number of WUAs trained and supported including women.
+The above-mentioned outputs were expected to contribute to the following intermediate outcomes: improved
+system-level irrigation performance including: better water allocation; and improved scheduling and service
+Independent Evaluation Group (IEG) Implementation Completion Report (ICR) Review
+APIIATP (P160463)
+Page 6 of 24
+reliability in completed command areas, improved on-farm water management and increase water use
+efficiency, and stronger WUAs governance; accountability; and participation irrigation management.
+The above-mentioned intermediate outcomes would directly contribute to enhancing agricultural productivity
+of smallholder farmers.
+The achievement of this objective was underpinned by the following critical assumptions: 1. Timely budget
+release and counterpart funding, 2. Adequate rainfall and ground water availability, 3. Completion and
+maintenance of rehabilitated systems, 4. Functional WUAs governance, and 5. Continued extension services
+and advisory support for farmers and FPOs. It is worth noting that assumptions 1, 3 and 4 did not materialize
+and undermined the project implementation.
+Overall, the ToC reflected relevant activities that were directly connected to the stated outputs and
+intermediate outcomes in plausible causal chains, and the critical assumptions were logical and realistic.
+However, the cancellation of several project activities related to training of WUAs and Management
+Committees (MC), construction of MC office buildings, and establishment of state-level resource centers,
+compromised the causal pathway from project inputs to strengthened local institutions, and improved water
+and agricultural management. As a result, the expected higher beneficiary outcomes were only partially
+realized.
+Outputs/Intermediate Results
+ 40,200 ha were provided with improved irrigation or drainage services which was below the original
+target of 90,000 ha (target not achieved).
+ The satisfaction rate related to WUAs performance increased from a baseline of 17% to 52.60% which
+was below the original target of 70% (target not achieved).
+ 67% of project beneficiaries (of which 50% women) were satisfied with the quality of services provided
+by the project which was below the original end target of 80% (target not achieved).
+Outcome
+ Enhanced agricultural productivity was primarily measured through increased crop productivity for
+paddy, red gram, groundnut and chili crops at farm level in metric ton per hectare:
+o Paddy rice yield increased from a baseline of 5 metric ton per hectare to 5.51 metric ton per
+hectare slightly exceeding the original target of 5.5 metric ton per hectare.
+o Groundnut yield increased from a baseline of 1.14 metric ton per hectare to 1.63 metric ton per
+hectare which exceeded the original target of 1.43 metric ton per hectare.
+o Chilli yield increased from a baseline of 2.37 metric ton per hectare to 2.50 metric ton per
+hectare which was below the original target of 2.96 metric ton per hectare.
+ 74,589 farmers including 25,900 women were reached with agricultural assets or services which was
+well below the original target of 200,000 and the women target of 50,000.
+ Improved irrigation efficiency was measured through Water Productivity Increase (Kg/m3) for paddy
+rice, red gram, groundnut and chili:
+o Paddy rice (surface water) productivity increased from a baseline of 0.33 kg/m3 to 0.42 kg/m3
+fully achieving the unrevised original target.
+o Paddy rice (surface + ground water) productivity increased from a baseline of 0.37 kg/m3
+to 0.42 kg/m3 which was below the original end target of 0.50 kg/m3.
+Independent Evaluation Group (IEG) Implementation Completion Report (ICR) Review
+APIIATP (P160463)
+Page 7 of 24
+o Groundnut (surface + groundwater) productivity increased from a baseline of 0.28 kg/m3
+to 0.42 kg/m3 which exceeded the original end target of 0.35 kg/m3.
+o Chilli surface + groundwater) productivity increased from a baseline of 0.30 kg/m3 to 0.40
+kg/m3 which exceeded the original end target of 0.38 kg/m3.
+Summary of Efficacy Assessment.
+ Enhanced productivity was achieved through the rehabilitation and modernization of minor irrigation
+tank systems, improved water-use efficiency, and increased water productivity through participatory
+groundwater management (PGM) and efficient irrigation practices. Enhanced productivity was
+primarily measured through crop yields as noted above.
+ At closing, paddy yield reached 5.51 MT/ha, slightly above the target of 5.50 MT/ha; groundnut yield
+reached 1.63 MT/ha, above the target of 1.43 MT/ha; and chili yield reached 2.50 MT/ha, above
+baseline but below the original target of 2.96 MT/ha. The project also reached a significantly lower
+number of farmers with agricultural assets or services.
+ While the project achieved productivity gains in completed intervention areas, performance was
+uneven across crops and achieved on a much smaller scale than originally planned. Therefore, the
+efficacy of the project in achieving this objective is rated Modest.
+Rating
+Modest
+OBJECTIVE 1 REVISION 1
+Revised Objective
+To enhance agricultural productivity of smallholder farmers in selected districts of Andhra Pradesh.
+Revised Rationale
+Theory of Change (ToC). While the objective was not changed, the cancellation of several activities affected
+the project’s ToC by weakening the institutional, technical, and market-support functions needed to translate
+infrastructure and other outputs into sustained service delivery and productivity gains. Specifically, the loss of
+training and institutional support reduced the capacity and accountability of WUAs and MCs, while the
+cancellation of technical and market-oriented investments limited adoption of improved practices, value
+addition, and market access. Consequently, the causal pathway from project inputs to strengthened local
+institutions, improved water and agricultural management, and higher beneficiary outcomes was only partially
+realized. Also, the target for the PDO outcome indicator #1 (farmers reached with agricultural assets or
+services) was reduced from an original target of 200,000 to 50,000 (75% reduction) at the first restructuring
+then increased to 55,000 with the second restructuring. Lastly, the target for female farmers reached with
+agricultural assets or services was reduced from an original target of 50,000 to 18,350 (63% reduction) at the
+first restructuring then increased to 20,000 with the second restructuring.
+Outputs/Intermediate Results
+ 40,200 ha were provided with improved irrigation or drainage services which substantially
+achieved the revised but significantly reduced target of 42,000 ha (target substantially achieved).
+Independent Evaluation Group (IEG) Implementation Completion Report (ICR) Review
+APIIATP (P160463)
+Page 8 of 24
+ The satisfaction rate related to WUAs performance increased from a baseline of 17% to 52.60% which
+substantially achieved the reduced target of 55% (target substantially achieved).
+ 67% of project beneficiaries (of which 50% women) were satisfied with the quality of services provided
+by the project which was below the unchanged original end target of 80% (target not achieved).
+Outcome
+ Enhanced agricultural productivity was primarily measured through increased crop productivity for
+paddy, red gram, groundnut and chili crops at farm level in metric ton per hectare:
+o Paddy rice yield increased from a baseline of 5 metric ton per hectare to 5.51 metric ton per
+hectare slightly exceeding the unrevised original target of 5.5 metric ton per hectare.
+o Groundnut yield increased from a baseline of 1.14 metric ton per hectare to 1.63 metric ton per
+hectare which exceeded the unrevised original target of 1.43 metric ton per hectare.
+o Chili yield increased from a baseline of 2.37 metric ton per hectare to 2.50 metric ton per
+hectare which was below the unrevised original target of 2.96 metric ton per hectare.
+ 74,589 farmers including 25,900 women were reached with agricultural assets or services which
+exceeded the first revised target of 50,000 and the second revised target of 55,000. Also the women
+target exceeded the first revised target of 18,350 and the second revised target of 20,000.
+ Improved irrigation efficiency was measured through Water Productivity Increase (Kg/m3) for paddy
+rice, red gram, groundnut and chili:
+o Paddy rice (surface water) productivity increased from a baseline of 0.33 kg/m3 to 0.42 kg/m3
+fully achieving the unrevised original target.
+o Paddy rice (surface + ground water) productivity increased from a baseline of 0.37 kg/m3
+to 0.42 kg/m3 which was below the unrevised original end target of 0.50 kg/m3.
+o Groundnut (surface + groundwater) productivity increased from a baseline of 0.28 kg/m3
+to 0.42 kg/m3 which exceeded the unrevised original end target of 0.35 kg/m3.
+o Chili surface + groundwater) productivity increased from a baseline of 0.30 kg/m3 to 0.40
+kg/m3 which exceeded the unrevised original end target of 0.38 kg/m3.
+Summary of Efficacy Assessment. Enhanced productivity was achieved through the rehabilitation and
+modernization of minor irrigation tank systems, improved water-use efficiency, and increased water
+productivity through participatory groundwater management (PGM) and efficient irrigation practices. The
+project achieved productivity gains in completed intervention areas, but performance was uneven across
+crops. Enhanced productivity was primarily measured through crop yields as noted above. At closing, paddy
+yield reached 5.51 MT/ha, slightly above the target of 5.50 MT/ha; groundnut yield reached 1.63 MT/ha,
+above the target of 1.43 MT/ha; and chili yield reached 2.50 MT/ha, above baseline but below the original
+target of 2.96 MT/ha. The project also exceeded its revised target for number of farmers (including women)
+with agricultural assets or services.
+Therefore, the efficacy of the project in achieving this objective is rated Substantial with moderate
+shortcomings.
+Revised Rating
+Substantial
+Independent Evaluation Group (IEG) Implementation Completion Report (ICR) Review
+APIIATP (P160463)
+Page 9 of 24
+OBJECTIVE 2
+Objective
+To enhance profitability of smallholder farmers in selected districts of Andhra Pradesh.
+Rationale
+Theory of Change (ToC). The PAD included a results chain but did not present a well-defined ToC. It is
+worth noting that the achievement of Objective 1 would positively contribute to the achievement of this
+objective. The ICR (Figure 1) presented a detailed ToC. To achieve the outcome of enhancing profitability of
+smallholder farmers, the project supported post-harvest management and market and agribusiness promotion
+through strengthening farmer producer organizations (FPOs), establishing and upgrading post-harvest
+facilities such as low energy cool chambers, and facilitate aggregation, quality improvements; and market
+linkages.
+The successful implementation of the above-mentioned activities was expected to result in the
+following outputs: number of FPOs supported with business plans and operational assistance, number of
+storage structures; low-energy cool chambers; and related post-harvest assets established, and market
+access arrangements facilitated between buyers and aggregators.
+The above-mentioned outputs were expected to result in the following intermediate outcomes: product quality
+improved and post-harvest losses reduced, improved farmer aggregation, improved market access and price
+realization through better FPO performance. These intermediate outcomes were expected to contribute
+to enhancing profitability of smallholder farmers.
+The achievement of this objective was underpinned by the following critical assumptions: 1. Timely budget
+release and counterpart funding, 2. Adequate rainfall and ground water availability, 3. Continued extension
+services and advisory support for farmers and FPOs, and 4. Continued favorable market conditions to
+translate production gains into higher incomes. It’s worth noting that assumption 1 did not materialize and this
+undermined the project implementation.
+Overall, the ToC reflected relevant activities that were directly connected to the stated outputs, intermediate
+outcomes, outcome in plausible causal chains, and the critical assumptions were logical and realistic.
+Outputs/Intermediate Results
+ WUAs and FPOs had 29.19% women representation substantially achieving the original end target of
+30%.
+ 2,246 farmers had access to infrastructural facilities which was significantly below the original target of
+6,000 and the revised target* of 3,000.
+ 1,825 farmers had access to low energy cool chambers which was significantly below the original
+target of 5,000 and the revised target*of 2,000.
+ 25 FPO activities were financed through business plans which was significantly below the original
+target of 100 but fully achieved the revised target *of 25.
+*These targets were revised down as part of the first restructuring.
+ Notable outputs not directly captured by the RF:
+Independent Evaluation Group (IEG) Implementation Completion Report (ICR) Review
+APIIATP (P160463)
+Page 10 of 24
+o The project promoted improved production practices through 74 cluster demonstrations
+covering 1,480 ha and 60 Farmer Field Schools covering about 600 ha (ICR, para 27).
+o The project supported diversification into higher-value production systems, including
+horticulture expansion of over 1,130 ha, which enabled approximately 942 participating
+farmers to shift toward crops with higher expected returns (ICR, para 28).
+o The project established and supported 43 FPOs, covering 49 villages and 3,907 members, and
+financed investments in aggregation, storage, transport, and cold chain pilots. This contributed
+to strengthening market access, reducing post-harvest losses and distress sales, and
+contributed further to improved farm profitability (ICR, para 28). However, these claims were
+not supported by actual quantitative data.
+Outcome
+ This outcome was assessed through PDO Outcome Indicator 3, which measured the change in real,
+inflation-adjusted annual farm household income, expressed in INR per household. By project
+completion, real annual farm household income increased from INR 15,722 at baseline to INR 33,893
+at project completion, substantially exceeding the original target of INR19,653 and the revised target
+of INR 28,000.
+Summary of Efficacy Assessment. The project exceeded its original and revised outcome target on
+profitability gains as noted above. This was achieved through the promotion of improved production practice,
+diversification into higher-value production systems, including horticulture. In addition, the project contributed
+to strengthening market access, reducing post-harvest losses and distress sales. All these activities
+combined contributed to enhancing farm profitability.
+Therefore, the efficacy of the project in achieving this objective is rated Substantial.
+Rating
+Substantial
+OBJECTIVE 2 REVISION 1
+Revised Objective
+To enhance profitability of smallholder farmers in selected districts of Andhra Pradesh
+Revised Rationale
+While the Objective was not revised, the target for the outcome indicator was revised upwards and the final
+achievement exceeded both the original and revised targets. Also, three IRI targets were revised down to
+reflect the reduction in the project scope.
+Revised Rating
+Substantial
+Independent Evaluation Group (IEG) Implementation Completion Report (ICR) Review
+APIIATP (P160463)
+Page 11 of 24
+OBJECTIVE 3
+Objective
+To enhance climate resilience of smallholder farmers in selected districts of Andhra Pradesh.
+Rationale
+Theory of Change (ToC). The PAD included a results chain but did not present a well-defined ToC. The ICR
+(Figure 1) presented a detailed ToC. To achieve the outcome of enhancing climate resilience of smallholder
+farmers, the project supported extension and advisory services that aimed to deliver climate-smart agricultural
+practices, promoted water-efficient agronomy through improved crop-water matching and crop diversification
+toward higher-value products, and supported climate-smart aquaculture and fisheries co-management in
+selected tanks.
+The successful implementation of the above-mentioned activities was expected to result in the
+following outputs: number of farmers reached through extension and advisory services; demonstrations,
+farmer field schools and trained on CSA practices, and number of climate-smart agriculture and aquaculture
+practices disseminated.
+The above-mentioned outputs were expected to result in the following intermediate outcomes: increased
+adoption of climate-smart agriculture and aquaculture practices, and more appropriate crop choices with
+greater diversification toward higher-value products. These intermediate outcomes would directly contribute
+to enhancing climate resilience of smallholder farmers. The adoption of improved agricultural practices,
+including climate-smart technologies and crop diversification were expected to lead to higher and more stable
+yields.
+The achievement of this objective was underpinned by the following critical assumptions: 1. Timely budget
+release and counterpart funding, 2. Adequate rainfall and ground water availability, 3. Continued extension
+services and advisory support for farmers and FPOs, and 4. Continued favorable market conditions to
+translate production gains into higher incomes. It’s worth noting that assumption 1 did not materialize and this
+undermined the project implementation.
+Overall, the ToC reflected relevant activities that were directly connected to the stated outputs, intermediate
+outcomes, outcomes in plausible causal chains, and the critical assumptions were logical and realistic.
+Outputs/Intermediate Results
+ The paddy area in the tank command increased from a baseline of 44,200 hectares (Ha) to 76,845 Ha
+exceeding the original target of 75,908 ha and the revised target of 33,500 ha.
+ The red gram area in the tank command increased from a baseline of 2,052 Ha to 5,494 Ha
+substantially achieving the original target of 5,552 ha and exceeding the revised target of 3,100 ha.
+ The ground nut area in the tank command decreased from a baseline of 3,166 Ha to 1,031 Ha which
+was significantly below the original target of 8,482 ha and the revised target of 4,500 ha.
+ The chili area in the tank command increased from a baseline of 627 Ha to 9,214 Ha exceeding the
+original target of 4,777 ha and the revised target of 2,700 ha.
+ Fishery area increased from a baseline of 33 Ha to 38 Ha which substantially achieved the end target
+of 41 Ha.
+Independent Evaluation Group (IEG) Implementation Completion Report (ICR) Review
+APIIATP (P160463)
+Page 12 of 24
+ Fish productivity in short seasonal tanks remained the same as baseline at 0.36 Tones/year and fell
+short of achieving the original end target of 0.53 Tones/year.
+Outcomes
+ Climate resilience was measured mainly through the proxy indicator of water productivity
+increase (Kg/m3) for paddy rice, red gram, groundnut and chili:
+o Paddy rice (surface water) productivity increased from a baseline of 0.33 kg/m3 to 0.42 kg/m3
+fully achieving the original target.
+o Paddy rice (surface + ground water) productivity increased from a baseline of 0.37 kg/m3
+to 0.42 kg/m3 which was below the original end target of 0.50 kg/m3.
+o Groundnut (surface + groundwater) productivity increased from a baseline of 0.28 kg/m3
+to 0.42 kg/m3 which exceeded the original end target of 0.35 kg/m3.
+o Chili (surface + groundwater) productivity increased from a baseline of 0.30 kg/m3 to 0.40
+kg/m3 which exceeded the original end target of 0.38 kg/m3.
+Summary of Efficacy Assessment. The above-mentioned results showed improved water productivity
+across all four measured crops and water-use combinations. These results pointed to the success of the
+project in promoting climate-smart agricultural practices which in combination with supporting tank
+rehabilitation and improving crop-water budgeting, and participatory water management, contributed
+to improving the reliability and efficiency of water use under climate stress. These improvements in water
+productivity provide relevant evidence of enhanced adaptive capacity in completed areas. However, the
+implementation of flow measurement and water management tools was uneven which "limits the strength of
+the evidence (ICR, para 29)." Lastly, the project did not achieve its planned target on fish productivity in short
+seasonal tanks.
+Therefore, the efficacy of the project in achieving this objective is rated Substantial with moderate
+shortcomings.
+Rating
+Substantial
+OBJECTIVE 3 REVISION 1
+Revised Objective
+To enhance climate resilience of smallholder farmers in selected districts of Andhra Pradesh.
+Revised Rationale
+The Objective was not revised and the targets for the outcome indicator were not changed. However, four IRI
+targets were revised down to reflect the reduction in the project scope.
+Revised Rating
+Substantial
+Independent Evaluation Group (IEG) Implementation Completion Report (ICR) Review
+APIIATP (P160463)
+Page 13 of 24
+OVERALL EFF TBL
+OBJ_TBL
+OVERALL EFFICACY
+Rationale
+Overall Efficacy is rated Modest. The project scale was significantly reduced from 1000 tanks to 400 with only
+147 that were ultimately completed. While the project achieved productivity gains in completed intervention
+areas, performance was uneven across crops and achieved on a much smaller scale than originally
+envisaged. The project also failed to meet its original target for reached with agricultural assets or services.
+On the positive side, the project exceeded its original and revised targets on profitability gains, and
+succeeded in promoting climate-smart agricultural practices as evidenced by improvements in water
+productivity. Despite the positive results under Objective 2 and Objective 3, these were achieved under a
+significantly reduced project scale.
+Overall Efficacy Rating Primary Reason
+Modest Low achievement
+OBJR1_TBL
+OVERALL EFFICACY REVISION 1
+Overall Efficacy Revision 1 Rationale
+Overall Efficacy is rated Substantial with moderate shortcomings under the considerably reduced project
+scale and revised targets for Objective 1. The project achieved productivity gains in completed intervention
+areas. However, performance was uneven across crops and achieved on a much smaller scale than originally
+envisaged. The project exceeded its revised target for farmers reached with agricultural assets or services.
+The project also exceeded its original and revised target on profitability gains and succeeded in promoting
+climate-smart agricultural practices as evidenced by improvements in water productivity. Despite
+shortcomings, the evidence indicates that the intended outcomes were broadly achieved within
+the significantly reduced project scope.
+Overall Efficacy Revision 1 Rating
+Substantial
+5. Efficiency
+Economic and Financial Analysis (EFA)
+Ex-ante
+ The project was estimated to have an economic rate of return (ERR) of 19.5% and economic NPV
+of US$82.4 million. The financial rate of return was estimated at 16.9% with a financial net present value
+(NPV) of US$65.7 million.
+Independent Evaluation Group (IEG) Implementation Completion Report (ICR) Review
+APIIATP (P160463)
+Page 14 of 24
+ Project benefits were quantified based on crop production models of representative farms in 12 of the 13
+AP districts. The returns were estimated for a 25-year period and based on 2017 constant prices and a
+discount rate of 12%. Of the 25 years, 6 were allocated to the project period.
+ Cost-benefit analysis estimated the effects of project investments in modernizing SSCBI systems, WUA
+strengthening and capacity building, promoting adaptive and sustainable practices in both agriculture
+and fisheries, and promoting climate-friendly markets and agribusinesses.
+ Sensitivity analyses showed that an unexpected increase of 30% in total project costs reduced the ERR
+to 13.5%, and an unexpected reduction of incremental benefits by 30% derived from irrigation area
+expansion, crop intensification and diversification, fisheries, and GHG reduction lowered the ERR to
+11.7%. While the project benefits were more sensitive to delay in benefits, the ERR stayed above 11%
+even with a three-year delay.
+ Overall, the PAD reflected a comprehensive EFA that justified the project investments at
+appraisal. However, the sensitivity analyses showed that the project risks having a lower rate of return
+than the cost of capital, and a negative NPV.
+Ex-post
+ The overall Economic Internal Rate of Return (EIRR) was estimated at 9.7%. The analysis estimated a
+BCR of 5.1 and an ENPV of US$0.62 million, based on discounted benefits of US$0.77 million and
+discounted costs of US$0.15 million. Selected beneficiary-level investments remained financially viable,
+with the Financial Internal Rate of Return (FIRR) estimated between 17% and 18%.
+ The ex-post EIRR was not directly comparable to the one estimated at appraisal because the PAD
+methodology applied a different appraisal framework, including a longer analysis period and different
+discounting assumptions. The ex-post analysis followed the final impact assessment methodology, using
+a 20-year period and discounting benefits and costs at 10% per annum to estimate the Economic Net
+Present Value (ENPV) and Benefit Cost Ratio (BCR). These results reflected the returns within the
+reduced implementation footprint.
+ The main monetized benefit streams included agricultural production gains, crop diversification,
+fisheries/aquaculture, livestock, and milk-related benefits, and selected value-added or agribusiness
+benefits.
+ The EIRR was below the discount rate and substantially below appraisal expectations, reflecting the
+substantial reduction in scope,
+implementation delays, and cancellation of most planned financing. The project was originally designed
+to support 1,000 tanks, later reduced to 400 tanks, of which approximately 147 tanks/schemes were
+completed.
+Implementation/Administrative Efficiency. The project experienced fiduciary challenges including a
+prolonged financing bottleneck after the initial advance, counterpart-funding constraints, institutional
+weaknesses, and limited recording of eligible expenditures. This prevented further disbursements until the
+advance could be liquidated. These constraints negatively impacted the project implementation and reduced
+the effective implementation period. Consequently, this contributed to the cancellation of about 85% of the
+original loan, disrupted third-party M&E continuity, and significantly reduced the project scope. It is also worth
+noting that implementation was negatively impacted by external factors including COVID-19 and extreme
+weather events (ICR, para 51). Overall, the project implementation/administrative efficiency was modest.
+Summary of Efficiency Analysis. Efficiency was rated Modest. This rating reflected an EIRR that was
+significantly below appraisal expectations and the discount rate at completion, a reduced project
+Independent Evaluation Group (IEG) Implementation Completion Report (ICR) Review
+APIIATP (P160463)
+Page 15 of 24
+scope, administrative/implementation inefficiencies, and limitations in the evidence base due to M&E
+weaknesses. The project team explained that M&E weaknesses "relate more specifically to the ability to assess
+efficiency, particularly the availability of sufficiently robust data to quantify benefits and compare them with
+project costs."
+Efficiency Rating
+Modest
+a. If available, enter the Economic Rate of Return (ERR) and/or Financial Rate of Return (FRR) at appraisal
+and the re-estimated value at evaluation:
+Rate Available? Point value (%) *Coverage/Scope (%)
+Appraisal  19.50
+0
+ Not Applicable
+ICR Estimate  9.70
+0
+ Not Applicable
+* Refers to percent of total project cost for which ERR/FRR was calculated.
+6. Outcome
+Pre-Restructuring
+Relevance of Objectives was rated Modest. Overall Efficacy was rated Modest. The project scale was
+significantly reduced from 1000 tanks to 400 with only 147 ultimately completed. While the project achieved
+productivity gains in completed intervention areas, performance was uneven across crops and achieved on a
+much smaller scale than originally envisaged. The project also failed to meet its original outcome target for
+farmers reached with agricultural assets or services. On the positive side, the project exceeded its original target
+on profitability gains and succeeded in promoting climate-smart agricultural practices as evidenced
+by improvements in water productivity. Despite the positive results under Objective 2 and Objective 3, these
+were achieved under a significantly reduced project scale. Efficiency was rated Modest. This rating reflected an
+EIRR that was below the discount rate at completion combined with administrative/implementation
+inefficiencies.
+Based on the assigned ratings for the three outcome criteria (i.e. relevance of objectives, efficacy and
+efficiency), the outcome of the project is rated Unsatisfactory.
+Post Restructuring
+Relevance of Objectives was rated Modest. Overall Efficacy was rated Substantial with moderate shortcomings
+under the much-reduced project scale and revised targets for Objective 1. The project achieved productivity
+gains in completed intervention areas. However, performance was uneven across crops and achieved on a
+much smaller scale than originally envisaged. The project also exceeded its revised target for farmers reached
+with agricultural assets or services. The project also exceeded its revised target on profitability gains and
+Independent Evaluation Group (IEG) Implementation Completion Report (ICR) Review
+APIIATP (P160463)
+Page 16 of 24
+succeeded in promoting climate-smart agricultural practices as evidenced by improvements in water
+productivity. Efficiency was rated Modest. This rating reflected an EIRR that was below the discount rate at
+completion combined with administrative/implementation inefficiencies.
+Based on the assigned ratings for the three outcome criteria (i.e. relevance of objectives, efficacy and
+efficiency), the outcome of the project is rated Moderately Unsatisfactory.
+Split Rating
+Pre-Restructuring Post Restructuring
+Relevance of Objective Modest
+Overall Efficacy Modest Substantial
+Efficiency Modest
+Outcome Rating Unsatisfactory Moderately Unsatisfactory
+Numerical value of outcome
+rating
+2 3
+Disbursement (US$, million) 26.49 0.00
+Share of disbursement (%) 100* 0.00
+Weighted value of the outcome
+rating
+2 0.00
+Final Outcome rating Unsatisfactory
+* All disbursements occurred before the first restructuring and no additional disbursements were made
+afterwards. Therefore, the rating against the original targets carries 100% of the disbursement weight, while the
+post-restructuring rating carries no disbursement weight.
+Based on the split rating methodology outlined above, the final outcome rating is Unsatisfactory.
+a. Outcome Rating
+Unsatisfactory
+7. Risk to Development Outcome
+The following risks could potentially impact the Development Outcome:
+1. Financial risk. This relates to the financial sustainability of the WUAs, and ensuring continued progress in
+fish production. The sustainability of WUA is at risk because of low water tax collection and limited
+reinvestment. WUAs cover 74% of project tanks, while non-WUA tanks show lower participation and
+awareness. While progress in fish production development was significant, wider coverage and sustainability
+will require additional resources. Without such support, current progress may not be sustained. Private
+sector engagement could also help create jobs and promote branding, packaging, and digital marketing for
+high-value crops such as mango and cashew. It could also support value chain integration, scale up of
+agribusiness models, geographic indicator tagging and export opportunities.
+Independent Evaluation Group (IEG) Implementation Completion Report (ICR) Review
+APIIATP (P160463)
+Page 17 of 24
+2. Technical risk. This relates to ensuring continued provision of capacity building efforts for WUAs to
+perform participatory irrigation management, FPOs for governance and business performance, fishery
+cooperatives for aquaculture, and farmers for climate resilient practices through training and
+demonstrations. However, sustained capacity building and handholding were insufficient at critical stages.
+WUA involvement in component execution and post-handover maintenance was insufficient, weakening
+ownership and sustainability delays that stemmed from weak payment mechanisms and limited contractor
+engagement. Greater continuity through refresher training, repeated demonstrations, and learning exposure
+visits could have strengthened these efforts and may still be leveraged by implementing agencies for broader
+impact.
+3. Project-specific risk. This relates to specific implementation delays. On-Farm Development (OFD) works,
+and water-saving technologies are critical for irrigation efficiency. However, scale up was uneven, and flow-
+measurement devices were not fully installed, limiting effective water management.
+4. Stakeholders risk. This relates to the need for continued support to FPOs to sustain gains. The project
+interventions enhanced water-use efficiency, collective crop water budgeting, conjunctive water use
+planning, crop productivity, and income diversification. This contributed to a more resilient farming
+ecosystem. Farmers are increasingly adopting climate-smart practices, supported by institutional
+mechanisms such as WUAs and FPOs. To sustain and scale these gains, continued handholding, market
+linkages, and credit access for FPOs will be essential.
+5. Environmental risk. This relates to the impact of climate related events on the sustainability of project
+investments. The project experience shows that the absence of robust contingency planning constrained
+implementation during monsoon-related disruptions. Severe climate events such as seasonal monsoons
+could potentially damage the project infrastructure investments and reverse the gains achieved under the
+project.
+8. Assessment of Bank Performance
+a. Quality-at-Entry
+The project design reflected a relevant PDO that was in line with the Bank strategy and state priorities at
+appraisal. The Bank used Investment Project Financing (IPF) as the lending instrument for the project.
+However, by project completion the disbursement rate reached 15.3%, which raises concerns about the
+suitability of an IPF for this operation. In a further communication, the project team noted that "the project
+could potentially have benefited from incorporating a more explicit results-based financing element within
+the IPF, or from a hybrid IPF–PforR structure for selected activities."
+The project design reflected relevant activities that were adequately sequenced and reflected a sound
+logic with clear connection to the PDO. The design also reflected defined institutional
+arrangements involving WUAs, CIGs, FPOs, and relevant line departments. However, the design proved
+to be ambitious in how it combined a mix of civil works and institutional reforms. The social and gender
+aspects were adequate as gender considerations were mainstreamed throughout project implementation.
+Also, environmental aspects were thoroughly assessed during the preparation with adequate systems
+consistent with the World Bank’s policies put in place. However, fiduciary aspects could have benefited
+Independent Evaluation Group (IEG) Implementation Completion Report (ICR) Review
+APIIATP (P160463)
+Page 18 of 24
+from more attention as the project experienced chronic fiduciary challenges that impacted its
+implementation.
+The implementation arrangements for the project were fully integrated with the structures of participating
+state, district, and SSCBI line departments and agencies. Four such entities would undertake
+interventions and activities, an arrangement that reflected institutional complexity and the need for
+coordination across departments and administrative tiers. While several risks were identified at appraisal
+with relevant mitigation measures recommended, the severe challenges (major floods and COVID-
+19) that the project experienced during implementation were unforeseen.
+The overall risk was assessed as Moderate at appraisal. This Review questions this rating given that
+several risks proved more challenging than initially anticipated. This includes risks related to procurement
+performance, fiduciary controls, political economy factors affecting WUA continuity, staffing stability, the
+pace of administrative approvals, and stakeholder engagement. Lastly, the PMU had the overall
+responsibility of M&E activities with a third-party M&E agency hired to oversee climate change as related
+to water and agriculture. The M&E design reflected the decentralized project structure and included a well
+designed Results Framework with clear indicators to measure outputs and outcomes reflected in the
+ToC.
+Summary of Quality at Entry (QAE) Assessment. While the PDO was aligned with state's priorities,
+the low disbursement rate questions the adequacy of the lending instrument. The project design
+was ambitious in its mix of civil works and institutional reforms. The design reflected adequate social,
+gender and environmental aspects. However, fiduciary aspects could have benefited from more attention
+as the project experienced chronic fiduciary challenges that negatively impacted implementation.
+Implementation arrangements reflected institutional complexity and the need for coordination across
+departments and administrative tiers. Risk assessment at appraisal underestimated several risks as
+noted above. Lastly, M&E arrangements were adequate, and the M&E system reflected a well-designed
+RF.
+Therefore, QAE is rated Moderately Unsatisfactory due to significant shortcomings pertaining to fiduciary
+aspects, risk assessment and to a lesser extent design complexity and implementation arrangements.
+Quality-at-Entry Rating
+Moderately Unsatisfactory
+b.Quality of supervision
+The project experienced challenging conditions that negatively impacted implementation. Some of which
+were beyond the project control such as COVID-19 restrictions, extreme weather events, local political
+economy dynamics and periodic changes in government priorities following elections (ICR, paras 51 and
+52). Implementation was also negatively impacted by delays in the release of counterpart funding. The
+Bank team conducted 15 implementation support missions over the implementation duration. Despite
+extensive efforts by the Bank team to support implementation, budget constraints affected payments to
+contractors and hindered implementation and disbursement progress (ICR, para 66). The Bank facilitated
+two restructurings to align project scope and financing with the implementation realities. However, the
+restructuring was relatively late because "in the implementation cycle because implementation constraints
+Independent Evaluation Group (IEG) Implementation Completion Report (ICR) Review
+APIIATP (P160463)
+Page 19 of 24
+evolved over time. COVID-19 initially disrupted implementation, followed by increasingly binding state-level
+fiscal constraints (project team)."
+Summary of Quality of Supervision Assessment. While the project team worked to advance
+implementation activities, the project scope was significantly reduced. The team could have supported
+restructuring the project at an earlier stage of implementation. The project team emphasized that "earlier
+action could have allowed the project scope, financing plan, and targets to be adjusted sooner and reduced
+the accumulation of undisbursed funds." That said, anticipating the shift in the Government's priorities and
+consequent reduction in counterpart funding was not possible. The team's effort to identify viable
+alternative funding sources to cover funding shortfalls proved difficult given GoAP’s fiscal constraints (ICR,
+para 66).
+Overall, the Quality of Supervision is rated Moderately Satisfactory.
+Based on the assigned ratings for QAE and Bank Supervision, the overall Bank Performance is rated
+Moderately Unsatisfactory.
+Quality of Supervision Rating
+Moderately Satisfactory
+Overall Bank Performance Rating
+Moderately Unsatisfactory
+9. M&E Design, Implementation, & Utilization
+a. M&E Design
+M&E design featured an adaptive system that combined field reporting with a GIS-enabled MIS to track
+physical progress and project expenditures. This was expected to provide real-time visibility across districts
+and components. This arrangement was to be complemented by third-party verification to provide the
+SPMU with timely and independent information on field performance and inform course corrections and
+resource prioritization.
+The Results Framework (RF) included four PDO outcome indicators that were well defined and with clear
+connection to the PDO. The RF also included 11 intermediate results indicators (IRIs) to track the progress
+of the project activities and assess the progress towards achieving the PDO. The RF could have benefited
+from the inclusion of specific indicator(s) to directly measure the reduction in post-harvests losses after the
+project investments. Also, the improvement in the capacity of WUAs was not captured.
+Overall, the project reflected an adequate results-based M&E system that included clear indicators to
+measure most outputs and outcomes reflected in the ToC.
+Independent Evaluation Group (IEG) Implementation Completion Report (ICR) Review
+APIIATP (P160463)
+Page 20 of 24
+b. M&E Implementation
+The M&E system relied on baseline survey and the Mid-Term Review (MTR) to assess the effectiveness
+of the project investments. The project engaged an external third party to support project-wide M&E. The
+MTR provided updates on the project performance and informed management to apply necessary
+adjustments. However, conducting the MTR four years and four months after effectiveness might have
+limited its use to identify implementation bottlenecks.
+The M&E system provided six-monthly progress updates that informed state authorities and Bank teams
+on implementation status, emerging bottlenecks, and progress towards results (ICR, para 55). However,
+there were moderate shortcomings related to delays in renewing the third-party M&E contract,
+interruptions in data collection and verification, and resulting gaps in Results Framework reporting and
+data quality issues (ICR, para 57). In a further communication, the project team explained that M&E data
+has three main weaknesses, first, "limited integration and coordination between the third-party M&E
+agency and the Project Management Unit (PMU) constrained effective oversight and quality assurance,"
+second, "the coverage of the data collection was relatively limited: information was collected from 58
+tanks across eight project districts and a sample of 870 households," and third, "the absence of fully
+comparable baseline and endline data for some key outcomes, differences in measurement approaches,
+and limited evidence on sample representativeness constrained the ability to confidently attribute
+observed changes in outcomes such as water productivity and household income to the project."
+Overall, M&E implementation suffered weaknesses, leading to significant limitations in the evidence
+base.
+c. M&E Utilization
+M&E data was used for implementation monitoring, management decision-making, and informed
+restructurings. The available M&E evidence also informed the ICR, including assessment of selected
+intermediate results and gender-disaggregated indicators.
+Summary of M&E Quality Assessment. M&E design relied on a results-based M&E system that
+included clear indicators to measure most outputs and outcomes reflected in the ToC. M&E
+implementation experienced moderate shortcomings pertaining to delays in renewing the third-party
+M&E contract, interruptions in data collection and verification, and resulting gaps in Results Framework
+reporting, and data quality. M&E utilization was evident as data was used to monitor implementation,
+inform management decision-making and project restructuring.
+Overall, M&E Quality is rated Substantial with moderate shortcomings pertaining to implementation
+challenges.
+M&E Quality Rating
+Substantial
+10. Other Issues
+Independent Evaluation Group (IEG) Implementation Completion Report (ICR) Review
+APIIATP (P160463)
+Page 21 of 24
+a. Safeguards
+ Environmental Category and Safeguard policies. The project was classified as environmental
+Category B as it was not expected to have any significant and irreversible negative environmental
+impacts. Consequently, environmental safeguard policies on Environmental Assessment (OP 4.01),
+Physical Cultural Resources (OP4.11), Pest Management (OP 4.09), and Safety of Dams (OP4.37)
+were triggered. Also, social safeguard policy on Indigenous Peoples (OP 4.10) was triggered as
+some project areas had significant tribal population. An Environment Management Framework
+(EMF) and a Social Management Plan (SMP), a Pest Management Plan were prepared in
+accordance with the WBG guidelines. All environmental and social safeguard documents were
+disclosed in country on March 28, and on the World Bank’s external website on April 4, 2018.
+ Compliance with the WBG's Safeguard Policies. The ICR (para 58) reported that "no major
+environmental incidents occurred. Compliance with triggered safeguard policies was generally
+achieved, although a field-level gap under OP 4.09 was identified, involving some farmer use of
+restricted Class II pesticides outside project allowances." Minor gaps related to OP 4.09 were
+addressed through corrective actions and farmer awareness measures (ICR, para 59). A Tribal
+Peoples Planning Framework was prepared and implemented through SOs, NGOs and relevant
+government departments.
+b. Fiduciary Compliance
+ Financial Management (FM). FM was handled through the State treasury, for budget allocations,
+fund releases, and payments. However, the GoAP allocations to the project were frequently
+inadequate, causing activity slowdowns and delays in payments to contractors (ICR, para 63).
+Despite an advance payment of US$28.43 million to Government under the loan agreement at
+project commencement, the funds received from the Bank were not transferred in a timely manner
+to the project implementing entities. This contributed to low expenditure performance and low
+disbursement. The situation was exacerbated further when the Controller of Aid Accounts and Audit
+in the Government of India applied a procedure under which no further disbursements could be
+released until 80% of the initial advance was liquidated or utilized through Interim Unaudited
+Financial Report (IUFR) based reporting. Further, AG audit reports were often delayed.
+This triggered repeated disbursement suspensions in line with Bank policy when delays exceed
+four months. These suspensions were lifted once the audit reports were received. The IUFRs
+showed that US$26.49 million was used for eligible expenditures. However, no further
+disbursements took place after the initial advance. A report by the State's Auditor General identified
+audit issues and disallowances requiring recertification (ICR, para 64). This required implementing
+departments to clarify past audit observations and submit documentation to support the resolution
+of disallowances. As of the ICR date, several disallowances remained, including some from earlier
+years of implementation. In addition, AG audit reports were often delayed, triggering repeated
+disbursement suspensions in line with Bank policy when delays exceed four months. These
+suspensions were lifted once the audit reports were received. Overall, FM faced significant
+challenges, and some areas showed inadequate performance. FM performance was rated
+Moderately Satisfactory in the final ISR.
+ Procurement. The Water Resources Department (WRD), through its Project Management Unit
+(PMU), led implementation of procurement activities in close coordination with the Departments of
+Ground Water, Agriculture, Horticulture, and Fisheries. The project's procurement strategy
+Independent Evaluation Group (IEG) Implementation Completion Report (ICR) Review
+APIIATP (P160463)
+Page 22 of 24
+prioritized civil works for tank rehabilitation. While the Project complied with procurement
+requirements, state level fiscal delays hindered the progress of work (ICR, para 61). Procurement
+performance was rated Moderately Satisfactory in the final ISR.
+c. Unintended impacts (Positive or Negative)
+ The ICR (para 44) reported that "WUAs faced financial, regulatory, and administrative challenges.
+Although the project intended to strengthen WUAs for irrigation planning and management, GoAP
+policy excluded them from executive committees and working groups for much of the project cycle.
+Plans to provide office infrastructure were dropped because of delays in administrative approvals
+and the lack of suitable land. In addition, WUAs were expected to contribute 5% of project costs in
+cash or kind, which proved difficult in most cases given the nature of the work. Consequently, the
+project absorbed this contribution within the main contracts."
+d. Other
+ The ICR (para 45) reported that "the project also generated positive spillover effects in completed
+intervention areas. Tanks were treated either as independent systems or a part of broader
+hydrological cascades. Under the larger state program, GoAP decided to link the tanks with irrigation
+projects through canal systems to improve water availability in tank commands. This initiative
+benefited farmers by improving irrigation water availability in the command areas of the 147
+schemes completed under the project."
+ The ICR (para 47) noted that "the project helped improve farmers’ access to GoAP services by
+leveraging the decentralized governance
+system. GoAP established Gram Panchayat–level secretariats staffed with sector experts and
+officials, making it easier for local farmers and local communities to access services closer to their
+homes."
+11. Ratings
+Ratings ICR IEG
+Reason for
+Disagreements/Comment
+Outcome Unsatisfactory Unsatisfactory
+Bank Performance
+Moderately
+Satisfactory
+Moderately
+Unsatisfactory
+QAE had significant
+shortcomings.
+Quality of M&E Substantial Substantial
+Quality of ICR --- Substantial
+12. Lessons
+Independent Evaluation Group (IEG) Implementation Completion Report (ICR) Review
+APIIATP (P160463)
+Page 23 of 24
+The ICR presented three lessons which are emphasized below with some adaptation of language:
+1. Designing projects with timely fund allocation and flexible disbursement modalities can
+facilitate effective implementation. The project experienced showed that implementation was
+hampered by delayed payments to contractors caused by fiscal constraints, leading to work
+slowdowns, reputational risk, and multiple loan cancellations. This underscores the importance of
+predictable fund flows and timely payment mechanisms to sustain contractor engagement and
+implementation momentum. Also, stronger mechanisms and legal remedies are needed to ensure
+timely availability of counterpart funds, a problem that persisted throughout the lifetime of this
+project. Reliance on reimbursement as the primary disbursement modality could have been
+complemented by other modalities, such as direct payments, which may have helped mitigate
+payment delays and improve portfolio performance.
+2. Regular monitoring and prompt resolution of payment issues are critical elements to
+maintain contractor engagement and implementation momentum. The project experience
+showed that delayed invoice clearance and persistent payment bottlenecks undermined supervision
+quality and triggered contractor claims and complaints. Non- availability of funds resulted in
+cancellations of non-started or non-viable contracts and disrupted third-party M&E. Contractual
+issues were primarily due to payment delays triggered by non-availability of funds. Time-bound
+workflows for interim payment certificates, compliance with contractual payment terms, early
+warning systems, and clear escalation protocols, combined with close coordination among
+procurement, finance, and legal teams can help keep contracts on track and prevent avoidable
+delays, scope reductions, and reputational risks.
+3. The sustainability of outcomes for water management and irrigation projects depends on
+continued institutional support, adequate financing for O&M, and sustained beneficiary
+ownership. While the project investments improved water availability and agricultural productivity,
+maintaining these gains will depend on the capacity of local institutions, including WUAs, to operate
+and maintain infrastructure effectively and to respond to evolving water constraints and climate risks.
+In the absence of credible O&M arrangements, adequate technical support, and incentives for
+collective action, gains in productivity and water-use efficiency may erode over time. The timely
+integration of sustainability measures, including cost recovery mechanisms and climate-resilient
+management practices, will therefore be important to support the durability of outcomes beyond
+project closure.
+The following lesson is emphasized by IEG and was inspired by the team's response to an inquiry
+from IEG:
+4. Projects involving a mix of activities (i.e. institutional reforms and infrastructure) can
+benefit from applying a results-based element for activities where outcomes could be clearly
+and credibly verified. This project could have applied an IPF for the infrastructure-intensive
+components but incorporated a stronger results-based element for activities where outcomes could
+be adequately and validly measured. This also needs to be supported by a simpler project design
+with a clear results framework that reflects fewer and more realistic targets, and stronger alignment
+between financing, implementation capacity, and the Government’s fiscal resources.
+Independent Evaluation Group (IEG) Implementation Completion Report (ICR) Review
+APIIATP (P160463)
+Page 24 of 24
+13. Assessment Recommended?
+No
+14. Comments on Quality of ICR
+The ICR provided a thorough coverage of a complex multisectoral project. The document's main text was
+above the 15-page limit and some sections could have benefited from being more concise. There were
+concerns on the quality of M&E data, which was candidly acknowledged by the ICR. The discussion of
+outcomes was clear and logical. The report candidly presented the key challenges that impacted
+implementation. The reported lessons were clear and based on evidence outlined in the ICR. Overall, the ICR
+provided adequate and accurate accountability for the project's performance.
+Therefore, the Quality of the ICR is rated Substantial.
+a. Quality of ICR Rating
+Substantial
+
+===== pdftotext -layout =====
+Public Disclosure Authorized
+
+
+                                    Independent Evaluation Group (IEG)                           Implementation Completion Report (ICR) Review
+                                    APIIATP (P160463)
+
+
+
+                                                                                                              Report Number: ICRR0025110
+
+                               1. Project Data
+
+
+
+                                Project ID                               Project Name
+                                P160463                                  APIIATP
+
+                                Country                                  Practice Area(Lead)
+Public Disclosure Authorized
+
+
+
+
+                                India                                    Agriculture and Food
+
+
+                                L/C/TF Number(s)                         Closing Date (Original)               Total Project Cost (USD)
+                                IBRD-89100                               31-Oct-2025                                         26,491,258.40
+
+                                Bank Approval Date                       Closing Date (Actual)
+                                23-Oct-2018                              31-Oct-2025
+
+                                                                         IBRD/IDA (USD)                                     Grants (USD)
+
+                                Original Commitment                         172,200,000.00                                              0.00
+
+                                Revised Commitment                           26,491,258.40                                              0.00
+Public Disclosure Authorized
+
+
+
+
+                                Actual                                       26,491,258.40                                              0.00
+
+
+
+
+                                Prepared by                Reviewed by                 ICR Review Coordinator         Group
+                                Hassan Wally               Fernando Manibog            Ebru Karamete                  IEGSD (Unit 4)
+
+
+
+
+                               2. Project Objectives and Components
+Public Disclosure Authorized
+
+
+
+
+                               DEVOBJ_TBL
+                               a. Objectives
+                                  The Project Development Objective (PDO) of the India Andhra Pradesh Integrated Irrigation and Agriculture
+                                  Transformation Project (APIIATP) as articulated in the Loan Agreement (page 4) was identical to the one
+                                  stated in the Project Appraisal Document (PAD, para 23) and aimed to:
+
+                                  "Enhance agricultural productivity, profitability and climate resilience of smallholder farmers in
+                                  selected districts of Andhra Pradesh."
+
+
+                                                                                                                               Page 1 of 24
+     Independent Evaluation Group (IEG)                              Implementation Completion Report (ICR) Review
+     APIIATP (P160463)
+
+
+
+   Parsing the PDO. The PDO will be parsed based on the following three Objectives:
+
+   Objective 1. To enhance agricultural productivity of smallholder farmers in selected districts of Andhra
+   Pradesh.
+
+   Objective 2. To enhance profitability of smallholder farmers in selected districts of Andhra Pradesh.
+
+   Objective 3. To enhance climate resilience of smallholder farmers in selected districts of Andhra Pradesh.
+
+
+
+b. Were the project objectives/key associated outcome targets revised during implementation?
+  Yes
+
+  Did the Board approve the revised objectives/key associated outcome targets?
+  No
+
+c. Will a split evaluation be undertaken?
+   Yes
+
+d. Components
+   The PDO was supported by the following four components:
+
+   1. Improving Irrigation Agriculture Efficiency (appraisal cost: US$145.9 million, of which IBRD’s
+   share was US$102.1 million, actual cost: US$24.20 million, all from IBRD). This component
+   was comprised of three sub-components:
+
+   1.1. Capacity strengthening of WUAs to improve operation and maintenance (O&M) of tank systems, water
+   budgeting, outreach, and private sector linkages.
+
+   1.2. Rehabilitation and modernization of Small-scale Community Based Irrigation (SSCBI) systems.
+
+   1.3. Targeted interventions to enhance water productivity and irrigation efficiency.
+
+   2. Promoting Climate-Smart Agricultural Practices (appraisal cost: US$76.4 million, of which IBRD’s
+   share was US$53.5 million, actual cost: US$2.64 million, all from IBRD). This component
+   was comprised of two sub-components:
+
+   2.1. Dissemination and transfer of climate smart agriculture (CSA) technologies, implemented by the
+   Agriculture Department in collaboration with national institutions and Support Organizations (SO).
+
+   2.2. Climate-smart aquaculture interventions to increase production and profitability.
+
+   3. Post-harvest Management, Market and Agribusiness Promotion (appraisal cost: US$14 million; of
+   which IBRD’s share was US$9.80 million, actual cost: US$.67 million, all from IBRD). This component
+   supported post-harvest, market, and agribusiness interventions to reduce losses, improve product quality,
+   and strengthen market linkages to enhance the profitability for women and men farmers.
+
+
+
+                                                                                                   Page 2 of 24
+    Independent Evaluation Group (IEG)                               Implementation Completion Report (ICR) Review
+    APIIATP (P160463)
+
+
+
+  4. Project Management and Capacity Building (appraisal cost: US$9.2 million; of which IBRD’s share
+  was US$6.4 million, actual cost: US$1.9 million, all from IBRD). This component financed project
+  management and coordination through the State Project Management Unit (SPMU) and District Project
+  Units, and Monitoring and Evaluation (M&E) activities including external M&E support.
+
+
+
+e. Comments on Project Cost, Financing, Borrower Contribution, and Dates
+  Project Cost. The total project cost at appraisal was estimated at US$245.90 million. The actual cost
+  according to the ICR Data Sheet (page ii) was US$26.49 million. The difference was due to reduction of
+  project’s scope and followed by the cancellation of a substantial amount of the IBRD Loan (see below).
+
+  Financing. This project was financed through Investment Project Financing (IPF) with an International Bank
+  for Reconstruction and Development (IBRD) Loan of US$172.2 million (70% of the project total cost). The
+  actual amount disbursed was US$26.49 million or 15.3% of the appraisal estimate (ICR Data Sheet, page i).
+  In total US$142.94 million from the total Loan amount (almost 85%) were cancelled as the scale of the
+  project was reduced.
+
+  Borrower Contribution. The borrower was expected to contribute US$73.70 million of counterpart funds
+  representing 30% of the total cost. According to the ICR Data Sheet (page i) the borrower did not contribute
+  any counterpart funding and the project activities were fully funded through IBRD.
+
+  Dates. The project was approved on October 23, 2018 and became effective two months later on
+  December 27, 2018. The Mid-Term Review (MTR) was conducted on April 19, 2023 which was about four
+  years and four months after effectiveness. This Review finds that the MTR was conducted late compared to
+  similar World Bank- funded operations. The project closed on its expected closing date on October 31,
+  2025.
+
+  The project was restructured twice, both level 2 restructuring, as follows:
+
+  1. On June 24, 2024, when the amount disbursed was US$28.43 million*, in order to cancel US$109.56
+  million from the undisbursed Loan amount, cancel interventions that were yet to take off and realign the
+  targets in the results framework to reflect the reduced project’s size (Restructuring Paper, para 5).
+
+  2. On May 7, 2025, when the amount disbursed was US$28.43 million*, to cancel US$33.38 million of the
+  Loan proceeds due to savings across all four components. Project funds were also reallocated across
+  components and the Results Framework was revised. Specifically, the targets for the PDO, and
+  intermediate indicators were revised downwards given the reduction in the number of tanks and the overall
+  project outlay (Restructuring Paper, para 6).
+
+  * The project team explained that the "US$28.43 million cited in the restructuring documentation represents
+  the initial advance made by the Bank in March 2019. The difference reflects the portion of the advance that
+  was not ultimately supported as eligible expenditure."
+
+  This Review will assess the outcome of this project based on a split rating methodology because the project
+  had a significant reduction in scope, financing, and the PDO outcome targets were revised downward. The
+  project initially planned to rehabilitate 1,000 tanks but this was reduced to 400, and eventually only 147
+  were completed. This change substantially reduced the scope and coverage of planned interventions and,
+
+
+                                                                                                   Page 3 of 24
+     Independent Evaluation Group (IEG)                              Implementation Completion Report (ICR) Review
+     APIIATP (P160463)
+
+
+
+   consequently, the magnitude of expected outputs and outcomes. Specifically, the target for the PDO
+   outcome #1 (farmers reached with agricultural assets or services) was reduced from an original target of
+   200,000 to 50,000 at the first restructuring then increased to 55,000 with the second restructuring. Also, the
+   target for female farmers reached with agricultural assets or services was reduced from an original target of
+   50,000 to 18,350 at the first restructuring then increased to 20,000 with the second restructuring. Lastly, the
+   target for PDO outcome indicator #2 (Farmers income increased) was increased from an original target of
+   INR19,653 to INR28,000 at the second restructuring.
+
+
+
+
+3. Relevance of Objectives
+
+Rationale
+Context at Appraisal. At appraisal in 2018, India’s agriculture sector faced slowing productivity growth,
+increasing climate variability, and growing pressure on land and water resources. In Andhra Pradesh (AP),
+agricultural productivity and farm incomes in the selected districts were constrained by unreliable irrigation
+service delivery, high exposure to rainfall variability, and limited adoption of improved production and water
+management practices. The project’s irrigation investments were designed primarily to rehabilitate and
+modernize existing tank command areas, with the aim of improving reliability and efficiency of irrigation and
+drainage services, rather than creating substantial new irrigated areas.
+
+Previous World Bank Group (WBG) Experience. The WBG has had extensive experience in India
+engaging in irrigation and agriculture projects. This project was specifically informed by the experience of
+the Accelerated Irrigation Benefits program (AIBP), AP Energy and Livelihoods/Wells Project (APWELL),
+the National Hydrology Project, the AP Economic Restructuring Project, and the AP Rural Poverty reduction
+Project (APRPRP). Overall, the WBG was on a strong foundation to design and oversee the implementation
+of this project.
+
+Consistency with the WBG Strategies. At appraisal, the PDO was in line with the WBG's Country
+Partnership Framework for India (CPF, FY2018–FY2022). Specifically, the CPF focused on resource-
+efficient growth, supporting climate resilient- production through irrigation and drainage investments,
+climate-smart agriculture, and improving post-harvest/market linkages. The PDO was also in line with the
+WBG’s Climate Change Action Plan (CCAP, 2021–2025), through emphasis on climate adaptation in
+agriculture and water management.
+
+At completion, the PDO continued to be in line with the WBG's CPF for India (CPF, FY2026-FY2031). The
+CPF's strategic direction focused on fostering rural prosperity and resilience. The CPF emphasized the
+need to improve water management, strengthen climate resilience in agriculture, and promote more market-
+oriented rural development. The project's intent to contribute to the afore-mentioned areas through its focus
+on improved water management, climate-smart practices, and market-oriented support. However, the
+project's actual contribution was below appraisal expectations due to significant reduction in scope.
+
+Consistency with the Government/State Priorities. At appraisal, the PDO was in line with objectives of
+the Government of AP as outlined in the Swarnandhra Vision 2029. The strategy aimed to transform and
+ensure the sustainability of agriculture by working toward the following objectives: (a) increase
+productivity and promote sustainable crop intensification; (b) use water conservation and micro-irrigation to
+mitigate the impact of droughts; (c) improve post-harvest management to reduce waste; and (d) support
+
+                                                                                                     Page 4 of 24
+                                      Independent Evaluation Group (IEG)                        Implementation Completion Report (ICR) Review
+                                      APIIATP (P160463)
+
+
+
+               processing, value addition, and supply chain management. The PDO was also in line with the Government
+               of India's vision for all-around development of India and its people which prioritized among other objectives
+               the doubling of farmer incomes by 2022. This was to be achieved through measures that raise farm
+               productivity (for example, by improved access to irrigation and new production technologies and shifting to
+               higher-value commodities) and that bring farmers remunerative prices. It also addresses sustainability
+               concerns related to agriculture’s oversized water footprint. At completion, the PDO remained in line with
+               State and country priorities especially the need to improve water management, strengthen climate
+               resilience in agriculture, and promote more market-oriented rural development.
+
+               Summary of Relevance of Objectives Assessment. The PDO statement was clear and focused but
+               pitched a higher level of ambition relative to the implementation capacity. While the PDO continued to be in
+               line with the WBG latest CPF and with the priorities of the Government of India and the State of AP, the
+               project's scope was significantly reduced under the two restructurings. This reduction in the project's
+               physical footprint meant that benefits were concentrated in limited command areas.
+
+               Therefore, Relevance of Objectives is rated Modest due to to its original over-ambitiousness and the actual
+               significant reduction in the scope of the project and associated benefits.
+
+
+               Rating Relevance TBL
+
+
+
+
+               Rating
+               Modest
+
+
+   4. Achievement of Objectives (Efficacy)
+
+EFFICACY_TBL
+
+
+
+
+                             OBJECTIVE 1
+                             Objective
+                             To enhance agricultural productivity of smallholder farmers in selected districts of Andhra Pradesh.
+
+                             Rationale
+                             Theory of Change (ToC). The PAD included a results chain but did not present a well-defined ToC. The ICR
+                             (Figure 1) presented a detailed ToC. To achieve the outcome of enhancing agricultural productivity of
+                             smallholder farmers, the project supported improving irrigated agriculture efficiency through rehabilitating and
+                             modernizing priority tank and canal systems, installing flow measurement and water-level monitoring devices,
+                             preparing and using tank-level crop water budgeting plans, and strengthening Water Users' Associations
+                             (WUAs) governance and management capacity.
+
+                             The successful implementation of the above-mentioned activities was expected to result in the
+                             following outputs: number of rehabilitated and modernized priority tank and canal systems, number
+                             of installed flow measurement and water-level monitoring devices, number of tank-level crop water budgeting
+                             plans prepared, and number of WUAs trained and supported including women.
+
+                             The above-mentioned outputs were expected to contribute to the following intermediate outcomes: improved
+                             system-level irrigation performance including: better water allocation; and improved scheduling and service
+
+                                                                                                                               Page 5 of 24
+   Independent Evaluation Group (IEG)                             Implementation Completion Report (ICR) Review
+   APIIATP (P160463)
+
+
+
+reliability in completed command areas, improved on-farm water management and increase water use
+efficiency, and stronger WUAs governance; accountability; and participation irrigation management.
+
+The above-mentioned intermediate outcomes would directly contribute to enhancing agricultural productivity
+of smallholder farmers.
+
+The achievement of this objective was underpinned by the following critical assumptions: 1. Timely budget
+release and counterpart funding, 2. Adequate rainfall and ground water availability, 3. Completion and
+maintenance of rehabilitated systems, 4. Functional WUAs governance, and 5. Continued extension services
+and advisory support for farmers and FPOs. It is worth noting that assumptions 1, 3 and 4 did not materialize
+and undermined the project implementation.
+
+Overall, the ToC reflected relevant activities that were directly connected to the stated outputs and
+intermediate outcomes in plausible causal chains, and the critical assumptions were logical and realistic.
+However, the cancellation of several project activities related to training of WUAs and Management
+Committees (MC), construction of MC office buildings, and establishment of state-level resource centers,
+compromised the causal pathway from project inputs to strengthened local institutions, and improved water
+and agricultural management. As a result, the expected higher beneficiary outcomes were only partially
+realized.
+
+Outputs/Intermediate Results
+
+      40,200 ha were provided with improved irrigation or drainage services which was below the original
+       target of 90,000 ha (target not achieved).
+      The satisfaction rate related to WUAs performance increased from a baseline of 17% to 52.60% which
+       was below the original target of 70% (target not achieved).
+      67% of project beneficiaries (of which 50% women) were satisfied with the quality of services provided
+       by the project which was below the original end target of 80% (target not achieved).
+
+Outcome
+
+      Enhanced agricultural productivity was primarily measured through increased crop productivity for
+       paddy, red gram, groundnut and chili crops at farm level in metric ton per hectare:
+             o Paddy rice yield increased from a baseline of 5 metric ton per hectare to 5.51 metric ton per
+               hectare slightly exceeding the original target of 5.5 metric ton per hectare.
+             o Groundnut yield increased from a baseline of 1.14 metric ton per hectare to 1.63 metric ton per
+               hectare which exceeded the original target of 1.43 metric ton per hectare.
+             o Chilli yield increased from a baseline of 2.37 metric ton per hectare to 2.50 metric ton per
+               hectare which was below the original target of 2.96 metric ton per hectare.
+      74,589 farmers including 25,900 women were reached with agricultural assets or services which was
+       well below the original target of 200,000 and the women target of 50,000.
+      Improved irrigation efficiency was measured through Water Productivity Increase (Kg/m3) for paddy
+       rice, red gram, groundnut and chili:
+             o Paddy rice (surface water) productivity increased from a baseline of 0.33 kg/m3 to 0.42 kg/m3
+               fully achieving the unrevised original target.
+             o Paddy rice (surface + ground water) productivity increased from a baseline of 0.37 kg/m3
+               to 0.42 kg/m3 which was below the original end target of 0.50 kg/m3.
+
+                                                                                                Page 6 of 24
+   Independent Evaluation Group (IEG)                               Implementation Completion Report (ICR) Review
+   APIIATP (P160463)
+
+
+
+            o Groundnut (surface + groundwater) productivity increased from a baseline of 0.28 kg/m3
+               to 0.42 kg/m3 which exceeded the original end target of 0.35 kg/m3.
+            o Chilli surface + groundwater) productivity increased from a baseline of 0.30 kg/m3 to 0.40
+               kg/m3 which exceeded the original end target of 0.38 kg/m3.
+
+Summary of Efficacy Assessment.
+
+      Enhanced productivity was achieved through the rehabilitation and modernization of minor irrigation
+       tank systems, improved water-use efficiency, and increased water productivity through participatory
+       groundwater management (PGM) and efficient irrigation practices. Enhanced productivity was
+       primarily measured through crop yields as noted above.
+      At closing, paddy yield reached 5.51 MT/ha, slightly above the target of 5.50 MT/ha; groundnut yield
+       reached 1.63 MT/ha, above the target of 1.43 MT/ha; and chili yield reached 2.50 MT/ha, above
+       baseline but below the original target of 2.96 MT/ha. The project also reached a significantly lower
+       number of farmers with agricultural assets or services.
+      While the project achieved productivity gains in completed intervention areas, performance was
+       uneven across crops and achieved on a much smaller scale than originally planned. Therefore, the
+       efficacy of the project in achieving this objective is rated Modest.
+
+
+
+Rating
+Modest
+
+
+OBJECTIVE 1 REVISION 1
+Revised Objective
+To enhance agricultural productivity of smallholder farmers in selected districts of Andhra Pradesh.
+
+Revised Rationale
+Theory of Change (ToC). While the objective was not changed, the cancellation of several activities affected
+the project’s ToC by weakening the institutional, technical, and market-support functions needed to translate
+infrastructure and other outputs into sustained service delivery and productivity gains. Specifically, the loss of
+training and institutional support reduced the capacity and accountability of WUAs and MCs, while the
+cancellation of technical and market-oriented investments limited adoption of improved practices, value
+addition, and market access. Consequently, the causal pathway from project inputs to strengthened local
+institutions, improved water and agricultural management, and higher beneficiary outcomes was only partially
+realized. Also, the target for the PDO outcome indicator #1 (farmers reached with agricultural assets or
+services) was reduced from an original target of 200,000 to 50,000 (75% reduction) at the first restructuring
+then increased to 55,000 with the second restructuring. Lastly, the target for female farmers reached with
+agricultural assets or services was reduced from an original target of 50,000 to 18,350 (63% reduction) at the
+first restructuring then increased to 20,000 with the second restructuring.
+
+Outputs/Intermediate Results
+
+      40,200 ha were provided with improved irrigation or drainage services which substantially
+       achieved the revised but significantly reduced target of 42,000 ha (target substantially achieved).
+
+
+                                                                                                    Page 7 of 24
+   Independent Evaluation Group (IEG)                               Implementation Completion Report (ICR) Review
+   APIIATP (P160463)
+
+
+
+
+      The satisfaction rate related to WUAs performance increased from a baseline of 17% to 52.60% which
+       substantially achieved the reduced target of 55% (target substantially achieved).
+      67% of project beneficiaries (of which 50% women) were satisfied with the quality of services provided
+       by the project which was below the unchanged original end target of 80% (target not achieved).
+
+Outcome
+
+      Enhanced agricultural productivity was primarily measured through increased crop productivity for
+       paddy, red gram, groundnut and chili crops at farm level in metric ton per hectare:
+             o Paddy rice yield increased from a baseline of 5 metric ton per hectare to 5.51 metric ton per
+               hectare slightly exceeding the unrevised original target of 5.5 metric ton per hectare.
+             o Groundnut yield increased from a baseline of 1.14 metric ton per hectare to 1.63 metric ton per
+               hectare which exceeded the unrevised original target of 1.43 metric ton per hectare.
+             o Chili yield increased from a baseline of 2.37 metric ton per hectare to 2.50 metric ton per
+               hectare which was below the unrevised original target of 2.96 metric ton per hectare.
+      74,589 farmers including 25,900 women were reached with agricultural assets or services which
+       exceeded the first revised target of 50,000 and the second revised target of 55,000. Also the women
+       target exceeded the first revised target of 18,350 and the second revised target of 20,000.
+      Improved irrigation efficiency was measured through Water Productivity Increase (Kg/m3) for paddy
+       rice, red gram, groundnut and chili:
+             o Paddy rice (surface water) productivity increased from a baseline of 0.33 kg/m3 to 0.42 kg/m3
+               fully achieving the unrevised original target.
+             o Paddy rice (surface + ground water) productivity increased from a baseline of 0.37 kg/m3
+               to 0.42 kg/m3 which was below the unrevised original end target of 0.50 kg/m3.
+             o Groundnut (surface + groundwater) productivity increased from a baseline of 0.28 kg/m3
+               to 0.42 kg/m3 which exceeded the unrevised original end target of 0.35 kg/m3.
+             o Chili surface + groundwater) productivity increased from a baseline of 0.30 kg/m3 to 0.40
+               kg/m3 which exceeded the unrevised original end target of 0.38 kg/m3.
+
+Summary of Efficacy Assessment. Enhanced productivity was achieved through the rehabilitation and
+modernization of minor irrigation tank systems, improved water-use efficiency, and increased water
+productivity through participatory groundwater management (PGM) and efficient irrigation practices. The
+project achieved productivity gains in completed intervention areas, but performance was uneven across
+crops. Enhanced productivity was primarily measured through crop yields as noted above. At closing, paddy
+yield reached 5.51 MT/ha, slightly above the target of 5.50 MT/ha; groundnut yield reached 1.63 MT/ha,
+above the target of 1.43 MT/ha; and chili yield reached 2.50 MT/ha, above baseline but below the original
+target of 2.96 MT/ha. The project also exceeded its revised target for number of farmers (including women)
+with agricultural assets or services.
+
+Therefore, the efficacy of the project in achieving this objective is rated Substantial with moderate
+shortcomings.
+
+
+
+Revised Rating
+Substantial
+
+
+                                                                                                    Page 8 of 24
+   Independent Evaluation Group (IEG)                               Implementation Completion Report (ICR) Review
+   APIIATP (P160463)
+
+
+
+
+OBJECTIVE 2
+Objective
+To enhance profitability of smallholder farmers in selected districts of Andhra Pradesh.
+
+Rationale
+Theory of Change (ToC). The PAD included a results chain but did not present a well-defined ToC. It is
+worth noting that the achievement of Objective 1 would positively contribute to the achievement of this
+objective. The ICR (Figure 1) presented a detailed ToC. To achieve the outcome of enhancing profitability of
+smallholder farmers, the project supported post-harvest management and market and agribusiness promotion
+through strengthening farmer producer organizations (FPOs), establishing and upgrading post-harvest
+facilities such as low energy cool chambers, and facilitate aggregation, quality improvements; and market
+linkages.
+
+The successful implementation of the above-mentioned activities was expected to result in the
+following outputs: number of FPOs supported with business plans and operational assistance, number of
+storage structures; low-energy cool chambers; and related post-harvest assets established, and market
+access arrangements facilitated between buyers and aggregators.
+
+The above-mentioned outputs were expected to result in the following intermediate outcomes: product quality
+improved and post-harvest losses reduced, improved farmer aggregation, improved market access and price
+realization through better FPO performance. These intermediate outcomes were expected to contribute
+to enhancing profitability of smallholder farmers.
+
+The achievement of this objective was underpinned by the following critical assumptions: 1. Timely budget
+release and counterpart funding, 2. Adequate rainfall and ground water availability, 3. Continued extension
+services and advisory support for farmers and FPOs, and 4. Continued favorable market conditions to
+translate production gains into higher incomes. It’s worth noting that assumption 1 did not materialize and this
+undermined the project implementation.
+
+Overall, the ToC reflected relevant activities that were directly connected to the stated outputs, intermediate
+outcomes, outcome in plausible causal chains, and the critical assumptions were logical and realistic.
+
+Outputs/Intermediate Results
+
+      WUAs and FPOs had 29.19% women representation substantially achieving the original end target of
+       30%.
+      2,246 farmers had access to infrastructural facilities which was significantly below the original target of
+       6,000 and the revised target* of 3,000.
+      1,825 farmers had access to low energy cool chambers which was significantly below the original
+       target of 5,000 and the revised target*of 2,000.
+      25 FPO activities were financed through business plans which was significantly below the original
+       target of 100 but fully achieved the revised target *of 25.
+
+*These targets were revised down as part of the first restructuring.
+
+      Notable outputs not directly captured by the RF:
+
+                                                                                                    Page 9 of 24
+   Independent Evaluation Group (IEG)                                Implementation Completion Report (ICR) Review
+   APIIATP (P160463)
+
+
+
+              o The project promoted improved production practices through 74 cluster demonstrations
+                covering 1,480 ha and 60 Farmer Field Schools covering about 600 ha (ICR, para 27).
+              o The project supported diversification into higher-value production systems, including
+                horticulture expansion of over 1,130 ha, which enabled approximately 942 participating
+                farmers to shift toward crops with higher expected returns (ICR, para 28).
+              o The project established and supported 43 FPOs, covering 49 villages and 3,907 members, and
+                financed investments in aggregation, storage, transport, and cold chain pilots. This contributed
+                to strengthening market access, reducing post-harvest losses and distress sales, and
+                contributed further to improved farm profitability (ICR, para 28). However, these claims were
+                not supported by actual quantitative data.
+
+Outcome
+
+      This outcome was assessed through PDO Outcome Indicator 3, which measured the change in real,
+       inflation-adjusted annual farm household income, expressed in INR per household. By project
+       completion, real annual farm household income increased from INR 15,722 at baseline to INR 33,893
+       at project completion, substantially exceeding the original target of INR19,653 and the revised target
+       of INR 28,000.
+
+Summary of Efficacy Assessment. The project exceeded its original and revised outcome target on
+profitability gains as noted above. This was achieved through the promotion of improved production practice,
+diversification into higher-value production systems, including horticulture. In addition, the project contributed
+to strengthening market access, reducing post-harvest losses and distress sales. All these activities
+combined contributed to enhancing farm profitability.
+
+Therefore, the efficacy of the project in achieving this objective is rated Substantial.
+
+
+
+Rating
+Substantial
+
+
+OBJECTIVE 2 REVISION 1
+Revised Objective
+To enhance profitability of smallholder farmers in selected districts of Andhra Pradesh
+
+Revised Rationale
+While the Objective was not revised, the target for the outcome indicator was revised upwards and the final
+achievement exceeded both the original and revised targets. Also, three IRI targets were revised down to
+reflect the reduction in the project scope.
+
+
+
+Revised Rating
+Substantial
+
+
+
+                                                                                                    Page 10 of 24
+   Independent Evaluation Group (IEG)                               Implementation Completion Report (ICR) Review
+   APIIATP (P160463)
+
+
+
+
+OBJECTIVE 3
+Objective
+To enhance climate resilience of smallholder farmers in selected districts of Andhra Pradesh.
+
+Rationale
+Theory of Change (ToC). The PAD included a results chain but did not present a well-defined ToC. The ICR
+(Figure 1) presented a detailed ToC. To achieve the outcome of enhancing climate resilience of smallholder
+farmers, the project supported extension and advisory services that aimed to deliver climate-smart agricultural
+practices, promoted water-efficient agronomy through improved crop-water matching and crop diversification
+toward higher-value products, and supported climate-smart aquaculture and fisheries co-management in
+selected tanks.
+
+The successful implementation of the above-mentioned activities was expected to result in the
+following outputs: number of farmers reached through extension and advisory services; demonstrations,
+farmer field schools and trained on CSA practices, and number of climate-smart agriculture and aquaculture
+practices disseminated.
+
+The above-mentioned outputs were expected to result in the following intermediate outcomes: increased
+adoption of climate-smart agriculture and aquaculture practices, and more appropriate crop choices with
+greater diversification toward higher-value products. These intermediate outcomes would directly contribute
+to enhancing climate resilience of smallholder farmers. The adoption of improved agricultural practices,
+including climate-smart technologies and crop diversification were expected to lead to higher and more stable
+yields.
+
+The achievement of this objective was underpinned by the following critical assumptions: 1. Timely budget
+release and counterpart funding, 2. Adequate rainfall and ground water availability, 3. Continued extension
+services and advisory support for farmers and FPOs, and 4. Continued favorable market conditions to
+translate production gains into higher incomes. It’s worth noting that assumption 1 did not materialize and this
+undermined the project implementation.
+
+Overall, the ToC reflected relevant activities that were directly connected to the stated outputs, intermediate
+outcomes, outcomes in plausible causal chains, and the critical assumptions were logical and realistic.
+
+Outputs/Intermediate Results
+
+      The paddy area in the tank command increased from a baseline of 44,200 hectares (Ha) to 76,845 Ha
+       exceeding the original target of 75,908 ha and the revised target of 33,500 ha.
+      The red gram area in the tank command increased from a baseline of 2,052 Ha to 5,494 Ha
+       substantially achieving the original target of 5,552 ha and exceeding the revised target of 3,100 ha.
+      The ground nut area in the tank command decreased from a baseline of 3,166 Ha to 1,031 Ha which
+       was significantly below the original target of 8,482 ha and the revised target of 4,500 ha.
+      The chili area in the tank command increased from a baseline of 627 Ha to 9,214 Ha exceeding the
+       original target of 4,777 ha and the revised target of 2,700 ha.
+      Fishery area increased from a baseline of 33 Ha to 38 Ha which substantially achieved the end target
+       of 41 Ha.
+
+
+
+
+                                                                                                  Page 11 of 24
+   Independent Evaluation Group (IEG)                               Implementation Completion Report (ICR) Review
+   APIIATP (P160463)
+
+
+
+
+      Fish productivity in short seasonal tanks remained the same as baseline at 0.36 Tones/year and fell
+       short of achieving the original end target of 0.53 Tones/year.
+
+Outcomes
+
+      Climate resilience was measured mainly through the proxy indicator of water productivity
+       increase (Kg/m3) for paddy rice, red gram, groundnut and chili:
+            o Paddy rice (surface water) productivity increased from a baseline of 0.33 kg/m3 to 0.42 kg/m3
+              fully achieving the original target.
+            o Paddy rice (surface + ground water) productivity increased from a baseline of 0.37 kg/m3
+              to 0.42 kg/m3 which was below the original end target of 0.50 kg/m3.
+            o Groundnut (surface + groundwater) productivity increased from a baseline of 0.28 kg/m3
+              to 0.42 kg/m3 which exceeded the original end target of 0.35 kg/m3.
+            o Chili (surface + groundwater) productivity increased from a baseline of 0.30 kg/m3 to 0.40
+              kg/m3 which exceeded the original end target of 0.38 kg/m3.
+
+Summary of Efficacy Assessment. The above-mentioned results showed improved water productivity
+across all four measured crops and water-use combinations. These results pointed to the success of the
+project in promoting climate-smart agricultural practices which in combination with supporting tank
+rehabilitation and improving crop-water budgeting, and participatory water management, contributed
+to improving the reliability and efficiency of water use under climate stress. These improvements in water
+productivity provide relevant evidence of enhanced adaptive capacity in completed areas. However, the
+implementation of flow measurement and water management tools was uneven which "limits the strength of
+the evidence (ICR, para 29)." Lastly, the project did not achieve its planned target on fish productivity in short
+seasonal tanks.
+
+Therefore, the efficacy of the project in achieving this objective is rated Substantial with moderate
+shortcomings.
+
+
+
+Rating
+Substantial
+
+
+OBJECTIVE 3 REVISION 1
+Revised Objective
+To enhance climate resilience of smallholder farmers in selected districts of Andhra Pradesh.
+
+Revised Rationale
+The Objective was not revised and the targets for the outcome indicator were not changed. However, four IRI
+targets were revised down to reflect the reduction in the project scope.
+
+
+
+Revised Rating
+Substantial
+
+
+                                                                                                    Page 12 of 24
+                                Independent Evaluation Group (IEG)                              Implementation Completion Report (ICR) Review
+                                APIIATP (P160463)
+
+
+
+
+OVERALL EFF TBL
+
+
+
+
+                  OBJ_TBL
+
+
+
+
+                            OVERALL EFFICACY
+                            Rationale
+                            Overall Efficacy is rated Modest. The project scale was significantly reduced from 1000 tanks to 400 with only
+                            147 that were ultimately completed. While the project achieved productivity gains in completed intervention
+                            areas, performance was uneven across crops and achieved on a much smaller scale than originally
+                            envisaged. The project also failed to meet its original target for reached with agricultural assets or services.
+                            On the positive side, the project exceeded its original and revised targets on profitability gains, and
+                            succeeded in promoting climate-smart agricultural practices as evidenced by improvements in water
+                            productivity. Despite the positive results under Objective 2 and Objective 3, these were achieved under a
+                            significantly reduced project scale.
+
+
+
+                            Overall Efficacy Rating                                   Primary Reason
+                            Modest                                                    Low achievement
+                  OBJR1_TBL
+
+
+
+
+                            OVERALL EFFICACY REVISION 1
+                            Overall Efficacy Revision 1 Rationale
+                            Overall Efficacy is rated Substantial with moderate shortcomings under the considerably reduced project
+                            scale and revised targets for Objective 1. The project achieved productivity gains in completed intervention
+                            areas. However, performance was uneven across crops and achieved on a much smaller scale than originally
+                            envisaged. The project exceeded its revised target for farmers reached with agricultural assets or services.
+                            The project also exceeded its original and revised target on profitability gains and succeeded in promoting
+                            climate-smart agricultural practices as evidenced by improvements in water productivity. Despite
+                            shortcomings, the evidence indicates that the intended outcomes were broadly achieved within
+                            the significantly reduced project scope.
+
+
+
+                            Overall Efficacy Revision 1 Rating
+                            Substantial
+
+
+
+   5. Efficiency
+   Economic and Financial Analysis (EFA)
+
+   Ex-ante
+
+                               The project was estimated to have an economic rate of return (ERR) of 19.5% and economic NPV
+                                of US$82.4 million. The financial rate of return was estimated at 16.9% with a financial net present value
+                                (NPV) of US$65.7 million.
+
+
+                                                                                                                              Page 13 of 24
+      Independent Evaluation Group (IEG)                                Implementation Completion Report (ICR) Review
+      APIIATP (P160463)
+
+
+
+      Project benefits were quantified based on crop production models of representative farms in 12 of the 13
+       AP districts. The returns were estimated for a 25-year period and based on 2017 constant prices and a
+       discount rate of 12%. Of the 25 years, 6 were allocated to the project period.
+      Cost-benefit analysis estimated the effects of project investments in modernizing SSCBI systems, WUA
+       strengthening and capacity building, promoting adaptive and sustainable practices in both agriculture
+       and fisheries, and promoting climate-friendly markets and agribusinesses.
+      Sensitivity analyses showed that an unexpected increase of 30% in total project costs reduced the ERR
+       to 13.5%, and an unexpected reduction of incremental benefits by 30% derived from irrigation area
+       expansion, crop intensification and diversification, fisheries, and GHG reduction lowered the ERR to
+       11.7%. While the project benefits were more sensitive to delay in benefits, the ERR stayed above 11%
+       even with a three-year delay.
+      Overall, the PAD reflected a comprehensive EFA that justified the project investments at
+       appraisal. However, the sensitivity analyses showed that the project risks having a lower rate of return
+       than the cost of capital, and a negative NPV.
+
+Ex-post
+
+      The overall Economic Internal Rate of Return (EIRR) was estimated at 9.7%. The analysis estimated a
+       BCR of 5.1 and an ENPV of US$0.62 million, based on discounted benefits of US$0.77 million and
+       discounted costs of US$0.15 million. Selected beneficiary-level investments remained financially viable,
+       with the Financial Internal Rate of Return (FIRR) estimated between 17% and 18%.
+      The ex-post EIRR was not directly comparable to the one estimated at appraisal because the PAD
+       methodology applied a different appraisal framework, including a longer analysis period and different
+       discounting assumptions. The ex-post analysis followed the final impact assessment methodology, using
+       a 20-year period and discounting benefits and costs at 10% per annum to estimate the Economic Net
+       Present Value (ENPV) and Benefit Cost Ratio (BCR). These results reflected the returns within the
+       reduced implementation footprint.
+      The main monetized benefit streams included agricultural production gains, crop diversification,
+       fisheries/aquaculture, livestock, and milk-related benefits, and selected value-added or agribusiness
+       benefits.
+      The EIRR was below the discount rate and substantially below appraisal expectations, reflecting the
+       substantial reduction in scope,
+       implementation delays, and cancellation of most planned financing. The project was originally designed
+       to support 1,000 tanks, later reduced to 400 tanks, of which approximately 147 tanks/schemes were
+       completed.
+
+Implementation/Administrative Efficiency. The project experienced fiduciary challenges including a
+prolonged financing bottleneck after the initial advance, counterpart-funding constraints, institutional
+weaknesses, and limited recording of eligible expenditures. This prevented further disbursements until the
+advance could be liquidated. These constraints negatively impacted the project implementation and reduced
+the effective implementation period. Consequently, this contributed to the cancellation of about 85% of the
+original loan, disrupted third-party M&E continuity, and significantly reduced the project scope. It is also worth
+noting that implementation was negatively impacted by external factors including COVID-19 and extreme
+weather events (ICR, para 51). Overall, the project implementation/administrative efficiency was modest.
+
+Summary of Efficiency Analysis. Efficiency was rated Modest. This rating reflected an EIRR that was
+significantly below appraisal expectations and the discount rate at completion, a reduced project
+
+                                                                                                       Page 14 of 24
+      Independent Evaluation Group (IEG)                              Implementation Completion Report (ICR) Review
+      APIIATP (P160463)
+
+
+
+scope, administrative/implementation inefficiencies, and limitations in the evidence base due to M&E
+weaknesses. The project team explained that M&E weaknesses "relate more specifically to the ability to assess
+efficiency, particularly the availability of sufficiently robust data to quantify benefits and compare them with
+project costs."
+
+
+Efficiency Rating
+Modest
+
+
+a. If available, enter the Economic Rate of Return (ERR) and/or Financial Rate of Return (FRR) at appraisal
+  and the re-estimated value at evaluation:
+                               Rate Available?              Point value (%)          *Coverage/Scope (%)
+                                                                                     0
+ Appraisal                                                 19.50
+                                                                                      Not Applicable
+                                                                                     0
+ ICR Estimate                                              9.70
+                                                                                      Not Applicable
+
+* Refers to percent of total project cost for which ERR/FRR was calculated.
+
+6. Outcome
+
+Pre-Restructuring
+
+Relevance of Objectives was rated Modest. Overall Efficacy was rated Modest. The project scale was
+significantly reduced from 1000 tanks to 400 with only 147 ultimately completed. While the project achieved
+productivity gains in completed intervention areas, performance was uneven across crops and achieved on a
+much smaller scale than originally envisaged. The project also failed to meet its original outcome target for
+farmers reached with agricultural assets or services. On the positive side, the project exceeded its original target
+on profitability gains and succeeded in promoting climate-smart agricultural practices as evidenced
+by improvements in water productivity. Despite the positive results under Objective 2 and Objective 3, these
+were achieved under a significantly reduced project scale. Efficiency was rated Modest. This rating reflected an
+EIRR that was below the discount rate at completion combined with administrative/implementation
+inefficiencies.
+
+Based on the assigned ratings for the three outcome criteria (i.e. relevance of objectives, efficacy and
+efficiency), the outcome of the project is rated Unsatisfactory.
+
+Post Restructuring
+
+Relevance of Objectives was rated Modest. Overall Efficacy was rated Substantial with moderate shortcomings
+under the much-reduced project scale and revised targets for Objective 1. The project achieved productivity
+gains in completed intervention areas. However, performance was uneven across crops and achieved on a
+much smaller scale than originally envisaged. The project also exceeded its revised target for farmers reached
+with agricultural assets or services. The project also exceeded its revised target on profitability gains and
+
+                                                                                                     Page 15 of 24
+      Independent Evaluation Group (IEG)                              Implementation Completion Report (ICR) Review
+      APIIATP (P160463)
+
+
+
+succeeded in promoting climate-smart agricultural practices as evidenced by improvements in water
+productivity. Efficiency was rated Modest. This rating reflected an EIRR that was below the discount rate at
+completion combined with administrative/implementation inefficiencies.
+
+Based on the assigned ratings for the three outcome criteria (i.e. relevance of objectives, efficacy and
+efficiency), the outcome of the project is rated Moderately Unsatisfactory.
+
+Split Rating
+
+                                   Pre-Restructuring       Post Restructuring
+Relevance of Objective                                     Modest
+Overall Efficacy                   Modest                  Substantial
+Efficiency                                                 Modest
+Outcome Rating                     Unsatisfactory          Moderately Unsatisfactory
+Numerical value of outcome
+                                   2                       3
+rating
+Disbursement (US$, million)        26.49                   0.00
+Share of disbursement (%)          100*                    0.00
+Weighted value of the outcome
+                                   2                       0.00
+rating
+Final Outcome rating               Unsatisfactory
+
+* All disbursements occurred before the first restructuring and no additional disbursements were made
+afterwards. Therefore, the rating against the original targets carries 100% of the disbursement weight, while the
+post-restructuring rating carries no disbursement weight.
+
+Based on the split rating methodology outlined above, the final outcome rating is Unsatisfactory.
+
+
+a. Outcome Rating
+   Unsatisfactory
+
+
+7. Risk to Development Outcome
+
+The following risks could potentially impact the Development Outcome:
+
+1. Financial risk. This relates to the financial sustainability of the WUAs, and ensuring continued progress in
+fish production. The sustainability of WUA is at risk because of low water tax collection and limited
+reinvestment. WUAs cover 74% of project tanks, while non-WUA tanks show lower participation and
+awareness. While progress in fish production development was significant, wider coverage and sustainability
+will require additional resources. Without such support, current progress may not be sustained. Private
+sector engagement could also help create jobs and promote branding, packaging, and digital marketing for
+high-value crops such as mango and cashew. It could also support value chain integration, scale up of
+agribusiness models, geographic indicator tagging and export opportunities.
+
+
+
+                                                                                                    Page 16 of 24
+      Independent Evaluation Group (IEG)                              Implementation Completion Report (ICR) Review
+      APIIATP (P160463)
+
+
+
+2. Technical risk. This relates to ensuring continued provision of capacity building efforts for WUAs to
+perform participatory irrigation management, FPOs for governance and business performance, fishery
+cooperatives for aquaculture, and farmers for climate resilient practices through training and
+demonstrations. However, sustained capacity building and handholding were insufficient at critical stages.
+WUA involvement in component execution and post-handover maintenance was insufficient, weakening
+ownership and sustainability delays that stemmed from weak payment mechanisms and limited contractor
+engagement. Greater continuity through refresher training, repeated demonstrations, and learning exposure
+visits could have strengthened these efforts and may still be leveraged by implementing agencies for broader
+impact.
+
+3. Project-specific risk. This relates to specific implementation delays. On-Farm Development (OFD) works,
+and water-saving technologies are critical for irrigation efficiency. However, scale up was uneven, and flow-
+measurement devices were not fully installed, limiting effective water management.
+
+4. Stakeholders risk. This relates to the need for continued support to FPOs to sustain gains. The project
+interventions enhanced water-use efficiency, collective crop water budgeting, conjunctive water use
+planning, crop productivity, and income diversification. This contributed to a more resilient farming
+ecosystem. Farmers are increasingly adopting climate-smart practices, supported by institutional
+mechanisms such as WUAs and FPOs. To sustain and scale these gains, continued handholding, market
+linkages, and credit access for FPOs will be essential.
+
+5. Environmental risk. This relates to the impact of climate related events on the sustainability of project
+investments. The project experience shows that the absence of robust contingency planning constrained
+implementation during monsoon-related disruptions. Severe climate events such as seasonal monsoons
+could potentially damage the project infrastructure investments and reverse the gains achieved under the
+project.
+
+
+
+
+8. Assessment of Bank Performance
+
+a. Quality-at-Entry
+  The project design reflected a relevant PDO that was in line with the Bank strategy and state priorities at
+  appraisal. The Bank used Investment Project Financing (IPF) as the lending instrument for the project.
+  However, by project completion the disbursement rate reached 15.3%, which raises concerns about the
+  suitability of an IPF for this operation. In a further communication, the project team noted that "the project
+  could potentially have benefited from incorporating a more explicit results-based financing element within
+  the IPF, or from a hybrid IPF–PforR structure for selected activities."
+
+  The project design reflected relevant activities that were adequately sequenced and reflected a sound
+  logic with clear connection to the PDO. The design also reflected defined institutional
+  arrangements involving WUAs, CIGs, FPOs, and relevant line departments. However, the design proved
+  to be ambitious in how it combined a mix of civil works and institutional reforms. The social and gender
+  aspects were adequate as gender considerations were mainstreamed throughout project implementation.
+  Also, environmental aspects were thoroughly assessed during the preparation with adequate systems
+  consistent with the World Bank’s policies put in place. However, fiduciary aspects could have benefited
+
+
+                                                                                                     Page 17 of 24
+     Independent Evaluation Group (IEG)                              Implementation Completion Report (ICR) Review
+     APIIATP (P160463)
+
+
+
+  from more attention as the project experienced chronic fiduciary challenges that impacted its
+  implementation.
+
+  The implementation arrangements for the project were fully integrated with the structures of participating
+  state, district, and SSCBI line departments and agencies. Four such entities would undertake
+  interventions and activities, an arrangement that reflected institutional complexity and the need for
+  coordination across departments and administrative tiers. While several risks were identified at appraisal
+  with relevant mitigation measures recommended, the severe challenges (major floods and COVID-
+  19) that the project experienced during implementation were unforeseen.
+
+  The overall risk was assessed as Moderate at appraisal. This Review questions this rating given that
+  several risks proved more challenging than initially anticipated. This includes risks related to procurement
+  performance, fiduciary controls, political economy factors affecting WUA continuity, staffing stability, the
+  pace of administrative approvals, and stakeholder engagement. Lastly, the PMU had the overall
+  responsibility of M&E activities with a third-party M&E agency hired to oversee climate change as related
+  to water and agriculture. The M&E design reflected the decentralized project structure and included a well
+  designed Results Framework with clear indicators to measure outputs and outcomes reflected in the
+  ToC.
+
+  Summary of Quality at Entry (QAE) Assessment. While the PDO was aligned with state's priorities,
+  the low disbursement rate questions the adequacy of the lending instrument. The project design
+  was ambitious in its mix of civil works and institutional reforms. The design reflected adequate social,
+  gender and environmental aspects. However, fiduciary aspects could have benefited from more attention
+  as the project experienced chronic fiduciary challenges that negatively impacted implementation.
+  Implementation arrangements reflected institutional complexity and the need for coordination across
+  departments and administrative tiers. Risk assessment at appraisal underestimated several risks as
+  noted above. Lastly, M&E arrangements were adequate, and the M&E system reflected a well-designed
+  RF.
+
+  Therefore, QAE is rated Moderately Unsatisfactory due to significant shortcomings pertaining to fiduciary
+  aspects, risk assessment and to a lesser extent design complexity and implementation arrangements.
+
+
+
+  Quality-at-Entry Rating
+  Moderately Unsatisfactory
+
+
+b. Quality of supervision
+ The project experienced challenging conditions that negatively impacted implementation. Some of which
+ were beyond the project control such as COVID-19 restrictions, extreme weather events, local political
+ economy dynamics and periodic changes in government priorities following elections (ICR, paras 51 and
+ 52). Implementation was also negatively impacted by delays in the release of counterpart funding. The
+ Bank team conducted 15 implementation support missions over the implementation duration. Despite
+ extensive efforts by the Bank team to support implementation, budget constraints affected payments to
+ contractors and hindered implementation and disbursement progress (ICR, para 66). The Bank facilitated
+ two restructurings to align project scope and financing with the implementation realities. However, the
+ restructuring was relatively late because "in the implementation cycle because implementation constraints
+
+                                                                                                   Page 18 of 24
+     Independent Evaluation Group (IEG)                               Implementation Completion Report (ICR) Review
+     APIIATP (P160463)
+
+
+
+ evolved over time. COVID-19 initially disrupted implementation, followed by increasingly binding state-level
+ fiscal constraints (project team)."
+
+ Summary of Quality of Supervision Assessment. While the project team worked to advance
+ implementation activities, the project scope was significantly reduced. The team could have supported
+ restructuring the project at an earlier stage of implementation. The project team emphasized that "earlier
+ action could have allowed the project scope, financing plan, and targets to be adjusted sooner and reduced
+ the accumulation of undisbursed funds." That said, anticipating the shift in the Government's priorities and
+ consequent reduction in counterpart funding was not possible. The team's effort to identify viable
+ alternative funding sources to cover funding shortfalls proved difficult given GoAP’s fiscal constraints (ICR,
+ para 66).
+
+ Overall, the Quality of Supervision is rated Moderately Satisfactory.
+
+ Based on the assigned ratings for QAE and Bank Supervision, the overall Bank Performance is rated
+ Moderately Unsatisfactory.
+
+
+
+  Quality of Supervision Rating
+  Moderately Satisfactory
+
+  Overall Bank Performance Rating
+  Moderately Unsatisfactory
+
+
+9. M&E Design, Implementation, & Utilization
+
+a. M&E Design
+ M&E design featured an adaptive system that combined field reporting with a GIS-enabled MIS to track
+ physical progress and project expenditures. This was expected to provide real-time visibility across districts
+ and components. This arrangement was to be complemented by third-party verification to provide the
+ SPMU with timely and independent information on field performance and inform course corrections and
+ resource prioritization.
+
+ The Results Framework (RF) included four PDO outcome indicators that were well defined and with clear
+ connection to the PDO. The RF also included 11 intermediate results indicators (IRIs) to track the progress
+ of the project activities and assess the progress towards achieving the PDO. The RF could have benefited
+ from the inclusion of specific indicator(s) to directly measure the reduction in post-harvests losses after the
+ project investments. Also, the improvement in the capacity of WUAs was not captured.
+
+ Overall, the project reflected an adequate results-based M&E system that included clear indicators to
+ measure most outputs and outcomes reflected in the ToC.
+
+
+
+
+                                                                                                     Page 19 of 24
+     Independent Evaluation Group (IEG)                             Implementation Completion Report (ICR) Review
+     APIIATP (P160463)
+
+
+
+b. M&E Implementation
+  The M&E system relied on baseline survey and the Mid-Term Review (MTR) to assess the effectiveness
+  of the project investments. The project engaged an external third party to support project-wide M&E. The
+  MTR provided updates on the project performance and informed management to apply necessary
+  adjustments. However, conducting the MTR four years and four months after effectiveness might have
+  limited its use to identify implementation bottlenecks.
+
+  The M&E system provided six-monthly progress updates that informed state authorities and Bank teams
+  on implementation status, emerging bottlenecks, and progress towards results (ICR, para 55). However,
+  there were moderate shortcomings related to delays in renewing the third-party M&E contract,
+  interruptions in data collection and verification, and resulting gaps in Results Framework reporting and
+  data quality issues (ICR, para 57). In a further communication, the project team explained that M&E data
+  has three main weaknesses, first, "limited integration and coordination between the third-party M&E
+  agency and the Project Management Unit (PMU) constrained effective oversight and quality assurance,"
+  second, "the coverage of the data collection was relatively limited: information was collected from 58
+  tanks across eight project districts and a sample of 870 households," and third, "the absence of fully
+  comparable baseline and endline data for some key outcomes, differences in measurement approaches,
+  and limited evidence on sample representativeness constrained the ability to confidently attribute
+  observed changes in outcomes such as water productivity and household income to the project."
+
+  Overall, M&E implementation suffered weaknesses, leading to significant limitations in the evidence
+  base.
+
+
+
+c. M&E Utilization
+  M&E data was used for implementation monitoring, management decision-making, and informed
+  restructurings. The available M&E evidence also informed the ICR, including assessment of selected
+  intermediate results and gender-disaggregated indicators.
+
+  Summary of M&E Quality Assessment. M&E design relied on a results-based M&E system that
+  included clear indicators to measure most outputs and outcomes reflected in the ToC. M&E
+  implementation experienced moderate shortcomings pertaining to delays in renewing the third-party
+  M&E contract, interruptions in data collection and verification, and resulting gaps in Results Framework
+  reporting, and data quality. M&E utilization was evident as data was used to monitor implementation,
+  inform management decision-making and project restructuring.
+
+  Overall, M&E Quality is rated Substantial with moderate shortcomings pertaining to implementation
+  challenges.
+
+
+
+  M&E Quality Rating
+  Substantial
+
+10. Other Issues
+
+
+
+                                                                                                  Page 20 of 24
+    Independent Evaluation Group (IEG)                             Implementation Completion Report (ICR) Review
+    APIIATP (P160463)
+
+
+
+a. Safeguards
+        Environmental Category and Safeguard policies. The project was classified as environmental
+         Category B as it was not expected to have any significant and irreversible negative environmental
+         impacts. Consequently, environmental safeguard policies on Environmental Assessment (OP 4.01),
+         Physical Cultural Resources (OP4.11), Pest Management (OP 4.09), and Safety of Dams (OP4.37)
+         were triggered. Also, social safeguard policy on Indigenous Peoples (OP 4.10) was triggered as
+         some project areas had significant tribal population. An Environment Management Framework
+         (EMF) and a Social Management Plan (SMP), a Pest Management Plan were prepared in
+         accordance with the WBG guidelines. All environmental and social safeguard documents were
+         disclosed in country on March 28, and on the World Bank’s external website on April 4, 2018.
+        Compliance with the WBG's Safeguard Policies. The ICR (para 58) reported that "no major
+         environmental incidents occurred. Compliance with triggered safeguard policies was generally
+         achieved, although a field-level gap under OP 4.09 was identified, involving some farmer use of
+         restricted Class II pesticides outside project allowances." Minor gaps related to OP 4.09 were
+         addressed through corrective actions and farmer awareness measures (ICR, para 59). A Tribal
+         Peoples Planning Framework was prepared and implemented through SOs, NGOs and relevant
+         government departments.
+
+
+
+
+b. Fiduciary Compliance
+        Financial Management (FM). FM was handled through the State treasury, for budget allocations,
+         fund releases, and payments. However, the GoAP allocations to the project were frequently
+         inadequate, causing activity slowdowns and delays in payments to contractors (ICR, para 63).
+         Despite an advance payment of US$28.43 million to Government under the loan agreement at
+         project commencement, the funds received from the Bank were not transferred in a timely manner
+         to the project implementing entities. This contributed to low expenditure performance and low
+         disbursement. The situation was exacerbated further when the Controller of Aid Accounts and Audit
+         in the Government of India applied a procedure under which no further disbursements could be
+         released until 80% of the initial advance was liquidated or utilized through Interim Unaudited
+         Financial Report (IUFR) based reporting. Further, AG audit reports were often delayed.
+         This triggered repeated disbursement suspensions in line with Bank policy when delays exceed
+         four months. These suspensions were lifted once the audit reports were received. The IUFRs
+         showed that US$26.49 million was used for eligible expenditures. However, no further
+         disbursements took place after the initial advance. A report by the State's Auditor General identified
+         audit issues and disallowances requiring recertification (ICR, para 64). This required implementing
+         departments to clarify past audit observations and submit documentation to support the resolution
+         of disallowances. As of the ICR date, several disallowances remained, including some from earlier
+         years of implementation. In addition, AG audit reports were often delayed, triggering repeated
+         disbursement suspensions in line with Bank policy when delays exceed four months. These
+         suspensions were lifted once the audit reports were received. Overall, FM faced significant
+         challenges, and some areas showed inadequate performance. FM performance was rated
+         Moderately Satisfactory in the final ISR.
+        Procurement. The Water Resources Department (WRD), through its Project Management Unit
+         (PMU), led implementation of procurement activities in close coordination with the Departments of
+         Ground Water, Agriculture, Horticulture, and Fisheries. The project's procurement strategy
+
+                                                                                                  Page 21 of 24
+     Independent Evaluation Group (IEG)                               Implementation Completion Report (ICR) Review
+     APIIATP (P160463)
+
+
+
+          prioritized civil works for tank rehabilitation. While the Project complied with procurement
+          requirements, state level fiscal delays hindered the progress of work (ICR, para 61). Procurement
+          performance was rated Moderately Satisfactory in the final ISR.
+
+
+
+
+c. Unintended impacts (Positive or Negative)
+        The ICR (para 44) reported that "WUAs faced financial, regulatory, and administrative challenges.
+          Although the project intended to strengthen WUAs for irrigation planning and management, GoAP
+          policy excluded them from executive committees and working groups for much of the project cycle.
+          Plans to provide office infrastructure were dropped because of delays in administrative approvals
+          and the lack of suitable land. In addition, WUAs were expected to contribute 5% of project costs in
+          cash or kind, which proved difficult in most cases given the nature of the work. Consequently, the
+          project absorbed this contribution within the main contracts."
+
+
+
+d. Other
+        The ICR (para 45) reported that "the project also generated positive spillover effects in completed
+          intervention areas. Tanks were treated either as independent systems or a part of broader
+          hydrological cascades. Under the larger state program, GoAP decided to link the tanks with irrigation
+          projects through canal systems to improve water availability in tank commands. This initiative
+          benefited farmers by improving irrigation water availability in the command areas of the 147
+          schemes completed under the project."
+         The ICR (para 47) noted that "the project helped improve farmers’ access to GoAP services by
+          leveraging the decentralized governance
+          system. GoAP established Gram Panchayat–level secretariats staffed with sector experts and
+          officials, making it easier for local farmers and local communities to access services closer to their
+          homes."
+
+
+
+11. Ratings
+                                                                                 Reason for
+Ratings                        ICR                    IEG
+                                                                                 Disagreements/Comment
+Outcome                        Unsatisfactory        Unsatisfactory
+                               Moderately            Moderately                  QAE had significant
+Bank Performance
+                               Satisfactory          Unsatisfactory              shortcomings.
+Quality of M&E                 Substantial           Substantial
+
+Quality of ICR                 ---                   Substantial
+
+
+12. Lessons
+
+
+
+                                                                                                   Page 22 of 24
+     Independent Evaluation Group (IEG)                              Implementation Completion Report (ICR) Review
+     APIIATP (P160463)
+
+
+
+The ICR presented three lessons which are emphasized below with some adaptation of language:
+
+1. Designing projects with timely fund allocation and flexible disbursement modalities can
+facilitate effective implementation. The project experienced showed that implementation was
+hampered by delayed payments to contractors caused by fiscal constraints, leading to work
+slowdowns, reputational risk, and multiple loan cancellations. This underscores the importance of
+predictable fund flows and timely payment mechanisms to sustain contractor engagement and
+implementation momentum. Also, stronger mechanisms and legal remedies are needed to ensure
+timely availability of counterpart funds, a problem that persisted throughout the lifetime of this
+project. Reliance on reimbursement as the primary disbursement modality could have been
+complemented by other modalities, such as direct payments, which may have helped mitigate
+payment delays and improve portfolio performance.
+
+2. Regular monitoring and prompt resolution of payment issues are critical elements to
+maintain contractor engagement and implementation momentum. The project experience
+showed that delayed invoice clearance and persistent payment bottlenecks undermined supervision
+quality and triggered contractor claims and complaints. Non- availability of funds resulted in
+cancellations of non-started or non-viable contracts and disrupted third-party M&E. Contractual
+issues were primarily due to payment delays triggered by non-availability of funds. Time-bound
+workflows for interim payment certificates, compliance with contractual payment terms, early
+warning systems, and clear escalation protocols, combined with close coordination among
+procurement, finance, and legal teams can help keep contracts on track and prevent avoidable
+delays, scope reductions, and reputational risks.
+
+3. The sustainability of outcomes for water management and irrigation projects depends on
+continued institutional support, adequate financing for O&M, and sustained beneficiary
+ownership. While the project investments improved water availability and agricultural productivity,
+maintaining these gains will depend on the capacity of local institutions, including WUAs, to operate
+and maintain infrastructure effectively and to respond to evolving water constraints and climate risks.
+In the absence of credible O&M arrangements, adequate technical support, and incentives for
+collective action, gains in productivity and water-use efficiency may erode over time. The timely
+integration of sustainability measures, including cost recovery mechanisms and climate-resilient
+management practices, will therefore be important to support the durability of outcomes beyond
+project closure.
+
+The following lesson is emphasized by IEG and was inspired by the team's response to an inquiry
+from IEG:
+
+4. Projects involving a mix of activities (i.e. institutional reforms and infrastructure) can
+benefit from applying a results-based element for activities where outcomes could be clearly
+and credibly verified. This project could have applied an IPF for the infrastructure-intensive
+components but incorporated a stronger results-based element for activities where outcomes could
+be adequately and validly measured. This also needs to be supported by a simpler project design
+with a clear results framework that reflects fewer and more realistic targets, and stronger alignment
+between financing, implementation capacity, and the Government’s fiscal resources.
+
+
+
+
+                                                                                                   Page 23 of 24
+       Independent Evaluation Group (IEG)                         Implementation Completion Report (ICR) Review
+       APIIATP (P160463)
+
+
+
+13. Assessment Recommended?
+
+  No
+
+14. Comments on Quality of ICR
+
+The ICR provided a thorough coverage of a complex multisectoral project. The document's main text was
+above the 15-page limit and some sections could have benefited from being more concise. There were
+concerns on the quality of M&E data, which was candidly acknowledged by the ICR. The discussion of
+outcomes was clear and logical. The report candidly presented the key challenges that impacted
+implementation. The reported lessons were clear and based on evidence outlined in the ICR. Overall, the ICR
+provided adequate and accurate accountability for the project's performance.
+
+Therefore, the Quality of the ICR is rated Substantial.
+
+
+
+  a. Quality of ICR Rating
+       Substantial
+
+
+
+
+                                                                                               Page 24 of 24
+

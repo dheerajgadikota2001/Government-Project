@@ -1,0 +1,375 @@
+source: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU205_FLNkX8.pdf?source=lsapps
+read: 2026-12-21 by scripts/fetch_quote_sources.py, pdftotext -raw, pdftotext -layout
+
+===== pdftotext -raw =====
+GOVERNMENT OF INDIA
+MINISTRY OF EDUCATION
+DEPARTMENT OF SCHOOL EDUCATION AND LITERACY
+LOK SABHA
+UNSTARRED QUESTION NO – 205
+ANSWERED ON 21/12/2026
+School Dropout Rates among Girls and SC/ST Students in Andhra Pradesh
+205. Dr. C M Ramesh:
+Will the Minister of EDUCATION be pleased to state:
+(a) whether the Government has assessed the dropout rates at upper-primary and
+secondary levels among girls, Scheduled Castes, Scheduled Tribes and
+economically disadvantaged students in Andhra Pradesh, particularly in Anakapalli
+district, during the last three years;
+(b) if so, the details thereof, district-wise and mandal-wise, particularly for Anakapalli,
+along with the major reasons identified for school dropouts;
+(c) whether the Government has identified educationally vulnerable mandals and
+assessed the impact of poverty, inadequate transport, distance from schools and
+lack of educational infrastructure on student retention and if so, the details thereof;
+and
+(d) the specific measures taken or proposed to be taken by the Government under
+Samagra Shiksha and other Central schemes to reduce dropout rates and ensure
+continued education of vulnerable children?
+ANSWER
+MINISTER OF STATE IN THE MINISTRY OF EDUCATION
+(SHRI JAYANT CHAUDHARY)
+(a): The subject ‘Education’ is in the Concurrent List of the Constitution and majority
+of schools fall under the purview of the concerned State Government.
+The Unified District Information System for Education Plus (UDISE+) has been
+developed by Department of School Education and Literacy to facilitate online
+uploading of data at school level with inbuilt validation checks and subsequent data
+verification at various levels. As per information received from the State Government
+of Andhra Pradesh, the State Government monitors dropout at every stage of school
+education including that of girls, Scheduled Castes and Scheduled Tribes through
+UDISE+, school-level records and departmental reviews from time to time. Details of
+Category-wise dropout rates at upper primary and secondary levels in the State and
+in Anakapalli district during the last three years, as informed by the State
+Government are at Annexure-I.
+(b): District-wise dropout rates in the State are given at Annexure-II. Mandal-wise
+dropout rate is not maintained. Major reasons identified for dropout are - seasonal
+migration, socio-economic constraints, transition and distance barriers, social and
+health factors etc.
+(c): As informed by the State Government, educationally vulnerable areas,
+including remote, tribal and economically disadvantaged mandals are identified
+through UDISE+ data, school-level information and field surveys under Samagra
+Shiksha. The impact of poverty, migration, inadequate transport, distance from
+schools and infrastructure on student retention is assessed through field monitoring
+and periodic reviews. Based on the assessment, specific interventions are
+implemented to address the issues. Based on literacy indicators and past dropout
+and transition trends, the State has identified the educationally backward/vulnerable
+mandals in Anakapalli district. The major factors affecting student retention in these
+areas include poverty, safety concerns and low female literacy, seasonal migration,
+geographical remoteness of tribal habitations, and household responsibilities.
+Specific interventions have been linked to these barriers, including transport
+allowance, residential schooling facilities, seasonal hostels, special training centres
+and community mobilisation. As per UDISE+ 2025-26, drinking water is available in
+100% of schools, electricity in 99.8% and girls' toilets in 98.9% of girls' and co-
+educational schools. Samagra Shiksha continues to fund additional classrooms,
+toilets and ICT laboratories.
+(d): Under centrally sponsored schemes- Samagra Shiksha and PM POSHAN,
+financial assistance is provided to States/UTs including Andhra Pradesh for
+strengthening school education so as to reduce school dropouts and ensure
+continuity of education, particularly among girls, SC/ST students and children
+belonging to economically weaker and disadvantaged sections. State Government of
+Andhra Pradesh is implementing various interventions with the help of centrally
+sponsored schemes and State’s own schemes. Some of them are Kasturba Gandhi
+Balika Vidyalayas (KGBVs), Netaji Subhash Chandra Bose Awasiya Vidyalayas and
+hostels for disadvantaged/vulnerable children, special training and seasonal hostels
+for out-of-school children and children of migrant families, financial and transport
+assistance and open schooling support to eligible children, inclusive education to
+Children with Special Needs, Self-defence training under Rani Laxmibai Atma
+Raksha Prashikshan and provision of separate toilets for girls, free textbooks,
+uniforms, school kits are provided under Samagra Shiksha and hot-cooked meals
+are provided under PM POSHAN schemes. Further, tribal children are supported
+through PM-JANMAN, DA-JGUA and Eklavya Model Residential Schools.
+Specific measures taken in Anakapalli District:
+ Residential Facilities: 20 Type-III KGBVs with a capacity of 5,600 and 13
+Type-IV KGBVs with a capacity of 1,300 are functional.
+ Special Training: During 2025-26, 67 out-of-school children were covered
+through 3 special training centres.
+ Transport Allowance: During 2025-26, 1,109 students benefited from
+transport assistance.
+The State utilises VSK dashboards for systematic monitoring of student attendance,
+enrolment and dropout risks through the SIMS mobile application. Children
+remaining absent for five consecutive days are followed up by field functionaries for
+counselling and re-enrolment. The system also monitors teacher attendance, mid-
+day meals and distribution of student kits, enabling timely intervention at school,
+mandal and district levels.
+The above interventions are implemented and further strengthened across the State,
+with particular focus on educationally disadvantaged, rural, tribal and remote
+habitations, including Anakapalli district as per approval under the Annual Work Plan
+& Budget of Samagra Shiksha.
+*****
+Annexure -I
+ANNEXURE REFERRED TO IN REPLY TO PART (A) OF LOK SABHA
+UNSTARRED QUESTION NO. 205 ASKED BY HON’BLE MP DR. C M RAMESH
+ANSWERED ON 21.12.2026 REGARDING SCHOOL DROPOUT RATES AMONG
+GIRLS AND SC/ST STUDENTS IN ANDHRA PRADESH
+Dropout rates at the upper primary and secondary levels for Girls, SC and ST
+children are given below for the State and for Anakapalli district
+Table 1. Dropout rate by category, Andhra Pradesh (%)
+Year Level Overall Girls SC ST
+2023-24
+Upper Primary 1.07 0.77 1.10 2.72
+Secondary 12.48 10.62 12.59 14.37
+2024-25
+Upper Primary 3.68 2.59 2.84 12.03
+Secondary 15.54 12.49 16.55 21.92
+2025-26
+Upper Primary 0.00 0.00 0.00 1.53
+Secondary 9.69 7.23 9.94 10.81
+Table 2. Dropout rate by category, Anakapalli district (%)
+Year Level Overall Girls SC ST
+2023-24
+Upper Primary 2.22 1.42 1.81 0.00
+Secondary 22.43 17.64 18.90 0.00
+2024-25
+Upper Primary 1.50 0.14 0.84 4.90
+Secondary 22.05 14.90 19.63 0.00
+2025-26
+Upper Primary 0.00 0.00 0.00 0.00
+Secondary 19.57 13.65 15.92 0.00
+Source: UDISE+ 2023-24, 2024-25 and 2025-26.
+Note: UDISE+ does not record dropout by economic status, so separate rates for
+economically disadvantaged students are not maintained. These children fall within
+the categories mentioned above and are identified individually through the annual
+out-of-school children survey.
+Annexure -II
+ANNEXURE REFERRED TO IN REPLY TO PART (B) OF LOK SABHA
+UNSTARRED QUESTION NO. 205 ASKED BY HON’BLE MP DR. C M RAMESH
+ANSWERED ON 21.12.2026 REGARDING SCHOOL DROPOUT RATES AMONG
+GIRLS AND SC/ST STUDENTS IN ANDHRA PRADESH
+District-wise dropout rate, Andhra Pradesh (%)
+District
+Upper Primary Secondary
+2023-24 2024-25 2025-26 2023-24 2024-25 2025-26
+Srikakulam 1.41 2.08 0.99 19.42 17.07 15.62
+Vizianagaram 1.52 3.39 0.88 14.21 9.10 8.85
+Parvathipuram
+Manyam
+1.76 4.59 1.25 15.37 12.66 9.16
+Alluri Sitharama Raju 3.54 8.69 2.36 20.65 25.74 18.21
+Visakhapatnam 0.00 0.00 0.00 0.00 0.00 0.00
+Anakapalli 2.22 1.50 0.00 22.43 22.05 19.57
+Kakinada 1.89 2.94 0.86 16.12 16.08 11.29
+East Godavari 0.00 0.99 0.00 6.78 12.90 3.71
+Dr. B.R. Ambedkar
+Konaseema
+2.21 1.71 1.29 17.06 17.41 16.75
+Eluru 2.87 5.92 0.80 18.34 21.18 13.60
+West Godavari 0.67 0.00 0.00 6.87 12.00 7.87
+NTR 1.36 2.28 0.00 0.00 0.00 0.00
+Krishna 0.00 0.00 0.00 0.69 1.34 0.00
+Palnadu 1.56 8.87 0.08 20.72 26.88 17.71
+Guntur 0.00 0.47 0.00 2.08 0.00 0.00
+Bapatla 3.92 5.88 0.99 25.65 29.22 22.24
+Prakasam 3.07 7.45 0.81 20.38 19.36 13.95
+SPS Nellore 1.23 6.44 0.00 5.05 12.13 4.77
+Kurnool 0.00 9.60 0.00 8.79 32.82 12.64
+Nandyal 0.00 8.21 0.44 7.72 34.70 20.82
+Ananthapuramu 1.97 3.06 0.81 15.06 17.40 12.15
+Sri Sathya Sai 3.30 3.04 0.93 27.12 24.21 22.69
+YSR Kadapa 3.55 3.05 0.70 19.61 25.92 20.40
+Annamayya 2.18 4.17 0.77 21.00 25.77 18.65
+Tirupati 0.89 3.27 0.00 2.29 0.24 0.00
+Chittoor 2.60 3.15 0.36 19.60 18.29 15.97
+*****
+
+===== pdftotext -layout =====
+                         GOVERNMENT OF INDIA
+                         MINISTRY OF EDUCATION
+              DEPARTMENT OF SCHOOL EDUCATION AND LITERACY
+
+                                  LOK SABHA
+                           UNSTARRED QUESTION NO – 205
+                             ANSWERED ON 21/12/2026
+
+  School Dropout Rates among Girls and SC/ST Students in Andhra Pradesh
+
+
+205. Dr. C M Ramesh:
+
+Will the Minister of EDUCATION be pleased to state:
+
+(a) whether the Government has assessed the dropout rates at upper-primary and
+secondary    levels among       girls,   Scheduled   Castes, Scheduled       Tribes and
+economically disadvantaged students in Andhra Pradesh, particularly in Anakapalli
+district, during the last three years;
+
+(b) if so, the details thereof, district-wise and mandal-wise, particularly for Anakapalli,
+along with the major reasons identified for school dropouts;
+
+(c) whether the Government has identified educationally vulnerable mandals and
+assessed the impact of poverty, inadequate transport, distance from schools and
+lack of educational infrastructure on student retention and if so, the details thereof;
+and
+
+(d) the specific measures taken or proposed to be taken by the Government under
+Samagra Shiksha and other Central schemes to reduce dropout rates and ensure
+continued education of vulnerable children?
+
+                                         ANSWER
+
+MINISTER OF STATE IN THE MINISTRY OF EDUCATION
+(SHRI JAYANT CHAUDHARY)
+
+(a): The subject ‘Education’ is in the Concurrent List of the Constitution and majority
+of schools fall under the purview of the concerned State Government.
+
+The Unified District Information System for Education Plus (UDISE+) has been
+developed by Department of School Education and Literacy to facilitate online
+uploading of data at school level with inbuilt validation checks and subsequent data
+verification at various levels. As per information received from the State Government
+of Andhra Pradesh, the State Government monitors dropout at every stage of school
+education including that of girls, Scheduled Castes and Scheduled Tribes through
+UDISE+, school-level records and departmental reviews from time to time. Details of
+Category-wise dropout rates at upper primary and secondary levels in the State and
+in Anakapalli district during the last three years, as informed by the State
+Government are at Annexure-I.
+
+(b): District-wise dropout rates in the State are given at Annexure-II. Mandal-wise
+dropout rate is not maintained. Major reasons identified for dropout are - seasonal
+migration, socio-economic constraints, transition and distance barriers, social and
+health factors etc.
+
+(c):      As informed by the State Government, educationally vulnerable areas,
+including remote, tribal and economically disadvantaged mandals are identified
+through UDISE+ data, school-level information and field surveys under Samagra
+Shiksha. The impact of poverty, migration, inadequate transport, distance from
+schools and infrastructure on student retention is assessed through field monitoring
+and periodic reviews. Based on the assessment, specific interventions are
+implemented to address the issues. Based on literacy indicators and past dropout
+and transition trends, the State has identified the educationally backward/vulnerable
+mandals in Anakapalli district. The major factors affecting student retention in these
+areas include poverty, safety concerns and low female literacy, seasonal migration,
+geographical remoteness of tribal habitations, and household responsibilities.
+Specific interventions have been linked to these barriers, including transport
+allowance, residential schooling facilities, seasonal hostels, special training centres
+and community mobilisation. As per UDISE+ 2025-26, drinking water is available in
+100% of schools, electricity in 99.8% and girls' toilets in 98.9% of girls' and co-
+educational schools. Samagra Shiksha continues to fund additional classrooms,
+toilets and ICT laboratories.
+
+(d): Under centrally sponsored schemes- Samagra Shiksha and PM POSHAN,
+financial assistance is provided to States/UTs including Andhra Pradesh for
+strengthening school education so as to reduce school dropouts and ensure
+continuity of education, particularly among girls, SC/ST students and children
+belonging to economically weaker and disadvantaged sections. State Government of
+Andhra Pradesh is implementing various interventions with the help of centrally
+sponsored schemes and State’s own schemes. Some of them are Kasturba Gandhi
+Balika Vidyalayas (KGBVs), Netaji Subhash Chandra Bose Awasiya Vidyalayas and
+hostels for disadvantaged/vulnerable children, special training and seasonal hostels
+for out-of-school children and children of migrant families, financial and transport
+assistance and open schooling support to eligible children, inclusive education to
+Children with Special Needs, Self-defence training under Rani Laxmibai Atma
+Raksha Prashikshan and provision of separate toilets for girls, free textbooks,
+uniforms, school kits are provided under Samagra Shiksha and hot-cooked meals
+are provided under PM POSHAN schemes. Further, tribal children are supported
+through PM-JANMAN, DA-JGUA and Eklavya Model Residential Schools.
+Specific measures taken in Anakapalli District:
+
+      Residential Facilities: 20 Type-III KGBVs with a capacity of 5,600 and 13
+       Type-IV KGBVs with a capacity of 1,300 are functional.
+      Special Training: During 2025-26, 67 out-of-school children were covered
+       through 3 special training centres.
+      Transport Allowance: During 2025-26, 1,109 students benefited from
+       transport assistance.
+
+The State utilises VSK dashboards for systematic monitoring of student attendance,
+enrolment and dropout risks through the SIMS mobile application. Children
+remaining absent for five consecutive days are followed up by field functionaries for
+counselling and re-enrolment. The system also monitors teacher attendance, mid-
+day meals and distribution of student kits, enabling timely intervention at school,
+mandal and district levels.
+
+The above interventions are implemented and further strengthened across the State,
+with particular focus on educationally disadvantaged, rural, tribal and remote
+habitations, including Anakapalli district as per approval under the Annual Work Plan
+& Budget of Samagra Shiksha.
+
+                                        *****
+                                                                       Annexure -I
+
+ANNEXURE REFERRED TO IN REPLY TO PART (A) OF LOK SABHA
+UNSTARRED QUESTION NO. 205 ASKED BY HON’BLE MP DR. C M RAMESH
+ANSWERED ON 21.12.2026 REGARDING SCHOOL DROPOUT RATES AMONG
+GIRLS AND SC/ST STUDENTS IN ANDHRA PRADESH
+
+ Dropout rates at the upper primary and secondary levels for Girls, SC and ST
+      children are given below for the State and for Anakapalli district
+
+
+Table 1. Dropout rate by category, Andhra Pradesh (%)
+   Year           Level           Overall       Girls         SC            ST
+
+            Upper Primary          1.07          0.77         1.10         2.72
+ 2023-24
+            Secondary              12.48        10.62        12.59        14.37
+
+            Upper Primary          3.68          2.59         2.84        12.03
+ 2024-25
+            Secondary              15.54        12.49        16.55        21.92
+
+            Upper Primary          0.00          0.00         0.00         1.53
+ 2025-26
+            Secondary              9.69          7.23         9.94        10.81
+
+
+Table 2. Dropout rate by category, Anakapalli district (%)
+   Year           Level           Overall       Girls         SC            ST
+
+            Upper Primary          2.22          1.42         1.81         0.00
+ 2023-24
+            Secondary              22.43        17.64        18.90         0.00
+
+            Upper Primary          1.50          0.14         0.84         4.90
+ 2024-25
+            Secondary              22.05        14.90        19.63         0.00
+
+            Upper Primary          0.00          0.00         0.00         0.00
+ 2025-26
+            Secondary              19.57        13.65        15.92         0.00
+
+Source: UDISE+ 2023-24, 2024-25 and 2025-26.
+Note: UDISE+ does not record dropout by economic status, so separate rates for
+economically disadvantaged students are not maintained. These children fall within
+the categories mentioned above and are identified individually through the annual
+out-of-school children survey.
+                                                                           Annexure -II
+ANNEXURE REFERRED TO IN REPLY TO PART (B) OF LOK SABHA
+UNSTARRED QUESTION NO. 205 ASKED BY HON’BLE MP DR. C M RAMESH
+ANSWERED ON 21.12.2026 REGARDING SCHOOL DROPOUT RATES AMONG
+GIRLS AND SC/ST STUDENTS IN ANDHRA PRADESH
+
+                      District-wise dropout rate, Andhra Pradesh (%)
+                                      Upper Primary                  Secondary
+           District
+                             2023-24 2024-25 2025-26 2023-24 2024-25 2025-26
+
+Srikakulam                     1.41       2.08        0.99   19.42     17.07     15.62
+Vizianagaram                   1.52       3.39        0.88   14.21     9.10      8.85
+Parvathipuram
+                               1.76       4.59        1.25   15.37     12.66     9.16
+Manyam
+Alluri Sitharama Raju          3.54       8.69        2.36   20.65     25.74     18.21
+Visakhapatnam                  0.00       0.00        0.00   0.00      0.00      0.00
+Anakapalli                     2.22       1.50        0.00   22.43     22.05     19.57
+Kakinada                       1.89       2.94        0.86   16.12     16.08     11.29
+East Godavari                  0.00       0.99        0.00   6.78      12.90     3.71
+Dr. B.R. Ambedkar
+                               2.21       1.71        1.29   17.06     17.41     16.75
+Konaseema
+Eluru                          2.87       5.92        0.80   18.34     21.18     13.60
+West Godavari                  0.67       0.00        0.00   6.87      12.00     7.87
+NTR                            1.36       2.28        0.00   0.00      0.00      0.00
+Krishna                        0.00       0.00        0.00   0.69      1.34      0.00
+Palnadu                        1.56       8.87        0.08   20.72     26.88     17.71
+Guntur                         0.00       0.47        0.00   2.08      0.00      0.00
+Bapatla                        3.92       5.88        0.99   25.65     29.22     22.24
+Prakasam                       3.07       7.45        0.81   20.38     19.36     13.95
+SPS Nellore                    1.23       6.44        0.00   5.05      12.13     4.77
+Kurnool                        0.00       9.60        0.00   8.79      32.82     12.64
+Nandyal                        0.00       8.21        0.44   7.72      34.70     20.82
+Ananthapuramu                  1.97       3.06        0.81   15.06     17.40     12.15
+Sri Sathya Sai                 3.30       3.04        0.93   27.12     24.21     22.69
+YSR Kadapa                     3.55       3.05        0.70   19.61     25.92     20.40
+Annamayya                      2.18       4.17        0.77   21.00     25.77     18.65
+Tirupati                       0.89       3.27        0.00   2.29      0.24      0.00
+Chittoor                       2.60       3.15        0.36   19.60     18.29     15.97
+
+                                             *****
+

@@ -1,0 +1,1261 @@
+{
+ "_about": "What the World Bank’s own papers say about four loans in Andhra Pradesh, and the audited 2025-26 accounts of the Amaravati programme. Every figure as printed, with its page. Written by hand from the papers; scripts/test_lender_reports.mjs finds every figure again in the kept text under editorial/sources/wb/.",
+ "checked": "2026-12-21",
+ "papers": [
+  {
+   "id": "irr",
+   "title": "Implementation Completion Report Review ICRR0025110, project P160463",
+   "publisher": "World Bank, Independent Evaluation Group",
+   "date": "2026-12-02",
+   "pages": 24,
+   "url": "https://documents.worldbank.org/curated/en/099120226125515680/pdf/P160463-2b116f3c-1cbe-4343-895a-8d897ea973dd.pdf",
+   "kept": "wb/P160463-icrr.txt"
+  },
+  {
+   "id": "health",
+   "title": "Implementation Completion Report Review ICRR0024843, project P167581",
+   "publisher": "World Bank, Independent Evaluation Group",
+   "date": "2026-05-05",
+   "pages": 21,
+   "url": "https://documents.worldbank.org/curated/en/099050526083524151/pdf/P167581-a2e0508c-ccc8-4cd3-903b-826484512dc2.pdf",
+   "kept": "wb/P167581-icrr.txt"
+  },
+  {
+   "id": "schools",
+   "title": "Implementation Status and Results Report 11, project P173978",
+   "publisher": "World Bank",
+   "date": "2026-12-21",
+   "pages": 20,
+   "url": "https://documents.worldbank.org/curated/en/099122126082532904/pdf/P173978-6b349cd4-eb1d-4de2-9888-f46ece12fc8a.pdf",
+   "kept": "wb/P173978-isr11.txt"
+  },
+  {
+   "id": "amaravati",
+   "title": "Implementation Status and Results Report 4, project P507508",
+   "publisher": "World Bank",
+   "date": "2026-08-18",
+   "pages": 21,
+   "url": "https://documents.worldbank.org/curated/en/099081826051541610/pdf/P507508-4c390e84-3c1d-4600-86de-ee7fd31f6a38.pdf",
+   "kept": "wb/P507508-isr4.txt"
+  },
+  {
+   "id": "accounts",
+   "title": "Audited financial statements 2025-26 of the Amaravati programme (loans 9761-IN and 4573-IND), auditor Sagar & Associates",
+   "publisher": "APCRDA and ADCL, published by the World Bank",
+   "date": "2026-09-28",
+   "pages": 13,
+   "url": "https://documents.worldbank.org/curated/en/099111026080019900/pdf/P507508-ef1cda7c-872d-48cc-be50-3fd8c6262b97.pdf",
+   "kept": "wb/P507508-accounts-2025-26.txt"
+  }
+ ],
+ "programmes": [
+  {
+   "key": "irrigation",
+   "paper": "irr",
+   "project": "P160463",
+   "short": {
+    "en": "Farm tanks and irrigation",
+    "te": "చెరువులు, సాగునీరు"
+   },
+   "name": {
+    "en": "Andhra Pradesh Integrated Irrigation and Agriculture Transformation Project",
+    "te": "ఆంధ్రప్రదేశ్ సమగ్ర సాగునీటి, వ్యవసాయ మార్పు ప్రాజెక్టు"
+   },
+   "about": {
+    "en": "A loan to repair village tanks and help small farmers grow and earn more.",
+    "te": "ఊరి చెరువులు బాగు చేసి, చిన్న రైతుల పంట, ఆదాయం పెంచేందుకు ఇచ్చిన రుణం."
+   },
+   "ran": {
+    "en": "Approved 23 October 2018. Closed 31 October 2025.",
+    "te": "23 అక్టోబర్ 2018న ఆమోదం. 31 అక్టోబర్ 2025న ముగింపు."
+   },
+   "rating": {
+    "value": {
+     "en": "Unsatisfactory",
+     "te": "అసంతృప్తికరం"
+    },
+    "what": {
+     "en": "Final outcome, by the Bank’s independent evaluators",
+     "te": "తుది ఫలితం, బ్యాంకు స్వతంత్ర మూల్యాంకన బృందం"
+    },
+    "page": 16
+   },
+   "loan": {
+    "agreed": {
+     "en": "US$172.20 million",
+     "te": "172.20 మిలియన్ డాలర్లు"
+    },
+    "used": {
+     "en": "US$26.49 million",
+     "te": "26.49 మిలియన్ డాలర్లు"
+    },
+    "page": 1
+   },
+   "answer": {
+    "en": "The plan was to repair 1,000 tanks. 147 were finished. Most of the loan was cancelled before it was used.",
+    "te": "1,000 చెరువులు బాగు చేయాలన్నది ప్రణాళిక. 147 పూర్తయ్యాయి. రుణంలో ఎక్కువ భాగం వాడకముందే రద్దయింది."
+   },
+   "money": [
+    {
+     "what": {
+      "en": "Loan agreed",
+      "te": "ఒప్పుకున్న రుణం"
+     },
+     "value": {
+      "en": "US$172.20 million",
+      "te": "172.20 మిలియన్ డాలర్లు"
+     },
+     "page": 1
+    },
+    {
+     "what": {
+      "en": "Loan used",
+      "te": "వాడిన రుణం"
+     },
+     "value": {
+      "en": "US$26.49 million",
+      "te": "26.49 మిలియన్ డాలర్లు"
+     },
+     "page": 1
+    },
+    {
+     "what": {
+      "en": "Loan cancelled",
+      "te": "రద్దయిన రుణం"
+     },
+     "value": {
+      "en": "US$142.94 million",
+      "te": "142.94 మిలియన్ డాలర్లు"
+     },
+     "page": 3,
+     "note": {
+      "en": "The review says this is almost 85% of the loan.",
+      "te": "రుణంలో ఇది దాదాపు 85% అని సమీక్ష చెబుతోంది."
+     }
+    },
+    {
+     "what": {
+      "en": "The state’s own share, as planned",
+      "te": "ప్రణాళిక ప్రకారం రాష్ట్రం వాటా"
+     },
+     "value": {
+      "en": "US$73.70 million",
+      "te": "73.70 మిలియన్ డాలర్లు"
+     },
+     "page": 3,
+     "note": {
+      "en": "The review says the state did not put in this share.",
+      "te": "ఈ వాటాను రాష్ట్రం ఇవ్వలేదని సమీక్ష చెబుతోంది."
+     }
+    }
+   ],
+   "results": [
+    {
+     "what": {
+      "en": "Tanks repaired",
+      "te": "బాగు చేసిన చెరువులు"
+     },
+     "target": {
+      "en": "1,000, later cut to 400",
+      "te": "1,000; తర్వాత 400కు తగ్గింపు"
+     },
+     "reached": {
+      "en": "147",
+      "te": "147"
+     },
+     "met": false,
+     "page": 3
+    },
+    {
+     "what": {
+      "en": "Paddy, tonnes from a hectare",
+      "te": "వరి, హెక్టారుకు టన్నులు"
+     },
+     "before": {
+      "en": "5",
+      "te": "5"
+     },
+     "target": {
+      "en": "5.50",
+      "te": "5.50"
+     },
+     "reached": {
+      "en": "5.51",
+      "te": "5.51"
+     },
+     "met": true,
+     "page": 8
+    },
+    {
+     "what": {
+      "en": "Groundnut, tonnes from a hectare",
+      "te": "వేరుశనగ, హెక్టారుకు టన్నులు"
+     },
+     "before": {
+      "en": "1.14",
+      "te": "1.14"
+     },
+     "target": {
+      "en": "1.43",
+      "te": "1.43"
+     },
+     "reached": {
+      "en": "1.63",
+      "te": "1.63"
+     },
+     "met": true,
+     "page": 8
+    },
+    {
+     "what": {
+      "en": "Chilli, tonnes from a hectare",
+      "te": "మిర్చి, హెక్టారుకు టన్నులు"
+     },
+     "before": {
+      "en": "2.37",
+      "te": "2.37"
+     },
+     "target": {
+      "en": "2.96",
+      "te": "2.96"
+     },
+     "reached": {
+      "en": "2.50",
+      "te": "2.50"
+     },
+     "met": false,
+     "page": 8
+    },
+    {
+     "what": {
+      "en": "A farm family’s income in a year, prices held steady",
+      "te": "రైతు కుటుంబ వార్షిక ఆదాయం, ధరల పెరుగుదల తీసేసి"
+     },
+     "before": {
+      "en": "₹15,722",
+      "te": "₹15,722"
+     },
+     "target": {
+      "en": "₹19,653, later raised to ₹28,000",
+      "te": "₹19,653; తర్వాత ₹28,000కు పెంపు"
+     },
+     "reached": {
+      "en": "₹33,893",
+      "te": "₹33,893"
+     },
+     "met": true,
+     "page": 10
+    }
+   ],
+   "reasons_title": {
+    "en": "The reasons the review gives",
+    "te": "సమీక్ష చెప్పిన కారణాలు"
+   },
+   "reasons": [
+    {
+     "text": {
+      "en": "The Bank paid the state US$28.43 million in advance. The money was not passed on in time to the offices doing the work.",
+      "te": "బ్యాంకు రాష్ట్రానికి 28.43 మిలియన్ డాలర్లు ముందుగా ఇచ్చింది. పని చేసే కార్యాలయాలకు ఆ డబ్బు సమయానికి చేరలేదు."
+     },
+     "page": 21
+    },
+    {
+     "text": {
+      "en": "The state’s yearly budget for the project was often too small, so work slowed and contractors were paid late.",
+      "te": "ప్రాజెక్టుకు రాష్ట్ర వార్షిక బడ్జెట్ తరచూ సరిపోలేదు. దాంతో పని నెమ్మదించింది, కాంట్రాక్టర్లకు ఆలస్యంగా చెల్లింపులు జరిగాయి."
+     },
+     "page": 21
+    },
+    {
+     "text": {
+      "en": "COVID-19 and extreme weather held up the work.",
+      "te": "కోవిడ్-19, తీవ్ర వాతావరణం పనిని ఆపాయి."
+     },
+     "page": 14
+    },
+    {
+     "text": {
+      "en": "The Bank’s own mid-way check came late, and it could have cut the project’s size sooner.",
+      "te": "బ్యాంకు మధ్యంతర పరిశీలన ఆలస్యంగా జరిగింది. ప్రాజెక్టు పరిమాణాన్ని అది ఇంకా ముందే తగ్గించి ఉండవచ్చు."
+     },
+     "page": 18
+    }
+   ],
+   "quote": {
+    "text": "The project initially planned to rehabilitate 1,000 tanks but this was reduced to 400, and eventually only 147 were completed.",
+    "page": 3
+   },
+   "note": {
+    "en": "The loan ran for seven years, under more than one state government. The review names none of them, and neither do we.",
+    "te": "రుణం ఏడేళ్లు నడిచింది; ఆ కాలంలో ఒకటి కంటే ఎక్కువ రాష్ట్ర ప్రభుత్వాలు ఉన్నాయి. సమీక్ష ఎవరి పేరూ చెప్పలేదు, మేమూ చెప్పడం లేదు."
+   }
+  },
+  {
+   "key": "health",
+   "paper": "health",
+   "project": "P167581",
+   "short": {
+    "en": "Public health centres",
+    "te": "ప్రభుత్వ ఆరోగ్య కేంద్రాలు"
+   },
+   "name": {
+    "en": "Andhra Pradesh Health Systems Strengthening Project",
+    "te": "ఆంధ్రప్రదేశ్ ఆరోగ్య వ్యవస్థల బలోపేత ప్రాజెక్టు"
+   },
+   "about": {
+    "en": "A loan to raise the quality of government health centres and the care they give close to home.",
+    "te": "ప్రభుత్వ ఆరోగ్య కేంద్రాల నాణ్యతను, ఊరికి దగ్గరగా అందే వైద్యాన్ని మెరుగుపరచేందుకు ఇచ్చిన రుణం."
+   },
+   "ran": {
+    "en": "Approved 15 May 2019. Closed 31 March 2025.",
+    "te": "15 మే 2019న ఆమోదం. 31 మార్చి 2025న ముగింపు."
+   },
+   "rating": {
+    "value": {
+     "en": "Satisfactory",
+     "te": "సంతృప్తికరం"
+    },
+    "what": {
+     "en": "Final outcome, by the Bank’s independent evaluators",
+     "te": "తుది ఫలితం, బ్యాంకు స్వతంత్ర మూల్యాంకన బృందం"
+    },
+    "page": 14
+   },
+   "loan": {
+    "agreed": {
+     "en": "US$328.00 million",
+     "te": "328.00 మిలియన్ డాలర్లు"
+    },
+    "used": {
+     "en": "US$294.85 million",
+     "te": "294.85 మిలియన్ డాలర్లు"
+    },
+    "page": 1
+   },
+   "answer": {
+    "en": "The review says the project met or passed all its main targets.",
+    "te": "ప్రాజెక్టు తన ప్రధాన లక్ష్యాలన్నీ అందుకుందని, కొన్నింటిని దాటిందని సమీక్ష చెబుతోంది."
+   },
+   "money": [
+    {
+     "what": {
+      "en": "Loan agreed",
+      "te": "ఒప్పుకున్న రుణం"
+     },
+     "value": {
+      "en": "US$328.00 million",
+      "te": "328.00 మిలియన్ డాలర్లు"
+     },
+     "page": 1
+    },
+    {
+     "what": {
+      "en": "Loan used",
+      "te": "వాడిన రుణం"
+     },
+     "value": {
+      "en": "US$294.85 million",
+      "te": "294.85 మిలియన్ డాలర్లు"
+     },
+     "page": 1
+    },
+    {
+     "what": {
+      "en": "Loan cancelled",
+      "te": "రద్దయిన రుణం"
+     },
+     "value": {
+      "en": "US$33.1 million",
+      "te": "33.1 మిలియన్ డాలర్లు"
+     },
+     "page": 4,
+     "note": {
+      "en": "The review puts this down mainly to the change in the rupee’s value.",
+      "te": "ప్రధానంగా రూపాయి విలువ మారడమే కారణమని సమీక్ష చెబుతోంది."
+     }
+    }
+   ],
+   "results": [
+    {
+     "what": {
+      "en": "Health centres passing the state’s quality check",
+      "te": "రాష్ట్ర నాణ్యత పరీక్ష నెగ్గిన ఆరోగ్య కేంద్రాలు"
+     },
+     "target": {
+      "en": "390",
+      "te": "390"
+     },
+     "reached": {
+      "en": "768",
+      "te": "768"
+     },
+     "met": true,
+     "page": 7
+    },
+    {
+     "what": {
+      "en": "Women over 30 checked for cervical cancer",
+      "te": "గర్భాశయ ముఖద్వార క్యాన్సర్ పరీక్ష చేయించుకున్న 30 ఏళ్లు దాటిన మహిళలు"
+     },
+     "target": {
+      "en": "70%",
+      "te": "70%"
+     },
+     "reached": {
+      "en": "84%",
+      "te": "84%"
+     },
+     "met": true,
+     "page": 10
+    },
+    {
+     "what": {
+      "en": "Centres with tablets for patients’ opinions",
+      "te": "రోగుల అభిప్రాయాల కోసం ట్యాబ్‌లు ఉన్న కేంద్రాలు"
+     },
+     "target": {
+      "en": "1,000",
+      "te": "1,000"
+     },
+     "reached": {
+      "en": "796",
+      "te": "796"
+     },
+     "met": false,
+     "page": 8
+    }
+   ],
+   "quote": {
+    "text": "The project met or exceeded all PDO targets, exceeded most IRI targets",
+    "page": 11
+   }
+  },
+  {
+   "key": "schools",
+   "paper": "schools",
+   "project": "P173978",
+   "short": {
+    "en": "Government schools",
+    "te": "ప్రభుత్వ బడులు"
+   },
+   "name": {
+    "en": "Supporting Andhra’s Learning Transformation (SALT)",
+    "te": "ఆంధ్ర విద్యాభ్యాసన మార్పునకు సాయం (సాల్ట్)"
+   },
+   "about": {
+    "en": "A loan paid out as targets are met: better teaching, better run schools, and children who learn more.",
+    "te": "లక్ష్యాలు అందుకున్న కొద్దీ ఇచ్చే రుణం: మెరుగైన బోధన, మెరుగైన బడి నిర్వహణ, పిల్లల్లో మెరుగైన చదువు."
+   },
+   "ran": {
+    "en": "Approved 17 June 2021. Closes 31 December 2026.",
+    "te": "17 జూన్ 2021న ఆమోదం. 31 డిసెంబర్ 2026న ముగింపు."
+   },
+   "rating": {
+    "value": {
+     "en": "Satisfactory",
+     "te": "సంతృప్తికరం"
+    },
+    "what": {
+     "en": "Progress so far, by the Bank’s own team. It was Moderately Satisfactory before.",
+     "te": "ఇప్పటివరకు పని, బ్యాంకు బృందం అంచనా. ఇంతకు ముందు ఇది ఓ మోస్తరు సంతృప్తికరం."
+    },
+    "page": 1
+   },
+   "loan": {
+    "agreed": {
+     "en": "US$250.00 million",
+     "te": "250.00 మిలియన్ డాలర్లు"
+    },
+    "used": {
+     "en": "US$196.15 million",
+     "te": "196.15 మిలియన్ డాలర్లు"
+    },
+    "page": 2
+   },
+   "answer": {
+    "en": "Twelve of the 15 targets are met. The Bank expects the other three before the loan closes.",
+    "te": "15 లక్ష్యాల్లో పన్నెండు పూర్తయ్యాయి. మిగిలిన మూడు రుణం ముగిసేలోపు పూర్తవుతాయని బ్యాంకు అంచనా."
+   },
+   "money": [
+    {
+     "what": {
+      "en": "Loan agreed",
+      "te": "ఒప్పుకున్న రుణం"
+     },
+     "value": {
+      "en": "US$250.00 million",
+      "te": "250.00 మిలియన్ డాలర్లు"
+     },
+     "page": 2
+    },
+    {
+     "what": {
+      "en": "Loan after changes",
+      "te": "మార్పుల తర్వాత రుణం"
+     },
+     "value": {
+      "en": "US$212.88 million",
+      "te": "212.88 మిలియన్ డాలర్లు"
+     },
+     "page": 2
+    },
+    {
+     "what": {
+      "en": "Loan cancelled",
+      "te": "రద్దయిన రుణం"
+     },
+     "value": {
+      "en": "US$37.12 million",
+      "te": "37.12 మిలియన్ డాలర్లు"
+     },
+     "page": 2
+    },
+    {
+     "what": {
+      "en": "Paid so far",
+      "te": "ఇప్పటివరకు ఇచ్చింది"
+     },
+     "value": {
+      "en": "US$196.15 million",
+      "te": "196.15 మిలియన్ డాలర్లు"
+     },
+     "page": 2,
+     "note": {
+      "en": "That is 92.14% of the loan after changes.",
+      "te": "మార్పుల తర్వాత రుణంలో ఇది 92.14%."
+     }
+    }
+   ],
+   "results": [
+    {
+     "what": {
+      "en": "Cut in the share of Class 4 children behind in maths, in percentage points",
+      "te": "లెక్కల్లో వెనుకబడిన 4వ తరగతి పిల్లల వాటాలో తగ్గుదల, శాతం పాయింట్లు"
+     },
+     "target": {
+      "en": "3",
+      "te": "3"
+     },
+     "reached": {
+      "en": "6.95",
+      "te": "6.95"
+     },
+     "met": true,
+     "page": 1
+    },
+    {
+     "what": {
+      "en": "Teaching gap closed",
+      "te": "బోధనలో లోటు తగ్గింపు"
+     },
+     "target": {
+      "en": "10%",
+      "te": "10%"
+     },
+     "reached": {
+      "en": "36.36%",
+      "te": "36.36%"
+     },
+     "met": true,
+     "page": 1
+    },
+    {
+     "what": {
+      "en": "School management gap closed",
+      "te": "బడి నిర్వహణలో లోటు తగ్గింపు"
+     },
+     "target": {
+      "en": "20%",
+      "te": "20%"
+     },
+     "reached": {
+      "en": "42.20%",
+      "te": "42.20%"
+     },
+     "met": true,
+     "page": 1
+    }
+   ],
+   "quote": {
+    "text": "Twelve of the 15 Results Framework indicators have met or exceeded their end targets",
+    "page": 1
+   }
+  },
+  {
+   "key": "amaravati",
+   "paper": "amaravati",
+   "project": "P507508",
+   "short": {
+    "en": "Amaravati capital city",
+    "te": "అమరావతి రాజధాని"
+   },
+   "name": {
+    "en": "Amaravati Integrated Urban Development Program",
+    "te": "అమరావతి సమగ్ర పట్టణ అభివృద్ధి కార్యక్రమం"
+   },
+   "about": {
+    "en": "A loan paid out as targets are met, for the capital’s roads, drains, flood works and jobs. The Asian Development Bank lends alongside.",
+    "te": "రాజధానిలో రోడ్లు, డ్రైనేజీ, వరద రక్షణ, ఉద్యోగాల కోసం, లక్ష్యాలు అందుకున్న కొద్దీ ఇచ్చే రుణం. ఆసియా అభివృద్ధి బ్యాంకు కూడా రుణం ఇస్తోంది."
+   },
+   "ran": {
+    "en": "Approved 19 December 2024. Closes 31 December 2029.",
+    "te": "19 డిసెంబర్ 2024న ఆమోదం. 31 డిసెంబర్ 2029న ముగింపు."
+   },
+   "rating": {
+    "value": {
+     "en": "Satisfactory",
+     "te": "సంతృప్తికరం"
+    },
+    "what": {
+     "en": "Progress so far, by the Bank’s own team. It rates the risk Substantial.",
+     "te": "ఇప్పటివరకు పని, బ్యాంకు బృందం అంచనా. ప్రమాదావకాశం గణనీయం అని రేటింగ్ ఇచ్చింది."
+    },
+    "page": 1
+   },
+   "loan": {
+    "agreed": {
+     "en": "US$800.00 million",
+     "te": "800.00 మిలియన్ డాలర్లు"
+    },
+    "used": {
+     "en": "US$377.87 million",
+     "te": "377.87 మిలియన్ డాలర్లు"
+    },
+    "page": 2
+   },
+   "answer": {
+    "en": "By August 2026 the Bank had paid nearly half its loan. It counted 15.41 of 574 kilometres of main works as finished.",
+    "te": "2026 ఆగస్టు నాటికి బ్యాంకు తన రుణంలో దాదాపు సగం ఇచ్చింది. 574 కిలోమీటర్ల ప్రధాన పనుల్లో 15.41 పూర్తయినట్టు లెక్కించింది."
+   },
+   "money": [
+    {
+     "what": {
+      "en": "Loan agreed",
+      "te": "ఒప్పుకున్న రుణం"
+     },
+     "value": {
+      "en": "US$800.00 million",
+      "te": "800.00 మిలియన్ డాలర్లు"
+     },
+     "page": 2
+    },
+    {
+     "what": {
+      "en": "Loan after changes",
+      "te": "మార్పుల తర్వాత రుణం"
+     },
+     "value": {
+      "en": "US$766.20 million",
+      "te": "766.20 మిలియన్ డాలర్లు"
+     },
+     "page": 2
+    },
+    {
+     "what": {
+      "en": "Paid by August 2026",
+      "te": "2026 ఆగస్టు నాటికి ఇచ్చింది"
+     },
+     "value": {
+      "en": "US$377.87 million",
+      "te": "377.87 మిలియన్ డాలర్లు"
+     },
+     "page": 2,
+     "note": {
+      "en": "That is 49.32% of the loan after changes.",
+      "te": "మార్పుల తర్వాత రుణంలో ఇది 49.32%."
+     }
+    }
+   ],
+   "results": [
+    {
+     "what": {
+      "en": "Main works finished, kilometres",
+      "te": "పూర్తయిన ప్రధాన పనులు, కిలోమీటర్లు"
+     },
+     "target": {
+      "en": "574",
+      "te": "574"
+     },
+     "reached": {
+      "en": "15.41",
+      "te": "15.41"
+     },
+     "met": false,
+     "page": 15
+    },
+    {
+     "what": {
+      "en": "Walking and cycling paths finished, kilometres",
+      "te": "పూర్తయిన నడక, సైకిల్ దారులు, కిలోమీటర్లు"
+     },
+     "target": {
+      "en": "390",
+      "te": "390"
+     },
+     "reached": {
+      "en": "0",
+      "te": "0"
+     },
+     "met": false,
+     "page": 14
+    },
+    {
+     "what": {
+      "en": "People with safe piped water",
+      "te": "సురక్షిత కుళాయి నీరు అందిన ప్రజలు"
+     },
+     "target": {
+      "en": "45,000",
+      "te": "45,000"
+     },
+     "reached": {
+      "en": "0",
+      "te": "0"
+     },
+     "met": false,
+     "page": 9
+    },
+    {
+     "what": {
+      "en": "People trained for jobs",
+      "te": "ఉద్యోగ శిక్షణ పొందినవారు"
+     },
+     "target": {
+      "en": "17,000",
+      "te": "17,000"
+     },
+     "reached": {
+      "en": "9,254",
+      "te": "9,254"
+     },
+     "met": false,
+     "page": 12
+    },
+    {
+     "what": {
+      "en": "Investors putting in US$5 million or more",
+      "te": "5 మిలియన్ డాలర్లు, అంతకంటే ఎక్కువ పెట్టే పెట్టుబడిదారులు"
+     },
+     "target": {
+      "en": "20",
+      "te": "20"
+     },
+     "reached": {
+      "en": "7",
+      "te": "7"
+     },
+     "met": false,
+     "page": 11
+    }
+   ],
+   "quote": {
+    "text": "The Program Implementation is in good progress, with a total disbursement of US$380 million (49%) up to date",
+    "page": 1
+   },
+   "note": {
+    "en": "Targets here are for the end of 2029, so a gap today is not a failure. The status report is dated 18 August 2026.",
+    "te": "ఇక్కడి లక్ష్యాలు 2029 చివరికి. కాబట్టి ఈరోజు తేడా ఉండటం వైఫల్యం కాదు. స్థితి నివేదిక తేదీ 18 ఆగస్టు 2026."
+   }
+  }
+ ],
+ "accounts": {
+  "paper": "accounts",
+  "year": "2025-26",
+  "covers": {
+   "en": "These accounts cover only the part of the capital paid for by the World Bank and the Asian Development Bank. Other Amaravati works, with other money, are not in them.",
+   "te": "ప్రపంచ బ్యాంకు, ఆసియా అభివృద్ధి బ్యాంకు డబ్బుతో జరిగే భాగానికే ఈ లెక్కలు. వేరే డబ్బుతో జరిగే అమరావతి పనులు ఇందులో లేవు."
+  },
+  "flow": [
+   {
+    "what": {
+     "en": "Received from the state government in the year",
+     "te": "ఏడాదిలో రాష్ట్ర ప్రభుత్వం నుంచి వచ్చింది"
+    },
+    "value": {
+     "en": "₹3,500.00 crore",
+     "te": "₹3,500.00 కోట్లు"
+    },
+    "page": 4,
+    "note": {
+     "en": "The sanctioned budget was ₹6,000 crore.",
+     "te": "మంజూరైన బడ్జెట్ ₹6,000 కోట్లు."
+    }
+   },
+   {
+    "what": {
+     "en": "Spent in the year",
+     "te": "ఏడాదిలో ఖర్చు"
+    },
+    "value": {
+     "en": "₹2,300.03 crore",
+     "te": "₹2,300.03 కోట్లు"
+    },
+    "page": 4
+   },
+   {
+    "what": {
+     "en": "Left at the end, 31 March 2026",
+     "te": "31 మార్చి 2026న మిగిలింది"
+    },
+    "value": {
+     "en": "₹1,277.11 crore",
+     "te": "₹1,277.11 కోట్లు"
+    },
+    "page": 4
+   }
+  ],
+  "spent": [
+   {
+    "what": {
+     "en": "Trunk roads, drains, water",
+     "te": "ప్రధాన రోడ్లు, డ్రైనేజీ, నీరు"
+    },
+    "value": {
+     "en": "₹1,151.27 crore",
+     "te": "₹1,151.27 కోట్లు"
+    },
+    "page": 4
+   },
+   {
+    "what": {
+     "en": "Farmers’ returned plots",
+     "te": "రైతులకు తిరిగి ఇచ్చిన ప్లాట్లు"
+    },
+    "value": {
+     "en": "₹676.67 crore",
+     "te": "₹676.67 కోట్లు"
+    },
+    "page": 4
+   },
+   {
+    "what": {
+     "en": "Government homes and buildings",
+     "te": "ప్రభుత్వ ఇళ్లు, భవనాలు"
+    },
+    "value": {
+     "en": "₹380.19 crore",
+     "te": "₹380.19 కోట్లు"
+    },
+    "page": 4
+   },
+   {
+    "what": {
+     "en": "Offices and training",
+     "te": "కార్యాలయాలు, శిక్షణ"
+    },
+    "value": {
+     "en": "₹51.74 crore",
+     "te": "₹51.74 కోట్లు"
+    },
+    "page": 4
+   },
+   {
+    "what": {
+     "en": "Running the programme",
+     "te": "కార్యక్రమ నిర్వహణ"
+    },
+    "value": {
+     "en": "₹40.16 crore",
+     "te": "₹40.16 కోట్లు"
+    },
+    "page": 4
+   }
+  ],
+  "lenders": [
+   {
+    "who": "World Bank",
+    "date": "2025-03-11",
+    "value": {
+     "en": "₹1,801.31 crore",
+     "te": "₹1,801.31 కోట్లు"
+    },
+    "page": 9
+   },
+   {
+    "who": "ADB",
+    "date": "2025-03-26",
+    "value": {
+     "en": "₹1,733.84 crore",
+     "te": "₹1,733.84 కోట్లు"
+    },
+    "page": 9
+   },
+   {
+    "who": "World Bank",
+    "date": "2025-11-12",
+    "value": {
+     "en": "₹788.37 crore",
+     "te": "₹788.37 కోట్లు"
+    },
+    "page": 9
+   },
+   {
+    "who": "ADB",
+    "date": "2025-11-13",
+    "value": {
+     "en": "₹786.59 crore",
+     "te": "₹786.59 కోట్లు"
+    },
+    "page": 9
+   }
+  ],
+  "lenders_total": {
+   "value": {
+    "en": "₹5,110.11 crore",
+    "te": "₹5,110.11 కోట్లు"
+   },
+   "page": 9
+  },
+  "lenders_note": {
+   "en": "This is what the two banks paid the central government. In the year, the programme received ₹3,500.00 crore from the state government.",
+   "te": "ఇది రెండు బ్యాంకులు కేంద్ర ప్రభుత్వానికి ఇచ్చింది. ఆ ఏడాది ఈ కార్యక్రమానికి రాష్ట్ర ప్రభుత్వం నుంచి వచ్చింది ₹3,500.00 కోట్లు."
+  },
+  "contracts": [
+   {
+    "office": "APCRDA",
+    "name": {
+     "en": "Plots and government homes",
+     "te": "ప్లాట్లు, ప్రభుత్వ ఇళ్లు"
+    },
+    "page": 7,
+    "last": 8,
+    "rows": [
+     {
+      "what": {
+       "en": "Roads, water and drains for returned plots, Zone 1A",
+       "te": "తిరిగి ఇచ్చిన ప్లాట్లలో రోడ్లు, నీరు, డ్రైనేజీ, జోన్ 1A"
+      },
+      "company": "BSR Infratech",
+      "value": "350.19",
+      "paid": "71.46"
+     },
+     {
+      "what": {
+       "en": "Roads, water and drains for returned plots, Zone 1B",
+       "te": "తిరిగి ఇచ్చిన ప్లాట్లలో రోడ్లు, నీరు, డ్రైనేజీ, జోన్ 1B"
+      },
+      "company": "BSR Infratech",
+      "value": "468.37",
+      "paid": "85.10"
+     },
+     {
+      "what": {
+       "en": "Roads, water and drains for returned plots, Zone 2A",
+       "te": "తిరిగి ఇచ్చిన ప్లాట్లలో రోడ్లు, నీరు, డ్రైనేజీ, జోన్ 2A"
+      },
+      "company": "BSR Infratech",
+      "value": "418.63",
+      "paid": "74.51"
+     },
+     {
+      "what": {
+       "en": "Roads, water and drains for returned plots, Zone 2B",
+       "te": "తిరిగి ఇచ్చిన ప్లాట్లలో రోడ్లు, నీరు, డ్రైనేజీ, జోన్ 2B"
+      },
+      "company": "BSR Infratech",
+      "value": "432.37",
+      "paid": "72.29"
+     },
+     {
+      "what": {
+       "en": "Roads, water and drains for returned plots, Zone 3A",
+       "te": "తిరిగి ఇచ్చిన ప్లాట్లలో రోడ్లు, నీరు, డ్రైనేజీ, జోన్ 3A"
+      },
+      "company": "RVR Projects",
+      "value": "393.32",
+      "paid": "72.17"
+     },
+     {
+      "what": {
+       "en": "Roads, water and drains for returned plots, Zone 3B",
+       "te": "తిరిగి ఇచ్చిన ప్లాట్లలో రోడ్లు, నీరు, డ్రైనేజీ, జోన్ 3B"
+      },
+      "company": "Megha Engineering",
+      "value": "313.68",
+      "paid": "50.73"
+     },
+     {
+      "what": {
+       "en": "Roads, water and drains for returned plots, Zone 5B",
+       "te": "తిరిగి ఇచ్చిన ప్లాట్లలో రోడ్లు, నీరు, డ్రైనేజీ, జోన్ 5B"
+      },
+      "company": "RVR Projects",
+      "value": "483.37",
+      "paid": "71.61"
+     },
+     {
+      "what": {
+       "en": "Roads, water and drains for returned plots, Zone 5D",
+       "te": "తిరిగి ఇచ్చిన ప్లాట్లలో రోడ్లు, నీరు, డ్రైనేజీ, జోన్ 5D"
+      },
+      "company": "BSR Infratech",
+      "value": "470.42",
+      "paid": "93.24"
+     },
+     {
+      "what": {
+       "en": "Roads, water and drains for returned plots, Zone 6",
+       "te": "తిరిగి ఇచ్చిన ప్లాట్లలో రోడ్లు, నీరు, డ్రైనేజీ, జోన్ 6"
+      },
+      "company": "Megha Engineering",
+      "value": "394.01",
+      "paid": "53.14"
+     },
+     {
+      "what": {
+       "en": "Homes for gazetted officers (types 1 and 2) and Group D staff",
+       "te": "గెజిటెడ్ అధికారుల (టైప్ 1, 2), గ్రూప్ డి సిబ్బంది ఇళ్లు"
+      },
+      "company": "Shapoorji & Pallonji",
+      "value": "514.41",
+      "paid": "101.01"
+     },
+     {
+      "what": {
+       "en": "Homes for MLAs and All India Service officers",
+       "te": "ఎమ్మెల్యేలు, అఖిల భారత సర్వీసు అధికారుల ఇళ్లు"
+      },
+      "company": "NCC",
+      "value": "452.30",
+      "paid": "169.18"
+     },
+     {
+      "what": {
+       "en": "Homes for non-gazetted officers, 9 towers",
+       "te": "నాన్ గెజిటెడ్ అధికారుల ఇళ్లు, 9 టవర్లు"
+      },
+      "company": "Larsen & Toubro",
+      "value": "506.07",
+      "paid": "47.91"
+     },
+     {
+      "what": {
+       "en": "Homes for non-gazetted officers, 12 towers",
+       "te": "నాన్ గెజిటెడ్ అధికారుల ఇళ్లు, 12 టవర్లు"
+      },
+      "company": "Larsen & Toubro",
+      "value": "517.10",
+      "paid": "39.12"
+     },
+     {
+      "what": {
+       "en": "Roads and services around the officers’ and Group D homes",
+       "te": "అధికారులు, గ్రూప్ డి ఇళ్ల చుట్టూ రోడ్లు, సదుపాయాలు"
+      },
+      "company": "Shapoorji & Pallonji",
+      "value": "194.73",
+      "paid": "22.98"
+     }
+    ],
+    "total": {
+     "value": "5,908.97",
+     "paid": "1,036.51"
+    },
+    "consultants": "12.06"
+   },
+   {
+    "office": "ADCL",
+    "name": {
+     "en": "Main roads, water and flood works",
+     "te": "ప్రధాన రోడ్లు, నీరు, వరద పనులు"
+    },
+    "page": 8,
+    "last": 8,
+    "rows": [
+     {
+      "what": {
+       "en": "Trunk road E9",
+       "te": "ప్రధాన రహదారి E9"
+      },
+      "company": "RVR Projects",
+      "value": "436.09",
+      "paid": "63.13"
+     },
+     {
+      "what": {
+       "en": "Trunk road N12",
+       "te": "ప్రధాన రహదారి N12"
+      },
+      "company": "NCC",
+      "value": "461.33",
+      "paid": "66.33"
+     },
+     {
+      "what": {
+       "en": "Trunk road N15",
+       "te": "ప్రధాన రహదారి N15"
+      },
+      "company": "NCC",
+      "value": "342.16",
+      "paid": "64.55"
+     },
+     {
+      "what": {
+       "en": "Five sewage plants, 90 million litres a day",
+       "te": "ఐదు మురుగు శుద్ధి కేంద్రాలు, రోజుకు 90 మిలియన్ లీటర్లు"
+      },
+      "company": "Megha Engineering",
+      "value": "274.76",
+      "paid": "32.42"
+     },
+     {
+      "what": {
+       "en": "Flood pumping station at Undavalli",
+       "te": "ఉండవల్లి వరద పంపింగ్ స్టేషన్"
+      },
+      "company": "Megha Engineering",
+      "value": "443.76",
+      "paid": "26.18"
+     },
+     {
+      "what": {
+       "en": "Pipes and cables along road N6",
+       "te": "రహదారి N6 వెంట పైపులు, కేబుళ్లు"
+      },
+      "company": "Megha Engineering",
+      "value": "190.57",
+      "paid": "37.61"
+     },
+     {
+      "what": {
+       "en": "Neerukonda reservoir, 0.40 TMC",
+       "te": "నీరుకొండ జలాశయం, 0.40 టీఎంసీ"
+      },
+      "company": "NCC",
+      "value": "487.41",
+      "paid": "56.42"
+     },
+     {
+      "what": {
+       "en": "Trunk road E14",
+       "te": "ప్రధాన రహదారి E14"
+      },
+      "company": "Megha Engineering",
+      "value": "252.35",
+      "paid": "31.13"
+     },
+     {
+      "what": {
+       "en": "Trunk road E3 (1)",
+       "te": "ప్రధాన రహదారి E3 (1)"
+      },
+      "company": "NCC",
+      "value": "379.43",
+      "paid": "80.97"
+     },
+     {
+      "what": {
+       "en": "Trunk road E6",
+       "te": "ప్రధాన రహదారి E6"
+      },
+      "company": "RVR Projects",
+      "value": "337.29",
+      "paid": "66.73"
+     },
+     {
+      "what": {
+       "en": "Trunk road E8",
+       "te": "ప్రధాన రహదారి E8"
+      },
+      "company": "RVR Projects",
+      "value": "387.83",
+      "paid": "55.43"
+     },
+     {
+      "what": {
+       "en": "Trunk road N11",
+       "te": "ప్రధాన రహదారి N11"
+      },
+      "company": "RVR Projects",
+      "value": "282.64",
+      "paid": "37.06"
+     },
+     {
+      "what": {
+       "en": "Trunk road N18",
+       "te": "ప్రధాన రహదారి N18"
+      },
+      "company": "BSR Infratech",
+      "value": "67.70",
+      "paid": "26.25"
+     },
+     {
+      "what": {
+       "en": "Trunk road N9",
+       "te": "ప్రధాన రహదారి N9"
+      },
+      "company": "BSR Infratech",
+      "value": "398.01",
+      "paid": "85.82"
+     },
+     {
+      "what": {
+       "en": "Gravity canal, 7.83 km, and Krishnayapalem reservoir, 0.10 TMC",
+       "te": "గ్రావిటీ కాలువ 7.83 కి.మీ., కృష్ణాయపాలెం జలాశయం 0.10 టీఎంసీ"
+      },
+      "company": "MVRIPL",
+      "value": "315.40",
+      "paid": "160.67"
+     },
+     {
+      "what": {
+       "en": "Palavagu, 16.70 km, Kondaveetivagu, 23.60 km, and Sakhamuru reservoir, 0.03 TMC",
+       "te": "పాలవాగు 16.70 కి.మీ., కొండవీటివాగు 23.60 కి.మీ., శాఖమూరు జలాశయం 0.03 టీఎంసీ"
+      },
+      "company": "MVRIPL",
+      "value": "480.65",
+      "paid": "152.82"
+     },
+     {
+      "what": {
+       "en": "Water distribution centres",
+       "te": "నీటి పంపిణీ కేంద్రాలు"
+      },
+      "company": "NCC",
+      "value": "376.81",
+      "paid": "54.42"
+     },
+     {
+      "what": {
+       "en": "Water treatment plant",
+       "te": "నీటి శుద్ధి కేంద్రం"
+      },
+      "company": "NCC",
+      "value": "411.54",
+      "paid": "85.74"
+     }
+    ],
+    "total": {
+     "value": "6,325.73",
+     "paid": "1,183.68"
+    },
+    "consultants": "14.76"
+   }
+  ],
+  "all": {
+   "value": {
+    "en": "₹12,234.70 crore",
+    "te": "₹12,234.70 కోట్లు"
+   },
+   "paid": {
+    "en": "₹2,234.94 crore",
+    "te": "₹2,234.94 కోట్లు"
+   },
+   "page": 8
+  }
+ },
+ "not_found": [
+  {
+   "en": "The Asian Development Bank’s own progress papers on Amaravati. Its project page did not open for us.",
+   "te": "అమరావతిపై ఆసియా అభివృద్ధి బ్యాంకు సొంత ప్రగతి పత్రాలు. దాని ప్రాజెక్టు పేజీ మాకు తెరుచుకోలేదు."
+  },
+  {
+   "en": "The state government’s reply to the irrigation review, if there is one.",
+   "te": "సాగునీటి సమీక్షపై రాష్ట్ర ప్రభుత్వ సమాధానం, ఉంటే."
+  },
+  {
+   "en": "Which tanks were repaired, village by village.",
+   "te": "ఏ ఊళ్లో ఏ చెరువు బాగు చేశారో జాబితా."
+  }
+ ]
+}

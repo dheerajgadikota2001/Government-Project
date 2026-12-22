@@ -3,6 +3,24 @@
  "written_by": "Claude (fork), draft for Dheeraj's approval",
  "lead": [
   {
+   "id": "skill-plan",
+   "set": "skill-plan",
+   "kicker_en": "Jobs",
+   "kicker_te": "ఉద్యోగాలు",
+   "head_en": "Polavaram: the state’s skill plan counts 10,065 workers needed",
+   "head_te": "పోలవరం: రాష్ట్ర నైపుణ్య ప్రణాళిక లెక్కలో 10,065 మంది కార్మికులు కావాలి",
+   "en": "The state’s skill plan for 2026-27 puts the workers Polavaram district will need at 10,065. The work it names: electronics, handicrafts, tourism and food processing. The Skill Ministry gave the list to Parliament.",
+   "te": "2026-27 రాష్ట్ర నైపుణ్య ప్రణాళిక ప్రకారం పోలవరం జిల్లాకు 10,065 మంది కార్మికులు కావాలి. అది చెప్పిన రంగాలు: ఎలక్ట్రానిక్స్, హస్తకళలు, పర్యాటకం, ఆహార శుద్ధి. నైపుణ్యాభివృద్ధి శాఖ ఈ జాబితాను పార్లమెంటుకు ఇచ్చింది.",
+   "date": "2026-12-21",
+   "source_en": "Lok Sabha, unstarred question 184, 21 December 2026",
+   "source_te": "లోక్‌సభ, ప్రశ్న 184, 21 డిసెంబర్ 2026",
+   "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU184_fiZnVC.pdf?source=lsapps",
+   "quote": "Polavaram Electronics, handicrafts, tourism, food processing 10,065",
+   "quote_file": "ls/pdf/LS18-9_U184.txt",
+   "mean_en": "This is a plan’s estimate, not a count of jobs open today.",
+   "mean_te": "ఇది ప్రణాళిక అంచనా. ఈ రోజు ఖాళీగా ఉన్న ఉద్యోగాల లెక్క కాదు."
+  },
+  {
    "id": "forest-produce",
    "kicker_en": "Tribal areas",
    "kicker_te": "గిరిజన ప్రాంతాలు",
