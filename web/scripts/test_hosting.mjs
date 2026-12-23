@@ -66,7 +66,9 @@ const expect = {
   '/apis': 'no-cache',
   '/te': 'no-cache',
   '/assets/index-CWEfh6JV.js': 'public, max-age=31536000, immutable',
-  '/3d/polavaram.glb': 'public, max-age=604800, stale-while-revalidate=2592000',
+  '/3d/r/polavaram-1a2b3c4d-w.webp': 'public, max-age=31536000, immutable',
+  '/3d/p/veligonda-a9a8a92b.pack': 'public, max-age=31536000, immutable',   // a place's own files and the photographs all
+  '/3d/s/trees-l-0e00d893.webp': 'public, max-age=31536000, immutable',     // places share: the name changes with the contents
   '/fonts/telugu.woff2': 'public, max-age=31536000, immutable',
   '/sw.js': 'no-cache',
   '/sitemap.xml': 'public, max-age=3600',
@@ -75,6 +77,7 @@ const expect = {
   '/icon-512.png': 'public, max-age=86400',
   '/share/default.png': 'public, max-age=86400',
   '/share/projects-613-en-1a2b3c4d.png': 'public, max-age=31536000, immutable',
+  '/share/projects-613-en-1a2b3c4d.jpg': 'public, max-age=31536000, immutable',
   '/manifest.webmanifest': 'public, max-age=86400',
 }
 for (const [p, want] of Object.entries(expect)) {

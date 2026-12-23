@@ -1,23 +1,31 @@
 // Written by scripts/make_posters.py. Do not edit by hand.
-export const POSTER_REV = 2
-/** Fingerprint of the scene code the pictures were drawn from; test:posters fails when the code has moved on. */
-export const POSTER_SCENES = '82810c6ef223'
-/** w<work id> -> the printed share its pictures show ('plan' when the work has none). The w keeps the
- *  order as written: JavaScript sorts number-like keys, and the first entry is the one Home shows first. */
-export const POSTERS: Record<string, string> = {
-  w613: '86.4',
-  w4: 'plan',
-  w3: 'plan',
-  w2: '100',
-  w519: '97.2',
-  w5: 'plan',
-  w6: 'plan',
-  w7: 'plan',
-  w8: 'plan',
-  w619: '0.27',
-  w627: '89.76',
-  w628: '95',
-  w622: '75',
-  w531: '42',
-  w528: '41.54',
+// Each place that has a picture: the day of the satellite picture under it, its files (public/3d/r, one for a phone and
+// one for a computer), and a fingerprint of what it was drawn from; test:posters fails when that has moved on.
+export const PLACES: Record<string, { day: string; file: string; of: string }> = {
+  'amaravati': { day: '2026-12-10', file: 'amaravati-7926b447', of: '95dba11a' },
+  'bhogapuram': { day: '2026-12-09', file: 'bhogapuram-9a730156', of: '7e321d58' },
+  'brahmam-sagar': { day: '2026-12-13', file: 'brahmam-sagar-cdd65954', of: '4882b5f4' },
+  'darsi-railway': { day: '2026-12-13', file: 'darsi-railway-b28deaae', of: '4a522e52' },
+  'gandikota': { day: '2026-12-08', file: 'gandikota-d0f26897', of: '22b9b0ec' },
+  'gorakallu': { day: '2026-12-13', file: 'gorakallu-47a2c839', of: 'd2785237' },
+  'iiser-tirupati': { day: '2026-11-20', file: 'iiser-tirupati-25b9c544', of: 'fd3b2fda' },
+  'iit-tirupati': { day: '2026-11-20', file: 'iit-tirupati-049083d4', of: '82034334' },
+  'kadapa-steel': { day: '2026-12-08', file: 'kadapa-steel-020b0ac8', of: 'b6714ab7' },
+  'kopparthy': { day: '2026-11-23', file: 'kopparthy-9d8f5e55', of: 'f1227312' },
+  'krishna-bridge': { day: '2026-12-10', file: 'krishna-bridge-5e63e75d', of: '38cb271f' },
+  'kurnool-coach': { day: '2026-12-18', file: 'kurnool-coach-eb853fc7', of: '9a117a83' },
+  'machilipatnam': { day: '2026-12-10', file: 'machilipatnam-d767c210', of: '64f26037' },
+  'mahendratanaya': { day: '2026-12-12', file: 'mahendratanaya-b19a48a4', of: '65014605' },
+  'mulapeta': { day: '2026-12-12', file: 'mulapeta-0f7cfa05', of: '90a187d1' },
+  'nellore-barrage': { day: '2026-11-20', file: 'nellore-barrage-cc02bb5c', of: 'b244220f' },
+  'odalarevu': { day: '2026-11-20', file: 'odalarevu-f9b33ba9', of: 'd19eb694' },
+  'orvakal': { day: '2026-12-18', file: 'orvakal-eb123806', of: '0b770860' },
+  'polavaram': { day: '2026-12-10', file: 'polavaram-d3f0e7ba', of: 'c9413b40' },
+  'rajahmundry-airport': { day: '2026-12-10', file: 'rajahmundry-airport-1308b64b', of: 'c912a1e4' },
+  'ramayapatnam': { day: '2026-12-10', file: 'ramayapatnam-d5fb45e5', of: '4068dc52' },
+  'sabbavaram': { day: '2026-12-10', file: 'sabbavaram-88469242', of: '3f5abdde' },
+  'vamsadhara': { day: '2026-12-12', file: 'vamsadhara-438baf86', of: '60c069e1' },
+  'veligonda': { day: '2026-12-13', file: 'veligonda-e4302517', of: '2e07b724' },
+  'vijayawada-airport': { day: '2026-12-10', file: 'vijayawada-airport-e6e12b32', of: '39b09896' },
+  'visakhapatnam': { day: '2026-12-09', file: 'visakhapatnam-3646d6e0', of: '2cf4f58c' },
 }

@@ -14,7 +14,8 @@ How it keeps the pictures honest
     than drawing a page of pictures in a fallback font.
   * A headline that does not fit even at the smallest size is cut with an ellipsis, and the picture is listed at the end.
   * A headline that leaves its box at the top, or a line that runs into the footer, stops the run.
-  * Pictures are saved as 128-colour PNG: about 30 to 60 KB, far under the 300 KB WhatsApp allows.
+  * Pictures are saved as 128-colour PNG: about 30 to 60 KB, far under the 300 KB WhatsApp allows. Those that show the
+    real place are photographs and are saved as JPEG, under 280 KB.
 
 Needs: pip install playwright pillow ; playwright install chromium
 """
@@ -30,11 +31,22 @@ COLOURS = 128
 
 
 def poster_uri(base):
-    """The baked 3D picture of a work, as a data: URL (light theme, wide framing)."""
-    f = PUBLIC / (base.lstrip('/') + '-lw.webp')
+    """The picture of the real place a work stands on, as a data: URL (the phone's, whose shape is nearest the card's)."""
+    f = PUBLIC / (base.lstrip('/') + '-n.webp')
     if not f.exists():
         raise SystemExit(f'poster missing: {f}')
     return 'data:image/webp;base64,' + base64.b64encode(f.read_bytes()).decode()
+
+
+def to_jpeg(shot: bytes) -> bytes:
+    """A card with a photograph on it. No colour thinning, or the letters beside the photo get a coloured edge."""
+    im = Image.open(io.BytesIO(shot)).convert('RGB')
+    for quality in (90, 86, 82, 76):
+        buf = io.BytesIO()
+        im.save(buf, format='JPEG', quality=quality, subsampling=0, optimize=True, progressive=True)
+        if len(buf.getvalue()) <= 280 * 1024:
+            break
+    return buf.getvalue()
 
 
 def to_png(shot: bytes) -> bytes:
@@ -59,7 +71,7 @@ def main():
     specs = json.loads(specs_file.read_text(encoding='utf-8'))
     wanted = {s['file'] for s in specs}
     # pictures no page names any more
-    for f in OUT.glob('*.png'):
+    for f in [*OUT.glob('*.png'), *OUT.glob('*.jpg')]:
         if f.name not in wanted:
             f.unlink()
     todo = [s for s in specs if (a.redraw or not (OUT / s['file']).exists()) and a.only in s['file']]
@@ -108,15 +120,15 @@ def main():
             if out:
                 raise SystemExit(f"{s['file']}: the headline runs out of the picture ({out}). Nothing more drawn.")
             shot = page.screenshot(type='png')
-            png = to_png(shot)
-            if len(png) > 300 * 1024:
-                raise SystemExit(f'{s["file"]} is {len(png) // 1024} KB, over the 300 KB WhatsApp allows')
+            pic = (to_jpeg if s['file'].endswith('.jpg') else to_png)(shot)
+            if len(pic) > 300 * 1024:
+                raise SystemExit(f'{s["file"]} is {len(pic) // 1024} KB, over the 300 KB WhatsApp allows')
             tmp = OUT / (s['file'] + '.tmp')
-            tmp.write_bytes(png)
+            tmp.write_bytes(pic)
             tmp.replace(OUT / s['file'])
-            sizes.append(len(png))
+            sizes.append(len(pic))
             if i <= a.preview:
-                (prev / s['file']).write_bytes(shot)
+                (prev / s['file']).with_suffix('.png').write_bytes(shot)
             if i % 100 == 0:
                 print(f'  {i} of {len(todo)} drawn ({time.time() - t0:.0f} s)')
         b.close()

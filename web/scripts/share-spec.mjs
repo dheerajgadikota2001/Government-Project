@@ -33,7 +33,8 @@ export function cardsFor(pages, web, langs = ['en', 'te']) {
       for (const [k, v] of Object.entries(p.card)) spec[k] = v && typeof v === 'object' && 'en' in v && 'te' in v ? v[lang] : v
       const slug = p.path.replace(/^\//, '').replace(/[^a-z0-9]+/gi, '-').replace(/-+$/, '')
       const hash = sha(rev + JSON.stringify(spec)).slice(0, 10)
-      out.push({ path: p.path, lang, file: `${slug}-${lang}-${hash}.png`, spec })
+      // a card with a photograph on it is saved as one: a drawing's 128 colours would leave bands across the sky
+      out.push({ path: p.path, lang, file: `${slug}-${lang}-${hash}.${spec.poster ? 'jpg' : 'png'}`, spec })
     }
   }
   return out

@@ -11,13 +11,16 @@
 //  3. what we say about each place: every place once, both languages with the same numbers, no em dash
 //  4. the pictures' places against the project pages, both ways
 //  5. the reports: the pair on the card is two pictures of one place, and App.tsx knows every report's address
-//  6. the models: made from the newest picture, same labels and same stretch in the words as in the scene
-//  7. the credit the Copernicus licence asks for is printed where the pictures are
+//  6. the models: made from the newest picture, same labels in the words as in the scene, nothing drawn off the picture
+//  7. the models' files (public/3d/p and /s): there, named by their contents, small enough for a phone, no stray ones
+//  8. the credits the licences ask for are printed where the pictures and the models are
 import { build } from 'esbuild'
+import { createHash } from 'node:crypto'
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
+import { spaceFacts } from './build_space_facts.mjs'
 
 const web = fileURLToPath(new URL('..', import.meta.url))
 const read = (f) => readFileSync(join(web, f), 'utf8')
@@ -31,10 +34,10 @@ const group = (name, faults) => { if (faults.length) for (const f of faults.slic
 // The site's own modules, bundled so the test reads what the site reads.
 const entry = join(tmpdir(), `space-${process.pid}.mjs`)
 await build({
-  stdin: { contents: `export { SPACE_OF } from '@/lib/space-sites'; export { REPORTS } from '@/lib/reports'; export { PLACE_PINS, PLACE_VERT, placeNote } from '@/lib/place-words'; export { PLACES } from '@/three/scenes/places/structures'; export { PLACE_DATES } from '@/three/scenes/places/dates'; export { projects } from '@/lib/data-projects'`, resolveDir: web, loader: 'ts' },
+  stdin: { contents: `export { SPACE_COUNT, SPACE_OF } from '@/lib/space-sites'; export { REPORTS } from '@/lib/reports'; export { PLACE_NAMES, PLACE_PINS, placeNote } from '@/lib/place-words'; export { PLACES } from '@/three/scenes/places/structures'; export { FILES } from '@/three/scenes/places/files'; export { SHARED } from '@/three/scenes/places/shared.gen'; export { bigWorks } from '@/lib/bigworks'; export { projects } from '@/lib/data-projects'`, resolveDir: web, loader: 'ts' },
   bundle: true, format: 'esm', platform: 'node', outfile: entry, alias: { '@': join(web, 'src') }, logLevel: 'error',
 })
-const { SPACE_OF, REPORTS, PLACE_PINS, PLACE_VERT, placeNote, PLACES, PLACE_DATES, projects } = await import(pathToFileURL(entry).href)
+const { SPACE_COUNT, SPACE_OF, REPORTS, PLACE_NAMES, PLACE_PINS, placeNote, PLACES, FILES, SHARED, bigWorks, projects } = await import(pathToFileURL(entry).href)
 const space = json('src/data/space.json'), notes = json('src/data/space_notes.json')
 const slugs = Object.keys(space.sites).sort()
 const same = (a, b) => JSON.stringify([...a].sort()) === JSON.stringify([...b].sort())
@@ -85,17 +88,28 @@ for (const n of notes.sites) for (const k of ['then', 'now']) for (const m of (n
   const want = `${m[2]}-${String(MONTHS.indexOf(m[1]) + 1).padStart(2, '0')}`
   if (!space.sites[n.slug].pictures.some((p) => p.date.startsWith(want))) words.push(`${n.slug}.${k}: names a picture of ${m[1]} ${m[2]}, and there is none`)
 }
+const kinds = new Set([...read('src/components/space-compare.tsx').matchAll(/\['(\w+)', \{ en: '/g)].map((m) => m[1]))
+for (const n of notes.sites) {
+  if (!kinds.has(n.kind)) words.push(`${n.slug}: its kind of work, ${n.kind}, is not one the report page shows`)
+  if (JSON.stringify(n.name) !== JSON.stringify(PLACE_NAMES[n.slug])) words.push(`${n.slug}: the report and the model call it by different names`)
+}
 group('what is said about each place is in both languages, with the same numbers, about pictures we have', words)
+
+// the facts beside the pictures are the register's, today's
+const facts = [], printed = json('src/data/space_facts.json'), now = await spaceFacts()
+if (JSON.stringify(printed) !== JSON.stringify(now)) facts.push('space_facts.json is not what the register prints; run node scripts/build_space_facts.mjs')
+for (const [slug, f] of Object.entries(now)) if (!f.paper || (f.pct == null && !f.step)) facts.push(`${slug}: no paper says how far the work has come`)
+group(`what the papers print about each of the ${Object.keys(now).length} works stands beside its pictures, each fact with its paper`, facts)
 
 // 4
 const pages = [], ids = new Set(projects.map((p) => p.id))
-if (!same(Object.values(SPACE_OF), slugs)) pages.push('space-sites.ts and space.json do not list the same places')
+if (!same(new Set(Object.values(SPACE_OF)), slugs) || SPACE_COUNT !== slugs.length) pages.push('space-sites.ts and space.json do not list the same places')
 for (const [id, slug] of Object.entries(SPACE_OF)) {
   if (!ids.has(Number(id))) pages.push(`project ${id} (${slug}) is not on the site`)
-  const n = notes.sites.find((x) => x.slug === slug)
-  if (n && n.project !== Number(id)) pages.push(`${slug}: the notes say project ${n.project}, space-sites.ts says ${id}`)
 }
-group('every place belongs to one project page, and the page finds it', pages)
+// several records may share a place (three highways meet at Sabbavaram); the report links to one of them
+for (const n of notes.sites) if (SPACE_OF[n.project] !== n.slug) pages.push(`${n.slug}: the report links to project ${n.project}, whose page shows ${SPACE_OF[n.project] ?? 'no place'}`)
+group('every place belongs to a project page, and the page finds it', pages)
 
 // 5
 const reps = [], app = read('src/App.tsx')
@@ -110,32 +124,58 @@ for (const r of REPORTS) {
 group(`the ${REPORTS.length} reports have a page, and the pair on the card is the oldest story against the newest day`, reps)
 
 // 6
-const models = [], big = read('src/components/BigWorks.tsx')
+// a small cloud on the newest picture is no harm in the report, but it would lie on the model's ground: space_sites.json then
+// names a clearer day for the model, and the note under it prints that day
+const CLEARER = Object.fromEntries(json('data-inputs/space_sites.json').sites.filter((s) => s.model && s.model.instead_of === space.sites[s.slug]?.pictures.at(-1)?.date).map((s) => [s.slug, s.model.day]))
+const models = []
 for (const slug of Object.keys(PLACES)) {
-  const g = read(`src/three/scenes/places/${slug}.ts`), newest = space.sites[slug]?.pictures.at(-1)
+  const newest = space.sites[slug]?.pictures.at(-1)
   if (!newest) { models.push(`${slug} has a model and no pictures`); continue }
-  if (!g.includes(`/space/${newest.file}`)) models.push(`${slug}: the model does not stand on the newest picture (${newest.file}); run scripts/make_places.py`)
-  if (PLACE_DATES[slug] !== newest.date) models.push(`${slug}: the words say ${PLACE_DATES[slug]}, the newest picture is of ${newest.date}`)
-  if (PLACE_VERT[slug] !== PLACES[slug].vert) models.push(`${slug}: heights are stretched ${PLACES[slug].vert} times and the words say ${PLACE_VERT[slug]}`)
+  if (FILES[slug]?.date !== (CLEARER[slug] ?? newest.date)) models.push(`${slug}: the model stands on the picture of ${FILES[slug]?.date} and should stand on that of ${CLEARER[slug] ?? newest.date}; run scripts/make_places.py`)
   if (!same(PLACE_PINS[slug]?.map(([id]) => id) ?? [], PLACES[slug].pins.map((p) => p.id))) models.push(`${slug}: the labels do not match the points in the scene`)
   for (const [id, w] of PLACE_PINS[slug] ?? []) if (nums(w.en) !== nums(w.te)) models.push(`${slug}.${id}: numbers differ between the languages`)
-  for (const long of [true, false]) { const n = placeNote(slug, long); if (!n.en.includes(String(PLACES[slug].vert)) || !n.te.includes(String(PLACES[slug].vert))) models.push(`${slug}: the note under the model leaves out the stretch`) }
-  for (const s of PLACES[slug].structures) {
-    const pts = s.at ?? (s.a ? [s.a, s.b] : s.items ?? [])
-    if (pts.some(([x, y]) => x < 0 || y < 0 || x > 1200 || y > 900)) models.push(`${slug}: a ${s.kind} is drawn outside the picture`)
-  }
+  const off = ([x, y]) => x < 0 || y < 0 || x > 1200 || y > 900
+  for (const s of PLACES[slug].structures) if ((s.kind === 'hall' || typeof s.at?.[0] !== 'number' ? s.at ?? (s.a ? [s.a, s.b] : s.items ?? []) : [s.at]).some(off)) models.push(`${slug}: a ${s.kind} is drawn outside the picture`)
+  for (const p of PLACES[slug].pins) if ([p.at, p.from, p.look].some((q) => q && off(q))) models.push(`${slug}.${p.id}: the label, or the spot a reader is put on, is outside the picture`)
 }
-if (!same(Object.keys(PLACE_VERT), Object.keys(PLACES)) || !same(Object.keys(PLACE_DATES), Object.keys(PLACES))) models.push('place-words.ts, dates.ts and structures.ts do not list the same places')
-if (!/SPACE_OF|placeOf/.test(big)) models.push('BigWorks.tsx no longer looks a place up by project')
-group(`the ${Object.keys(PLACES).length} models on real ground stand on the newest picture, and the words agree with them`, models)
+if (!same(Object.keys(PLACES), slugs) || !same(Object.keys(FILES), slugs) || !same(Object.keys(PLACE_NAMES), slugs) || !same(Object.keys(PLACE_PINS), slugs)) models.push('structures.ts, files.ts, place-words.ts and space.json do not list the same places')
+group(`the ${Object.keys(PLACES).length} models stand on the newest picture of their place, and the words agree with them`, models)
 
 // 7
+const packs = [], LIMIT = { pack: 300, photo: 400, small: 180, far: 325, farSmall: 100 }, seen = { p: new Set(), s: new Set() }
+const checkFile = (dir, name, most) => {
+  seen[dir].add(name)
+  const f = join(web, 'public/3d', dir, name)
+  if (!existsSync(f)) { packs.push(`${dir}/${name} is missing`); return 0 }
+  const b = readFileSync(f)
+  if (createHash('sha256').update(b).digest('hex').slice(0, 8) !== name.match(/-([0-9a-f]{8})\.\w+$/)?.[1]) packs.push(`${dir}/${name}: the name does not match what is in it, and browsers keep it for a year`)
+  if (b.length > most * 1024) packs.push(`${dir}/${name} is ${Math.round(b.length / 1024)} KB, over ${most}`)
+  return b.length / 1024
+}
+const phone = [], desk = []
+for (const [slug, f] of Object.entries(FILES)) { const kb = Object.fromEntries(Object.entries(LIMIT).map(([k, most]) => [k, f[k] ? checkFile('p', f[k], most) : (packs.push(`${slug} has no ${k} file`), 0)])); phone.push(kb.pack + kb.small + kb.farSmall); desk.push(kb.pack + kb.photo + kb.far) }
+for (const [k, name] of Object.entries(SHARED)) checkFile('s', name, /Close$/.test(k) ? 950 : 600)
+for (const dir of ['p', 's']) for (const f of readdirSync(join(web, 'public/3d', dir))) if (!seen[dir].has(f)) packs.push(`3d/${dir}/${f} is not used by any model`)
+const kbOf = (re) => Object.entries(SHARED).filter(([k]) => re.test(k)).reduce((n, [, f]) => n + statSync(join(web, 'public/3d/s', f)).size / 1024, 0)
+// what a reader on a phone downloads to see one place from the air, the photographs all places share included
+const first = Math.max(...phone) + kbOf(/^(sky|ground|trees|leans)Small$/)
+if (first > 800) packs.push(`the heaviest place costs a phone ${Math.round(first)} KB, over 800`)
+group(`the models' files are there, named by their contents, and small (a phone: ${Math.round(Math.min(...phone))} to ${Math.round(Math.max(...phone))} KB a place, ${Math.round(kbOf(/^(sky|ground|trees|leans)Small$/))} KB once for all; a computer: ${Math.round(Math.min(...desk))} to ${Math.round(Math.max(...desk))} and ${Math.round(kbOf(/^(sky|ground|trees|leans)$/))})`, packs)
+
+// a big work on Home either shows its real place or says that no paper gives one; nothing is drawn in its stead
+const drawn = readdirSync(join(web, 'src/three/scenes')).filter((f) => /^(dam|works|cityworks|skyline|glasses)\./.test(f))
+group(`${bigWorks.filter((w) => SPACE_OF[w.id]).length} of the ${bigWorks.length} big works stand on their own ground; the others get no picture, never a drawn one`, drawn.map((f) => `${f}: a drawn model of a work is back`))
+
+// 8
 const credit = []
 if (space.credit !== 'Contains modified Copernicus Sentinel data') credit.push('the credit line was changed')
 for (const f of ['src/pages/SpaceReport.tsx', 'src/components/project-space.tsx']) if (!read(f).includes('<SpaceCredit')) credit.push(`${f} shows pictures without the credit`)
 if (!/SpaceCredit[\s\S]*Contains modified Copernicus Sentinel data/.test(read('src/components/space-compare.tsx'))) credit.push('SpaceCredit no longer prints the line')
-if (!placeNote('polavaram', true).en.includes('modified Copernicus Sentinel data')) credit.push('the note under the models leaves the credit out')
-group('the Copernicus credit is printed with the pictures and the models', credit)
+for (const who of ['modified Copernicus Sentinel data', 'OpenStreetMap', 'Google', 'Overture', 'Meta']) if (!placeNote('polavaram', true).en.includes(who)) credit.push(`the note under the models leaves out ${who}`)
+const terms = existsSync(join(web, 'public/3d/licences.txt')) ? read('public/3d/licences.txt') : ''
+for (const who of ['modified Copernicus Sentinel data', 'WorldDEM-30 © DLR e.V. 2010-2014', '© OpenStreetMap contributors', 'ODbL', 'Google Open Buildings', 'Meta and World Resources Institute', 'Poly Haven']) if (!terms.includes(who)) credit.push(`public/3d/licences.txt leaves out ${who}`)
+if (!read('src/components/PlaceModel.tsx').includes('/3d/licences.txt')) credit.push('the note under the models does not link to the licences')
+group('every source is credited with the pictures and the models', credit)
 
 console.log(failed ? `\n${failed} fault(s).` : '\nAll satellite checks passed.')
 process.exit(failed ? 1 : 0)

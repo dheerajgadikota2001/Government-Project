@@ -1,5 +1,4 @@
-import type * as T from 'three'
-import type { Anchor } from './View3D'
+import type { Anchor } from './messages'
 
 // Labels are ordinary HTML laid over a model. Each frame they are moved to the screen position of
 // their point in the model. They never sit on each other and never leave the picture: the most
@@ -19,13 +18,14 @@ export function boxAt(place: Place, w: number, h: number): [number, number] {
   }
 }
 
-export function createLabelPlacer(THREE: typeof T, box: HTMLElement, getOverlay: () => HTMLElement | null, reduced: boolean) {
-  const v = new THREE.Vector3()
+/** Moves the labels to where their points are, given the view a frame was drawn from (projection times view, 16 numbers). */
+export function createLabelPlacer(box: HTMLElement, getOverlay: () => HTMLElement | null, reduced: boolean) {
   // label sizes are read from the page now and then, not every frame
   const sizes = new Map<HTMLElement, { w: number; h: number }>()
   let sizeAge = 0
   const eased = new Map<HTMLElement, { dx: number; dy: number }>()
-  return (anchors: Anchor[] | undefined, camera: T.Camera) => {
+  /** `seen`: whether a reader standing on the ground has the spot in sight; without it every label shows. */
+  return (anchors: Anchor[] | undefined | null, m: number[], seen?: (p: Anchor) => boolean) => {
     const overlay = getOverlay()
     if (!anchors || !overlay) return
     const W = box.clientWidth, H = box.clientHeight
@@ -35,10 +35,10 @@ export function createLabelPlacer(THREE: typeof T, box: HTMLElement, getOverlay:
     const items: Item[] = []
     Array.from(overlay.querySelectorAll<HTMLElement>('[data-anchor]')).forEach((el, i) => {
       const p = map.get(el.dataset.anchor!)
-      if (!p || (el.dataset.spare != null && W * H < 150000)) { el.style.visibility = 'hidden'; return }
-      v.set(p.x, p.y, p.z).project(camera)
-      if (v.z >= 1) { el.style.visibility = 'hidden'; return }
-      const x = (v.x * 0.5 + 0.5) * W, y = (-v.y * 0.5 + 0.5) * H
+      if (!p || (el.dataset.spare != null && W * H < 150000) || (seen && !seen(p))) { el.style.visibility = 'hidden'; return }
+      const w = m[3] * p.x + m[7] * p.y + m[11] * p.z + m[15]
+      if (w <= 0) { el.style.visibility = 'hidden'; return }                 // behind the camera
+      const x = (((m[0] * p.x + m[4] * p.y + m[8] * p.z + m[12]) / w) * 0.5 + 0.5) * W, y = (((m[1] * p.x + m[5] * p.y + m[9] * p.z + m[13]) / w) * -0.5 + 0.5) * H
       let sz = sizes.get(el)
       if (!sz) { const c = el.firstElementChild as HTMLElement | null; sz = { w: c?.offsetWidth ?? 0, h: c?.offsetHeight ?? 0 }; sizes.set(el, sz) }
       const place = (el.dataset.place as Place) || 'top'

@@ -15,7 +15,12 @@ import notesRaw from '@/data/space_notes.json'
 type Bi = { en: string; te: string }
 type Picture = { winter: number; date: string; file: string }
 export type SpaceSite = { pictures: Picture[]; no_clear_day?: string[]; width_m: number }
-export type SpaceNote = { slug: string; project: number; name: Bi; where: Bi; then: Bi; now: Bi; ask?: Bi }
+/** What kind of work a place is, in the order the report shows them. */
+export const SPACE_KINDS: [kind: string, name: Bi][] = [
+  ['water', { en: 'Dams and lakes', te: 'ఆనకట్టలు, జలాశయాలు' }], ['capital', { en: 'The capital', te: 'రాజధాని' }], ['port', { en: 'Ports', te: 'ఓడరేవులు' }], ['airport', { en: 'Airports', te: 'విమానాశ్రయాలు' }],
+  ['road', { en: 'Roads, railways and bridges', te: 'రోడ్లు, రైలు మార్గాలు, వంతెనలు' }], ['campus', { en: 'Campuses', te: 'క్యాంపస్‌లు' }], ['industry', { en: 'Factories and factory land', te: 'కర్మాగారాలు, పారిశ్రామిక నేల' }],
+]
+export type SpaceNote = { slug: string; project: number; kind: string; name: Bi; where: Bi; then: Bi; now: Bi; ask?: Bi }
 const DATA = raw as unknown as { made: string; metres_per_dot: number; sites: Record<string, SpaceSite> }
 export const SPACE_NOTES = (notesRaw as unknown as { sites: SpaceNote[] }).sites
 export const spaceNote = (slug: string) => SPACE_NOTES.find((n) => n.slug === slug) ?? null

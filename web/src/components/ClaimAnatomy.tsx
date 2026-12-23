@@ -52,7 +52,7 @@ export function ClaimAnatomy({ c, className }: { c: any; className?: string }) {
   return (
     <div className={cn('overflow-hidden rounded-2xl border border-border bg-[radial-gradient(120%_90%_at_50%_0%,var(--color-muted),transparent_70%)]', className)}>
       <div className="relative h-[320px] sm:h-[420px]">
-        <View3D build={() => import('@/three/scenes/money')}
+        <View3D scene="money"
           params={{ bars: bars.map(({ id, value, kind, parts }: any) => ({ id, value, kind, parts })), ticks, max: Math.max(top, max), wide: true, rulerSide: 'left', labelRoom: !narrow && theClaims.some((b: any) => b.parts), narrow }}
           label={`${c.question} Each claim is a glass stack and each record a paper stack, on one scale.`} className="size-full"
           fallback={<div className="grid size-full content-center gap-3 px-6">{c.claims.map((cl: any, i: number) => <ClaimScale key={i} claim={{ v: cl.figure, label: 'Claim' }} records={c.record.map((r: any) => ({ v: r.figure, label: r.source }))} height={96} />)}</div>}>

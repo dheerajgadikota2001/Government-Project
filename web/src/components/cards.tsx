@@ -4,14 +4,14 @@ import { cn } from '@/lib/utils'
 import { type Lang } from '@/lib/i18n'
 import { href } from '@/lib/route'
 import { meta } from '@/lib/data'
-import { pol } from '@/lib/data-polavaram'
 import { helplines } from '@/lib/data-helplines'
 import { dateLong, dateTe } from '@/lib/format'
 import { CardsLangSwitch, DistrictSelect, InShort, useCardsLang, useMyDistrict, W, type ShortItem } from '@/components/card-bits'
 import { todaysCards, type BiS, type FactCard } from '@/lib/cards'
 import { EVENTS, track } from '@/lib/analytics'
 import { useTenderSummary } from '@/lib/live'
-import { Dam } from '@/graphics/Dam'
+import { Poster } from '@/three/Poster'
+import { placePoster } from '@/three/posters'
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from '@/components/ui/dialog'
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip'
 
@@ -162,9 +162,9 @@ function CardBody({ card, lang, onPickDistrict, fit = false }: { card: FactCard;
     default: {
       return (
         <div>
-          {card.img === 'dam' ? (
-            <div className={cn('pointer-events-none mx-auto mb-2 w-full max-w-[230px]', fit && 'max-w-[clamp(96px,calc((100cqh-96px)*1.14),230px)]')} aria-hidden>
-              <Dam readings={pol.readings} index={pol.readings.length - 1} gauge={false} notes={false} />
+          {card.place && placePoster(card.place) ? (
+            <div className={cn('pointer-events-none mb-3 aspect-[8/5] w-full overflow-hidden rounded-lg', fit && 'aspect-auto h-[clamp(72px,calc(100cqh-150px),190px)]')} aria-hidden>
+              <Poster base={placePoster(card.place)!} className="size-full object-cover" />
             </div>
           ) : null}
           <div className="font-heading text-[44px] font-semibold leading-none tracking-tight tnum">{L(card.value)}</div>

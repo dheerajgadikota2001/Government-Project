@@ -1,9 +1,11 @@
-// Checks the baked 3D pictures (see scripts/make_posters.py and src/three/posters.ts):
-//  - every big work on the first screen has pictures drawn from its current printed share,
-//  - every picture file exists (light and dark, phone and desktop) and is small,
-//  - the scene code has not changed since the pictures were drawn.
-// A work whose pictures are out of date is not wrong on the site (the site only uses a picture whose
-// share matches), it just loses its instant picture, so this test is what tells you to redraw them.
+// Checks the baked pictures of the real places (see scripts/make_posters.py and src/three/posters.ts):
+//  - every place that has a model has its two pictures (phone and desktop), and they are small,
+//  - each was drawn over the satellite picture the model stands on today,
+//  - the picture Home fetches first is the picture of the first work Home shows,
+//  - neither the scene code nor what is said of that place has changed since its picture was drawn,
+//  - no old picture is left behind.
+// A place whose pictures are out of date is not broken on the site (the live model still comes up); it would only change
+// before the reader's eyes when it does. This test is what tells you to draw them again.
 // Run: npm run test:posters
 import { build } from 'esbuild'
 import { createHash } from 'node:crypto'
@@ -13,41 +15,45 @@ import { join } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 
 const root = fileURLToPath(new URL('..', import.meta.url))
-const out = join(tmpdir(), `bigworks-${process.pid}.mjs`)
-await build({ entryPoints: [join(root, 'src/lib/bigworks.ts')], bundle: true, format: 'esm', platform: 'node', outfile: out, alias: { '@': join(root, 'src') }, logLevel: 'error' })
-const { bigWorks } = await import(pathToFileURL(out).href)
-const gen = readFileSync(join(root, 'src/three/posters.gen.ts'), 'utf8')
-const rev = Number(/POSTER_REV = (\d+)/.exec(gen)?.[1])
-const scenes = /POSTER_SCENES = '([0-9a-f]+)'/.exec(gen)?.[1]
-const listed = [...gen.matchAll(/w(\d+): '([^']+)'/g)].map((m) => [m[1], m[2]])
-const posters = Object.fromEntries(listed)
+const out = join(tmpdir(), `posters-${process.pid}.mjs`)
+await build({
+  stdin: { contents: `export { bigWorks } from '@/lib/bigworks'; export { SPACE_OF } from '@/lib/space-sites'; export { FILES } from '@/three/scenes/places/files'; export * from '@/three/posters.gen'; export { FIRST_PLACE } from '@/three/posters'`, resolveDir: root, loader: 'ts' },
+  bundle: true, format: 'esm', platform: 'node', outfile: out, alias: { '@': join(root, 'src') }, logLevel: 'error',
+})
+const { bigWorks, SPACE_OF, FILES, PLACES, FIRST_PLACE } = await import(pathToFileURL(out).href)
 
 let ok = true
 const expect = (name, cond, more = '') => { console.log((cond ? 'PASS ' : 'FAIL ') + name + (cond ? '' : more ? `: ${more}` : '')); if (!cond) ok = false }
 
-const missing = [], stale = [], absent = [], big = []
-for (const w of bigWorks) {
-  const tag = w.drawPct == null ? 'plan' : String(w.drawPct)
-  if (!(String(w.id) in posters)) { missing.push(w.id); continue }
-  if (posters[String(w.id)] !== tag) { stale.push(`${w.id} (pictures show ${posters[String(w.id)]}, data prints ${tag})`); continue }
-  for (const v of ['ln', 'lw', 'dn', 'dw']) {
-    const f = join(root, 'public/3d', `r${rev}`, `w${w.id}-${tag}-${v}.webp`)
-    if (!existsSync(f)) absent.push(`w${w.id}-${tag}-${v}.webp`)
-    else if (statSync(f).size > 90 * 1024) big.push(f)
-  }
+// What each picture is drawn from, as a fingerprint. Written the same way in make_posters.py (prints).
+const three = join(root, 'src/three'), read = (f) => readFileSync(f, 'utf8').replace(/\r/g, '')
+const built = read(join(three, 'scenes/places/structures.ts')), files = read(join(three, 'scenes/places/files.ts'))
+const block = (name, flags) => new RegExp(`^  '?${name}'?: \\{\\n[\\s\\S]*?^  \\},\\n`, flags)
+const shared = readdirSync(join(three, 'scenes')).filter((f) => f.endsWith('.ts')).sort().map((f) => read(join(three, 'scenes', f))).join('')
+  + ['scenes/places/index.ts', 'scenes/places/shared.gen.ts', 'core.ts', 'kit.ts', 'pack.ts'].map((f) => read(join(three, f))).join('') + built.replace(block('[a-z-]+', 'gm'), '')
+const print = (slug) => createHash('sha256').update(shared + files.match(new RegExp(`^  '${slug}': \\{ date: .*$`, 'm'))?.[0] + built.match(block(slug, 'm'))?.[0]).digest('hex').slice(0, 8)
+
+const dir = join(root, 'public/3d/r'), MOST = { n: 90, w: 150 }
+const slugs = Object.keys(FILES), missing = slugs.filter((s) => !(s in PLACES)), have = slugs.filter((s) => s in PLACES), absent = [], big = [], named = []
+for (const slug of have) {
+  const both = Object.entries(MOST).map(([v, most]) => {
+    const name = `${PLACES[slug].file}-${v}.webp`, f = join(dir, name)
+    if (!existsSync(f)) { absent.push(name); return Buffer.alloc(0) }
+    if (statSync(f).size > most * 1024) big.push(`${name} is ${Math.round(statSync(f).size / 1024)} KB, over ${most}`)
+    return readFileSync(f)
+  })
+  if (PLACES[slug].file !== `${slug}-${createHash('sha256').update(Buffer.concat(both)).digest('hex').slice(0, 8)}`) named.push(slug)
 }
-expect(`all ${bigWorks.length} big works have pictures`, !missing.length, `no pictures for work ${missing.join(', ')}`)
-expect('every picture was drawn from the current printed share', !stale.length, stale.join('; '))
-expect('all four files exist for each work', !absent.length, absent.slice(0, 4).join(', '))
-expect('every picture is under 90 KB', !big.length, big.join(', '))
-expect('the first picture listed is the first work Home shows', listed[0]?.[0] === String(bigWorks[0]?.id), `first is ${listed[0]?.[0]}, Home opens on ${bigWorks[0]?.id}`)
-const dir = join(root, 'public/3d', `r${rev}`)
-const used = new Set(bigWorks.map((w) => `w${w.id}-${w.drawPct == null ? 'plan' : String(w.drawPct)}-`))
-const extra = existsSync(dir) ? readdirSync(dir).filter((f) => ![...used].some((u) => f.startsWith(u))) : []
-expect('no leftover pictures of an old share', !extra.length, extra.slice(0, 4).join(', '))
-const now = createHash('sha256')
-const codeIn = (d) => readdirSync(join(root, d)).filter((f) => f.endsWith('.ts')).sort().map((f) => join(root, d, f))
-for (const f of [...codeIn('src/three/scenes'), ...codeIn('src/three/scenes/places'), join(root, 'src/three/core.ts')]) now.update(readFileSync(f, 'utf8').replace(/\r/g, ''))
-expect('the scene code is the code the pictures were drawn from', now.digest('hex').slice(0, 12) === scenes, 'a 3D scene changed: run scripts/make_posters.py again (and bump REV in it)')
+const stale = have.filter((s) => PLACES[s].day !== FILES[s].date), moved = have.filter((s) => PLACES[s].of !== print(s))
+expect(`all ${slugs.length} places have pictures`, !missing.length, `none for ${missing.join(', ')}`)
+expect('every picture was drawn over the ground the model stands on now', !stale.length, stale.map((s) => `${s} shows ${PLACES[s].day}, the model ${FILES[s].date}`).join('; '))
+expect('every picture was drawn by the code, and from the tracing, that is there now', !moved.length, `run scripts/make_posters.py; it redraws only ${moved.join(', ')}`)
+expect('both files exist for each place, named by what is in them', !absent.length && !named.length, [...absent, ...named].slice(0, 4).join(', '))
+expect('a phone\'s picture is under 90 KB, a computer\'s under 150', !big.length, big.join('; '))
+expect('the picture fetched first is that of the first work Home shows', SPACE_OF[bigWorks[0]?.id] === FIRST_PLACE, `${FIRST_PLACE} is fetched, Home opens on ${SPACE_OF[bigWorks[0]?.id]}`)
+const wanted = new Set(have.flatMap((s) => Object.keys(MOST).map((v) => `${PLACES[s].file}-${v}.webp`)))
+const extra = existsSync(dir) ? readdirSync(dir).filter((f) => !wanted.has(f)) : []
+const folders = readdirSync(join(root, 'public/3d')).filter((d) => !['p', 'r', 's', 'licences.txt'].includes(d))
+expect('no leftover pictures', !extra.length && !folders.length, [...extra, ...folders].slice(0, 4).join(', '))
 console.log(ok ? '\nAll poster checks passed.' : '\nPoster checks failed.')
 process.exit(ok ? 0 : 1)

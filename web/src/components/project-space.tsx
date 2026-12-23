@@ -2,8 +2,9 @@ import { useLang } from '@/lib/i18n'
 import { href } from '@/lib/route'
 import { Section } from '@/components/kit'
 import { SpaceCompare, SpaceCredit, SpaceWords } from '@/components/space-compare'
+import { SPACE_COUNT } from '@/lib/space-sites'
 
-/** The satellite pictures on a project's own page. Loaded only on the ten pages that have them (lib/space-sites.ts). */
+/** The satellite pictures on a project's own page. Loaded only on the pages that have them (lib/space-sites.ts). */
 export default function ProjectSpace({ slug, className }: { slug: string; className?: string }) {
   const { lang, tr } = useLang()
   const L = lang === 'te' ? 'te' : undefined
@@ -14,7 +15,7 @@ export default function ProjectSpace({ slug, className }: { slug: string; classN
         <div>
           <SpaceWords slug={slug} />
           <SpaceCredit className="mt-4" />
-          <a href={href('report-satellite-pictures')} className="mt-3 inline-block text-[14px] font-medium underline underline-offset-4" lang={L}>{tr('Ten places seen from space', 'అంతరిక్షం నుంచి పది చోట్లు')}</a>
+          <a href={href('report-satellite-pictures')} className="mt-3 inline-block text-[14px] font-medium underline underline-offset-4" lang={L}>{tr(`All ${SPACE_COUNT} places seen from space`, `అంతరిక్షం నుంచి ${SPACE_COUNT} చోట్లు`)}</a>
         </div>
       </div>
     </Section>

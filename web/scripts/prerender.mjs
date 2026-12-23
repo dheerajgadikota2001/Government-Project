@@ -107,16 +107,14 @@ if (!template.includes('<title>AP Fact Check</title>') || !template.includes('<d
 
 // Home opens on the first big work's 3D picture. Telling the browser about it in the HTML lets it
 // fetch the picture while the script is still arriving (see src/three/posters.ts). The hint covers the
-// two shapes (phone, desktop) in the viewer's system theme; a reader who chose a theme by hand gets
-// the right picture a moment later, from the script.
+// two shapes (phone, desktop); the picture is the same in light and dark.
 const posterHints = (() => {
   const gen = readFileSync(join(WEB, 'src/three/posters.gen.ts'), 'utf8')
-  const rev = /POSTER_REV = (\d+)/.exec(gen)?.[1]
-  const first = /w(\d+): '([^']+)'/.exec(gen)
-  if (!rev || !first) return []
-  const base = `/3d/r${rev}/w${first[1]}-${first[2]}`
-  return [['light', 'l'], ['dark', 'd']].flatMap(([scheme, t]) => [['(max-width: 525px)', 'n'], ['(min-width: 526px)', 'w']].map(([w, shape]) =>
-    `<link rel="preload" as="image" type="image/webp" fetchpriority="high" href="${base}-${t}${shape}.webp" media="(prefers-color-scheme: ${scheme}) and ${w}">`))
+  const first = /FIRST_PLACE = '([a-z-]+)'/.exec(readFileSync(join(WEB, 'src/three/posters.ts'), 'utf8'))?.[1]
+  const file = new RegExp(`^  '${first}': \\{ day: '[\\d-]+', file: '([a-z0-9-]+)'`, 'm').exec(gen)?.[1]
+  if (!file) return []
+  return [['(max-width: 525px)', 'n'], ['(min-width: 526px)', 'w']].map(([w, shape]) =>
+    `<link rel="preload" as="image" type="image/webp" fetchpriority="high" href="/3d/r/${file}-${shape}.webp" media="${w}">`)
 })()
 
 // Who the site is, for the search engines and answer engines that read the home page. Only what is true and

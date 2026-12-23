@@ -22,6 +22,8 @@ export default defineConfig({
   resolve: { alias: { "@": path.resolve(__dirname, "./src") } },
   server: { proxy: apiProxy },
   preview: { proxy: apiProxy },
+  // the thread that draws the 3D models (src/three/engine.worker.ts): modules, so each model is still its own file
+  worker: { format: "es", rollupOptions: { output: { manualChunks: (id) => (id.includes("node_modules/three") ? "three" : undefined) } } },
   build: {
     chunkSizeWarningLimit: single ? 6000 : 600,
     outDir: single ? "dist-single" : "dist",

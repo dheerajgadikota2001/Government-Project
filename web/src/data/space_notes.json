@@ -5,6 +5,7 @@
   {
    "slug": "polavaram",
    "project": 613,
+   "kind": "water",
    "name": {
     "en": "Polavaram dam",
     "te": "పోలవరం ఆనకట్ట"
@@ -29,6 +30,7 @@
   {
    "slug": "veligonda",
    "project": 622,
+   "kind": "water",
    "name": {
     "en": "Veligonda reservoir",
     "te": "వెలిగొండ జలాశయం"
@@ -51,8 +53,159 @@
    }
   },
   {
+   "slug": "gandikota",
+   "project": 628,
+   "kind": "water",
+   "name": {
+    "en": "Gandikota reservoir",
+    "te": "గండికోట జలాశయం"
+   },
+   "where": {
+    "en": "Penna river, YSR Kadapa district",
+    "te": "పెన్నా నది, వైఎస్ఆర్ కడప జిల్లా"
+   },
+   "then": {
+    "en": "Water stands behind the dam. Below it, the river’s gorge is mostly dry and green with weeds.",
+    "te": "ఆనకట్ట వెనుక నీరు ఉంది. దిగువన నది లోయ చాలా వరకు ఎండిపోయి పిచ్చి మొక్కలతో పచ్చగా ఉంది."
+   },
+   "now": {
+    "en": "Water stands behind the dam and also fills the gorge below it. New bare ground has been cut on the hill at the top left.",
+    "te": "ఆనకట్ట వెనుక, దిగువ లోయలో కూడా నీరు నిండి ఉంది. ఎడమ పైన కొండ మీద కొత్తగా నేల తవ్వారు."
+   },
+   "ask": {
+    "en": "This is one reservoir on a long canal scheme. Water in it on one day does not say how many fields the scheme reaches.",
+    "te": "ఇది పొడవాటి కాలువ పథకంలో ఒక జలాశయం మాత్రమే. ఒక రోజు నీరు ఉండటం వల్ల ఎన్ని పొలాలకు నీరు అందుతుందో తెలియదు."
+   }
+  },
+  {
+   "slug": "vamsadhara",
+   "project": 614,
+   "kind": "water",
+   "name": {
+    "en": "Vamsadhara reservoir",
+    "te": "వంశధార జలాశయం"
+   },
+   "where": {
+    "en": "Beside the Vamsadhara river, Srikakulam district",
+    "te": "వంశధార నది పక్కన, శ్రీకాకుళం జిల్లా"
+   },
+   "then": {
+    "en": "A long earth bank is going up beside the Vamsadhara river. Behind it there are fields and villages, and no lake.",
+    "te": "వంశధార నది పక్కన పొడవైన మట్టి గట్టు కడుతున్నారు. దాని వెనుక పొలాలు, ఊళ్లు ఉన్నాయి; సరస్సు లేదు."
+   },
+   "now": {
+    "en": "A lake fills the land behind the bank, up to the hills. It first shows in the picture of December 2018, and it was smaller in the picture of December 2024.",
+    "te": "గట్టు వెనుక కొండల దాకా నీరు నిండింది. ఈ సరస్సు మొదట డిసెంబర్ 2018 చిత్రంలో కనిపిస్తుంది; డిసెంబర్ 2024 చిత్రంలో ఇంతకంటే చిన్నగా ఉంది."
+   },
+   "ask": {
+    "en": "How much water that is, and what the canals carry, this picture cannot say.",
+    "te": "అందులో ఎంత నీరు ఉందో, కాలువల్లో ఎంత పారుతోందో ఈ చిత్రం చెప్పదు."
+   }
+  },
+  {
+   "slug": "gorakallu",
+   "project": 634,
+   "kind": "water",
+   "name": {
+    "en": "Gorakallu reservoir",
+    "te": "గోరకల్లు జలాశయం"
+   },
+   "where": {
+    "en": "Nandyal district",
+    "te": "నంద్యాల జిల్లా"
+   },
+   "then": {
+    "en": "The lake is already there, held by a bank on its right side. The upper part of the bank is pale and bare.",
+    "te": "సరస్సు అప్పటికే ఉంది; కుడి వైపు ఉన్న గట్టు దాన్ని ఆపుతోంది. గట్టు పై భాగం లేత రంగులో, ఖాళీగా ఉంది."
+   },
+   "now": {
+    "en": "The lake is larger than in 2017. A wide pale rim runs along its upper shore: the water has stood higher than this. In the picture of January 2025 it covered most of that rim.",
+    "te": "సరస్సు 2017 కంటే పెద్దదిగా ఉంది. పై ఒడ్డు వెంట వెడల్పాటి తెల్లటి అంచు ఉంది: అంటే నీరు ఒకప్పుడు ఇంతకంటే ఎత్తులో ఉండేది. జనవరి 2025 చిత్రంలో ఆ అంచును నీరు చాలావరకు కప్పింది."
+   },
+   "ask": {
+    "en": "The papers say the work was closed early by agreement. What is left to do, this picture cannot say.",
+    "te": "పరస్పర అంగీకారంతో పనిని ముందే ముగించారని పత్రాలు చెబుతున్నాయి. ఇంకా ఏం మిగిలి ఉందో ఈ చిత్రం చెప్పదు."
+   }
+  },
+  {
+   "slug": "brahmam-sagar",
+   "project": 627,
+   "kind": "water",
+   "name": {
+    "en": "Brahmam Sagar, Telugu Ganga",
+    "te": "బ్రహ్మం సాగర్, తెలుగు గంగ"
+   },
+   "where": {
+    "en": "YSR Kadapa district",
+    "te": "వైఎస్ఆర్ కడప జిల్లా"
+   },
+   "then": {
+    "en": "A lake between hills, held by two banks at its northern end. Its shores are wide and pale, and there is an island in its middle.",
+    "te": "కొండల మధ్య ఒక జలాశయం; ఉత్తర చివర రెండు గట్లు దాన్ని ఆపుతున్నాయి. ఒడ్లు వెడల్పుగా, లేత రంగులో ఉన్నాయి; మధ్యలో ఒక దీవి ఉంది."
+   },
+   "now": {
+    "en": "The lake is about as large as in 2017, and clearly smaller than in the picture of December 2024. The wide pale shore shows where the water stood.",
+    "te": "జలాశయం దాదాపు 2017లో ఉన్నంతే ఉంది; డిసెంబర్ 2024 చిత్రంలో కంటే స్పష్టంగా చిన్నగా ఉంది. నీరు ఒకప్పుడు ఎక్కడి దాకా ఉండేదో వెడల్పాటి లేత రంగు ఒడ్డు చూపుతుంది."
+   },
+   "ask": {
+    "en": "This is one lake on a long canal scheme. Water in it on one day does not say how many fields the scheme reaches.",
+    "te": "ఇది పొడవాటి కాలువ పథకంలో ఒక జలాశయం మాత్రమే. ఒక రోజు నీరు ఉండటం వల్ల ఎన్ని పొలాలకు నీరు అందుతుందో తెలియదు."
+   }
+  },
+  {
+   "slug": "nellore-barrage",
+   "project": 647,
+   "kind": "water",
+   "name": {
+    "en": "Nellore barrage",
+    "te": "నెల్లూరు బ్యారేజీ"
+   },
+   "where": {
+    "en": "Penna river, Nellore city",
+    "te": "పెన్నా నది, నెల్లూరు నగరం"
+   },
+   "then": {
+    "en": "A line across the river is already there, with an earth road on its right. Above it the river bed is mostly overgrown, with narrow streams of water.",
+    "te": "నదికి అడ్డంగా ఒక గీత అప్పటికే ఉంది; దాని కుడి పక్కన మట్టి దారి ఉంది. దాని ఎగువన నది గర్భం ఎక్కువగా మొక్కలతో నిండి ఉంది; సన్నని పాయల్లో నీరు ఉంది."
+   },
+   "now": {
+    "en": "The barrage crosses the river and the earth road beside it is gone. Wide open water stands above it on the north side. Below it there is mostly grass and sand.",
+    "te": "బ్యారేజీ నదిని దాటుతోంది; పక్కనున్న మట్టి దారి లేదు. దాని ఎగువన ఉత్తరం వైపు వెడల్పుగా నీరు నిలిచి ఉంది. దిగువన ఎక్కువగా గడ్డి, ఇసుక ఉన్నాయి."
+   },
+   "ask": {
+    "en": "How the gates work, and how many fields get this water, this picture cannot say.",
+    "te": "గేట్లు ఎలా పనిచేస్తున్నాయో, ఈ నీరు ఎన్ని పొలాలకు చేరుతుందో ఈ చిత్రం చెప్పదు."
+   }
+  },
+  {
+   "slug": "mahendratanaya",
+   "project": 636,
+   "kind": "water",
+   "name": {
+    "en": "Mahendratanaya offshore reservoir",
+    "te": "మహేంద్రతనయ ఆఫ్‌షోర్ జలాశయం"
+   },
+   "where": {
+    "en": "Srikakulam district",
+    "te": "శ్రీకాకుళం జిల్లా"
+   },
+   "then": {
+    "en": "A bare strip, about two kilometres long, runs between two hills: the line of a bank.",
+    "te": "రెండు కొండల మధ్య సుమారు రెండు కిలోమీటర్ల పొడవైన ఖాళీ పట్టీ ఉంది: అది గట్టు కట్టే వరుస."
+   },
+   "now": {
+    "en": "A wide pale bank stands on most of that line. Near its lower end it stops, and only a narrow strip goes on. There is no lake behind it. More ground is dug open there than in the picture of December 2024.",
+    "te": "ఆ వరుసలో ఎక్కువ భాగంలో వెడల్పాటి లేత రంగు గట్టు ఉంది. కింది చివర దగ్గర అది ఆగిపోయి, సన్నని పట్టీ మాత్రమే కొనసాగుతుంది. దాని వెనుక సరస్సు లేదు. డిసెంబర్ 2024 చిత్రంలో కంటే అక్కడ ఎక్కువ నేల తవ్వి ఉంది."
+   },
+   "ask": {
+    "en": "The government survey of 2021-22 says the works were closed early. Under which contract ground is being dug now, this picture cannot say.",
+    "te": "పనులను ముందే ముగించారని 2021-22 ప్రభుత్వ సర్వే చెప్పింది. ఇప్పుడు ఏ కాంట్రాక్టు కింద తవ్వుతున్నారో ఈ చిత్రం చెప్పదు."
+   }
+  },
+  {
    "slug": "amaravati",
    "project": 4,
+   "kind": "capital",
    "name": {
     "en": "Amaravati capital city",
     "te": "అమరావతి రాజధాని"
@@ -75,28 +228,9 @@
    }
   },
   {
-   "slug": "bhogapuram",
-   "project": 2,
-   "name": {
-    "en": "Bhogapuram airport",
-    "te": "భోగాపురం విమానాశ్రయం"
-   },
-   "where": {
-    "en": "Vizianagaram district",
-    "te": "విజయనగరం జిల్లా"
-   },
-   "then": {
-    "en": "Fields, groves and small tanks. No airport.",
-    "te": "పొలాలు, తోటలు, చిన్న చెరువులు. విమానాశ్రయం లేదు."
-   },
-   "now": {
-    "en": "A runway with its white landing marks, a terminal with aircraft stands, and approach roads. The bare red ground around it is still being worked or left open.",
-    "te": "తెల్లని గుర్తులతో రన్‌వే, విమానాలు నిలిచే చోట్లతో టెర్మినల్, దారి రోడ్లు. చుట్టూ ఉన్న ఎర్రటి ఖాళీ నేలలో పని సాగుతోంది, లేదా అది ఖాళీగా ఉంది."
-   }
-  },
-  {
    "slug": "ramayapatnam",
    "project": 5,
+   "kind": "port",
    "name": {
     "en": "Ramayapatnam port",
     "te": "రామాయపట్నం ఓడరేవు"
@@ -121,6 +255,7 @@
   {
    "slug": "machilipatnam",
    "project": 6,
+   "kind": "port",
    "name": {
     "en": "Machilipatnam port",
     "te": "మచిలీపట్నం ఓడరేవు"
@@ -141,6 +276,7 @@
   {
    "slug": "mulapeta",
    "project": 7,
+   "kind": "port",
    "name": {
     "en": "Mulapeta port",
     "te": "మూలపేట ఓడరేవు"
@@ -159,8 +295,230 @@
    }
   },
   {
+   "slug": "bhogapuram",
+   "project": 2,
+   "kind": "airport",
+   "name": {
+    "en": "Bhogapuram airport",
+    "te": "భోగాపురం విమానాశ్రయం"
+   },
+   "where": {
+    "en": "Vizianagaram district",
+    "te": "విజయనగరం జిల్లా"
+   },
+   "then": {
+    "en": "Fields, groves and small tanks. No airport.",
+    "te": "పొలాలు, తోటలు, చిన్న చెరువులు. విమానాశ్రయం లేదు."
+   },
+   "now": {
+    "en": "A runway with its white landing marks, a terminal with aircraft stands, and approach roads. The bare red ground around it is still being worked or left open.",
+    "te": "తెల్లని గుర్తులతో రన్‌వే, విమానాలు నిలిచే చోట్లతో టెర్మినల్, దారి రోడ్లు. చుట్టూ ఉన్న ఎర్రటి ఖాళీ నేలలో పని సాగుతోంది, లేదా అది ఖాళీగా ఉంది."
+   }
+  },
+  {
+   "slug": "vijayawada-airport",
+   "project": 514,
+   "kind": "airport",
+   "name": {
+    "en": "Vijayawada airport",
+    "te": "విజయవాడ విమానాశ్రయం"
+   },
+   "where": {
+    "en": "Gannavaram, Krishna district",
+    "te": "గన్నవరం, కృష్ణా జిల్లా"
+   },
+   "then": {
+    "en": "The runway, one apron and the terminals of that time. South of them there are fields and trees.",
+    "te": "రన్‌వే, ఒక ఏప్రాన్, అప్పటి టెర్మినళ్లు. వాటికి దక్షిణంగా పొలాలు, చెట్లు ఉన్నాయి."
+   },
+   "now": {
+    "en": "There is more paved ground for aircraft. Beside it stands a new white building shaped like a T, with a new road to it. In the picture of December 2024 the paved ground and the road are there and the white roof is not.",
+    "te": "విమానాలు నిలిపే చదును నేల పెద్దదైంది. దాని పక్కన T ఆకారంలో కొత్త తెల్లటి భవనం, దానికి కొత్త రోడ్డు ఉన్నాయి. డిసెంబర్ 2024 చిత్రంలో చదును నేల, రోడ్డు ఉన్నాయి; తెల్లటి పైకప్పు లేదు."
+   },
+   "ask": {
+    "en": "A roof says nothing about the work inside. How much is done, and when it opens, is in the papers.",
+    "te": "పైకప్పు చూసి లోపలి పని చెప్పలేం. ఎంత పని అయిందో, ఎప్పుడు తెరుస్తారో పత్రాలు చెబుతాయి."
+   }
+  },
+  {
+   "slug": "rajahmundry-airport",
+   "project": 515,
+   "kind": "airport",
+   "name": {
+    "en": "Rajahmundry airport",
+    "te": "రాజమండ్రి విమానాశ్రయం"
+   },
+   "where": {
+    "en": "Madhurapudi, East Godavari district",
+    "te": "మధురపూడి, తూర్పు గోదావరి జిల్లా"
+   },
+   "then": {
+    "en": "A short runway, with bare ground cleared beyond its lower end. One small terminal.",
+    "te": "చిన్న రన్‌వే; దాని కింది చివర అవతల చదును చేసిన ఖాళీ నేల. ఒక చిన్న టెర్మినల్."
+   },
+   "now": {
+    "en": "The runway runs on across that ground and out of the picture. A large new white roof stands beside the old terminal. In the picture of December 2024 that spot is bare earth.",
+    "te": "రన్‌వే ఆ నేల మీదుగా సాగి చిత్రం బయటికి వెళ్లింది. పాత టెర్మినల్ పక్కన పెద్ద కొత్త తెల్లటి పైకప్పు ఉంది. డిసెంబర్ 2024 చిత్రంలో ఆ చోట ఖాళీ మట్టి మాత్రమే ఉంది."
+   },
+   "ask": {
+    "en": "A roof says nothing about the work inside. How much is done, and when it opens, is in the papers.",
+    "te": "పైకప్పు చూసి లోపలి పని చెప్పలేం. ఎంత పని అయిందో, ఎప్పుడు తెరుస్తారో పత్రాలు చెబుతాయి."
+   }
+  },
+  {
+   "slug": "krishna-bridge",
+   "project": 611,
+   "kind": "road",
+   "name": {
+    "en": "Krishna bridge, Vijayawada bypass",
+    "te": "కృష్ణా వంతెన, విజయవాడ బైపాస్"
+   },
+   "where": {
+    "en": "Krishna river, west of Vijayawada",
+    "te": "కృష్ణా నది, విజయవాడకు పడమర"
+   },
+   "then": {
+    "en": "The river with its green islands, and no bridge here.",
+    "te": "పచ్చని లంకలతో నది; ఇక్కడ వంతెన లేదు."
+   },
+   "now": {
+    "en": "A road bridge crosses the whole river and its islands. Its piers show in the picture of December 2022 and the whole deck in the picture of December 2024. It was pale then; now it is dark, like a road with tar.",
+    "te": "మొత్తం నదినీ, లంకలనూ దాటే రోడ్డు వంతెన ఉంది. డిసెంబర్ 2022 చిత్రంలో దాని స్తంభాలు, డిసెంబర్ 2024 చిత్రంలో మొత్తం వంతెన కనిపిస్తాయి. అప్పుడు లేత రంగులో ఉంది; ఇప్పుడు తారు రోడ్డులా ముదురు రంగులో ఉంది."
+   },
+   "ask": {
+    "en": "Whether traffic runs on it, this picture cannot say: a lorry is too small to show.",
+    "te": "దానిపై వాహనాలు నడుస్తున్నాయో లేదో ఈ చిత్రం చెప్పదు: లారీ కనిపించనంత చిన్నది."
+   }
+  },
+  {
+   "slug": "sabbavaram",
+   "project": 550,
+   "kind": "road",
+   "name": {
+    "en": "Highways at Sabbavaram",
+    "te": "సబ్బవరం దగ్గర రహదారులు"
+   },
+   "where": {
+    "en": "Sabbavaram, Anakapalli district",
+    "te": "సబ్బవరం, అనకాపల్లి జిల్లా"
+   },
+   "then": {
+    "en": "Sabbavaram town, two hills and fields. None of the three highways is there.",
+    "te": "సబ్బవరం పట్టణం, రెండు కొండలు, పొలాలు. మూడు రహదారుల్లో ఒక్కటీ లేదు."
+   },
+   "now": {
+    "en": "A wide highway (NH-16) curves round the town. A second (NH-130CD, to Raipur) joins it at the top. A third (NH-516C, to the port) leaves it as a strip of bare earth. It is not there in the picture of December 2024.",
+    "te": "పట్టణం చుట్టూ వెడల్పాటి రహదారి (NH-16) వంపు తిరిగి ఉంది. పైన రెండోది (NH-130CD, రాయ్‌పూర్ వైపు) దాన్ని కలుస్తుంది. మూడోది (NH-516C, పోర్టు వైపు) ఖాళీ మట్టి పట్టీగా కనిపిస్తుంది; డిసెంబర్ 2024 చిత్రంలో అది లేదు."
+   },
+   "ask": {
+    "en": "Which parts are open to traffic, the papers say, not this picture.",
+    "te": "ఏ భాగాల్లో వాహనాలు నడుస్తున్నాయో పత్రాలు చెబుతాయి, ఈ చిత్రం కాదు."
+   }
+  },
+  {
+   "slug": "darsi-railway",
+   "project": 531,
+   "kind": "road",
+   "name": {
+    "en": "New railway at Darsi",
+    "te": "దర్శి దగ్గర కొత్త రైలు మార్గం"
+   },
+   "where": {
+    "en": "Darsi, Prakasam district",
+    "te": "దర్శి, ప్రకాశం జిల్లా"
+   },
+   "then": {
+    "en": "Fields beside Darsi town. No railway.",
+    "te": "దర్శి పట్టణం పక్కన పొలాలు. రైలు మార్గం లేదు."
+   },
+   "now": {
+    "en": "A railway crosses the fields, with a station yard beside the town. In the picture of December 2022 there is only a bare pale bank here. In that of December 2024 it is dark, like a bed of stone.",
+    "te": "పొలాల మీదుగా రైలు మార్గం ఉంది; పట్టణం పక్కన స్టేషన్ యార్డు ఉంది. డిసెంబర్ 2022 చిత్రంలో ఇక్కడ లేత రంగు ఖాళీ గట్టు మాత్రమే ఉంది. డిసెంబర్ 2024 చిత్రంలో అది కంకర పరిచినట్టు ముదురు రంగులో ఉంది."
+   },
+   "ask": {
+    "en": "This is one station on a line of 308.7 km. How much of the rest is laid, the papers say, not this picture.",
+    "te": "ఇది 308.7 కి.మీ. మార్గంలో ఒక స్టేషన్ మాత్రమే. మిగతా మార్గం ఎంత వేశారో పత్రాలు చెబుతాయి, ఈ చిత్రం కాదు."
+   }
+  },
+  {
+   "slug": "visakhapatnam",
+   "project": 3,
+   "kind": "road",
+   "name": {
+    "en": "Visakhapatnam city, where the metro is planned",
+    "te": "విశాఖపట్నం నగరం, మెట్రో ప్రణాళిక ఉన్న చోటు"
+   },
+   "where": {
+    "en": "Visakhapatnam, from the hills to the beach",
+    "te": "విశాఖపట్నం, కొండల నుంచి బీచ్ దాకా"
+   },
+   "then": {
+    "en": "The city, its main roads, the hills behind it and the beach. No metro line.",
+    "te": "నగరం, దాని ప్రధాన రోడ్లు, వెనుక కొండలు, బీచ్. మెట్రో లైన్ లేదు."
+   },
+   "now": {
+    "en": "The same main roads. We see no metro line in this part of the city, and no strip cleared for one.",
+    "te": "అవే ప్రధాన రోడ్లు. నగరంలోని ఈ భాగంలో మెట్రో లైన్ గానీ, దాని కోసం చదును చేసిన పట్టీ గానీ కనిపించడం లేదు."
+   },
+   "ask": {
+    "en": "One dot is ten metres on the ground, so pillars only just begun would not show. When work starts is for the papers to say.",
+    "te": "ఒక చుక్క నేల మీద పది మీటర్లు; కాబట్టి ఇప్పుడే మొదలైన స్తంభాలు కనిపించవు. పని ఎప్పుడు మొదలవుతుందో పత్రాలు చెప్పాలి."
+   }
+  },
+  {
+   "slug": "iit-tirupati",
+   "project": 517,
+   "kind": "campus",
+   "name": {
+    "en": "IIT Tirupati",
+    "te": "ఐఐటీ తిరుపతి"
+   },
+   "where": {
+    "en": "Yerpedu, Tirupati district",
+    "te": "ఏర్పేడు, తిరుపతి జిల్లా"
+   },
+   "then": {
+    "en": "One small group of buildings on cleared red earth. The rest is scrub, with the line of a boundary round it.",
+    "te": "చదును చేసిన ఎర్ర నేలపై ఒక చిన్న భవనాల గుంపు. మిగతాదంతా పొదలు; చుట్టూ సరిహద్దు గీత."
+   },
+   "now": {
+    "en": "A campus with roads, rows of blocks, a sports ground and a pond. Nearly all of it is already there in the picture of December 2024.",
+    "te": "రోడ్లు, వరుస భవనాలు, ఆట స్థలం, చెరువుతో ఒక క్యాంపస్. ఇందులో దాదాపు అంతా డిసెంబర్ 2024 చిత్రంలోనే ఉంది."
+   },
+   "ask": {
+    "en": "How many study there, and what is still to be built, this picture cannot say.",
+    "te": "అక్కడ ఎంతమంది చదువుతున్నారో, ఇంకా ఏం కట్టాలో ఈ చిత్రం చెప్పదు."
+   }
+  },
+  {
+   "slug": "iiser-tirupati",
+   "project": 518,
+   "kind": "campus",
+   "name": {
+    "en": "IISER Tirupati",
+    "te": "ఐఐఎస్‌ఈఆర్ తిరుపతి"
+   },
+   "where": {
+    "en": "Yerpedu, Tirupati district",
+    "te": "ఏర్పేడు, తిరుపతి జిల్లా"
+   },
+   "then": {
+    "en": "Fields and scrub beside a road. No campus.",
+    "te": "రోడ్డు పక్కన పొలాలు, పొదలు. క్యాంపస్ లేదు."
+   },
+   "now": {
+    "en": "A campus of white buildings with its own roads. The red running track on its right is not there in the picture of December 2024.",
+    "te": "తెల్లటి భవనాలు, సొంత రోడ్లతో ఒక క్యాంపస్. కుడి వైపు ఉన్న ఎర్రటి పరుగు ట్రాక్ డిసెంబర్ 2024 చిత్రంలో లేదు."
+   },
+   "ask": {
+    "en": "How many study there, and what is still to be built, this picture cannot say.",
+    "te": "అక్కడ ఎంతమంది చదువుతున్నారో, ఇంకా ఏం కట్టాలో ఈ చిత్రం చెప్పదు."
+   }
+  },
+  {
    "slug": "kadapa-steel",
    "project": 8,
+   "kind": "industry",
    "name": {
     "en": "Kadapa steel plant site",
     "te": "కడప ఉక్కు కర్మాగారం స్థలం"
@@ -179,32 +537,34 @@
    }
   },
   {
-   "slug": "gandikota",
-   "project": 628,
+   "slug": "kurnool-coach",
+   "project": 688,
+   "kind": "industry",
    "name": {
-    "en": "Gandikota reservoir",
-    "te": "గండికోట జలాశయం"
+    "en": "Kurnool coach workshop",
+    "te": "కర్నూలు రైలు బోగీల వర్క్‌షాప్"
    },
    "where": {
-    "en": "Penna river, YSR Kadapa district",
-    "te": "పెన్నా నది, వైఎస్ఆర్ కడప జిల్లా"
+    "en": "Beside the railway line, Kurnool district",
+    "te": "రైలు మార్గం పక్కన, కర్నూలు జిల్లా"
    },
    "then": {
-    "en": "Water stands behind the dam. Below it, the river’s gorge is mostly dry and green with weeds.",
-    "te": "ఆనకట్ట వెనుక నీరు ఉంది. దిగువన నది లోయ చాలా వరకు ఎండిపోయి పిచ్చి మొక్కలతో పచ్చగా ఉంది."
+    "en": "Fields on both sides of the railway line.",
+    "te": "రైలు మార్గానికి రెండు వైపులా పొలాలు."
    },
    "now": {
-    "en": "Water stands behind the dam and also fills the gorge below it. New bare ground has been cut on the hill at the top left.",
-    "te": "ఆనకట్ట వెనుక, దిగువ లోయలో కూడా నీరు నిండి ఉంది. ఎడమ పైన కొండ మీద కొత్తగా నేల తవ్వారు."
+    "en": "A yard of long roofs stands beside the line. Several of the roofs in its middle are not there in the picture of December 2024.",
+    "te": "మార్గం పక్కన పొడవాటి పైకప్పులతో ఒక యార్డు ఉంది. మధ్యలోని కొన్ని పైకప్పులు డిసెంబర్ 2024 చిత్రంలో లేవు."
    },
    "ask": {
-    "en": "This is one reservoir on a long canal scheme. Water in it on one day does not say how many fields the scheme reaches.",
-    "te": "ఇది పొడవాటి కాలువ పథకంలో ఒక జలాశయం మాత్రమే. ఒక రోజు నీరు ఉండటం వల్ల ఎన్ని పొలాలకు నీరు అందుతుందో తెలియదు."
+    "en": "Machines and tracks inside do not show from above.",
+    "te": "లోపలి యంత్రాలు, పట్టాలు పై నుంచి కనిపించవు."
    }
   },
   {
    "slug": "odalarevu",
    "project": 519,
+   "kind": "industry",
    "name": {
     "en": "Odalarevu gas terminal",
     "te": "ఓడలరేవు గ్యాస్ టెర్మినల్"
@@ -224,6 +584,56 @@
    "ask": {
     "en": "The wells of this project are far out at sea, on the sea bed. No satellite picture shows them.",
     "te": "ఈ ప్రాజెక్టు బావులు సముద్రంలో చాలా దూరంగా, సముద్రపు అడుగున ఉన్నాయి. ఏ ఉపగ్రహ చిత్రమూ వాటిని చూపదు."
+   }
+  },
+  {
+   "slug": "orvakal",
+   "project": 680,
+   "kind": "industry",
+   "name": {
+    "en": "Orvakal industrial area",
+    "te": "ఓర్వకల్ పారిశ్రామిక ప్రాంతం"
+   },
+   "where": {
+    "en": "Orvakal, Kurnool district",
+    "te": "ఓర్వకల్, కర్నూలు జిల్లా"
+   },
+   "then": {
+    "en": "Open dry land with streams running across it. No roads laid out, no plant.",
+    "te": "వాగులు దాటే ఎండు నేల. వేసిన రోడ్లు లేవు, కర్మాగారం లేదు."
+   },
+   "now": {
+    "en": "Pale new roads divide the land on the left and at the bottom into large blocks. Hardly any building stands in them. The plant with the square pond on the right is already there in the picture of December 2024; most of these roads are not.",
+    "te": "ఎడమ వైపు, కింద ఉన్న నేలను లేత రంగు కొత్త రోడ్లు పెద్ద భాగాలుగా విడదీశాయి. వాటిలో దాదాపు భవనాలేవీ లేవు. కుడి వైపు చతురస్రపు చెరువు ఉన్న కర్మాగారం డిసెంబర్ 2024 చిత్రంలోనే ఉంది; ఈ రోడ్లలో చాలావరకు అప్పుడు లేవు."
+   },
+   "ask": {
+    "en": "Who has been given land here, and how many jobs are promised, is in the papers. The picture shows only what stands on the ground.",
+    "te": "ఇక్కడ ఎవరికి భూమి ఇచ్చారో, ఎన్ని ఉద్యోగాలు ఇస్తామన్నారో పత్రాల్లో ఉంది. చిత్రం నేల మీద ఉన్నదాన్నే చూపుతుంది."
+   }
+  },
+  {
+   "slug": "kopparthy",
+   "project": 681,
+   "kind": "industry",
+   "name": {
+    "en": "Kopparthy industrial area",
+    "te": "కొప్పర్తి పారిశ్రామిక ప్రాంతం"
+   },
+   "where": {
+    "en": "Kopparthy, YSR Kadapa district",
+    "te": "కొప్పర్తి, వైఎస్ఆర్ కడప జిల్లా"
+   },
+   "then": {
+    "en": "Open land and fields, with a few sheds at the top.",
+    "te": "ఖాళీ నేల, పొలాలు; పైన కొన్ని షెడ్లు."
+   },
+   "now": {
+    "en": "Sheds stand in rows along new roads, in the middle and on the left. A large square of ground on the right has been cleared. It is not there in the picture of December 2024.",
+    "te": "మధ్యలో, ఎడమ వైపు కొత్త రోడ్ల వెంట వరుసగా షెడ్లు ఉన్నాయి. కుడి వైపు పెద్ద చతురస్రపు నేలను చదును చేశారు; డిసెంబర్ 2024 చిత్రంలో అది లేదు."
+   },
+   "ask": {
+    "en": "Which sheds have a factory at work in them, this picture cannot say.",
+    "te": "ఏ షెడ్డులో ఫ్యాక్టరీ నడుస్తోందో ఈ చిత్రం చెప్పదు."
    }
   }
  ]

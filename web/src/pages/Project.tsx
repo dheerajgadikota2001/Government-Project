@@ -9,10 +9,9 @@ import { events } from '@/lib/data-events'
 import { PlaceReadings } from '@/components/PlaceReadings'
 import { clean, crore, croreTe, dateLong, dateTe, dueGone, num, STATUS_WORDS, TYPE_WORDS, PORTAL_WORDS } from '@/lib/format'
 import { Page } from '@/components/shell'
-import { BigWorkModel, modelNote } from '@/components/BigWorks'
+import { hasPlace, PlaceBlock } from '@/components/PlaceModel'
 import { Optional, lazyRetry } from '@/components/safe'
 import { SPACE_OF } from '@/lib/space-sites'
-import { bigWorks } from '@/lib/bigworks'
 import { AnswerBox, Blank, PaperChip, Section, StatusWord, Te, Term } from '@/components/kit'
 import { RoadBlock, Tiles, type Tile } from '@/components/project-parts'
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from '@/components/ui/breadcrumb'
@@ -52,7 +51,7 @@ const ProjectSpace = React.lazy(lazyRetry(() => import('@/components/project-spa
 const AmaravatiAccounts = React.lazy(lazyRetry(() => import('@/components/amaravati-accounts')))
 
 function GenericProject({ p }: { p: Project }) {
-  const big = bigWorks.find((w) => w.id === p.id)
+  const place = hasPlace(SPACE_OF[p.id]) ? SPACE_OF[p.id] : null
   const { d } = useDesign()
   const { lang, tr } = useLang()
   const te = lang === 'te'
@@ -132,11 +131,10 @@ function GenericProject({ p }: { p: Project }) {
         </AnswerBox>
       </div>
 
-      {big ? (
-        <div className="mt-10 overflow-hidden rounded-2xl border border-border bg-[radial-gradient(120%_90%_at_50%_0%,var(--color-muted),transparent_70%)]">
-          <div className="relative h-[300px] sm:h-[400px]"><BigWorkModel w={big} /></div>
-          <div className="border-t border-border bg-card px-4 py-3 text-[12.5px] text-muted-foreground">{tr(modelNote(big, true).en, modelNote(big, true).te)}{big.id === 2 ? <> <a className="underline underline-offset-4" href="https://aim-india.aai.aero/sites/default/files/aip_supplements/AIPS_2026_80_0.pdf" target="_blank" rel="noreferrer">{tr('AAI AIP Supplement 80/2026', 'ఏఏఐ AIP సప్లిమెంట్ 80/2026')}</a></> : null}</div>
-        </div>
+      {place ? (
+        <PlaceBlock slug={place} className="mt-10">
+          {p.id === 2 ? <> <a className="underline underline-offset-4" href="https://aim-india.aai.aero/sites/default/files/aip_supplements/AIPS_2026_80_0.pdf" target="_blank" rel="noreferrer">{tr('AAI AIP Supplement 80/2026', 'ఏఏఐ AIP సప్లిమెంట్ 80/2026')}</a></> : null}
+        </PlaceBlock>
       ) : null}
 
       <div className="mt-10"><Tiles variant={d.tiles} tiles={tiles} /></div>

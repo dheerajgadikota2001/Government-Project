@@ -5,8 +5,8 @@ import { useLang } from '@/lib/i18n'
 import { districtByName } from '@/lib/data'
 import { pol } from '@/lib/data-polavaram'
 import { dateLong, dateTe, num, yearFrac, TODAY } from '@/lib/format'
-import { View3D, Pin } from '@/three/View3D'
-import { Dam } from '@/graphics/Dam'
+import { Poster } from '@/three/Poster'
+import { placePoster } from '@/three/posters'
 import { Map3D } from '@/graphics/Map3D'
 import { CostDots, DeadlineChart, type Deadline } from '@/graphics/PolCharts'
 import { RM, useTokens } from '@/graphics/util'
@@ -14,7 +14,7 @@ import { mix } from '@/graphics/tokens'
 import { polavaramRoad, type Bi, type MeasureRow, type RoadMark, type StoryPic } from '@/data/stories/polavaram'
 
 // The picture beside a story. It changes with the step being read, and it never jumps:
-//  - the 3D dam is built once and then glides to each new reading (and back to the plan);
+//  - the place itself is a dated picture from space, so the reader sees the ground as it was about then;
 //  - the project road keeps its place and only lights the step's own events;
 //  - charts cross-fade.
 // Every word on a picture repeats the step or its paper; nothing here is added up or worked out.
@@ -42,53 +42,38 @@ export function useBox<T extends HTMLElement>() {
   return [ref, box] as const
 }
 
-type DamPic = Extract<StoryPic, { kind: 'dam' }>
+type PlacePic = Extract<StoryPic, { kind: 'place' }>
 
-export function StoryPicture({ pic, explorable, className }: { pic: StoryPic; explorable?: boolean; className?: string }) {
-  const { lang, tr } = useLang()
+export function StoryPicture({ pic, className }: { pic: StoryPic; className?: string }) {
   const [ref, box] = useBox<HTMLDivElement>()
-  // The dam stays built once it has appeared, so the next reading glides in instead of rebuilding.
-  const last = React.useRef<DamPic | null>(null)
-  if (pic.kind === 'dam') last.current = pic
-  const dam = last.current
-  const isDam = pic.kind === 'dam'
-  const damParams = React.useMemo(() => ({ pct: dam?.pct ?? null }), [dam?.pct])
-  const damLabel = dam == null ? '' : dam.pct == null
-    ? tr('Polavaram drawn as planned, with nothing drawn as built', 'పోలవరం ప్రణాళిక చిత్రం, ఏ భాగాన్నీ కట్టినట్లు చూపలేదు')
-    : tr(`Polavaram drawn ${num(dam.pct)}% solid, as the report prints it`, `నివేదిక చెప్పినట్లు పోలవరాన్ని ${num(dam.pct)}% నిండుగా చూపాం`)
-
   return (
     <div ref={ref} className={cn('relative isolate overflow-hidden rounded-2xl border border-border bg-card', className)}>
-      {dam ? (
-        <div className={cn('absolute inset-0 transition-opacity duration-500', isDam ? 'opacity-100' : 'pointer-events-none opacity-0')} aria-hidden={!isDam}>
-          <View3D explorable={explorable && isDam} paused={!isDam} build={() => import('@/three/scenes/dam')} params={damParams} label={damLabel} className="absolute inset-0"
-            fallback={<div className="grid size-full place-items-center p-6"><Dam readings={[{ date: '', pct: dam.pct, spent: null, paper: '' }]} index={0} gauge={false} notes={false} /></div>}>
-            {(dam.pins ?? []).map((p, i) => (
-              <Pin key={p.at + ':' + p.label.en} id={p.at} priority={10 - i}>
-                <span className={cn('rounded-full bg-background/92 px-2.5 py-1 text-[12.5px] font-semibold shadow-sm ring-1 ring-border', p.at === 'gap' && dam.pct != null && 'border border-dashed border-foreground/40 ring-0')}
-                  lang={lang === 'te' ? 'te' : undefined}>{pick(lang, p.label)}</span>
-              </Pin>
-            ))}
-          </View3D>
-          <AnimatePresence initial={false}>
-            {dam.big ? (
-              <motion.div key={dam.big.value} className="pointer-events-none absolute bottom-2.5 left-2.5 max-w-[52%] rounded-xl bg-background/90 px-3 py-2 shadow-sm ring-1 ring-border backdrop-blur"
-                initial={RM ? false : { opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: 6 }} transition={{ duration: 0.3 }}>
-                <div className="font-heading text-[30px] font-semibold leading-none tracking-tight tnum sm:text-[38px]">{dam.big.value}</div>
-                <div className="mt-1 text-[12px] leading-snug text-muted-foreground" lang={lang === 'te' ? 'te' : undefined}>{pick(lang, dam.big.note)}</div>
-              </motion.div>
-            ) : null}
-          </AnimatePresence>
-        </div>
-      ) : null}
       <AnimatePresence initial={false}>
-        {!isDam ? (
-          <motion.div key={pic.kind} className="absolute inset-0" initial={RM ? false : { opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.35 }}>
-            <Flat pic={pic} w={box.w} h={box.h} />
-          </motion.div>
-        ) : null}
+        <motion.div key={pic.kind === 'place' ? pic.file ?? '3d' : pic.kind} className="absolute inset-0" initial={RM ? false : { opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.35 }}>
+          {pic.kind === 'place' ? <PlacePicture pic={pic} /> : <Flat pic={pic} w={box.w} h={box.h} />}
+        </motion.div>
       </AnimatePresence>
     </div>
+  )
+}
+
+/** The dam site on a named day, with the day on it and, where the step gives one, the report's own number. */
+function PlacePicture({ pic }: { pic: PlacePic }) {
+  const { lang, tr } = useLang()
+  const te = lang === 'te', L = te ? 'te' : undefined, base = pic.file ? undefined : placePoster('polavaram')
+  return (
+    <>
+      {base
+        ? <Poster base={base} className="absolute inset-0 size-full object-cover" />
+        : <img src={`/space/${pic.file ?? 'polavaram-20261210.webp'}`} alt={tr(`The Polavaram site from space, ${dateLong(pic.day)}`, `పోలవరం స్థలం, అంతరిక్షం నుంచి, ${dateTe(pic.day)}`)} width={1200} height={900} loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover" />}
+      <span className="absolute left-2.5 top-2.5 rounded-md bg-black/65 px-2 py-1 text-[13px] font-semibold text-white tnum" lang={L}>{te ? dateTe(pic.day) : dateLong(pic.day)}</span>
+      {pic.big ? (
+        <div className="pointer-events-none absolute bottom-2.5 left-2.5 max-w-[60%] rounded-xl bg-background/92 px-3 py-2 shadow-sm ring-1 ring-border backdrop-blur">
+          <div className="font-heading text-[30px] font-semibold leading-none tracking-tight tnum sm:text-[38px]">{pic.big.value}</div>
+          <div className="mt-1 text-[12px] leading-snug text-muted-foreground" lang={L}>{pick(lang, pic.big.note)}</div>
+        </div>
+      ) : null}
+    </>
   )
 }
 
@@ -96,9 +81,9 @@ export function StoryPicture({ pic, explorable, className }: { pic: StoryPic; ex
 export function pictureNote(pic: StoryPic, lang: string): string {
   const te = lang === 'te'
   switch (pic.kind) {
-    case 'dam': return pic.pct == null
-      ? (te ? 'ప్రణాళికలోని డ్యామ్: ఏ భాగాన్నీ కట్టినట్లు చూపలేదు.' : 'The dam as planned: nothing is drawn as built.')
-      : (te ? `నివేదిక చెప్పిన ${num(pic.pct)}% మేర నిండుగా చూపాం. ఇది శాతం చిత్రం మాత్రమే, ఏ భాగాలు పూర్తయ్యాయో చూపదు.` : `Drawn ${num(pic.pct)}% solid, as the report prints it. A picture of the share, not of which parts are done.`)
+    case 'place': return pic.file
+      ? (te ? `ఈ చోటు అంతరిక్షం నుంచి, ${dateTe(pic.day)} (కోపర్నికస్ సెంటినెల్-2).${pic.big ? ' శాతం నివేదిక చెప్పింది; చిత్రం నేలను మాత్రమే చూపుతుంది.' : ''}` : `The place from space on ${dateLong(pic.day)} (Copernicus Sentinel-2).${pic.big ? ' The share is the report’s; the picture only shows the ground.' : ''}`)
+      : (te ? `ఈ చోటు 3Dలో, ${dateTe(pic.day)} ఉపగ్రహ చిత్రం నుంచి (కోపర్నికస్ సెంటినెల్-2).` : `The place itself in 3D, from the satellite picture of ${dateLong(pic.day)} (Copernicus Sentinel-2).`)
     case 'road': return te ? 'పత్రాలు ఇచ్చిన తేదీలు. వెలిగినవి ఈ అడుగుకు సంబంధించినవి.' : 'Dates as the papers print them. The lit ones belong to this step.'
     case 'cost': return te ? 'ప్రతి గుర్తు ఒక పత్రం ముద్రించిన వ్యయం. వేర్వేరు పరిధులు, కాబట్టి కలపలేదు.' : 'Each mark is a cost as one paper printed it. The scopes differ, so they are not joined.'
     case 'measures': return te ? 'ప్రతి గీత ఒక పత్రం, ఒక కొలత. వాటిని కలపలేదు.' : 'Each bar is one measure in one paper. They are not joined.'
@@ -108,7 +93,7 @@ export function pictureNote(pic: StoryPic, lang: string): string {
   }
 }
 
-function Flat({ pic, w, h }: { pic: Exclude<StoryPic, DamPic>; w: number; h: number }) {
+function Flat({ pic, w, h }: { pic: Exclude<StoryPic, PlacePic>; w: number; h: number }) {
   if (!w || !h) return null
   switch (pic.kind) {
     case 'road': return <RoadPic focus={pic.focus} note={pic.note} detail={pic.detail} w={w} h={h} />

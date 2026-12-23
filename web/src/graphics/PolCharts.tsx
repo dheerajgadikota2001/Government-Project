@@ -277,3 +277,47 @@ export function HBars({ rows, unit, max, color, valueFmt, highlight }: {
     </div>
   )
 }
+
+/* ======================================================================
+   The share of work each report prints, one dot a report. The scale runs
+   from nothing to finished, so a small rise looks as small as it is.
+   ====================================================================== */
+export type ShareReading = { date: string; pct: number | null; paper: string }
+
+export function ShareChart({ readings, at, onPick, height = 236 }: { readings: ShareReading[]; at: number; onPick: (i: number) => void; height?: number }) {
+  const [ref, w] = useWidth<HTMLDivElement>(420)
+  const C = useTokens()
+  const { lang, tr } = useLang()
+  const te = lang === 'te'
+  const m = { l: 40, r: 26, t: 26, b: 26 }, H = height
+  const t0 = yearFrac(readings[0].date), t1 = yearFrac(readings[readings.length - 1].date)
+  const x = (r: ShareReading) => m.l + ((yearFrac(r.date) - t0) / (t1 - t0)) * (w - m.l - m.r), y = (v: number) => H - m.b - (v / 100) * (H - m.t - m.b)
+  const shown = readings.map((r, i) => ({ ...r, i })).filter((r): r is typeof r & { pct: number } => r.pct != null)
+  // each report stands until the next one: the line goes across, then up
+  const path = shown.map((r, k) => (k ? `H${x(r)}V${y(r.pct)}` : `M${x(r)},${y(r.pct)}`)).join('')
+  const sel = readings[at], sx = x(sel), sy = y(sel.pct ?? 0)
+  const years = d3.range(Math.ceil(t0), Math.floor(t1) + 1)
+  return (
+    <div ref={ref} className="relative select-none">
+      <svg width={w} height={H} role="img" style={{ display: 'block', overflow: 'visible' }}
+        aria-label={tr(`Share of work printed in ${shown.length} reports, from ${num(shown[0].pct)}% in ${dateLong(shown[0].date)} to ${num(shown[shown.length - 1].pct)}% in ${dateLong(shown[shown.length - 1].date)}`, `${shown.length} నివేదికలు ముద్రించిన పని శాతం: ${dateTe(shown[0].date)} నాటికి ${num(shown[0].pct)}%, ${dateTe(shown[shown.length - 1].date)} నాటికి ${num(shown[shown.length - 1].pct)}%`)}>
+        {[0, 25, 50, 75].map((v) => <g key={v}><line x1={m.l} x2={w - m.r} y1={y(v)} y2={y(v)} stroke={C.grid} /><Halo x={m.l - 8} y={y(v) + 4} anchor="end" size={11.5} fill={C.muted}>{v}%</Halo></g>)}
+        <line x1={m.l} x2={w - m.r} y1={y(100)} y2={y(100)} stroke={C.ink2} strokeDasharray="5 5" strokeOpacity={0.7} />
+        <Halo x={m.l - 8} y={y(100) + 4} anchor="end" size={11.5} fill={C.muted}>100%</Halo>
+        <Halo x={m.l + 2} y={y(100) - 8} size={11.5} weight={600} fill={C.muted}>{tr('finished', 'పూర్తి')}</Halo>
+        {years.map((v) => <g key={v}><line x1={m.l + ((v - t0) / (t1 - t0)) * (w - m.l - m.r)} x2={m.l + ((v - t0) / (t1 - t0)) * (w - m.l - m.r)} y1={H - m.b} y2={H - m.b + 5} stroke={C.muted} /><Halo x={m.l + ((v - t0) / (t1 - t0)) * (w - m.l - m.r)} y={H - 6} anchor="middle" size={11.5} fill={C.muted}>{v}</Halo></g>)}
+        <path d={path} fill="none" stroke={C.c1} strokeWidth={2.2} strokeLinejoin="round" />
+        {readings.map((r, i) => (r.pct == null
+          ? <circle key={i} cx={x(r)} cy={y(0)} r={4.5} fill={C.bg} stroke={C.muted} strokeWidth={1.8} strokeDasharray="2.5 2" />
+          : <circle key={i} cx={x(r)} cy={y(r.pct)} r={i === at ? 7 : 3.6} fill={C.c1} stroke={C.bg} strokeWidth={i === at ? 2.5 : 1.2} />))}
+        <line x1={sx} x2={sx} y1={sy + 10} y2={H - m.b} stroke={C.c1} strokeOpacity={0.35} strokeDasharray="3 4" />
+        <Halo x={Math.min(w - m.r + 18, Math.max(m.l + 18, sx))} y={sel.pct == null ? sy - 14 : sy + 26} anchor={sx > w - m.r - 40 ? 'end' : 'middle'} size={15} weight={700}>{sel.pct == null ? tr('no share printed', 'శాతం లేదు') : `${num(sel.pct)}%`}</Halo>
+      </svg>
+      {/* one slider over the whole chart: a finger, a mouse or the arrow keys pick a report */}
+      <input type="range" min={0} max={readings.length - 1} step={1} value={at} onChange={(e) => onPick(Number(e.target.value))}
+        aria-label={tr('Pick a report', 'నివేదిక ఎంచుకోండి')} aria-valuetext={`${te ? dateTe(sel.date) : dateLong(sel.date)}: ${sel.pct == null ? tr('no share printed', 'శాతం ముద్రించలేదు') : `${num(sel.pct)}%`}`}
+        onPointerDown={(e) => { const r = e.currentTarget.getBoundingClientRect(), p = e.clientX - r.left; let best = 0; readings.forEach((q, i) => { if (Math.abs(x(q) - p) < Math.abs(x(readings[best]) - p)) best = i }); requestAnimationFrame(() => onPick(best)) }}
+        className="absolute inset-0 size-full cursor-pointer touch-pan-y opacity-0" />
+    </div>
+  )
+}

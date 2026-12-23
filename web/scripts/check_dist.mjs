@@ -28,8 +28,8 @@ else {
   if (!home.includes('class="pre"')) problems.push('the home page has no pre-rendered content')
   if (home.includes('\r')) problems.push('the home page has CRLF line endings: the security hash of its theme script will not match')
   for (const f of ['404.html', 'sitemap.xml', 'robots.txt']) if (!existsSync(join(dist, f))) problems.push(`${f} is missing`)
-  const pics = existsSync(join(dist, '3d')) ? readdirSync(join(dist, '3d')).flatMap((d) => readdirSync(join(dist, '3d', d))).length : 0
-  if (pics < 60) problems.push(`only ${pics} 3D pictures in dist/3d (expected 60)`)
+  const pics = existsSync(join(dist, '3d')) ? readdirSync(join(dist, '3d'), { recursive: true }).filter((f) => /\.(webp|pack)$/.test(f)).length : 0
+  if (pics < 190) problems.push(`only ${pics} files of the real places in dist/3d (expected about 200)`)
   for (const f of ['favicon.svg', 'favicon.ico', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'manifest.webmanifest', 'share/default.png']) if (!existsSync(join(dist, f))) problems.push(`${f} is missing (icons and the app manifest)`)
   if (!home.includes('rel="manifest"')) problems.push('the home page does not link the app manifest')
   // Every project, district and daily page has its own share picture, and the file it names is there. A page whose

@@ -1,33 +1,22 @@
-// Baked pictures of the 3D models ("posters"), one per work, per theme and per box shape.
-// A poster is what the reader sees the instant a model's place appears: the model itself, drawn
-// once by scripts/make_posters.py from the real scene, so there is no empty box and no spinner
-// while the live model loads, and no flat stand-in for a reader whose device rests the model.
-// A poster is only used while the work's data still matches the data it was drawn from
-// (POSTERS says which printed share each poster shows), so a poster can never show an old figure.
-import { POSTERS, POSTER_REV } from './posters.gen'
+// Baked pictures of the real places ("posters"): one per place and per shape of box.
+// A poster is what the reader sees the instant a model's place appears: the model itself, drawn once by
+// scripts/make_posters.py from the real scene, so there is no empty box and no spinner while the live model loads, and
+// a device that rests the model still shows the place. By day a place looks the same whatever the page's colours, so
+// one picture serves light and dark.
+import { PLACES } from './posters.gen'
 
-/** The base of a work's poster files, or undefined when no poster matches the work's current data. */
-export function workPoster(id: number, drawPct: number | null): string | undefined {
-  const tag = drawPct == null ? 'plan' : String(drawPct)
-  return POSTERS['w' + id] === tag ? `/3d/r${POSTER_REV}/w${id}-${tag}` : undefined
-}
+/** The base of a place's picture files, or undefined when it has none. The name changes with the picture, so a browser may keep it. */
+export const placePoster = (slug: string): string | undefined => (PLACES[slug] ? `/3d/r/${PLACES[slug].file}` : undefined)
 
-export const isDark = () => typeof document !== 'undefined' && document.documentElement.classList.contains('dark')
 /** Wide boxes (desktop) and narrow boxes (phones) have their own framing. */
-export const WIDE_FROM = 1.9
+export const WIDE_FROM = 1.7
+export const posterSrc = (base: string, wide: boolean) => `${base}-${wide ? 'w' : 'n'}.webp`
 
-export function posterSrc(base: string, dark: boolean, wide: boolean) {
-  return `${base}-${dark ? 'd' : 'l'}${wide ? 'w' : 'n'}.webp`
-}
+/** The place Home opens on (lib/bigworks.ts lists its work first; test:posters holds the two together). */
+export const FIRST_PLACE = 'polavaram'
+export const firstPosterBase = () => placePoster(FIRST_PLACE)
 
-/** The first big work's poster, for Home's placeholder while the big works are still arriving. It is only
- *  a placeholder: the real card replaces it within a moment, and test:posters keeps it in step with the data. */
-export function firstPosterBase(): string | undefined {
-  const first = Object.keys(POSTERS)[0]
-  return first ? `/3d/r${POSTER_REV}/${first}-${POSTERS[first]}` : undefined
-}
-
-/** Fetch the first work's poster early, from Home, before the big works have even arrived. */
+/** Fetch the first work's picture early, from Home, before the big works have even arrived. */
 export function preloadFirstPoster() {
   const base = firstPosterBase()
   if (!base || typeof window === 'undefined') return
@@ -35,5 +24,5 @@ export function preloadFirstPoster() {
   if (nav.connection?.saveData) return
   const img = new Image()
   img.decoding = 'async'
-  img.src = posterSrc(base, isDark(), window.innerWidth >= 526)
+  img.src = posterSrc(base, window.innerWidth >= 526)
 }

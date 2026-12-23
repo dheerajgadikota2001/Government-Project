@@ -1,0 +1,366 @@
+{
+ "polavaram": {
+  "status": "under_construction",
+  "pct": 86.4,
+  "step": null,
+  "date": "2026-10-31",
+  "paper": "MoSPI flash report, October 2026",
+  "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_(1)_.pdf",
+  "cost": 55548.87,
+  "due": "2027-06-01",
+  "plan": {
+   "paper": "MoSPI report, October 2026",
+   "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_(1)_.pdf"
+  }
+ },
+ "veligonda": {
+  "status": "under_construction",
+  "pct": 75,
+  "step": null,
+  "date": "2024-12-31",
+  "paper": "Socio-Economic Survey 2024-25, Annexure 7.2 (annexures state cutoff upto 31.12.2024)",
+  "url": "https://s3.ap-south-1.amazonaws.com/apfinance.gov.in/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+  "cost": 6017.99,
+  "due": null,
+  "plan": {
+   "paper": "Socio-Economic Survey 2024-25",
+   "url": "https://s3.ap-south-1.amazonaws.com/apfinance.gov.in/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf"
+  }
+ },
+ "gandikota": {
+  "status": "under_construction",
+  "pct": 95,
+  "step": null,
+  "date": "2024-12-31",
+  "paper": "Socio-Economic Survey 2024-25, Annexure 7.2 (annexures state cutoff upto 31.12.2024)",
+  "url": "https://s3.ap-south-1.amazonaws.com/apfinance.gov.in/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+  "cost": 6361.92,
+  "due": null,
+  "plan": {
+   "paper": "Socio-Economic Survey 2024-25",
+   "url": "https://s3.ap-south-1.amazonaws.com/apfinance.gov.in/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf"
+  }
+ },
+ "vamsadhara": {
+  "status": "under_construction",
+  "pct": 92,
+  "step": null,
+  "date": "2024-12-31",
+  "paper": "Socio-Economic Survey 2024-25, Annexure 7.2 (annexures state cutoff upto 31.12.2024)",
+  "url": "https://s3.ap-south-1.amazonaws.com/apfinance.gov.in/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+  "cost": 2038.03,
+  "due": null,
+  "plan": {
+   "paper": "Socio-Economic Survey 2024-25",
+   "url": "https://s3.ap-south-1.amazonaws.com/apfinance.gov.in/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf"
+  }
+ },
+ "gorakallu": {
+  "status": "suspended",
+  "pct": 91.5,
+  "step": null,
+  "date": "2024-12-31",
+  "paper": "Socio-Economic Survey 2024-25, Annexure 7.2 (annexures state cutoff upto 31.12.2024)",
+  "url": "https://s3.ap-south-1.amazonaws.com/apfinance.gov.in/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+  "cost": 840.34,
+  "due": null,
+  "plan": {
+   "paper": "Socio-Economic Survey 2024-25",
+   "url": "https://s3.ap-south-1.amazonaws.com/apfinance.gov.in/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf"
+  }
+ },
+ "brahmam-sagar": {
+  "status": "under_construction",
+  "pct": 89.76,
+  "step": null,
+  "date": "2024-12-31",
+  "paper": "Socio-Economic Survey 2024-25, Annexure 7.2 (annexures state cutoff upto 31.12.2024)",
+  "url": "https://s3.ap-south-1.amazonaws.com/apfinance.gov.in/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+  "cost": 6671.63,
+  "due": null,
+  "plan": {
+   "paper": "Socio-Economic Survey 2024-25",
+   "url": "https://s3.ap-south-1.amazonaws.com/apfinance.gov.in/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf"
+  }
+ },
+ "nellore-barrage": {
+  "status": "completed",
+  "pct": null,
+  "step": "Nellore Barrage 97% completed; Sangam Barrage 98% completed; Kanupur Canal 72.37% pre-closed except pkg 4; Pennar Delta Canal 88.65% pre-closed",
+  "date": "2024-12-31",
+  "paper": "Socio-Economic Survey 2024-25, Annexure 7.2 (annexures state cutoff upto 31.12.2024)",
+  "url": "https://s3.ap-south-1.amazonaws.com/apfinance.gov.in/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+  "cost": 569.33,
+  "due": null,
+  "plan": {
+   "paper": "Socio-Economic Survey 2024-25",
+   "url": "https://s3.ap-south-1.amazonaws.com/apfinance.gov.in/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf"
+  }
+ },
+ "mahendratanaya": {
+  "status": "under_construction",
+  "pct": 38,
+  "step": null,
+  "date": "2024-12-31",
+  "paper": "Socio-Economic Survey 2024-25, Annexure 7.2 (annexures state cutoff upto 31.12.2024)",
+  "url": "https://s3.ap-south-1.amazonaws.com/apfinance.gov.in/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+  "cost": 466.28,
+  "due": null,
+  "plan": {
+   "paper": "Socio-Economic Survey 2024-25",
+   "url": "https://s3.ap-south-1.amazonaws.com/apfinance.gov.in/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf"
+  }
+ },
+ "amaravati": {
+  "status": "under_construction",
+  "pct": null,
+  "step": "PM laid foundation stones on 2 May 2025 for capital works: over Rs 11,240 crore (Legislative Assembly, High Court, Secretariat, other buildings, homes), over Rs 17,400 crore (trunk infrastructure, flood control), over Rs 20,400 crore (1,281 km of land pooling roads)",
+  "date": "2025-05-02",
+  "paper": "Press Information Bureau, Prime Minister's Office",
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2126248",
+  "cost": null,
+  "due": null,
+  "plan": {
+   "paper": "Press Information Bureau release",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2126248"
+  }
+ },
+ "ramayapatnam": {
+  "status": "delayed",
+  "pct": null,
+  "step": "Administrative sanction of Rs 1,638.52 crore to acquire about 6,248.54 acres for Phase-II of Mulapeta, Machilipatnam and Ramayapatnam ports",
+  "date": "2026-07-16",
+  "paper": "Government of Andhra Pradesh, Infrastructure & Investment Department, G.O.Rt.No.66 dated 16 July 2026",
+  "url": "https://goir.ap.gov.in/",
+  "cost": null,
+  "due": "2026-12-01",
+  "plan": {
+   "paper": "Government Order, Infrastructure & Investment Dept",
+   "url": "https://goir.ap.gov.in/"
+  }
+ },
+ "machilipatnam": {
+  "status": "under_construction",
+  "pct": null,
+  "step": "Extension of time granted to 28 December 2026 for completion",
+  "date": "2025-12-17",
+  "paper": "Government of Andhra Pradesh, Infrastructure & Investment Department, G.O.Rt.No.98 dated 17 December 2025",
+  "url": "https://goir.ap.gov.in/",
+  "cost": null,
+  "due": "2026-12-01",
+  "plan": {
+   "paper": "Government Order, Infrastructure & Investment Dept",
+   "url": "https://goir.ap.gov.in/"
+  }
+ },
+ "mulapeta": {
+  "status": "under_construction",
+  "pct": null,
+  "step": "First extension of time granted under clause 25.9 of the EPC agreement",
+  "date": "2025-12-03",
+  "paper": "Government of Andhra Pradesh, Infrastructure & Investment Department, G.O.Rt.No.94 dated 3 December 2025",
+  "url": "https://goir.ap.gov.in/",
+  "cost": null,
+  "due": "2026-12-01",
+  "plan": {
+   "paper": "Government Order, Infrastructure & Investment Dept",
+   "url": "https://goir.ap.gov.in/"
+  }
+ },
+ "bhogapuram": {
+  "status": "completed",
+  "pct": null,
+  "step": "Prime Minister inaugurates Alluri Sitarama Raju International Airport, 1 Aug 2026",
+  "date": "2026-08-01",
+  "paper": "News On Air, Prasar Bharati (government broadcaster)",
+  "url": "https://newsonair.gov.in/pm-modi-inaugurates-alluri-sitarama-raju-international-airport-in-andhra-pradesh/",
+  "cost": 5640,
+  "due": null,
+  "plan": {
+   "paper": "Press Information Bureau release",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292165&reg=48&lang=1"
+  }
+ },
+ "vijayawada-airport": {
+  "status": "under_construction",
+  "pct": 93.9,
+  "step": null,
+  "date": "2026-10-31",
+  "paper": "MoSPI flash report, October 2026",
+  "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_(1)_.pdf",
+  "cost": 824.28,
+  "due": "2026-11-01",
+  "plan": {
+   "paper": "MoSPI report, October 2026",
+   "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_(1)_.pdf"
+  }
+ },
+ "rajahmundry-airport": {
+  "status": "under_construction",
+  "pct": 98,
+  "step": null,
+  "date": "2026-10-31",
+  "paper": "MoSPI flash report, October 2026",
+  "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_(1)_.pdf",
+  "cost": 347.15,
+  "due": "2026-10-01",
+  "plan": {
+   "paper": "MoSPI report, October 2026",
+   "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_(1)_.pdf"
+  }
+ },
+ "krishna-bridge": {
+  "status": "under_construction",
+  "pct": 99.92,
+  "step": null,
+  "date": "2026-05-31",
+  "paper": "MoSPI flash report, May 2026",
+  "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1782388627305_2544b8eb-3ea2-40eb-ab6e-b150c40c4a9e_FlashReport_May_2026.pdf",
+  "cost": 1601.1,
+  "due": "2024-07-01",
+  "plan": {
+   "paper": "MoSPI report, June 2025",
+   "url": "https://www.mospi.gov.in/sites/default/files/publication_reports/FR_JUNE_2025.pdf"
+  }
+ },
+ "sabbavaram": {
+  "status": "under_construction",
+  "pct": 84.6,
+  "step": null,
+  "date": "2026-10-31",
+  "paper": "MoSPI flash report, October 2026",
+  "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_(1)_.pdf",
+  "cost": 1012.57,
+  "due": "2027-03-01",
+  "plan": {
+   "paper": "MoSPI report, October 2026",
+   "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_(1)_.pdf"
+  }
+ },
+ "darsi-railway": {
+  "status": "under_construction",
+  "pct": 42,
+  "step": null,
+  "date": "2026-10-31",
+  "paper": "MoSPI flash report, October 2026",
+  "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_(1)_.pdf",
+  "cost": 5906.03,
+  "due": "2028-03-01",
+  "plan": {
+   "paper": "MoSPI report, October 2026",
+   "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_(1)_.pdf"
+  }
+ },
+ "visakhapatnam": {
+  "status": "tendered",
+  "pct": null,
+  "step": "Implementation of Visakhapatnam Metro Rail Project Phase-I with three corridors at an estimated completion cost of Rs 11,498 crore under a 50:50 government joint venture",
+  "date": "2025-07-29",
+  "paper": "Government of Andhra Pradesh, Municipal Administration & Urban Development Department, G.O.Ms.No.144 dated 29 July 2025",
+  "url": "https://goir.ap.gov.in/",
+  "cost": 11498,
+  "due": null,
+  "plan": {
+   "paper": "Government Order, Municipal Administration & Urban Development",
+   "url": "https://goir.ap.gov.in/"
+  }
+ },
+ "iit-tirupati": {
+  "status": "under_construction",
+  "pct": 95,
+  "step": null,
+  "date": "2025-06-30",
+  "paper": "MoSPI flash report, June 2025",
+  "url": "https://www.mospi.gov.in/sites/default/files/publication_reports/FR_JUNE_2025.pdf",
+  "cost": 655.34,
+  "due": "2020-06-01",
+  "plan": {
+   "paper": "MoSPI report, June 2025",
+   "url": "https://www.mospi.gov.in/sites/default/files/publication_reports/FR_JUNE_2025.pdf"
+  }
+ },
+ "iiser-tirupati": {
+  "status": "under_construction",
+  "pct": 100,
+  "step": null,
+  "date": "2025-06-30",
+  "paper": "MoSPI flash report, June 2025",
+  "url": "https://www.mospi.gov.in/sites/default/files/publication_reports/FR_JUNE_2025.pdf",
+  "cost": 656.39,
+  "due": "2024-06-01",
+  "plan": {
+   "paper": "MoSPI report, June 2025",
+   "url": "https://www.mospi.gov.in/sites/default/files/publication_reports/FR_JUNE_2025.pdf"
+  }
+ },
+ "kadapa-steel": {
+  "status": "under_construction",
+  "pct": null,
+  "step": "Revised administrative sanction of Rs 68 crore for the four-lane road from NH 67 to the JSW Rayalaseema Steel Plant",
+  "date": "2026-07-03",
+  "paper": "Government of Andhra Pradesh, Industries & Commerce Department, G.O.Rt.No.119 dated 3 July 2026",
+  "url": "https://goir.ap.gov.in/",
+  "cost": 4500,
+  "due": null,
+  "plan": {
+   "paper": "Government Order, Industries & Commerce Dept",
+   "url": "https://goir.ap.gov.in/"
+  }
+ },
+ "kurnool-coach": {
+  "status": "under_construction",
+  "pct": 75.01,
+  "step": null,
+  "date": "2026-07-31",
+  "paper": "MoSPI flash report, July 2026",
+  "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf",
+  "cost": 560.72,
+  "due": "2026-12-01",
+  "plan": {
+   "paper": "MoSPI report, July 2026",
+   "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf"
+  }
+ },
+ "odalarevu": {
+  "status": "under_construction",
+  "pct": 97.2,
+  "step": null,
+  "date": "2026-10-31",
+  "paper": "MoSPI flash report, October 2026",
+  "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_(1)_.pdf",
+  "cost": 34012,
+  "due": "2026-12-01",
+  "plan": {
+   "paper": "MoSPI report, October 2026",
+   "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_(1)_.pdf"
+  }
+ },
+ "orvakal": {
+  "status": "under_construction",
+  "pct": 25,
+  "step": null,
+  "date": "2026-10-31",
+  "paper": "MoSPI flash report, October 2026",
+  "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_(1)_.pdf",
+  "cost": 2786,
+  "due": "2028-10-01",
+  "plan": {
+   "paper": "MoSPI report, October 2026",
+   "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_(1)_.pdf"
+  }
+ },
+ "kopparthy": {
+  "status": "under_construction",
+  "pct": 6.25,
+  "step": null,
+  "date": "2026-10-31",
+  "paper": "MoSPI flash report, October 2026",
+  "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_(1)_.pdf",
+  "cost": 2136,
+  "due": "2028-10-01",
+  "plan": {
+   "paper": "MoSPI report, October 2026",
+   "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_(1)_.pdf"
+  }
+ }
+}

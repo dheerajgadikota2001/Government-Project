@@ -6,16 +6,14 @@ import { href } from '@/lib/route'
 import { districtByName, districts, mapViewBox } from '@/lib/data'
 import { pol } from '@/lib/data-polavaram'
 import { deadlineRows, progressRows } from '@/lib/polavaram-rows'
-import { crore, croreTe, dateLong, dateShort, dateTe, num } from '@/lib/format'
+import { crore, croreTe, dateLong, dateTe, num } from '@/lib/format'
 import { Page } from '@/components/shell'
 import { View3D, Pin } from '@/three/View3D'
 import { AnswerBox, ChartFrame, KindBadge, NumTable, PaperChip, Section, StatusWord, Te, Term } from '@/components/kit'
 import { PaperList, RoadBlock, Story, Tiles, type Tile } from '@/components/project-parts'
-import { Dam } from '@/graphics/Dam'
 import { Map3D } from '@/graphics/Map3D'
-import { CostDots, DeadlineChart, FamiliesBars, HBars, ProgressRows, type Deadline, type ProgRow } from '@/graphics/PolCharts'
+import { CostDots, DeadlineChart, FamiliesBars, HBars, ProgressRows, ShareChart, type Deadline, type ProgRow } from '@/graphics/PolCharts'
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from '@/components/ui/breadcrumb'
-import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group'
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
 import { Badge } from '@/components/ui/badge'
@@ -26,16 +24,20 @@ import { StoryScroller } from '@/components/story/StoryScroller'
 import { polavaramStory } from '@/data/stories/polavaram'
 import { mix } from '@/graphics/tokens'
 import { Optional, lazyRetry } from '@/components/safe'
-import { BigWorkModel, modelNote } from '@/components/BigWorks'
-import { bigWorks } from '@/lib/bigworks'
+import { PlaceBlock } from '@/components/PlaceModel'
 
 const ProjectSpace = React.lazy(lazyRetry(() => import('@/components/project-space')))
 
-const here = bigWorks.find((w) => w.id === 613)
 const P = pol.papers as Record<string, any>
 const paper = (id: string) => (P[id] ? { label: P[id].short, url: P[id].url } : null)
 const latest = pol.readings[pol.readings.length - 1]
 const first = pol.cost_history[0]
+// The newest report that prints a cost, and the newest that prints a completion date. Read from the data, so the words under
+// the figures name the right report by themselves when the next one comes in.
+const priced = [...pol.readings].reverse().find((r: any) => r.cost != null)
+const pricedMonth: string = priced.date.slice(0, 7)
+const dated = pol.deadlines[pol.deadlines.length - 1]
+const datedMonth = String(dated.src).replace(/^mospi(\d\d)(\d\d)$/, '20$1-$2')
 
 /** Dates and rupees in the reader's language. Paper and newspaper names stay as they are printed. */
 function useWords() {
@@ -56,8 +58,6 @@ export default function Polavaram() {
   const [ri, setRi] = React.useState(pol.readings.length - 1)
   const steps = pol.story.steps.map((s: any) => ({ date: s.date, label: lang === 'te' ? s.short.te : s.short.en, text: lang === 'te' ? s.text.te : s.text.en, long: lang === 'te' ? s.text.te : s.text.en, paper: P[s.source]?.short, url: P[s.source]?.url }))
   const readings = pol.readings.map((r: any) => ({ date: r.date, pct: r.pct, paper: r.paper, url: r.url, spent: r.spent }))
-  // one model for every reading: choosing another report glides the dam to it instead of rebuilding
-  const damParams = React.useMemo(() => ({ pct: pol.readings[ri].pct as number | null }), [ri])
   const sel = pol.readings[ri]
 
   const tiles: Tile[] = [
@@ -65,15 +65,15 @@ export default function Polavaram() {
       caption: tr(<>Physical progress, as reported to the Union Statistics Ministry for {dateLong(latest.date)}. Other papers measure it differently.</>,
         <>{dateTe(latest.date)} నాటికి కేంద్ర గణాంకాల మంత్రిత్వ శాఖకు నివేదించిన భౌతిక పురోగతి. ఇతర పత్రాలు దీన్ని వేరే విధంగా లెక్కిస్తాయి.</>),
       paper: { label: latest.paper, url: latest.url } },
-    { label: tr('Money', 'ఖర్చు'), te: tr('ఖర్చు', 'Money'), value: tr(crore(55548.87, 2), croreTe(55548.87, 2)), bar: null,
-      caption: tr(<>The cost in the August 2026 report. The first cost on paper was {crore(first.value)} in {dateLong(first.date)}.</>,
-        <>2026 ఆగస్టు నివేదికలోని వ్యయం. పత్రాల్లో మొదటి అంచనా {dateTe(first.date)}లో {croreTe(first.value)}.</>),
-      extra: <div className="text-[13px] text-muted-foreground">{tr(<>{crore(latest.spent)} spent by {dateLong(latest.date)}, the same report says.</>, <>{dateTe(latest.date)} నాటికి {croreTe(latest.spent)} ఖర్చయిందని అదే నివేదిక చెబుతోంది.</>)}</div>,
-      paper: { label: latest.paper, url: latest.url } },
-    { label: tr('Due date', 'గడువు'), te: tr('గడువు', 'Due date'), value: tr('June 2027', '2027 జూన్'), bar: null,
-      caption: tr(<>The completion date in the August 2026 report. It is a plan, not an event. Papers have given dates from December 2018 onwards.</>,
-        <>2026 ఆగస్టు నివేదికలో పూర్తయ్యే తేదీ. ఇది ప్రణాళిక మాత్రమే, జరిగిన సంఘటన కాదు. పత్రాలు 2018 డిసెంబర్ నుంచి ఎన్నో తేదీలు ఇచ్చాయి.</>),
-      paper: { label: latest.paper, url: latest.url } },
+    { label: tr('Money', 'ఖర్చు'), te: tr('ఖర్చు', 'Money'), value: tr(crore(priced.cost, 2), croreTe(priced.cost, 2)), bar: null,
+      caption: tr(<>The cost in the {dateLong(pricedMonth)} report. The first cost on paper was {crore(first.value)} in {dateLong(first.date)}.</>,
+        <>{dateTe(pricedMonth)} నివేదికలోని వ్యయం. పత్రాల్లో మొదటి అంచనా {dateTe(first.date)}లో {croreTe(first.value)}.</>),
+      extra: <div className="text-[13px] text-muted-foreground">{tr(<>{crore(latest.spent)} spent by {dateLong(latest.date)}, the {dateLong(latest.date.slice(0, 7))} report says.</>, <>{dateTe(latest.date)} నాటికి {croreTe(latest.spent)} ఖర్చయిందని {dateTe(latest.date.slice(0, 7))} నివేదిక చెబుతోంది.</>)}</div>,
+      paper: { label: priced.paper, url: priced.url } },
+    { label: tr('Due date', 'గడువు'), te: tr('గడువు', 'Due date'), value: tr(dateLong(dated.target), dateTe(dated.target)), bar: null,
+      caption: tr(<>The completion date in the {dateLong(datedMonth)} report. It is a plan, not an event. Papers have given dates from December 2018 onwards.</>,
+        <>{dateTe(datedMonth)} నివేదికలో పూర్తయ్యే తేదీ. ఇది ప్రణాళిక మాత్రమే, జరిగిన సంఘటన కాదు. పత్రాలు 2018 డిసెంబర్ నుంచి ఎన్నో తేదీలు ఇచ్చాయి.</>),
+      paper: paper(dated.src)! },
   ]
 
   return (
@@ -116,23 +116,10 @@ export default function Polavaram() {
           </div>
           <BlurFade delay={0.1}>
             <div className="rounded-2xl border border-border bg-card p-4 md:p-5">
-              <div className="flex items-baseline justify-between gap-3">
-                <div className="text-[13px] font-semibold uppercase tracking-[0.1em] text-muted-foreground">{tr('The dam, built to each report', 'ప్రతి నివేదిక ప్రకారం డ్యామ్')}</div>
-              </div>
-              {/* the 3D dam, rebuilt for each report; a report that printed money only keeps the flat drawing */}
-              {sel.pct != null ? (
-                <View3D explorable build={() => import('@/three/scenes/dam')} params={damParams}
-                  label={tr(`Polavaram drawn ${sel.pct}% solid, as the report of ${dateLong(sel.date)} prints it`, `${dateTe(sel.date)} నివేదిక ముద్రించినట్లు, పోలవరం ${sel.pct}% గట్టిగా గీసింది`)}
-                  className="mt-2 h-[260px] rounded-xl sm:h-[300px]" fallback={<Dam readings={pol.readings} index={ri} />}>
-                  {sel.pct < 100 ? <Pin id="gap"><span className="rounded-full border border-dashed border-foreground/40 bg-background/92 px-2 py-0.5 text-[12px] font-semibold shadow-sm">{tr('Still to build', 'ఇంకా కట్టాలి')}</span></Pin> : null}
-                  <Pin id="spill"><span className="rounded-full bg-background/92 px-2 py-0.5 text-[12px] font-semibold shadow-sm ring-1 ring-border">{tr('Spillway', 'స్పిల్‌వే')}</span></Pin>
-                </View3D>
-              ) : <Dam readings={pol.readings} index={ri} />}
-              <ToggleGroup type="single" value={String(ri)} onValueChange={(v) => v && setRi(Number(v))} variant="outline" className="mt-2 w-full">
-                {pol.readings.map((r: any, k: number) => <ToggleGroupItem key={k} value={String(k)} className="h-11 flex-1 px-1 text-[12.5px]">{te ? dateTe(r.date.slice(0, 7)) : dateShort(r.date).replace(/^\d+ /, '')}</ToggleGroupItem>)}
-              </ToggleGroup>
+              <div className="text-[13px] font-semibold uppercase tracking-[0.1em] text-muted-foreground">{tr('The share of work, report by report', 'ప్రతి నివేదిక ముద్రించిన పని శాతం')}</div>
+              <div className="mt-3"><ShareChart readings={pol.readings} at={ri} onPick={setRi} /></div>
               <div className="mt-3 text-[13px] text-muted-foreground">
-                {sel.pct == null
+                <b className="font-semibold text-foreground">{day(sel.date)}.</b>{' '}{sel.pct == null
                   ? tr(`This report printed money spent, ${crore(sel.spent)}, but no share of work done.`, `ఈ నివేదిక ఖర్చును మాత్రమే ముద్రించింది, ${croreTe(sel.spent)}; పని శాతం ఇవ్వలేదు.`)
                   : tr(`${num(sel.pct)}% physical progress, ${crore(sel.spent)} spent so far.`, `${num(sel.pct)}% భౌతిక పురోగతి, ఇప్పటివరకు ${croreTe(sel.spent)} ఖర్చు.`)}{' '}
                 <PaperChip label={sel.paper} url={sel.url} />
@@ -142,12 +129,7 @@ export default function Polavaram() {
         </div>
 
         {/* The dam where it stands: the newest satellite picture on the measured land (three/scenes/place.ts) */}
-        {here ? (
-          <div className="mt-12 overflow-hidden rounded-2xl border border-border bg-[radial-gradient(120%_90%_at_50%_0%,var(--color-muted),transparent_70%)]">
-            <div className="relative h-[300px] sm:h-[460px]"><BigWorkModel w={here} /></div>
-            <div className="border-t border-border bg-card px-4 py-3 text-[12.5px] text-muted-foreground" lang={te ? 'te' : undefined}>{tr(modelNote(here, true).en, modelNote(here, true).te)}</div>
-          </div>
-        ) : null}
+        <PlaceBlock slug="polavaram" className="mt-12" />
 
         {/* Layer 2: the picture */}
         <div className="mt-12"><Tiles variant={d.tiles} tiles={tiles} /></div>
@@ -160,7 +142,7 @@ export default function Polavaram() {
 
         <Section className="mt-20" eyebrow={tr('The project road', 'ప్రాజెక్టు ప్రయాణం')} title={lang === 'te' ? <Te>{pol.story.stepsTitle.te}</Te> : pol.story.stepsTitle.en}
           lede={tr('Each step is dated and names the paper it comes from. Government changes are marked by date only.', 'ప్రతి అడుగుకు తేదీ, అది వచ్చిన పత్రం ఉన్నాయి. ప్రభుత్వ మార్పులను తేదీతో మాత్రమే చూపాం.')}>
-          <RoadBlock variant={d.road} steps={steps} readings={readings} due="2027-06" dueLabel={tr('Due June 2027', 'గడువు 2027 జూన్')} duePaper="MoSPI report, August 2026" />
+          <RoadBlock variant={d.road} steps={steps} readings={readings} due={dated.target} dueLabel={tr(`Due ${dateLong(dated.target)}`, `గడువు ${dateTe(dated.target)}`)} duePaper={dated.paper} />
         </Section>
 
         {/* Readers see this note. Until 14 Nov 2026 it was written to the owner ("waiting for your review",
@@ -213,7 +195,7 @@ function HowFar() {
         how={tr('Each row is one measure, from one paper, on the same 0 to 100% scale. Read each row on its own: the papers do not say how they measure progress.', 'ప్రతి వరుస ఒక పత్రంలోని ఒక కొలత, అన్నీ ఒకే 0 నుంచి 100% కొలబద్దపై. ప్రతి వరుసను విడిగా చదవండి: పత్రాలు పురోగతిని ఎలా కొలుస్తాయో చెప్పవు.')}
         example={tr('A house can have its walls nearly built while the family has moved only a few of its things in. Both are true, about different things.', 'ఒక ఇంటి గోడలు దాదాపు పూర్తయి ఉండొచ్చు, కానీ కుటుంబం కొన్ని సామాన్లనే లోపలికి తెచ్చి ఉండొచ్చు. రెండూ నిజమే, వేర్వేరు విషయాల గురించి.')} exampleMadeUp={false}
         limits={tr('when the dam will hold water, or when families will have moved. A share of work is not a date.', 'డ్యామ్‌లో నీరు ఎప్పుడు నిలుస్తుందో, కుటుంబాలు ఎప్పటికి తరలుతాయో. పని శాతం ఒక తేదీ కాదు.')}
-        sources={[paper('mospi2608')!, paper('ses2425')!, paper('cag2025')!].map((p) => ({ ...p }))}
+        sources={[{ label: latest.paper, url: latest.url }, paper('ses2425')!, paper('cag2025')!].map((p) => ({ ...p }))}
         table={<NumTable head={[tr('Measure', 'కొలత'), tr('Date', 'తేదీ'), tr('Share', 'శాతం'), tr('Paper', 'పత్రం')]} rows={rows.map((r) => [r.measure, day(r.date), `${num(r.pct)}%`, r.kind === 'press' ? `${r.paper} (${tr('newspaper', 'పత్రిక')})` : r.paper])} />}>
         <ProgressRows rows={rows} />
       </ChartFrame>
@@ -232,8 +214,8 @@ function Cost() {
         : <>Each point is a cost as one paper printed it. They cover different scopes and price years, so they are not joined. A <Term term="Revised cost" /> replaces the one before it.</>}>
       <div className="grid gap-6 lg:grid-cols-[1.5fr_1fr]">
         <ChartFrame q={{ en: 'What does Polavaram cost, paper by paper?', te: 'పోలవరం ఖర్చు ఎంత, పత్రం పత్రానికీ?' }} sub={tr('₹ crore, as printed', '₹ కోట్లు, ముద్రించినట్లు')}
-          answer={tr(<>{crore(55548.87)} in the August 2026 report. The first cost on paper was {crore(first.value)}, in {dateLong(first.date)}.</>,
-            <>2026 ఆగస్టు నివేదికలో {croreTe(55548.87)}. పత్రాల్లో మొదటి వ్యయం {croreTe(first.value)}, {dateTe(first.date)}లో.</>)}
+          answer={tr(<>{crore(priced.cost)} in the {dateLong(pricedMonth)} report. The first cost on paper was {crore(first.value)}, in {dateLong(first.date)}.</>,
+            <>{dateTe(pricedMonth)} నివేదికలో {croreTe(priced.cost)}. పత్రాల్లో మొదటి వ్యయం {croreTe(first.value)}, {dateTe(first.date)}లో.</>)}
           how={tr("Each point is a cost as one paper printed it, placed at that paper's date. They cover different scopes and price years, so they are not joined by a line.", 'ప్రతి బిందువు ఒక పత్రం ముద్రించిన వ్యయం, ఆ పత్రం తేదీ దగ్గర ఉంచాం. అవి వేర్వేరు పరిధులు, వేర్వేరు ధరల సంవత్సరాలకు చెందినవి, అందుకే గీతతో కలపలేదు.')}
           example={tr("A house estimated at ₹10 lakh in one year's prices, and later at ₹25 lakh with a bigger plan in later prices: both are 'the cost', of different things at different prices.", "ఒక ఇంటి అంచనా ఒక ఏడాది ధరల్లో ₹10 లక్షలు; తర్వాత పెద్ద ప్లాన్‌తో, తర్వాతి ధరల్లో ₹25 లక్షలు. రెండూ 'వ్యయమే', కానీ వేర్వేరు ధరల్లో వేర్వేరు పనులకు.")}
           limits={tr('how much has been spent. That is in the panel beside it.', 'ఎంత ఖర్చయిందో. అది పక్కనున్న ప్యానెల్‌లో ఉంది.')}
@@ -266,11 +248,11 @@ function Deadlines() {
     <Section eyebrow={tr('A date that keeps moving', 'మారుతూ వచ్చిన తేదీ')} title={te ? <Te>పత్రాలు ఇచ్చిన ప్రతి పూర్తి తేదీ</Te> : 'Every completion date a paper has given'} te={te ? undefined : 'మారుతూ వచ్చిన గడువు'}
       lede={tr('Each dot is one paper. Up the page is the date it gave; across is when it was printed. A dot below the dashed line gave a date that had already passed.', 'ప్రతి చుక్క ఒక పత్రం. నిలువుగా పత్రం ఇచ్చిన తేదీ; అడ్డంగా పత్రం ముద్రించిన తేదీ. గీతల గీత కింద ఉన్న చుక్క, అప్పటికే దాటిపోయిన తేదీని ఇచ్చింది.')}>
       <ChartFrame q={{ en: 'When was Polavaram to be finished, by each paper?', te: 'పోలవరం ఎప్పటికి పూర్తవుతుందని ఒక్కో పత్రం చెప్పింది?' }} sub={tr('Government papers solid; newspaper reports dashed and labelled', 'ప్రభుత్వ పత్రాలు నిండుగా; పత్రికల వార్తలు గీతలతో, పేరుతో')}
-        answer={tr(<>Papers have given dates from December 2018 onwards. The newest, the August 2026 report, gives <b>June 2027</b>, a plan, not an event.</>,
-          <>పత్రాలు 2018 డిసెంబర్ నుంచి తేదీలు ఇస్తూ వచ్చాయి. తాజా పత్రం, 2026 ఆగస్టు నివేదిక, <b>2027 జూన్</b> అని ఇచ్చింది; ఇది ప్రణాళిక మాత్రమే, జరిగిన సంఘటన కాదు.</>)}
+        answer={tr(<>Papers have given dates from December 2018 onwards. The newest, the {dateLong(datedMonth)} report, gives <b>{dateLong(dated.target)}</b>, a plan, not an event.</>,
+          <>పత్రాలు 2018 డిసెంబర్ నుంచి తేదీలు ఇస్తూ వచ్చాయి. తాజా పత్రం, {dateTe(datedMonth)} నివేదిక, <b>{dateTe(dated.target)}</b> అని ఇచ్చింది; ఇది ప్రణాళిక మాత్రమే, జరిగిన సంఘటన కాదు.</>)}
         how={tr('Each dot is one paper. Up the page is the date it gave for completion; across is when the paper was printed. A dot below the dashed line gave a date that had already passed when it was printed.', 'ప్రతి చుక్క ఒక పత్రం. నిలువుగా పత్రం ఇచ్చిన పూర్తి తేదీ; అడ్డంగా పత్రం ముద్రించిన తేదీ. గీతల గీత కింద ఉన్న చుక్క, ముద్రించే నాటికే దాటిపోయిన తేదీని ఇచ్చింది.')}
         limits={tr('why a date moved. The papers give the new date, rarely the reason.', 'తేదీ ఎందుకు మారిందో. పత్రాలు కొత్త తేదీ ఇస్తాయి, కారణం అరుదుగా చెబుతాయి.')}
-        sources={[paper('cag2025')!, paper('ses2425')!, paper('ls1723')!, paper('mospi2608')!]}
+        sources={[paper('cag2025')!, paper('ses2425')!, paper('ls1723')!, paper(dated.src)!]}
         table={<NumTable head={[tr('Paper', 'పత్రం'), tr('Printed', 'ముద్రించిన తేదీ'), tr('Date given', 'ఇచ్చిన తేదీ'), tr('Kind', 'రకం')]} rows={items.map((d) => [d.paper, day(d.said), d.prec === 'year' ? d.target : day(d.target), d.kind === 'press' ? tr('Newspaper says', 'పత్రిక చెప్పింది') : tr('Government record', 'ప్రభుత్వ రికార్డు')])} />}>
         <DeadlineChart items={items} />
       </ChartFrame>
@@ -340,7 +322,7 @@ function Water() {
         : <>A Lok Sabha answer of 1 August 2024 lists the water each district is to get, in <Term term="TMC" />. The nine districts it names are tinted on the map. Press one to see it.</>}>
       <div className="grid gap-6 lg:grid-cols-[1fr_1.1fr]">
         <div className="overflow-hidden rounded-xl border border-border bg-card">
-          <View3D build={() => import('@/three/scenes/apmap')} params={{ shapes: districts.map((d) => ({ name: d.name, shape: d.shape })), viewBox: mapViewBox, selected: sel, highlight: w.rows.map((r: any) => r.district), onPick: (n: string) => setSel(n), spin: false }}
+          <View3D scene="apmap" params={{ shapes: districts.map((d) => ({ name: d.name, shape: d.shape })), viewBox: mapViewBox, selected: sel, highlight: w.rows.map((r: any) => r.district), onPick: (n: string) => setSel(n), spin: false }}
             label={tr("Andhra Pradesh's districts; the nine that get Polavaram water are tinted", 'ఆంధ్రప్రదేశ్ జిల్లాలు; పోలవరం నీరు అందే తొమ్మిది జిల్లాలు రంగుతో')} className="h-[340px] sm:h-[420px]" interactive
             fallback={<div className="p-4"><Map3D selected={sel} highlight={named} onPick={(n) => setSel(n)} /></div>}>
             <Pin id="label"><span className="rounded-full bg-background/92 px-2 py-0.5 text-[12px] font-semibold shadow-sm ring-1 ring-border">{sel ? `${place(sel)} · ${num(w.rows.find((r: any) => r.district === sel)?.tmc ?? 0)} TMC` : ''}</span></Pin>

@@ -82,14 +82,10 @@ while (queue.length) {
   }
 }
 
-// Files written for this site and parked, not dead: a 3D scene or component waiting for its page.
-// Each stays listed here by name, so parking is a decision someone made, not an accident.
+// Files the app reaches in a way this script cannot follow. Each stays listed here by name, with the reason.
 const PARKED = new Set([
-  'src/components/CityOfWorks.tsx',
-  'src/components/QuestionCards3D.tsx',
-  'src/three/scenes/cityworks.ts',
-  'src/three/scenes/glasses.ts',
-  'src/three/scenes/skyline.ts',
+  // The thread that draws the 3D models: started with new Worker(new URL(...)) in src/three/engine.ts.
+  'src/three/engine.worker.ts',
   // Read by scripts, not by the app: scripts/name_fields.py writes their values into projects.json,
   // and scripts/test_titles.mjs checks every Telugu place against them.
   'src/data/towns_te.json',

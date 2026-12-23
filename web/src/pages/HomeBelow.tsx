@@ -23,7 +23,6 @@ import { DistrictPickerMap } from '@/components/DistrictPickerMap'
 import { StoryCard } from '@/components/story/StoryCard'
 import { ClaimScale } from '@/graphics/Mini'
 import { polavaramStory } from '@/data/stories/polavaram'
-import polavaramCover from '@/assets/story-polavaram.webp'
 
 // Everything on Home below the hero. It reads the register, tenders, money, facts and the card
 // deck, which is most of the site's data, so it arrives as its own files right after the hero
@@ -108,7 +107,7 @@ function Stories() {
   return (
     <Section eyebrow={tr('Stories', 'కథలు')} title={lang === 'te' ? <Te>అడుగు అడుగుగా ఒక కథ</Te> : 'A story, step by step'} te={lang === 'te' ? undefined : 'అడుగు అడుగుగా ఒక కథ'}
       lede={tr('Short stories made only from government papers. Each step names its paper.', 'ప్రభుత్వ పత్రాలతో మాత్రమే చెప్పిన చిన్న కథలు. ప్రతి అడుగుకూ దాని పత్రం ఉంది.')}>
-      <StoryCard story={polavaramStory} cover={polavaramCover} pageHref={href('project-613')} pageLabel={{ en: 'Read it on the Polavaram page', te: 'పోలవరం పేజీలో చదవండి' }} />
+      <StoryCard story={polavaramStory} pageHref={href('project-613')} pageLabel={{ en: 'Read it on the Polavaram page', te: 'పోలవరం పేజీలో చదవండి' }} />
     </Section>
   )
 }

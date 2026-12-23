@@ -31,12 +31,13 @@ import newsRaw from '@/data/news.json'
 import { NEWER_EDITION } from '@/lib/data-facts'
 import { ARG_PATHS, STATIC_PATHS } from '@/lib/route'
 import { projectTab } from '@/lib/project-title'
-import { bigWorks } from '@/lib/bigworks'
-import { workPoster } from '@/three/posters'
+import { placePoster } from '@/three/posters'
+import { factLine } from '@/lib/space-facts'
+import { PLACES } from '@/three/posters.gen'
 import { deadlineRows, progressRows } from '@/lib/polavaram-rows'
 import { docDescription, isPressSummit, docFacts, docRecs, docSiblings, docTab, docTitle, kindOf, summitDescription, summitFacts, summitName, summitReport, summits, summitTitle, type DocRec } from '@/lib/docs'
 import { REPORTS, reportForSummit, type ReportEntry } from '@/lib/reports'
-import { SPACE_OF } from '@/lib/space-sites'
+import { SPACE_COUNT, SPACE_OF } from '@/lib/space-sites'
 import spaceRaw from '@/data/space.json'
 import spaceNotesRaw from '@/data/space_notes.json'
 import lenderRaw from '@/data/lender_reports.json'
@@ -63,8 +64,9 @@ export type Card =
       due: Bi | null
       place: Bi
       source: Bi
-      /** The baked 3D picture of the work, when one exists for its current figures (no file extension, no -lw suffix). */
+      /** The picture of the real place the work stands on (no file extension, no -n or -w), and the line printed under it. */
       poster: string | null
+      posterLine: Bi | null
     }
   | { kind: 'place'; tag: Bi; title: Bi; line: Bi; source: Bi }
 
@@ -287,7 +289,7 @@ function historyLines(p: Project): Line[] {
 /** The parts of a project page that only some projects have: Polavaram's story, the satellite pictures, Amaravati's accounts. */
 function projectSections(id: number): Section[] | undefined {
   const out = id === POLAVARAM_ID ? polavaramSections() : []
-  const pics = SPACE_OF[id] ? spaceSection(SPACE_OF[id], { en: 'Seen from space', te: 'అంతరిక్షం నుంచి' }, { text: { en: 'All ten places seen from space', te: 'అంతరిక్షం నుంచి పది చోట్లు' }, href: P('report', 'satellite-pictures') }) : null
+  const pics = SPACE_OF[id] ? spaceSection(SPACE_OF[id], { en: 'Seen from space', te: 'అంతరిక్షం నుంచి' }, { text: { en: `All ${SPACE_COUNT} places seen from space`, te: `అంతరిక్షం నుంచి ${SPACE_COUNT} చోట్లు` }, href: P('report', 'satellite-pictures') }) : null
   if (pics) out.push(pics)
   if (id === AMARAVATI_ID) out.push(accountsSection())
   return out.length ? out : undefined
@@ -326,7 +328,7 @@ function projectPage(p: Project): PageOut {
   }
   const st2 = st ? `${st.en.toLowerCase()}` : p.st
   const started = p.st === 'tendered' || p.st === 'approved'
-  const bw = bigWorks.find((w) => w.id === p.id)
+  const slug = SPACE_OF[p.id] ?? '', poster = placePoster(slug)
   const card: Card = {
     kind: 'project',
     tag: started ? { en: 'Has work started?', te: 'పనులు మొదలయ్యాయా?' } : { en: 'Is it finished?', te: 'పూర్తయిందా?' },
@@ -338,7 +340,8 @@ function projectPage(p: Project): PageOut {
     due: p.due ? { en: dateLong(p.due), te: dateTe(p.due) } : null,
     place: { en: placeText(p, 'en'), te: placeText(p, 'te') },
     source: same(paperOf(p)),
-    poster: bw ? workPoster(bw.id, bw.drawPct) ?? null : null,
+    poster: poster ?? null,
+    posterLine: poster ? { en: `The place in 3D, from the satellite picture of ${dateLong(PLACES[slug].day)}. Contains modified Copernicus Sentinel data.`, te: `ఆ స్థలం 3Dలో, ${dateTe(PLACES[slug].day)} నాటి ఉపగ్రహ చిత్రం నుంచి. Contains modified Copernicus Sentinel data.` } : null,
   }
   return {
     card,
@@ -657,7 +660,7 @@ const SPACE_CREDIT: Bi = {
   en: 'Contains modified Copernicus Sentinel data, 2017 to 2026. The words are our own reading of the pictures.',
   te: 'కోపర్నికస్ సెంటినెల్ డేటా ఆధారంగా, 2017 నుంచి 2026. మాటలు చిత్రాలపై మా పరిశీలన.',
 }
-function spaceSection(slug: string, heading?: Bi, more?: Line): Section | null {
+function spaceSection(slug: string, heading?: Bi, ...more: Line[]): Section | null {
   const n = SPACE_NOTES.find((x) => x.slug === slug), pics = SPACE_PICS[slug]?.pictures
   if (!n || !pics?.length) return null
   const a = pics[0], b = pics[pics.length - 1]
@@ -668,7 +671,7 @@ function spaceSection(slug: string, heading?: Bi, more?: Line): Section | null {
     lines: [
       { text: { en: `${dateLong(a.date)}: ${n.then.en}`, te: `${dateTe(a.date)}: ${n.then.te}` } },
       { text: { en: `${dateLong(b.date)}: ${n.now.en}`, te: `${dateTe(b.date)}: ${n.now.te}` } },
-      ...(n.ask ? [{ text: n.ask }] : []), ...(more ? [more] : []),
+      ...(n.ask ? [{ text: n.ask }] : []), ...more,
     ],
     note: SPACE_CREDIT,
   }
@@ -729,7 +732,7 @@ function reportPage(r: ReportEntry): PageOut {
       source: { en: 'Copernicus Sentinel-2 satellite pictures, dated', te: 'కోపర్నికస్ సెంటినెల్-2 ఉపగ్రహ చిత్రాలు, తేదీలతో' } },
     note: r.missing, path: P('report', r.slug), title: r.title, description: r.meta, ld, trail, lastmod,
     lines: [{ text: r.description }],
-    sections: SPACE_NOTES.map((n) => spaceSection(n.slug, undefined, { text: { en: `What the papers say about ${n.name.en}`, te: `${n.name.te} గురించి పత్రాలు ఏం చెబుతున్నాయి` }, href: P('project', String(n.project)) })).filter((x): x is Section => !!x),
+    sections: SPACE_NOTES.map((n) => spaceSection(n.slug, undefined, ...[factLine(n.slug)].flatMap((t) => (t ? [{ text: t }] : [])), { text: { en: `What the papers say about ${n.name.en}`, te: `${n.name.te} గురించి పత్రాలు ఏం చెబుతున్నాయి` }, href: P('project', String(n.project)) })).filter((x): x is Section => !!x),
   }
   if (r.kind === 'lenders') return {
     card: { kind: 'place', tag: { en: 'Report', te: 'నివేదిక' }, title: r.title,

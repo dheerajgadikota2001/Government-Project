@@ -61,6 +61,8 @@ async function session(host, { optOutFirst = false } = {}) {
 }
 const events = (hits) => hits.filter((h) => h.en).map((h) => h.en)
 const settle = (ms) => new Promise((r) => setTimeout(r, ms))
+/** Waits until something is true, and no longer than `most`. Google's tag gathers page views for five seconds before it sends them. */
+const until = async (is, most = 15000) => { for (const end = Date.now() + most; !is() && Date.now() < end;) await settle(100) }
 
 await (async () => {
   const HOST = 'apfactcheck.dheeco.com'
@@ -85,7 +87,8 @@ await (async () => {
   // in-app navigation
   await s.page.evaluate(() => { const a = document.createElement('a'); a.href = '/districts/eluru'; a.textContent = 'go'; a.id = 'e2e-go'; document.body.appendChild(a) })
   await s.page.evaluate(() => document.querySelector('#e2e-go').click())
-  await settle(4000)
+  await until(() => s.hits.filter((h) => h.en === 'page_view').length > 1)
+  await settle(1000)                                                             // and room for one too many
   const pvs = s.hits.filter((h) => h.en === 'page_view')
   expect('moving to another page inside the site sends one more page view', pvs.length === 2, JSON.stringify(pvs.map((p) => p['ep.page_kind'])))
   expect('with the new page\'s own title, not the last one\'s', pvs[1] && /Eluru/.test(decodeURIComponent(pvs[1].dt || '')), pvs[1] && pvs[1].dt)
@@ -129,7 +132,9 @@ await (async () => {
 
   // switch counting off on the privacy page, then reload
   await s.page.goto(`https://${HOST}/privacy`, { waitUntil: 'load' })
-  await settle(3000)
+  // this page's own view was counted before the switch: let it leave first, or it is mistaken for one sent after
+  await until(() => s.hits.some((h) => h.en === 'page_view' && (h.dl || '').includes('/privacy')))
+  await settle(1500)
   const btn = s.page.getByRole('button', { name: 'Stop counting my visits' })
   expect('the privacy page shows a working switch on the public site', await btn.isVisible().catch(() => false))
   await btn.click().catch(() => {})
@@ -137,8 +142,8 @@ await (async () => {
   expect('and says the reader is no longer counted', await s.page.getByText('You are not being counted.').isVisible().catch(() => false))
   const before = s.hits.length
   await s.page.evaluate(() => { const a = document.createElement('a'); a.href = '/districts/guntur'; a.id = 'e2e-go2'; a.textContent = 'x'; document.body.appendChild(a) })
-  await s.page.evaluate(() => document.querySelector('#e2e-go2').click()); await settle(4000)
-  expect('after switching off, nothing more is sent', s.hits.slice(before).filter((h) => h.en).length === 0, JSON.stringify(events(s.hits.slice(before))))
+  await s.page.evaluate(() => document.querySelector('#e2e-go2').click()); await settle(8000)         // longer than the tag holds anything back
+  expect('after switching off, nothing more is sent', s.hits.slice(before).filter((h) => h.en).length === 0, JSON.stringify(s.hits.slice(before).map((h) => [h.en, h.dl])))
   const tagsBefore = s.tagLoads.length
   await s.page.goto(`https://${HOST}/projects/2`, { waitUntil: 'load' }); await settle(5000)
   expect('and on the next visit the tag is not even fetched', s.tagLoads.length === tagsBefore, String(s.tagLoads.length - tagsBefore))

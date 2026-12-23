@@ -3,7 +3,8 @@ import { ArrowRight, Play } from 'lucide-react'
 import { useLang } from '@/lib/i18n'
 import { pol } from '@/lib/data-polavaram'
 import { dateLong, dateTe, num } from '@/lib/format'
-import { Dam } from '@/graphics/Dam'
+import { Poster } from '@/three/Poster'
+import { firstPosterBase } from '@/three/posters'
 import type { Bi, Story } from '@/data/stories/polavaram'
 import { DraftBadge } from './parts'
 
@@ -27,7 +28,7 @@ function Ring({ n, size }: { n: number; size: number }) {
   )
 }
 
-export function StoryCard({ story, pageHref, pageLabel, cover }: { story: Story; pageHref: string; pageLabel: Bi; cover?: string }) {
+export function StoryCard({ story, pageHref, pageLabel }: { story: Story; pageHref: string; pageLabel: Bi }) {
   const { lang, tr } = useLang()
   const te = lang === 'te'
   const [open, setOpen] = React.useState(false)
@@ -39,9 +40,7 @@ export function StoryCard({ story, pageHref, pageLabel, cover }: { story: Story;
         className="group relative mx-auto grid size-[148px] shrink-0 place-items-center rounded-full text-foreground transition-transform hover:scale-[1.02] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
         <Ring n={n} size={148} />
         <span className="absolute inset-[10px] grid place-items-center overflow-hidden rounded-full border border-border bg-[radial-gradient(circle_at_50%_35%,var(--color-card),var(--color-muted))]">
-          {cover
-            ? <img src={cover} alt="" className="pointer-events-none size-full scale-[1.18] object-cover" draggable={false} />
-            : <span className="pointer-events-none block w-[150%]"><Dam readings={pol.readings} index={pol.readings.length - 1} gauge={false} notes={false} /></span>}
+          {firstPosterBase() ? <Poster base={firstPosterBase()!} className="pointer-events-none size-full scale-[1.3] object-cover object-[42%_50%]" /> : null}
         </span>
         <span className="absolute -bottom-1 right-2 grid size-10 place-items-center rounded-full bg-foreground text-background shadow-md ring-4 ring-card"><Play className="size-4 translate-x-[1px]" aria-hidden /></span>
       </button>

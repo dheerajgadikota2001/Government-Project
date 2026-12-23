@@ -35,7 +35,8 @@ export type FactCard = {
   hrefLabel?: BiS
   /** A shorter figure for the share picture, when the card's own value is long. */
   share?: { value: string }
-  img?: 'dam'
+  /** The place whose picture stands on the card (three/posters.ts). */
+  place?: string
   picture?: { label: BiS; value: number; text: BiS; style: 'plan' | 'spent' }[]
   thenNow?: { a: { label: BiS; value: string; est?: boolean }; b: { label: BiS; value: string; est?: boolean } }
   claim?: { figure: BiS; said: BiS; doc: BiS; record: BiS; recordDoc: BiS; status: BiS }
@@ -48,7 +49,7 @@ const bi = (en: string, te: string): BiS => ({ en, te })
 function polavaramCard(): FactCard {
   const r = pol.readings[pol.readings.length - 1]
   return {
-    id: 'polavaram', kind: 'number', img: 'dam',
+    id: 'polavaram', kind: 'number', place: 'polavaram',
     topic: bi('Projects', 'పనులు'),
     title: bi('Polavaram dam', 'పోలవరం ప్రాజెక్టు'),
     value: bi(`${num(r.pct)}%`, `${num(r.pct)}%`),

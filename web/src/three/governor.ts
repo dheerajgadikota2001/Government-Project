@@ -41,7 +41,24 @@ export function gpuName(): string {
   return gpu
 }
 
+let webglOk: boolean | null = null
+/** Test machines draw with software WebGL. They set this flag so the checks see the 3D view a phone shows, not the flat backup. */
+const qaForce3d = () => { try { return localStorage.getItem('apfc-qa-3d') === '1' } catch { return false } }
+export function canUseWebGL(): boolean {
+  if (webglOk != null) return webglOk
+  try {
+    const c = document.createElement('canvas')
+    const caveat = !qaForce3d()
+    const gl = c.getContext('webgl2', { failIfMajorPerformanceCaveat: caveat }) || c.getContext('webgl', { failIfMajorPerformanceCaveat: caveat })
+    webglOk = !!gl
+    ;(gl as WebGLRenderingContext | null)?.getExtension('WEBGL_lose_context')?.loseContext()
+  } catch { webglOk = false }
+  return webglOk
+}
+
 const coarse = () => typeof window !== 'undefined' && !!window.matchMedia?.('(pointer: coarse)').matches
+/** A phone or a tablet: worked by a finger. */
+export const PHONE = coarse()
 
 /** The best level this device could ever reach, from what it says about itself. */
 export function ceilingLevel(): Level {
@@ -98,8 +115,8 @@ export function settingsFor(level: Level, mode: 'inline' | 'explore') {
 
 /** Edge smoothing only where it shows: a full-level model on a screen under 2x. On sharper screens
  *  the pixels are already too small to see jagged edges, and MSAA costs the most there. */
-export function wantAntialias(level: Level) {
-  return level >= 3 && (window.devicePixelRatio || 1) < 2
+export function wantAntialias(level: Level, dpr: number) {
+  return level >= 3 && (dpr || 1) < 2
 }
 
 /** Resolves once the page has loaded and the browser has a quiet moment, so building a model

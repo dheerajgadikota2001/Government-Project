@@ -1,5 +1,5 @@
 {
- "made": "2026-12-22",
+ "made": "2026-12-23",
  "size": [
   1200,
   900
@@ -658,6 +658,988 @@
      "scenes": [
       "S2C_44QND_20261210_0_L2A",
       "S2C_44QPD_20261210_0_L2A"
+     ]
+    }
+   ],
+   "no_clear_day": []
+  },
+  "vamsadhara": {
+   "width_m": 10500,
+   "pictures": [
+    {
+     "winter": 2016,
+     "date": "2017-01-08",
+     "file": "vamsadhara-20170108.webp",
+     "covered": 0.0005,
+     "scenes": [
+      "S2A_44QQF_20170108_0_L2A",
+      "S2A_44QRF_20170108_0_L2A"
+     ]
+    },
+    {
+     "winter": 2018,
+     "date": "2018-12-14",
+     "file": "vamsadhara-20181214.webp",
+     "covered": 0.0003,
+     "scenes": [
+      "S2B_44QQF_20181214_0_L2A",
+      "S2B_44QRF_20181214_0_L2A"
+     ]
+    },
+    {
+     "winter": 2020,
+     "date": "2020-12-13",
+     "file": "vamsadhara-20201213.webp",
+     "covered": 0.0003,
+     "scenes": [
+      "S2B_44QQF_20201213_0_L2A",
+      "S2B_44QQF_20201213_1_L2A",
+      "S2B_44QRF_20201213_0_L2A",
+      "S2B_44QRF_20201213_1_L2A"
+     ]
+    },
+    {
+     "winter": 2022,
+     "date": "2022-12-08",
+     "file": "vamsadhara-20221208.webp",
+     "covered": 0.0002,
+     "scenes": [
+      "S2A_44QQF_20221208_0_L2A",
+      "S2A_44QRF_20221208_0_L2A"
+     ]
+    },
+    {
+     "winter": 2024,
+     "date": "2024-12-12",
+     "file": "vamsadhara-20241212.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2B_44QQF_20241212_0_L2A",
+      "S2B_44QRF_20241212_0_L2A"
+     ]
+    },
+    {
+     "winter": 2026,
+     "date": "2026-12-12",
+     "file": "vamsadhara-20261212.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2B_44QQF_20261212_0_L2A",
+      "S2B_44QRF_20261212_0_L2A"
+     ]
+    }
+   ],
+   "no_clear_day": []
+  },
+  "krishna-bridge": {
+   "width_m": 6000,
+   "pictures": [
+    {
+     "winter": 2018,
+     "date": "2019-01-01",
+     "file": "krishna-bridge-20190101.webp",
+     "covered": 0.0027,
+     "scenes": [
+      "S2A_44QMD_20190101_0_L2A"
+     ]
+    },
+    {
+     "winter": 2020,
+     "date": "2020-12-21",
+     "file": "krishna-bridge-20201221.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2A_44QMD_20201221_0_L2A",
+      "S2A_44QMD_20201221_1_L2A"
+     ]
+    },
+    {
+     "winter": 2022,
+     "date": "2022-12-16",
+     "file": "krishna-bridge-20221216.webp",
+     "covered": 0.0024,
+     "scenes": [
+      "S2B_44QMD_20221216_1_L2A"
+     ]
+    },
+    {
+     "winter": 2024,
+     "date": "2024-12-15",
+     "file": "krishna-bridge-20241215.webp",
+     "covered": 0.001,
+     "scenes": [
+      "S2B_44QMD_20241215_0_L2A"
+     ]
+    },
+    {
+     "winter": 2026,
+     "date": "2026-12-10",
+     "file": "krishna-bridge-20261210.webp",
+     "covered": 0.0001,
+     "scenes": [
+      "S2C_44QMD_20261210_0_L2A"
+     ]
+    }
+   ],
+   "no_clear_day": [
+    "2016-17"
+   ]
+  },
+  "vijayawada-airport": {
+   "width_m": 3600,
+   "pictures": [
+    {
+     "winter": 2018,
+     "date": "2018-11-27",
+     "file": "vijayawada-airport-20181127.webp",
+     "covered": 0.0025,
+     "scenes": [
+      "S2B_44QMD_20181127_0_L2A"
+     ]
+    },
+    {
+     "winter": 2020,
+     "date": "2020-12-21",
+     "file": "vijayawada-airport-20201221.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2A_44QMD_20201221_0_L2A",
+      "S2A_44QMD_20201221_1_L2A"
+     ]
+    },
+    {
+     "winter": 2022,
+     "date": "2023-01-10",
+     "file": "vijayawada-airport-20230110.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2A_44QMD_20230110_0_L2A"
+     ]
+    },
+    {
+     "winter": 2024,
+     "date": "2024-12-30",
+     "file": "vijayawada-airport-20241230.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2A_44QMD_20241230_0_L2A"
+     ]
+    },
+    {
+     "winter": 2026,
+     "date": "2026-12-10",
+     "file": "vijayawada-airport-20261210.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2C_44QMD_20261210_0_L2A"
+     ]
+    }
+   ],
+   "no_clear_day": [
+    "2016-17"
+   ]
+  },
+  "rajahmundry-airport": {
+   "width_m": 3600,
+   "pictures": [
+    {
+     "winter": 2016,
+     "date": "2017-01-01",
+     "file": "rajahmundry-airport-20170101.webp",
+     "covered": 0.0003,
+     "scenes": [
+      "S2A_44QND_20170101_0_L2A",
+      "S2A_44QNE_20170101_0_L2A"
+     ]
+    },
+    {
+     "winter": 2018,
+     "date": "2018-12-12",
+     "file": "rajahmundry-airport-20181212.webp",
+     "covered": 0.0036,
+     "scenes": [
+      "S2A_44QND_20181212_0_L2A",
+      "S2A_44QNE_20181212_0_L2A"
+     ]
+    },
+    {
+     "winter": 2020,
+     "date": "2020-12-11",
+     "file": "rajahmundry-airport-20201211.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2A_44QND_20201211_0_L2A",
+      "S2A_44QND_20201211_1_L2A",
+      "S2A_44QNE_20201211_0_L2A",
+      "S2A_44QNE_20201211_1_L2A"
+     ]
+    },
+    {
+     "winter": 2022,
+     "date": "2022-12-16",
+     "file": "rajahmundry-airport-20221216.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2B_44QND_20221216_0_L2A",
+      "S2B_44QNE_20221216_0_L2A"
+     ]
+    },
+    {
+     "winter": 2024,
+     "date": "2024-12-15",
+     "file": "rajahmundry-airport-20241215.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2B_44QND_20241215_0_L2A",
+      "S2B_44QNE_20241215_0_L2A"
+     ]
+    },
+    {
+     "winter": 2026,
+     "date": "2026-12-10",
+     "file": "rajahmundry-airport-20261210.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2C_44QND_20261210_0_L2A",
+      "S2C_44QNE_20261210_0_L2A"
+     ]
+    }
+   ],
+   "no_clear_day": []
+  },
+  "iit-tirupati": {
+   "width_m": 3600,
+   "pictures": [
+    {
+     "winter": 2018,
+     "date": "2018-12-27",
+     "file": "iit-tirupati-20181227.webp",
+     "covered": 0.001,
+     "scenes": [
+      "S2B_44PLA_20181227_0_L2A"
+     ]
+    },
+    {
+     "winter": 2020,
+     "date": "2020-11-21",
+     "file": "iit-tirupati-20201121.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2A_44PLA_20201121_0_L2A",
+      "S2A_44PLA_20201121_1_L2A"
+     ]
+    },
+    {
+     "winter": 2022,
+     "date": "2022-12-16",
+     "file": "iit-tirupati-20221216.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2B_44PLA_20221216_0_L2A"
+     ]
+    },
+    {
+     "winter": 2024,
+     "date": "2024-12-23",
+     "file": "iit-tirupati-20241223.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2A_44PLA_20241223_0_L2A"
+     ]
+    },
+    {
+     "winter": 2026,
+     "date": "2026-11-20",
+     "file": "iit-tirupati-20261120.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2C_44PLA_20261120_0_L2A"
+     ]
+    }
+   ],
+   "no_clear_day": [
+    "2016-17"
+   ]
+  },
+  "iiser-tirupati": {
+   "width_m": 3000,
+   "pictures": [
+    {
+     "winter": 2016,
+     "date": "2017-01-31",
+     "file": "iiser-tirupati-20170131.webp",
+     "covered": 0.0088,
+     "scenes": [
+      "S2A_44PLA_20170131_0_L2A"
+     ]
+    },
+    {
+     "winter": 2018,
+     "date": "2018-12-30",
+     "file": "iiser-tirupati-20181230.webp",
+     "covered": 0.0038,
+     "scenes": [
+      "S2B_44PLA_20181230_0_L2A"
+     ]
+    },
+    {
+     "winter": 2020,
+     "date": "2021-01-23",
+     "file": "iiser-tirupati-20210123.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2A_44PLA_20210123_0_L2A",
+      "S2A_44PLA_20210123_1_L2A"
+     ]
+    },
+    {
+     "winter": 2022,
+     "date": "2022-12-16",
+     "file": "iiser-tirupati-20221216.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2B_44PLA_20221216_0_L2A"
+     ]
+    },
+    {
+     "winter": 2024,
+     "date": "2024-12-08",
+     "file": "iiser-tirupati-20241208.webp",
+     "covered": 0.0024,
+     "scenes": [
+      "S2B_44PLA_20241208_0_L2A"
+     ]
+    },
+    {
+     "winter": 2026,
+     "date": "2026-11-20",
+     "file": "iiser-tirupati-20261120.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2C_44PLA_20261120_0_L2A"
+     ]
+    }
+   ],
+   "no_clear_day": []
+  },
+  "kurnool-coach": {
+   "width_m": 2400,
+   "pictures": [
+    {
+     "winter": 2016,
+     "date": "2017-01-14",
+     "file": "kurnool-coach-20170114.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2A_43PHT_20170114_0_L2A"
+     ]
+    },
+    {
+     "winter": 2018,
+     "date": "2018-12-25",
+     "file": "kurnool-coach-20181225.webp",
+     "covered": 0.0004,
+     "scenes": [
+      "S2A_43PHT_20181225_0_L2A"
+     ]
+    },
+    {
+     "winter": 2020,
+     "date": "2020-12-14",
+     "file": "kurnool-coach-20201214.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2A_43PHT_20201214_0_L2A",
+      "S2A_43PHT_20201214_1_L2A"
+     ]
+    },
+    {
+     "winter": 2022,
+     "date": "2022-12-24",
+     "file": "kurnool-coach-20221224.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2A_43PHT_20221224_0_L2A"
+     ]
+    },
+    {
+     "winter": 2024,
+     "date": "2024-12-23",
+     "file": "kurnool-coach-20241223.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2A_43PHT_20241223_0_L2A"
+     ]
+    },
+    {
+     "winter": 2026,
+     "date": "2026-12-18",
+     "file": "kurnool-coach-20261218.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2B_43PHT_20261218_0_L2A"
+     ]
+    }
+   ],
+   "no_clear_day": []
+  },
+  "orvakal": {
+   "width_m": 7600,
+   "pictures": [
+    {
+     "winter": 2016,
+     "date": "2017-01-14",
+     "file": "orvakal-20170114.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2A_43PHT_20170114_0_L2A"
+     ]
+    },
+    {
+     "winter": 2018,
+     "date": "2018-12-25",
+     "file": "orvakal-20181225.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2A_43PHT_20181225_0_L2A"
+     ]
+    },
+    {
+     "winter": 2020,
+     "date": "2020-12-09",
+     "file": "orvakal-20201209.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2B_43PHT_20201209_0_L2A",
+      "S2B_43PHT_20201209_1_L2A"
+     ]
+    },
+    {
+     "winter": 2022,
+     "date": "2022-12-24",
+     "file": "orvakal-20221224.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2A_43PHT_20221224_0_L2A"
+     ]
+    },
+    {
+     "winter": 2024,
+     "date": "2024-12-23",
+     "file": "orvakal-20241223.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2A_43PHT_20241223_0_L2A"
+     ]
+    },
+    {
+     "winter": 2026,
+     "date": "2026-12-18",
+     "file": "orvakal-20261218.webp",
+     "covered": 0.016,
+     "scenes": [
+      "S2B_43PHT_20261218_0_L2A"
+     ]
+    }
+   ],
+   "no_clear_day": []
+  },
+  "kopparthy": {
+   "width_m": 6000,
+   "pictures": [
+    {
+     "winter": 2016,
+     "date": "2017-01-24",
+     "file": "kopparthy-20170124.webp",
+     "covered": 0.0001,
+     "scenes": [
+      "S2A_43PHS_20170124_0_L2A",
+      "S2A_44PKB_20170124_0_L2A"
+     ]
+    },
+    {
+     "winter": 2018,
+     "date": "2018-12-25",
+     "file": "kopparthy-20181225.webp",
+     "covered": 0.0021,
+     "scenes": [
+      "S2A_43PHS_20181225_0_L2A",
+      "S2A_44PKB_20181225_0_L2A"
+     ]
+    },
+    {
+     "winter": 2020,
+     "date": "2020-12-24",
+     "file": "kopparthy-20201224.webp",
+     "covered": 0.0002,
+     "scenes": [
+      "S2A_43PHS_20201224_0_L2A",
+      "S2A_43PHS_20201224_1_L2A",
+      "S2A_44PKB_20201224_0_L2A",
+      "S2A_44PKB_20201224_1_L2A"
+     ]
+    },
+    {
+     "winter": 2022,
+     "date": "2022-12-29",
+     "file": "kopparthy-20221229.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2B_43PHS_20221229_0_L2A",
+      "S2B_44PKB_20221229_0_L2A"
+     ]
+    },
+    {
+     "winter": 2024,
+     "date": "2024-12-08",
+     "file": "kopparthy-20241208.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2B_43PHS_20241208_0_L2A",
+      "S2B_44PKB_20241208_0_L2A"
+     ]
+    },
+    {
+     "winter": 2026,
+     "date": "2026-11-23",
+     "file": "kopparthy-20261123.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2C_43PHS_20261123_0_L2A",
+      "S2C_44PKB_20261123_0_L2A"
+     ]
+    }
+   ],
+   "no_clear_day": []
+  },
+  "nellore-barrage": {
+   "width_m": 4400,
+   "pictures": [
+    {
+     "winter": 2018,
+     "date": "2019-01-11",
+     "file": "nellore-barrage-20190111.webp",
+     "covered": 0.0003,
+     "scenes": [
+      "S2A_44PLA_20190111_0_L2A",
+      "S2A_44PLB_20190111_0_L2A"
+     ]
+    },
+    {
+     "winter": 2020,
+     "date": "2020-12-26",
+     "file": "nellore-barrage-20201226.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2B_44PLA_20201226_0_L2A",
+      "S2B_44PLA_20201226_1_L2A",
+      "S2B_44PLB_20201226_0_L2A",
+      "S2B_44PLB_20201226_1_L2A"
+     ]
+    },
+    {
+     "winter": 2022,
+     "date": "2022-12-16",
+     "file": "nellore-barrage-20221216.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2B_44PLA_20221216_0_L2A",
+      "S2B_44PLB_20221216_0_L2A"
+     ]
+    },
+    {
+     "winter": 2024,
+     "date": "2024-12-15",
+     "file": "nellore-barrage-20241215.webp",
+     "covered": 0.0288,
+     "scenes": [
+      "S2B_44PLA_20241215_0_L2A",
+      "S2B_44PLB_20241215_0_L2A"
+     ]
+    },
+    {
+     "winter": 2026,
+     "date": "2026-11-20",
+     "file": "nellore-barrage-20261120.webp",
+     "covered": 0.0086,
+     "scenes": [
+      "S2C_44PLA_20261120_0_L2A",
+      "S2C_44PLB_20261120_0_L2A"
+     ]
+    }
+   ],
+   "no_clear_day": [
+    "2016-17"
+   ]
+  },
+  "sabbavaram": {
+   "width_m": 6400,
+   "pictures": [
+    {
+     "winter": 2016,
+     "date": "2017-01-08",
+     "file": "sabbavaram-20170108.webp",
+     "covered": 0.0005,
+     "scenes": [
+      "S2A_44QQE_20170108_0_L2A"
+     ]
+    },
+    {
+     "winter": 2018,
+     "date": "2018-12-14",
+     "file": "sabbavaram-20181214.webp",
+     "covered": 0.0007,
+     "scenes": [
+      "S2B_44QQE_20181214_0_L2A"
+     ]
+    },
+    {
+     "winter": 2020,
+     "date": "2020-12-13",
+     "file": "sabbavaram-20201213.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2B_44QQE_20201213_0_L2A",
+      "S2B_44QQE_20201213_1_L2A"
+     ]
+    },
+    {
+     "winter": 2022,
+     "date": "2022-12-16",
+     "file": "sabbavaram-20221216.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2B_44QQE_20221216_0_L2A"
+     ]
+    },
+    {
+     "winter": 2024,
+     "date": "2024-12-15",
+     "file": "sabbavaram-20241215.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2B_44QQE_20241215_0_L2A"
+     ]
+    },
+    {
+     "winter": 2026,
+     "date": "2026-12-10",
+     "file": "sabbavaram-20261210.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2C_44QQE_20261210_0_L2A"
+     ]
+    }
+   ],
+   "no_clear_day": []
+  },
+  "mahendratanaya": {
+   "width_m": 6000,
+   "pictures": [
+    {
+     "winter": 2016,
+     "date": "2017-01-08",
+     "file": "mahendratanaya-20170108.webp",
+     "covered": 0.0004,
+     "scenes": [
+      "S2A_44QRF_20170108_0_L2A",
+      "S2A_45QTA_20170108_0_L2A"
+     ]
+    },
+    {
+     "winter": 2018,
+     "date": "2018-12-14",
+     "file": "mahendratanaya-20181214.webp",
+     "covered": 0.0003,
+     "scenes": [
+      "S2B_44QRF_20181214_0_L2A",
+      "S2B_45QTA_20181214_0_L2A"
+     ]
+    },
+    {
+     "winter": 2020,
+     "date": "2020-12-13",
+     "file": "mahendratanaya-20201213.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2B_44QRF_20201213_0_L2A",
+      "S2B_44QRF_20201213_1_L2A",
+      "S2B_45QTA_20201213_0_L2A",
+      "S2B_45QTA_20201213_1_L2A"
+     ]
+    },
+    {
+     "winter": 2022,
+     "date": "2022-12-08",
+     "file": "mahendratanaya-20221208.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2A_44QRF_20221208_0_L2A",
+      "S2A_45QTA_20221208_0_L2A"
+     ]
+    },
+    {
+     "winter": 2024,
+     "date": "2024-12-12",
+     "file": "mahendratanaya-20241212.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2B_44QRF_20241212_0_L2A",
+      "S2B_45QTA_20241212_0_L2A"
+     ]
+    },
+    {
+     "winter": 2026,
+     "date": "2026-12-12",
+     "file": "mahendratanaya-20261212.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2B_44QRF_20261212_0_L2A",
+      "S2B_45QTA_20261212_0_L2A"
+     ]
+    }
+   ],
+   "no_clear_day": []
+  },
+  "gorakallu": {
+   "width_m": 9000,
+   "pictures": [
+    {
+     "winter": 2016,
+     "date": "2017-01-24",
+     "file": "gorakallu-20170124.webp",
+     "covered": 0.0004,
+     "scenes": [
+      "S2A_43PHT_20170124_0_L2A",
+      "S2A_44PKC_20170124_0_L2A"
+     ]
+    },
+    {
+     "winter": 2018,
+     "date": "2018-12-25",
+     "file": "gorakallu-20181225.webp",
+     "covered": 0.0001,
+     "scenes": [
+      "S2A_43PHT_20181225_0_L2A",
+      "S2A_44PKC_20181225_0_L2A"
+     ]
+    },
+    {
+     "winter": 2020,
+     "date": "2020-12-09",
+     "file": "gorakallu-20201209.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2B_43PHT_20201209_0_L2A",
+      "S2B_43PHT_20201209_1_L2A",
+      "S2B_44PKC_20201209_0_L2A",
+      "S2B_44PKC_20201209_1_L2A"
+     ]
+    },
+    {
+     "winter": 2022,
+     "date": "2022-12-24",
+     "file": "gorakallu-20221224.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2A_43PHT_20221224_0_L2A",
+      "S2A_44PKC_20221224_0_L2A"
+     ]
+    },
+    {
+     "winter": 2024,
+     "date": "2025-01-07",
+     "file": "gorakallu-20250107.webp",
+     "covered": 0.0002,
+     "scenes": [
+      "S2B_43PHT_20250107_0_L2A",
+      "S2B_44PKC_20250107_0_L2A"
+     ]
+    },
+    {
+     "winter": 2026,
+     "date": "2026-12-13",
+     "file": "gorakallu-20261213.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2C_43PHT_20261213_0_L2A",
+      "S2C_44PKC_20261213_0_L2A"
+     ]
+    }
+   ],
+   "no_clear_day": []
+  },
+  "visakhapatnam": {
+   "width_m": 5600,
+   "pictures": [
+    {
+     "winter": 2016,
+     "date": "2017-01-08",
+     "file": "visakhapatnam-20170108.webp",
+     "covered": 0.0012,
+     "scenes": [
+      "S2A_44QQE_20170108_0_L2A"
+     ]
+    },
+    {
+     "winter": 2018,
+     "date": "2018-12-14",
+     "file": "visakhapatnam-20181214.webp",
+     "covered": 0.0014,
+     "scenes": [
+      "S2B_44QQE_20181214_0_L2A"
+     ]
+    },
+    {
+     "winter": 2020,
+     "date": "2020-12-13",
+     "file": "visakhapatnam-20201213.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2B_44QQE_20201213_0_L2A",
+      "S2B_44QQE_20201213_1_L2A"
+     ]
+    },
+    {
+     "winter": 2022,
+     "date": "2022-11-28",
+     "file": "visakhapatnam-20221128.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2A_44QQE_20221128_0_L2A"
+     ]
+    },
+    {
+     "winter": 2024,
+     "date": "2024-12-27",
+     "file": "visakhapatnam-20241227.webp",
+     "covered": 0.0001,
+     "scenes": [
+      "S2A_44QQE_20241227_0_L2A"
+     ]
+    },
+    {
+     "winter": 2026,
+     "date": "2026-12-09",
+     "file": "visakhapatnam-20261209.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2A_44QQE_20261209_0_L2A"
+     ]
+    }
+   ],
+   "no_clear_day": []
+  },
+  "darsi-railway": {
+   "width_m": 4400,
+   "pictures": [
+    {
+     "winter": 2018,
+     "date": "2018-12-30",
+     "file": "darsi-railway-20181230.webp",
+     "covered": 0.0003,
+     "scenes": [
+      "S2B_44PLC_20181230_0_L2A"
+     ]
+    },
+    {
+     "winter": 2020,
+     "date": "2020-12-24",
+     "file": "darsi-railway-20201224.webp",
+     "covered": 0.0101,
+     "scenes": [
+      "S2A_44PLC_20201224_0_L2A",
+      "S2A_44PLC_20201224_1_L2A"
+     ]
+    },
+    {
+     "winter": 2022,
+     "date": "2022-12-24",
+     "file": "darsi-railway-20221224.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2A_44PLC_20221224_0_L2A"
+     ]
+    },
+    {
+     "winter": 2024,
+     "date": "2024-12-23",
+     "file": "darsi-railway-20241223.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2A_44PLC_20241223_0_L2A"
+     ]
+    },
+    {
+     "winter": 2026,
+     "date": "2026-12-13",
+     "file": "darsi-railway-20261213.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2C_44PLC_20261213_0_L2A"
+     ]
+    }
+   ],
+   "no_clear_day": [
+    "2016-17"
+   ]
+  },
+  "brahmam-sagar": {
+   "width_m": 9600,
+   "pictures": [
+    {
+     "winter": 2016,
+     "date": "2017-01-24",
+     "file": "brahmam-sagar-20170124.webp",
+     "covered": 0.0047,
+     "scenes": [
+      "S2A_44PKB_20170124_0_L2A"
+     ]
+    },
+    {
+     "winter": 2018,
+     "date": "2018-12-25",
+     "file": "brahmam-sagar-20181225.webp",
+     "covered": 0.0009,
+     "scenes": [
+      "S2A_44PKB_20181225_0_L2A"
+     ]
+    },
+    {
+     "winter": 2020,
+     "date": "2021-01-23",
+     "file": "brahmam-sagar-20210123.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2A_44PKB_20210123_0_L2A",
+      "S2A_44PKB_20210123_1_L2A"
+     ]
+    },
+    {
+     "winter": 2022,
+     "date": "2023-01-08",
+     "file": "brahmam-sagar-20230108.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2B_44PKB_20230108_0_L2A"
+     ]
+    },
+    {
+     "winter": 2024,
+     "date": "2024-12-08",
+     "file": "brahmam-sagar-20241208.webp",
+     "covered": 0.0027,
+     "scenes": [
+      "S2B_44PKB_20241208_0_L2A"
+     ]
+    },
+    {
+     "winter": 2026,
+     "date": "2026-12-13",
+     "file": "brahmam-sagar-20261213.webp",
+     "covered": 0.0,
+     "scenes": [
+      "S2C_44PKB_20261213_0_L2A"
      ]
     }
    ],

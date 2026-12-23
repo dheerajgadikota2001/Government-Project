@@ -20,7 +20,7 @@ const DIST = process.argv[2] ?? 'dist'
 const ENTRY_BUDGET_KB = 200
 const CHUNK_BUDGET_KB = 150
 // three.js itself and the scene modules, which live under src/three/ and load next to a model.
-const EXEMPT = /^(three|dam|apmap|money|works|cityworks|skyline|glasses|bhogapuram|common|core|kit|labels|textures|explore-state|View3D|Explore3D)-/
+const EXEMPT = /^(three|apmap|money|place|places|structures|host|shared|common|core|kit|labels|explore-state|engine|engine\.worker|View3D|Explore3D)-/
 
 const kb = (n) => Math.round(n / 1024)
 const gz = (file) => gzipSync(readFileSync(file), { level: 9 }).length

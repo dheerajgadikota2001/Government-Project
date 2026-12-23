@@ -79,7 +79,7 @@ export function StoryScroller({ story, className, id = 'story' }: { story: Story
         <div ref={sticky} className="sticky z-10 lg:col-start-2 lg:row-start-1 lg:self-start" style={{ top: 'calc(var(--header-h) + env(safe-area-inset-top, 0px))' }}>
           <div className="bg-background pb-2 lg:pt-4">
             <Segments n={n} active={active} onJump={jump} />
-            <StoryPicture pic={pic} explorable className="mt-1 h-[clamp(200px,40svh,440px)] lg:h-[calc(100svh-4rem-8.5rem)] lg:min-h-[420px]" />
+            <StoryPicture pic={pic} className="mt-1 h-[clamp(200px,40svh,440px)] lg:h-[calc(100svh-4rem-8.5rem)] lg:min-h-[420px]" />
             <p className="mt-2 hidden items-start gap-1.5 text-[12.5px] leading-snug text-muted-foreground lg:flex" lang={te ? 'te' : undefined}>
               <ImageIcon className="mt-0.5 size-3.5 shrink-0" aria-hidden />{pictureNote(pic, lang)}
             </p>

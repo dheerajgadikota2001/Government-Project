@@ -37,7 +37,10 @@ body.te #big{line-height:1.5}
 #st b{color:#2453D6}
 #chips{flex:none}
 #right{flex:none;width:500px;position:relative}
-#poster{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 18px 28px rgba(17,17,20,.18))}
+/* the real place: a photograph fills its frame, and the day it was taken and whose it is stand on it */
+#photo{position:absolute;inset:0;border:3px solid #111114;border-radius:20px;overflow:hidden;background:#DDE3E6}
+#poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#photo p{position:absolute;left:0;right:0;bottom:0;padding:34px 20px 12px;font-size:17px;line-height:1.3;font-weight:500;color:#fff;background:linear-gradient(transparent,rgba(10,14,18,.78) 62%)}
 #panel{position:absolute;inset:0;border:3px solid #111114;border-radius:20px;background:#fff;padding:24px 32px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
 #panel .lab{font-size:19px;letter-spacing:.14em;color:#2453D6;text-transform:uppercase}
 #big{max-height:200px;font-weight:700;letter-spacing:-.04em;line-height:1.25;color:#2453D6;white-space:nowrap}
@@ -70,7 +73,7 @@ body.te #pt{line-height:1.3;padding-top:.2em}
     <div id="chips"></div>
   </div>
   <div id="right">
-    <img id="poster" alt="" hidden>
+    <div id="photo" hidden><img id="poster" alt=""><p id="pcap"></p></div>
     <div id="panel" hidden>
       <div class="lab mono" id="plab"></div>
       <div>
@@ -120,7 +123,7 @@ function fit(el, max, min, css = {}) {
   return false
 }
 
-// spec: one entry of specs.json (a card in one language); poster: a data: URL of the baked 3D picture, or null.
+// spec: one entry of specs.json (a card in one language); poster: a data: URL of the picture of the real place, or null.
 window.draw = function (spec, poster) {
   const w = WORDS[spec.lang]
   document.body.className = spec.lang
@@ -142,10 +145,11 @@ window.draw = function (spec, poster) {
     if (spec.due) chips.push(`<span class="chip fill">${esc(w.due)}: ${esc(spec.due)}</span>`)
     if (spec.cost) chips.push(`<span class="chip">${esc(w.cost)}: ${esc(spec.cost)}</span>`)
     $('chips').innerHTML = chips.join('')
-    $('poster').hidden = !hasPoster
+    $('photo').hidden = !hasPoster
     $('panel').hidden = hasPoster
     if (hasPoster) {
       $('poster').src = poster
+      $('pcap').textContent = spec.posterLine
       // with the picture on the right, the status and the figure sit under the headline
       $('st').hidden = false
       $('st').innerHTML = esc(w.status) + ': <b>' + esc(spec.status) + '</b>.' + (spec.progress != null ? '<br>' + esc(w.progressCap) + ': <b>' + esc(spec.progress) + '%</b>' : '')

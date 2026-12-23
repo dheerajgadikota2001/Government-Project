@@ -1,0 +1,32 @@
+// Made by scripts/make_places.py. Do not edit by hand.
+// The files of each real place (public/3d/p) and the day of the satellite picture under it. A file's name changes with
+// what is in it, so a browser may keep it for a year and still never show an old one.
+export type PlaceFiles = { date: string; pack: string; photo: string; small: string; far?: string; farSmall?: string }
+export const FILES: Record<string, PlaceFiles> = {
+  'amaravati': { date: '2026-12-10', pack: 'amaravati-33e43bf1.pack', photo: 'amaravati-0ebd0f60.webp', small: 'amaravati-s-c2751b9f.webp', far: 'amaravati-f-c9c7429d.webp', farSmall: 'amaravati-fs-e5ac3f83.webp' },
+  'bhogapuram': { date: '2026-12-09', pack: 'bhogapuram-c4150a54.pack', photo: 'bhogapuram-3c9b8e9a.webp', small: 'bhogapuram-s-cf27bacf.webp', far: 'bhogapuram-f-f7672084.webp', farSmall: 'bhogapuram-fs-a0e332ca.webp' },
+  'brahmam-sagar': { date: '2026-12-13', pack: 'brahmam-sagar-b6376026.pack', photo: 'brahmam-sagar-e4d8e751.webp', small: 'brahmam-sagar-s-1633ff1f.webp', far: 'brahmam-sagar-f-58901bf6.webp', farSmall: 'brahmam-sagar-fs-2d22ef27.webp' },
+  'darsi-railway': { date: '2026-12-13', pack: 'darsi-railway-c9732bd3.pack', photo: 'darsi-railway-60e1b19b.webp', small: 'darsi-railway-s-12367322.webp', far: 'darsi-railway-f-13428a3c.webp', farSmall: 'darsi-railway-fs-04521a23.webp' },
+  'gandikota': { date: '2026-12-08', pack: 'gandikota-43e9a914.pack', photo: 'gandikota-a1b36b41.webp', small: 'gandikota-s-95a0e90d.webp', far: 'gandikota-f-07a52d9e.webp', farSmall: 'gandikota-fs-c0160525.webp' },
+  'gorakallu': { date: '2026-12-13', pack: 'gorakallu-4906dc12.pack', photo: 'gorakallu-098797d1.webp', small: 'gorakallu-s-54481b7d.webp', far: 'gorakallu-f-5007503d.webp', farSmall: 'gorakallu-fs-345c3887.webp' },
+  'iiser-tirupati': { date: '2026-11-20', pack: 'iiser-tirupati-c81895fe.pack', photo: 'iiser-tirupati-ce0893b7.webp', small: 'iiser-tirupati-s-bb05bd6a.webp', far: 'iiser-tirupati-f-25133ab6.webp', farSmall: 'iiser-tirupati-fs-1cc27bcf.webp' },
+  'iit-tirupati': { date: '2026-11-20', pack: 'iit-tirupati-9e4610c8.pack', photo: 'iit-tirupati-ecd5204d.webp', small: 'iit-tirupati-s-1a9a702a.webp', far: 'iit-tirupati-f-c7bd3ff5.webp', farSmall: 'iit-tirupati-fs-0953f63c.webp' },
+  'kadapa-steel': { date: '2026-12-08', pack: 'kadapa-steel-2e86527e.pack', photo: 'kadapa-steel-594d1ec6.webp', small: 'kadapa-steel-s-a5906bc9.webp', far: 'kadapa-steel-f-ef45882e.webp', farSmall: 'kadapa-steel-fs-b86bfef0.webp' },
+  'kopparthy': { date: '2026-11-23', pack: 'kopparthy-42b83804.pack', photo: 'kopparthy-c323c822.webp', small: 'kopparthy-s-ffa2da6a.webp', far: 'kopparthy-f-e975f85f.webp', farSmall: 'kopparthy-fs-3fe55f5a.webp' },
+  'krishna-bridge': { date: '2026-12-10', pack: 'krishna-bridge-1ee75cfe.pack', photo: 'krishna-bridge-37caf68b.webp', small: 'krishna-bridge-s-f262ef66.webp', far: 'krishna-bridge-f-88950b52.webp', farSmall: 'krishna-bridge-fs-d15c5f06.webp' },
+  'kurnool-coach': { date: '2026-12-18', pack: 'kurnool-coach-37c14ee7.pack', photo: 'kurnool-coach-17ce869a.webp', small: 'kurnool-coach-s-a916587b.webp', far: 'kurnool-coach-f-d92c1ae5.webp', farSmall: 'kurnool-coach-fs-b75d473c.webp' },
+  'machilipatnam': { date: '2026-12-10', pack: 'machilipatnam-3335d0fb.pack', photo: 'machilipatnam-f9ae5c0a.webp', small: 'machilipatnam-s-5f2bbcf1.webp', far: 'machilipatnam-f-96e7f160.webp', farSmall: 'machilipatnam-fs-86f12a92.webp' },
+  'mahendratanaya': { date: '2026-12-12', pack: 'mahendratanaya-7a253082.pack', photo: 'mahendratanaya-ffc22ad6.webp', small: 'mahendratanaya-s-0108eb86.webp', far: 'mahendratanaya-f-183b8f8c.webp', farSmall: 'mahendratanaya-fs-726eb529.webp' },
+  'mulapeta': { date: '2026-12-12', pack: 'mulapeta-ab8cc41d.pack', photo: 'mulapeta-3b12128a.webp', small: 'mulapeta-s-ab724bca.webp', far: 'mulapeta-f-f5f161c4.webp', farSmall: 'mulapeta-fs-b38f299b.webp' },
+  'nellore-barrage': { date: '2026-11-20', pack: 'nellore-barrage-287e2dfb.pack', photo: 'nellore-barrage-c314d904.webp', small: 'nellore-barrage-s-509c4739.webp', far: 'nellore-barrage-f-c2203559.webp', farSmall: 'nellore-barrage-fs-137b3f3a.webp' },
+  'odalarevu': { date: '2026-11-20', pack: 'odalarevu-90df1ae4.pack', photo: 'odalarevu-5cfdc666.webp', small: 'odalarevu-s-34487143.webp', far: 'odalarevu-f-baa26020.webp', farSmall: 'odalarevu-fs-5e5bc362.webp' },
+  'orvakal': { date: '2026-12-18', pack: 'orvakal-02d03182.pack', photo: 'orvakal-bf1b23a1.webp', small: 'orvakal-s-32cbc4c7.webp', far: 'orvakal-f-d8d180e8.webp', farSmall: 'orvakal-fs-f7f12b8e.webp' },
+  'polavaram': { date: '2026-12-10', pack: 'polavaram-f4c58afa.pack', photo: 'polavaram-b8700d6a.webp', small: 'polavaram-s-5fa9d209.webp', far: 'polavaram-f-8b7af52f.webp', farSmall: 'polavaram-fs-db5c57b6.webp' },
+  'rajahmundry-airport': { date: '2026-12-10', pack: 'rajahmundry-airport-b1924c91.pack', photo: 'rajahmundry-airport-13c8e7c2.webp', small: 'rajahmundry-airport-s-25f05019.webp', far: 'rajahmundry-airport-f-38891374.webp', farSmall: 'rajahmundry-airport-fs-92df39fd.webp' },
+  'ramayapatnam': { date: '2026-12-10', pack: 'ramayapatnam-3487acab.pack', photo: 'ramayapatnam-9d87731b.webp', small: 'ramayapatnam-s-d21b4c36.webp', far: 'ramayapatnam-f-64cb8f51.webp', farSmall: 'ramayapatnam-fs-db581564.webp' },
+  'sabbavaram': { date: '2026-12-10', pack: 'sabbavaram-fb3175a1.pack', photo: 'sabbavaram-bebdf3d2.webp', small: 'sabbavaram-s-4b45265f.webp', far: 'sabbavaram-f-e2403ed3.webp', farSmall: 'sabbavaram-fs-4945d277.webp' },
+  'vamsadhara': { date: '2026-12-12', pack: 'vamsadhara-cece0945.pack', photo: 'vamsadhara-d980ca88.webp', small: 'vamsadhara-s-4b04304a.webp', far: 'vamsadhara-f-78c3b8c5.webp', farSmall: 'vamsadhara-fs-05169cf5.webp' },
+  'veligonda': { date: '2026-12-13', pack: 'veligonda-861a6779.pack', photo: 'veligonda-d840caa8.webp', small: 'veligonda-s-4a38ebf8.webp', far: 'veligonda-f-b9098b79.webp', farSmall: 'veligonda-fs-fa5a12fc.webp' },
+  'vijayawada-airport': { date: '2026-12-10', pack: 'vijayawada-airport-16059580.pack', photo: 'vijayawada-airport-0ac4fa2e.webp', small: 'vijayawada-airport-s-adec0471.webp', far: 'vijayawada-airport-f-46c872fe.webp', farSmall: 'vijayawada-airport-fs-3caf594c.webp' },
+  'visakhapatnam': { date: '2026-12-09', pack: 'visakhapatnam-f8c535c1.pack', photo: 'visakhapatnam-fe4c25a5.webp', small: 'visakhapatnam-s-86b580f2.webp', far: 'visakhapatnam-f-0c0c27b8.webp', farSmall: 'visakhapatnam-fs-a5182508.webp' },
+}

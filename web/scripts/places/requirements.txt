@@ -1,0 +1,8 @@
+duckdb
+httpx
+numpy
+opencv-python-headless
+pyproj
+rasterio
+scipy
+shapely

@@ -66,11 +66,11 @@
         ]
       },
       {
-        "source": "/3d/**",
+        "source": "/3d/@(p|r|s)/**",
         "headers": [
           {
             "key": "Cache-Control",
-            "value": "public, max-age=604800, stale-while-revalidate=2592000"
+            "value": "public, max-age=31536000, immutable"
           }
         ]
       },
@@ -133,7 +133,7 @@
         ]
       },
       {
-        "source": "/share/@(projects|districts|paper)-*.png",
+        "source": "/share/@(projects|districts|paper)-*.@(png|jpg)",
         "headers": [
           {
             "key": "Cache-Control",

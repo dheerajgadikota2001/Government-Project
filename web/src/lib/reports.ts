@@ -5,6 +5,8 @@
 // the three figures on its card are copied here as printed, and scripts/test_summit_reports.mjs fails the
 // build if any of them is not word for word a figure in that file, with the same report behind it. The World Bank
 // report's card is held the same way by test_lender_reports.mjs, and the satellite pictures by test_space.mjs.
+import { SPACE_COUNT } from './space-sites'
+
 export type Bi = { en: string; te: string }
 
 /** One figure on a report's card: the amount as printed, what it counts, and what printed it: a summit's report and
@@ -43,12 +45,12 @@ export const REPORTS: ReportEntry[] = [
     eyebrow: { en: 'Seen from space', te: 'అంతరిక్షం నుంచి' },
     title: { en: 'Andhra Pradesh’s big projects seen from space, 2017 to 2026', te: 'అంతరిక్షం నుంచి ఆంధ్రప్రదేశ్ పెద్ద ప్రాజెక్టులు, 2017 నుంచి 2026 వరకు' },
     description: {
-      en: 'Ten places, one clear winter day every second year, from the European Sentinel-2 satellite. Slide across and see what changed on the ground: three ports, an airport, Polavaram, the lake at Veligonda and the roads of Amaravati.',
-      te: 'పది చోట్లు, రెండేళ్లకో స్పష్టమైన చలికాలపు రోజు, యూరప్ సెంటినెల్-2 ఉపగ్రహం నుంచి. జరిపి చూస్తే నేల మీద ఏం మారిందో కనిపిస్తుంది: మూడు ఓడరేవులు, ఒక విమానాశ్రయం, పోలవరం, వెలిగొండ సరస్సు, అమరావతి రోడ్లు.',
+      en: `${SPACE_COUNT} places, one clear winter day every second year, from the European Sentinel-2 satellite. Slide across and see what changed on the ground: dams and lakes, ports, airports, highways, campuses and factory land. Then open any of them in 3D and stand there.`,
+      te: `${SPACE_COUNT} చోట్లు, రెండేళ్లకో స్పష్టమైన చలికాలపు రోజు, యూరప్ సెంటినెల్-2 ఉపగ్రహం నుంచి. జరిపి చూస్తే నేల మీద ఏం మారిందో కనిపిస్తుంది: ఆనకట్టలు, జలాశయాలు, ఓడరేవులు, విమానాశ్రయాలు, రహదారులు, క్యాంపస్‌లు, పారిశ్రామిక నేల. తర్వాత ఏ చోటునైనా 3Dలో తెరిచి అక్కడ నిలబడి చూడండి.`,
     },
     meta: {
-      en: 'Satellite pictures of Amaravati, Polavaram, Bhogapuram airport, the new ports and Veligonda, one clear winter day every second year. See what changed.',
-      te: 'అమరావతి, పోలవరం, భోగాపురం విమానాశ్రయం, కొత్త ఓడరేవులు, వెలిగొండ ఉపగ్రహ చిత్రాలు, రెండేళ్లకో స్పష్టమైన చలికాలపు రోజు. ఏం మారిందో చూడండి.',
+      en: 'Satellite pictures of Amaravati, Polavaram, the new ports, airports, dams and highways, one clear winter day every second year. See what changed.',
+      te: 'అమరావతి, పోలవరం, కొత్త ఓడరేవులు, విమానాశ్రయాలు, ఆనకట్టలు, రహదారుల ఉపగ్రహ చిత్రాలు, రెండేళ్లకో స్పష్టమైన చలికాలపు రోజు. ఏం మారిందో చూడండి.',
     },
     published: '2026-12-22',
     checked: '2026-12-22',

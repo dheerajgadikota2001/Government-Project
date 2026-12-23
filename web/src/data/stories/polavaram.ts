@@ -6,11 +6,11 @@
 // Status: draft, not yet reviewed by the owner. Do not publish to the live site before review.
 
 export type Bi = { en: string; te: string }
-export type StoryPin = { at: string; label: Bi }
 export type MeasureRow = { src: string; date: string; measure: string; label: Bi }
 export type StoryPic =
-  /** The 3D dam, drawn to a printed share of work (null: the dam as planned). */
-  | { kind: 'dam'; pct: number | null; pins?: StoryPin[]; big?: { value: string; note: Bi } }
+  /** The place itself: a dated satellite picture (`file`, under public/space), or the newest 3D view of it when none is
+   *  named. It shows the ground, never a share of work: a printed share stands on it as a number. */
+  | { kind: 'place'; file?: string; day: string; big?: { value: string; note: Bi } }
   /** The project road: every dated event in the story, with the step's own events lit. */
   | { kind: 'road'; focus: string[]; note: Bi; detail?: Bi }
   /** Each cost as one paper printed it; the step's own costs lit. */
@@ -33,13 +33,8 @@ export const polavaramRoad: RoadMark[] = [
   { id: 'flood2020', date: '2020', prec: 'year', src: 'cag2025', text: { en: '2020: floods', te: '2020: వరదలు' } },
   { id: '2024-08', date: '2024-08', prec: 'month', src: 'pib2025', text: { en: 'August 2024: revised cost for the first phase', te: '2024 ఆగస్టు: మొదటి దశకు సవరించిన వ్యయం' } },
   { id: '2025-06', date: '2025-06', prec: 'month', src: 'mospi2506', text: { en: 'June 2025: 76% physical progress', te: '2025 జూన్: 76% భౌతిక పురోగతి' } },
-  { id: '2026-09', date: '2026-09', prec: 'month', src: 'mospi2609', text: { en: 'September 2026: 86.3% physical progress', te: '2026 సెప్టెంబర్: 86.3% భౌతిక పురోగతి' } },
+  { id: '2026-10', date: '2026-10', prec: 'month', src: 'mospi2610', text: { en: 'October 2026: 86.4% physical progress', te: '2026 అక్టోబర్: 86.4% భౌతిక పురోగతి' } },
   { id: '2027-06', date: '2027-06', prec: 'month', src: 'mospi2609', plan: true, text: { en: 'June 2027: the completion date in the September 2026 report, a plan', te: '2027 జూన్: 2026 సెప్టెంబర్ నివేదికలోని పూర్తి తేదీ, ప్రణాళిక మాత్రమే' } },
-]
-
-const BUILT_PINS: StoryPin[] = [
-  { at: 'gap', label: { en: 'Still to build', te: 'ఇంకా కట్టాలి' } },
-  { at: 'spill', label: { en: 'Spillway', te: 'స్పిల్‌వే' } },
 ]
 
 export const polavaramStory: Story = {
@@ -55,7 +50,7 @@ export const polavaramStory: Story = {
         te: 'ఈ ఆలోచన 1941 నాటిది. రాష్ట్రం 2004-05లో నిర్మాణం మొదలుపెట్టింది. 2009 జనవరిలో కేంద్రం అనుమతి ఇచ్చింది.',
       },
       sources: ['cag2025'],
-      pic: { kind: 'dam', pct: null, pins: [{ at: 'gap', label: { en: 'The dam, as planned', te: 'ప్రణాళికలోని డ్యామ్' } }] },
+      pic: { kind: 'place', file: 'polavaram-20181202.webp', day: '2018-12-02' },
     },
     {
       id: 'purpose',
@@ -64,10 +59,7 @@ export const polavaramStory: Story = {
         te: 'పూర్తయ్యాక ఇది ఉమ్మడి తూర్పు గోదావరి, పశ్చిమ గోదావరి, కృష్ణా, విశాఖపట్నం జిల్లాల్లో 7.20 లక్షల ఎకరాలకు సాగునీరు ఇస్తుంది, 960 మెగావాట్ల విద్యుత్ ఉత్పత్తి చేస్తుంది. 80 టీఎంసీల గోదావరి నీటిని కృష్ణా నదీ పరివాహక ప్రాంతానికి మళ్లిస్తుంది, 540 గ్రామాల్లో 28.50 లక్షల మందికి తాగునీరు ఇస్తుంది.',
       },
       sources: ['cag2025'],
-      pic: { kind: 'dam', pct: null, pins: [
-        { at: 'power', label: { en: 'Power house: 960 MW', te: 'విద్యుత్ కేంద్రం: 960 మెగావాట్లు' } },
-        { at: 'res', label: { en: 'Reservoir', te: 'జలాశయం' } },
-      ] },
+      pic: { kind: 'place', day: '2026-12-10' },
     },
     {
       id: 'national',
@@ -113,16 +105,16 @@ export const polavaramStory: Story = {
         te: 'కేంద్ర గణాంకాల మంత్రిత్వ శాఖ 2025 జూన్ నివేదిక భౌతిక పురోగతిని 76%గా చూపింది.',
       },
       sources: ['mospi2506'],
-      pic: { kind: 'dam', pct: 76.0, pins: BUILT_PINS, big: { value: '76%', note: { en: 'Physical progress, June 2025 report', te: '2025 జూన్ నివేదికలో భౌతిక పురోగతి' } } },
+      pic: { kind: 'place', file: 'polavaram-20241215.webp', day: '2024-12-15', big: { value: '76%', note: { en: 'Physical progress, June 2025 report', te: '2025 జూన్ నివేదికలో భౌతిక పురోగతి' } } },
     },
     {
       id: 'progress',
       text: {
-        en: "The Union Statistics Ministry's September 2026 report, which is built from what project agencies report to it, gives the physical progress as 86.3%.",
-        te: 'ప్రాజెక్టు సంస్థలు నివేదించిన వివరాలతో తయారయ్యే కేంద్ర గణాంకాల మంత్రిత్వ శాఖ 2026 సెప్టెంబర్ నివేదిక భౌతిక పురోగతిని 86.3%గా చూపింది.',
+        en: "The Union Statistics Ministry's October 2026 report, which is built from what project agencies report to it, gives the physical progress as 86.4%.",
+        te: 'ప్రాజెక్టు సంస్థలు నివేదించిన వివరాలతో తయారయ్యే కేంద్ర గణాంకాల మంత్రిత్వ శాఖ 2026 అక్టోబర్ నివేదిక భౌతిక పురోగతిని 86.4%గా చూపింది.',
       },
-      sources: ['mospi2609'],
-      pic: { kind: 'dam', pct: 86.3, pins: BUILT_PINS, big: { value: '86.3%', note: { en: 'Physical progress, September 2026 report', te: '2026 సెప్టెంబర్ నివేదికలో భౌతిక పురోగతి' } } },
+      sources: ['mospi2610'],
+      pic: { kind: 'place', file: 'polavaram-20261210.webp', day: '2026-12-10', big: { value: '86.4%', note: { en: 'Physical progress, October 2026 report', te: '2026 అక్టోబర్ నివేదికలో భౌతిక పురోగతి' } } },
     },
     {
       id: 'measure',
@@ -130,11 +122,11 @@ export const polavaramStory: Story = {
         en: "These figures come from different documents and dates. The documents do not say how the progress of the works was measured. The figures also do not line up: the CAG's 82% for the works in March 2023 is higher than the survey's 77% for December 2024. So they should not be read as a rise or a fall from one to the next.",
         te: 'ఈ అంకెలు వేర్వేరు పత్రాల నుంచి, వేర్వేరు తేదీల నాటివి. పనుల పురోగతిని ఎలా కొలిచారో ఈ పత్రాలు చెప్పలేదు. అంకెలు ఒకదానితో ఒకటి సరిపోలవు కూడా: 2023 మార్చికి కాగ్ చూపిన పనుల శాతం 82%, 2024 డిసెంబర్‌కు సర్వే చూపిన 77% కంటే ఎక్కువ. అందుకే ఒక పత్రం నుంచి మరో పత్రానికి అంకెలు పెరిగినట్లో తగ్గినట్లో చదవకూడదు.',
       },
-      sources: ['ses2425', 'cag2025', 'mospi2609'],
+      sources: ['ses2425', 'cag2025', 'mospi2610'],
       pic: { kind: 'measures', rows: [
         { src: 'cag2025', date: '2023-03', measure: 'Works (CAG, from the department’s records)', label: { en: 'Works, as the CAG counts them', te: 'పనులు, కాగ్ లెక్క ప్రకారం' } },
         { src: 'ses2425', date: '2024-12', measure: 'Works (Socio-Economic Survey 2024-25)', label: { en: 'Works, as the state’s survey counts them', te: 'పనులు, రాష్ట్ర సర్వే లెక్క ప్రకారం' } },
-        { src: 'mospi2609', date: '2026-09', measure: 'Physical progress (MoSPI)', label: { en: 'Physical progress, Statistics Ministry', te: 'భౌతిక పురోగతి, గణాంకాల మంత్రిత్వ శాఖ' } },
+        { src: 'mospi2610', date: '2026-10', measure: 'Physical progress (MoSPI)', label: { en: 'Physical progress, Statistics Ministry', te: 'భౌతిక పురోగతి, గణాంకాల మంత్రిత్వ శాఖ' } },
       ] },
     },
     {

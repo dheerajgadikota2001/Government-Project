@@ -71,6 +71,9 @@ export function href(token: string): string {
   return prefix ? (p === '/' ? prefix : prefix + p) : p
 }
 
+/** The address of one part of a page: the page's own, with the part's name after it. */
+export const partOf = (token: string, id: string) => (HASH ? href(token) : `${href(token)}#${id}`)
+
 /** Every page token family the router knows, for the pre-renderer and its tests. */
 export const STATIC_PATHS = PATHS
 export const ARG_PATHS = ARG
@@ -93,6 +96,19 @@ function current(): Route {
   return HASH ? parseToken(location.hash.replace(/^#/, '')) : parsePath(location.pathname)
 }
 
+/** An address may end in the name of a part of the page (/projects/622#in-3d). Pages load on demand, so the part may not
+ *  be there yet: look for it for a few seconds, and stop at once if the reader scrolls by hand. */
+function toPart() {
+  const id = decodeURIComponent(location.hash.slice(1)), at = location.pathname, until = Date.now() + 6000
+  if (!id) return
+  const look = () => {
+    if (location.pathname !== at || Date.now() > until || window.scrollY > 40) return
+    const el = document.getElementById(id)
+    if (el) el.scrollIntoView({ behavior: 'instant' as ScrollBehavior, block: 'start' }); else setTimeout(look, 80)
+  }
+  look()
+}
+
 export function useRoute(): Route {
   const [r, setR] = React.useState(current)
   React.useEffect(() => {
@@ -101,12 +117,14 @@ export function useRoute(): Route {
       if (!HASH && (urlLang(location.pathname) ?? 'en') !== (prefix ? 'te' : 'en')) setLinkLang(prefix ? 'te' : 'en')
       setR(current())
       window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior })
+      if (!HASH) setTimeout(toPart, 0)
     }
     if (HASH) {
       window.addEventListener('hashchange', on)
       return () => window.removeEventListener('hashchange', on)
     }
     window.addEventListener('popstate', on)
+    toPart()
     // In-app links are plain <a href="/projects/613">: the click becomes a pushState, so the page
     // changes without a reload. Links with a modifier key, another origin, a target, or a download
     // are left to the browser.

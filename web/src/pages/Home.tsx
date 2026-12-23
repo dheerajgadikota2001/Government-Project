@@ -15,6 +15,7 @@ import type { CommandItem } from '@/vendor/kokonut/action-search-bar'
 import { warmEngine } from '@/three/engine'
 import { firstPosterBase, preloadFirstPoster } from '@/three/posters'
 import { Poster } from '@/three/Poster'
+import { SPACE_COUNT } from '@/lib/space-sites'
 
 // Home is the first screen, so this file holds only the hero: the title, the search box and
 // the voice place. The big works (3D models and their data) and every section below the hero
@@ -97,7 +98,7 @@ function NewReport({ center }: { center?: boolean }) {
   return (
     <a href={href('report-satellite-pictures')} className={cn('mt-4 flex w-fit max-w-full items-center gap-2 rounded-full border border-foreground/25 bg-card px-3 py-1.5 text-[13.5px] hover:border-foreground/50', center && 'mx-auto')}>
       <span className="shrink-0 rounded-full bg-foreground px-2 py-0.5 text-[11.5px] font-semibold text-background">{lang === 'te' ? 'కొత్తది' : 'New'}</span>
-      <span className="min-w-0" lang={lang === 'te' ? 'te' : undefined}>{lang === 'te' ? 'అంతరిక్షం నుంచి పది పెద్ద పనులు: అప్పుడు, ఇప్పుడు' : 'Ten big works seen from space, then and now'}</span>
+      <span className="min-w-0" lang={lang === 'te' ? 'te' : undefined}>{lang === 'te' ? `అంతరిక్షం నుంచి ${SPACE_COUNT} పెద్ద పనులు: అప్పుడు, ఇప్పుడు` : `${SPACE_COUNT} big works seen from space, then and now`}</span>
     </a>
   )
 }

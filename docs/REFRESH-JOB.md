@@ -215,21 +215,29 @@ shown as refused, never filled from elsewhere.
 ### The satellite pictures and the 3D models (once a month in winter)
 
 The pictures on /reports/satellite-pictures and the ground under the 3D models come from the same place, the
-European Sentinel-2 satellite. It needs four extra packages, once: `pip install rasterio httpx pillow numpy opencv-python`.
+European Sentinel-2 satellite. It needs a few extra packages, once: `pip install pillow -r web/scripts/places/requirements.txt`.
 
 ```powershell
 cd web
 python scripts/make_space_views.py --newest      # only where a newer clear day exists; look at each new picture
-python scripts/make_places.py                    # the models' ground, from the newest picture
+python scripts/make_places.py                    # every model that stands on an older picture, 5 to 8 minutes each
 npm run test:space                               # pictures, words, models and pages agree
 npx vite build --outDir dist-posters --emptyOutDir
-python scripts/make_posters.py --dist dist-posters   # the instant pictures of the models, about 25 minutes
+python scripts/make_posters.py --dist dist-posters   # the instant pictures of the 26 places
 npm run test:posters
 ```
 
 A new picture can change what is true. Read `src/data/space_notes.json` against it before it goes out: the words
 under each place were written by eye from the first and the newest picture. A new sea wall is traced by hand in
 `src/three/scenes/places/structures.ts`.
+
+A small cloud on the newest picture does no harm in the report, but it would lie on the model's ground. Name a clearer day
+for the model in `data-inputs/space_sites.json` (`model`: which picture it stands in for, the day, and why). It counts only
+for as long as that picture is the newest.
+
+To add a place, follow the four steps at the top of `scripts/make_places.py`. A work gets a place only when a paper or an
+open map says where it stands. Two of the big works on Home have none (Uttarandhra Sujala Sravanthi and the Kurnool-IV
+power line), and their cards say so instead of showing a drawing.
 
 Known on 21 December 2026:
 - Final voter rolls for 2026 are being put on the collectorate sites from 22 December. The reader refuses them by

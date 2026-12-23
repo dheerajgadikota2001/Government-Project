@@ -1,24 +1,17 @@
-import type { Builder } from '../../View3D'
-import type { PlaceGround, PlaceParams } from '../place'
+import { loadPicture } from '../../core'
+import { openPack } from '../../pack'
+import { loadClose, loadCommon } from '../shared'
+import { FILES } from './files'
 
-// The works that stand on their own real ground (three/scenes/place.ts), each loaded only when it is looked at.
-// The airport, project 2, has a scene of its own, drawn from its published survey (three/scenes/bhogapuram.ts).
-const GROUND: Record<string, () => Promise<{ GROUND: PlaceGround }>> = {
-  polavaram: () => import('./polavaram'),
-  amaravati: () => import('./amaravati'),
-  ramayapatnam: () => import('./ramayapatnam'),
-  machilipatnam: () => import('./machilipatnam'),
-  mulapeta: () => import('./mulapeta'),
-  'kadapa-steel': () => import('./kadapa-steel'),
-  veligonda: () => import('./veligonda'),
-  gandikota: () => import('./gandikota'),
-  odalarevu: () => import('./odalarevu'),
+// The works that stand on their own real ground (three/scenes/place.ts), each fetched only when it is looked at.
+
+/** One place's model: its pack, its pictures and the photographs all places share arrive side by side, with the code that draws them. */
+export async function loadPlace(slug: string, small: boolean) {
+  const f = FILES[slug], at = (n: string) => `/3d/p/${n}`
+  if (!f) throw new Error(`no place called ${slug}`)
+  const far = small ? f.farSmall : f.far
+  const [scene, made, pack, photo, round, common] = await Promise.all([import('../place'), import('./structures'), openPack(at(f.pack)), loadPicture(at(small ? f.small : f.photo)), far ? loadPicture(at(far)) : null, loadCommon(small)])
+  // A phone opens with the small pictures. In full screen, where the land fills all of it, the full ones follow.
+  const finer = small ? { round: f.far ? () => loadPicture(at(f.far!)) : null, ground: () => loadPicture(at(f.photo)) } : undefined
+  return { default: scene.makePlace(pack, made.PLACES[slug], photo, common, round, () => loadClose(small), finer) }
 }
-
-/** One loader for each place, made once: View3D rebuilds a model when its loader changes. */
-export const PLACE_LOADERS: Record<string, () => Promise<{ default: Builder<PlaceParams> }>> = Object.fromEntries(
-  Object.entries(GROUND).map(([slug, ground]) => [slug, async () => {
-    const [scene, land, made] = await Promise.all([import('../place'), ground(), import('./structures')])
-    return { default: scene.makePlace(land.GROUND, made.PLACES[slug]) }
-  }]),
-)

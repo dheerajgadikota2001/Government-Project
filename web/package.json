@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/build_news.mjs && tsc -b && vite build && node scripts/prerender.mjs",
+    "build": "node scripts/build_news.mjs && node scripts/build_space_facts.mjs && tsc -b && vite build && node scripts/prerender.mjs",
     "build:check": "npm run build && node scripts/check_bundle_budget.mjs",
     "lint": "eslint .",
     "preview": "vite preview",

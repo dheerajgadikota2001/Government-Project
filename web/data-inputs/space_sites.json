@@ -88,7 +88,160 @@
     81.97,
     16.418
    ],
-   "width_m": 4000
+   "width_m": 4000,
+   "model": {
+    "instead_of": "2026-12-10",
+    "day": "2026-11-20",
+    "why": "a few small clouds lie over the village on the newer day, and would lie on the model's ground"
+   }
+  },
+  {
+   "slug": "vamsadhara",
+   "project": 614,
+   "centre": [
+    83.928,
+    18.672
+   ],
+   "width_m": 10500
+  },
+  {
+   "slug": "krishna-bridge",
+   "project": 611,
+   "centre": [
+    80.5585,
+    16.5365
+   ],
+   "width_m": 6000
+  },
+  {
+   "slug": "vijayawada-airport",
+   "project": 514,
+   "centre": [
+    80.797,
+    16.529
+   ],
+   "width_m": 3600
+  },
+  {
+   "slug": "rajahmundry-airport",
+   "project": 515,
+   "centre": [
+    81.8185,
+    17.1095
+   ],
+   "width_m": 3600
+  },
+  {
+   "slug": "iit-tirupati",
+   "project": 517,
+   "centre": [
+    79.592,
+    13.7135
+   ],
+   "width_m": 3600
+  },
+  {
+   "slug": "iiser-tirupati",
+   "project": 518,
+   "centre": [
+    79.5995,
+    13.7465
+   ],
+   "width_m": 3000
+  },
+  {
+   "slug": "kurnool-coach",
+   "project": 688,
+   "centre": [
+    78.0462,
+    15.8716
+   ],
+   "width_m": 2400
+  },
+  {
+   "slug": "orvakal",
+   "project": 680,
+   "centre": [
+    78.1313,
+    15.6534
+   ],
+   "width_m": 7600
+  },
+  {
+   "slug": "kopparthy",
+   "project": 681,
+   "centre": [
+    78.733,
+    14.4923
+   ],
+   "width_m": 6000
+  },
+  {
+   "slug": "nellore-barrage",
+   "project": 647,
+   "centre": [
+    79.981,
+    14.469
+   ],
+   "width_m": 4400
+  },
+  {
+   "slug": "sabbavaram",
+   "project": 550,
+   "centre": [
+    83.128,
+    17.79
+   ],
+   "width_m": 6400,
+   "newest": "2026-12-10",
+   "why": "thin cloud over the site on the newer days, which the cloud map does not mark"
+  },
+  {
+   "slug": "mahendratanaya",
+   "project": 636,
+   "centre": [
+    84.3157,
+    18.7316
+   ],
+   "width_m": 6000
+  },
+  {
+   "slug": "gorakallu",
+   "project": 634,
+   "centre": [
+    78.385,
+    15.574
+   ],
+   "width_m": 9000
+  },
+  {
+   "slug": "visakhapatnam",
+   "project": 3,
+   "centre": [
+    83.323,
+    17.7325
+   ],
+   "width_m": 5600,
+   "newest": "2026-12-09",
+   "why": "cloud over the western part of the city on the two newer days"
+  },
+  {
+   "slug": "darsi-railway",
+   "project": 531,
+   "centre": [
+    79.6965,
+    15.7735
+   ],
+   "width_m": 4400
+  },
+  {
+   "slug": "brahmam-sagar",
+   "project": 627,
+   "centre": [
+    78.8835,
+    14.7885
+   ],
+   "width_m": 9600
   }
  ]
 }
