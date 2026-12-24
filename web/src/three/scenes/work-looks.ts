@@ -16,7 +16,7 @@ const NOISE = `
 
 type Shader = { vertexShader: string; fragmentShader: string; uniforms: Record<string, { value: unknown }> }
 const wire = (sh: Shader, S: Shared, body: string, bump = '', shine = '') => {
-  sh.uniforms.pic = { value: S.pic }; sh.uniforms.uK = { value: S.K }; sh.uniforms.sunny = S.sunny; sh.uniforms.grain = S.grain; sh.uniforms.grainOn = S.grainOn
+  sh.uniforms.pic = { value: S.pic }; sh.uniforms.uK = { value: S.K }; sh.uniforms.sunny = S.sunny; sh.uniforms.grain = S.grain; sh.uniforms.grainOn = S.grainOn; sh.uniforms.fine = S.fine
   sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying vec2 vM; varying vec3 vWp; varying vec3 vWn;')
     .replace('#include <begin_vertex>', '#include <begin_vertex>\nvM = uv;')
     .replace('#include <fog_vertex>', `#include <fog_vertex>
@@ -27,7 +27,7 @@ const wire = (sh: Shader, S: Shared, body: string, bump = '', shine = '') => {
       vWp = (modelMatrix * wAt).xyz; vWn = normalize(mat3(modelMatrix) * wNo);`)
   sh.fragmentShader = sh.fragmentShader.replace('#include <common>', `#include <common>\nvarying vec2 vM; varying vec3 vWp; varying vec3 vWn; uniform sampler2D pic; uniform float uK; uniform float sunny; float paneShare = 0.0;\n${GRAIN}\n${NOISE}\n${BUMP}`)
     .replace('#include <map_fragment>', `
-      vec2 mt = vM; vec2 fw = fwidth(mt); float dotM = max(fw.x, fw.y);      // metres to a screen dot
+      vec2 mt = vM; vec2 fw = fwidth(mt) * fine; float dotM = max(fw.x, fw.y);      // metres to a screen dot
       vec3 seen = textureLod(pic, vec2(vWp.x / 16.0 + 0.5, vWp.z / 12.0 + 0.5), 0.8).rgb;
       vec2 rise = vec2(0.0);
       ${body}`)

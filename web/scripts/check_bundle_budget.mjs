@@ -8,7 +8,7 @@
 //   - the entry set: the script index.html loads plus every script it modulepreloads. This is
 //     what a first visit must download before anything can run. Budget: 200 KB.
 //   - every other chunk on its own. Budget: 150 KB. three.js and the 3D scenes are exempt:
-//     they load only when a model comes near the screen, never on the first screen.
+//     they load only when a reader opens a model, or a chart comes near the screen, never on the first screen.
 //
 // Usage: node scripts/check_bundle_budget.mjs [distDir]
 
@@ -20,7 +20,7 @@ const DIST = process.argv[2] ?? 'dist'
 const ENTRY_BUDGET_KB = 200
 const CHUNK_BUDGET_KB = 150
 // three.js itself and the scene modules, which live under src/three/ and load next to a model.
-const EXEMPT = /^(three|apmap|money|place|places|structures|host|shared|common|core|kit|labels|explore-state|engine|engine\.worker|View3D|Explore3D)-/
+const EXEMPT = /^(three|apmap|money|place|places|structures|host|shared|common|core|kit|labels|explore-state|engine|engine\.worker|film|light|pack|View3D|Explore3D)-/
 
 const kb = (n) => Math.round(n / 1024)
 const gz = (file) => gzipSync(readFileSync(file), { level: 9 }).length

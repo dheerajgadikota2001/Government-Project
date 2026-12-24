@@ -9,7 +9,7 @@
     "build:check": "npm run build && node scripts/check_bundle_budget.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
-    "test:3d": "node scripts/test_governor.mjs",
+    "test:3d": "node scripts/test_governor.mjs && node scripts/test_thrift.mjs",
     "test:posters": "node scripts/test_posters.mjs",
     "test:api": "node scripts/test_api.mjs",
     "unused": "node scripts/unused_files.mjs --fail",

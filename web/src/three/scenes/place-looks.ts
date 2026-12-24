@@ -23,6 +23,8 @@ export type Shared = {
   WM: number
   /** Half the height of the view, as a tangent over its dots: turns a distance into the size of one dot. */
   dot: { value: number }
+  /** See Stage.fine. */
+  fine: { value: number }
 }
 /** The land round the place, on a stretched grid: x = A sinh(k u). */
 export type Round = { pic: THREE.Texture; wet: THREE.Texture; A: number; k: number }
@@ -36,14 +38,14 @@ export const PATCHES = `
   float growth(vec2 m, float blur){ return smoothstep(0.32, 0.66, soft(m / 8.6) * 0.62 + mix(soft(m / 2.3 + 17.0), 0.5, blur) * 0.38); }`
 /** Which photograph is which, and how many metres it is across. The order is that of scripts/make_shared.py. */
 export const GRAIN = `
-  uniform highp sampler2DArray grain; uniform float grainOn;
+  uniform highp sampler2DArray grain; uniform float grainOn, fine;
   ${PATCHES}
   // the shoulder of a photograph: bright sand and concrete in full sun keep their grain instead of burning out
   vec3 film(vec3 c){ return c / (1.0 + 1.45 * max(0.0, dot(c, vec3(0.3, 0.55, 0.15)) - 0.09)); }
   // One kind of ground at a spot given in metres. The photograph is laid down shifted by a different amount in every
   // patch, and neighbouring patches melt into each other where their light and dark agree, so the eye finds no repeat.
   vec3 ground1(vec2 m, float layer, float size) {
-    vec2 a = m / size, ax = dFdx(a), ay = dFdy(a); float n = soft(a * 0.55 + layer * 7.3) * 9.0, i = floor(n), f = n - i;
+    vec2 a = m / size, ax = dFdx(a) * fine, ay = dFdy(a) * fine; float n = soft(a * 0.55 + layer * 7.3) * 9.0, i = floor(n), f = n - i;
     vec3 p = textureGrad(grain, vec3(a + sin(vec2(3.1, 7.7) * i), layer), ax, ay).rgb, q = textureGrad(grain, vec3(a + sin(vec2(3.1, 7.7) * (i + 1.0)), layer), ax, ay).rgb;
     vec3 c = mix(p, q, smoothstep(0.2, 0.8, f - 0.5 * dot(p - q, vec3(1.0))));
     return c * 2.0;
@@ -86,7 +88,7 @@ export const named = <M extends THREE.Material>(m: M, key: string) => { m.custom
 const wire = (sh: { uniforms: Record<string, unknown> }, S: Shared, R?: Round) => {
   sh.uniforms.pic = { value: R ? R.pic : S.pic }; sh.uniforms.shoreMap = { value: R ? R.wet : S.shore }
   if (R) sh.uniforms.ownPic = { value: S.pic }
-  sh.uniforms.grain = S.grain; sh.uniforms.grainOn = S.grainOn; sh.uniforms.sunny = S.sunny
+  sh.uniforms.grain = S.grain; sh.uniforms.grainOn = S.grainOn; sh.uniforms.fine = S.fine; sh.uniforms.sunny = S.sunny
 }
 
 /** The ground. Its colour is the satellite's at every spot. Closer than the satellite can see, real photographs of soil,
@@ -94,8 +96,8 @@ const wire = (sh: { uniforms: Record<string, unknown> }, S: Shared, R?: Round) =
 export function groundLook(S: Shared, R?: Round) {
   const m = new THREE.MeshStandardMaterial({ roughness: 0.97, metalness: 0, envMapIntensity: 0.55 })
   m.onBeforeCompile = (sh) => {
-    wire(sh, S, R)
-    head(sh, 'varying vec3 vW; varying float vUpN;', `varying vec3 vW; varying float vUpN; vec2 rise = vec2(0.0);\n${FIND(S, R)}\n${GRAIN}\n${BUMP}
+    wire(sh, S, R); (sh.uniforms as Record<string, unknown>).uDot = S.dot
+    head(sh, 'varying vec3 vW; varying float vUpN;', `varying vec3 vW; varying float vUpN; uniform float uDot; vec2 rise = vec2(0.0);\n${FIND(S, R)}\n${GRAIN}\n${BUMP}
       // The picture, read smoothly: enlarged with a round brush, so its own dots never show as squares or diamonds.
       vec3 smoothPic(vec2 uv) {
         vec2 n = vec2(textureSize(pic, 0)), st = uv * n - 0.5, f = fract(st), i = floor(st), f2 = f * f, f3 = f2 * f;
@@ -106,13 +108,14 @@ export function groundLook(S: Shared, R?: Round) {
     sh.vertexShader = sh.vertexShader.replace('#include <worldpos_vertex>', '#include <worldpos_vertex>\nvW = (modelMatrix * vec4(transformed, 1.0)).xyz; vUpN = normal.y;')
     sh.fragmentShader = sh.fragmentShader.replace('#include <map_fragment>', `
       vec2 mt = vW.xz / ${S.K.toFixed(8)}, uv = spot(mt);
-      float dotM = max(length(dFdx(mt)), length(dFdy(mt)));                                     // metres to a screen dot
-      vec2 texels = fwidth(uv) * vec2(textureSize(pic, 0)); float big = max(texels.x, texels.y);  // picture dots to a screen dot
-      vec3 seen = texture2D(pic, uv).rgb;
+      float dotM = max(length(dFdx(mt)), length(dFdy(mt))) * fine;                              // metres to a dot of the picture
+      vec2 texels = fwidth(uv) * fine * vec2(textureSize(pic, 0)); float big = max(texels.x, texels.y);  // picture dots to a screen dot
+      vec3 seen = textureGrad(pic, uv, dFdx(uv) * fine, dFdy(uv) * fine).rgb;
       if (big < 0.9) seen = mix(smoothPic(uv), seen, smoothstep(0.6, 0.9, big));
       ${R ? 'seen = met(seen, mt);' : ''}
-      // from above a wood is one dark roof; come down under it and there is dry grass and leaf litter in a lighter shade
-      { float dk = dot(seen, vec3(0.3, 0.55, 0.15)), shade = (1.0 - smoothstep(0.035, 0.095, dk)) * (1.0 - smoothstep(0.25, 2.2, dotM)); seen = mix(seen, mix(seen * 2.1, vec3(0.098, 0.090, 0.054), 0.55), shade * 0.85); }
+      // From above a wood is one dark roof; come down under it and there is dry grass and leaf litter in a lighter shade. How far
+      // down is a matter of distance, not of how many dots are drawn: a wood must not change its light when the model comes to rest.
+      { float dk = dot(seen, vec3(0.3, 0.55, 0.15)), close0 = dotM * ${((2 * Math.tan(Math.PI / 12)) / 900).toFixed(8)} / (uDot * fine), shade = (1.0 - smoothstep(0.035, 0.095, dk)) * (1.0 - smoothstep(0.25, 2.2, close0)); seen = mix(seen, mix(seen * 2.1, vec3(0.098, 0.090, 0.054), 0.55), shade * 0.85); }
       if (grainOn > 0.0 && dotM < 14.0) {
         vec3 k = textureLod(pic, uv, ${R ? '0.0' : '1.6'}).rgb; float lum = dot(k, vec3(0.3, 0.55, 0.15));
         float green = smoothstep(-0.006, 0.030, k.g - k.r), pale = smoothstep(0.26, 0.46, lum) * (1.0 - green), steep = smoothstep(0.86, 0.68, vUpN) * (1.0 - 0.7 * green);
@@ -202,9 +205,9 @@ export function waterLook(S: Shared, ripple: THREE.Texture, tint: THREE.Color, s
 // is enough to give neighbouring dots different windows.
 const HOUSE = `
   vec3 seen = vTint; float lum = dot(seen, vec3(0.3, 0.55, 0.15)), id = floor(vId * 1024.0 + 0.5) / 1024.0;
-  vec3 c; float rough = 0.9; vec2 fm = fwidth(vM); float dotM = max(fm.x, fm.y);
+  vec3 c; float rough = 0.9; vec2 fm = fwidth(vM) * fine; float dotM = max(fm.x, fm.y);
   if (vRoof > 0.5) {
-    float aa = fwidth(rimM) + 0.02, rim = 1.0 - smoothstep(0.32 - aa, 0.32 + aa, rimM), near = 1.0 - smoothstep(0.35, 1.6, aa);
+    float aa = fwidth(rimM) * fine + 0.02, rim = 1.0 - smoothstep(0.32 - aa, 0.32 + aa, rimM), near = 1.0 - smoothstep(0.35, 1.6, aa);
     float shade = (1.0 - smoothstep(0.32, 1.1 + aa, rimM)) * (1.0 - rim);
     vec3 slab = mix(vec3(0.36, 0.34, 0.31), seen * 1.15 + 0.015, 0.72);
     slab *= mix(vec3(1.0), ground1(vRp + id * 40.0, 11.0, 6.0), grainOn) * (0.86 + 0.28 * soft(vRp * 0.45 + id * 91.0));
@@ -244,32 +247,54 @@ const HOUSE = `
   diffuseColor.rgb = c;`
 const HOUSE_VARY = 'varying vec2 vM; varying float vRoof; varying float vTall; varying float vId; varying vec3 vTint; varying vec2 vRp; varying float vBig;'
 
+/** How large this copy of the box is, in metres; and how a roof lies behind its rim: a little in from the wall and a little down. */
+const DIM = (S: Shared) => `vec3 dim = vec3(length(instanceMatrix[0].xyz) / ${S.K.toFixed(8)}, length(instanceMatrix[1].xyz) / ${S.V.toFixed(8)}, length(instanceMatrix[2].xyz) / ${S.K.toFixed(8)});`
+const RIM = 'float lip = min(0.85, (dim.y - 0.6) * 0.167); transformed.xz -= sign(boxAt.xz) * inset.x * 0.24 / dim.xz; transformed.y -= inset.y * lip / dim.y;'
+
 /** Buildings drawn as many copies of one box, each at its real place, size and turn. */
 export function homesLook(S: Shared, industry = false) {
   // the box has no underside, so its shadow is cast by the faces the sun sees
   const m = new THREE.MeshStandardMaterial({ roughness: 0.88, metalness: 0, envMapIntensity: 0.6, shadowSide: THREE.FrontSide })
   m.onBeforeCompile = (sh) => {
-    Object.assign(sh.uniforms, { pic: { value: S.pic }, grain: S.grain, grainOn: S.grainOn })
+    Object.assign(sh.uniforms, { pic: { value: S.pic }, grain: S.grain, grainOn: S.grainOn, fine: S.fine })
     head(sh, `${HOUSE_VARY} varying vec2 vRh; uniform sampler2D pic; attribute vec2 aIn;`, `${HOUSE_VARY} varying vec2 vRh; ${GRAIN}`)
-    sh.vertexShader = sh.vertexShader.replace('#include <begin_vertex>', `#include <begin_vertex>
-      vec3 dim = vec3(length(instanceMatrix[0].xyz) / ${S.K.toFixed(8)}, length(instanceMatrix[1].xyz) / ${S.V.toFixed(8)}, length(instanceMatrix[2].xyz) / ${S.K.toFixed(8)});
-      vRoof = step(0.5, normal.y); vTall = dim.y; vId = floor(fract(sin(dot(instanceMatrix[3].xz, vec2(1271.3, 3117.7))) * 4375.5) * 1024.0) / 1024.0;
-      vM = vec2((abs(normal.x) > 0.5 ? position.z * dim.z + 400.0 : position.x * dim.x) + 200.0 + normal.x * 50.0 + normal.z * 90.0, position.y * dim.y - 0.6);
+    // A wall marked with a number below nought turns to the reader (`seenBox` in place.ts). -1: one of two, which goes half way
+    // round the house when he stands on its other side. -2: the only one, which goes where the most of a wall is to be seen.
+    sh.vertexShader = sh.vertexShader.replace('#include <beginnormal_vertex>', `vec3 boxAt = position, objectNormal = normal;
+      if (aIn.x < 0.0) {
+        vec3 eye = cameraPosition - instanceMatrix[3].xyz; vec2 side = vec2(dot(eye, instanceMatrix[0].xyz), dot(eye, instanceMatrix[2].xyz));      // which way he stands, times how wide and deep the house is
+        vec2 wide = vec2(dot(instanceMatrix[0].xyz, instanceMatrix[0].xyz), dot(instanceMatrix[2].xyz, instanceMatrix[2].xyz));
+        if (aIn.x < -1.5 && abs(side.y) * wide.x > abs(side.x) * wide.y) { boxAt.xz = vec2(-boxAt.z, boxAt.x); objectNormal.xz = vec2(-objectNormal.z, objectNormal.x); }
+        if ((abs(objectNormal.x) > 0.5 ? side.x : side.y) < 0.0) { boxAt.xz = -boxAt.xz; objectNormal.xz = -objectNormal.xz; }
+      }
+      vec3 boxUp = objectNormal; vec2 inset = max(aIn, vec2(0.0));`)
+      .replace('#include <begin_vertex>', `vec3 transformed = boxAt; ${DIM(S)}
+      vRoof = step(0.5, boxUp.y); vTall = dim.y; vId = floor(fract(sin(dot(instanceMatrix[3].xz, vec2(1271.3, 3117.7))) * 4375.5) * 1024.0) / 1024.0;
+      vM = vec2((abs(boxUp.x) > 0.5 ? boxAt.z * dim.z + 400.0 : boxAt.x * dim.x) + 200.0 + boxUp.x * 50.0 + boxUp.z * 90.0, boxAt.y * dim.y - 0.6);
       vTint = textureLod(pic, vec2(instanceMatrix[3].x / 16.0 + 0.5, instanceMatrix[3].z / 12.0 + 0.5), 1.0).rgb;
-      vRp = position.xz * dim.xz; vRh = dim.xz * 0.5;
-      vBig = ${industry ? 'step(420.0, dim.x * dim.z)' : '0.0'};
-      float lip = min(0.85, (dim.y - 0.6) * 0.167); transformed.xz -= sign(position.xz) * aIn.x * 0.24 / dim.xz; transformed.y -= aIn.y * lip / dim.y; vRp = transformed.xz * dim.xz; vM.y -= aIn.y * lip;`)
+      vRh = dim.xz * 0.5; vBig = ${industry ? 'step(420.0, dim.x * dim.z)' : '0.0'};
+      ${RIM} vRp = transformed.xz * dim.xz; vM.y -= inset.y * lip;`)
     sh.fragmentShader = sh.fragmentShader.replace('#include <map_fragment>', `vec2 rq = vRh - abs(vRp); float rimM = min(rq.x, rq.y); ${HOUSE}`)
       .replace('#include <roughnessmap_fragment>', 'float roughnessFactor = rough;')
   }
   return named(m, `homes ${S.WM} ${industry}`)
+}
+/** What houses with a rim throw their shadow with. Their roofs lie behind the rim here as well: thrown with the plain box, each
+ *  roof stood in the shade of a lid that is not there, and showed it as a pattern of dots. */
+export function homesShade(S: Shared) {
+  const m = new THREE.MeshDepthMaterial()
+  m.onBeforeCompile = (sh) => {
+    sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nattribute vec2 aIn;')
+      .replace('#include <begin_vertex>', `#include <begin_vertex>\n{ vec3 boxAt = position; vec2 inset = aIn; ${DIM(S)} ${RIM} }`)
+  }
+  return named(m, `homes shade ${S.WM}`)
 }
 
 /** Buildings with a shape of their own, joined into one mesh. */
 export function shapesLook(S: Shared, industry = false) {
   const m = new THREE.MeshStandardMaterial({ roughness: 0.85, metalness: 0, envMapIntensity: 0.65 })
   m.onBeforeCompile = (sh) => {
-    Object.assign(sh.uniforms, { pic: { value: S.pic }, grain: S.grain, grainOn: S.grainOn })
+    Object.assign(sh.uniforms, { pic: { value: S.pic }, grain: S.grain, grainOn: S.grainOn, fine: S.fine })
     head(sh, `${HOUSE_VARY} varying float vRim; uniform sampler2D pic; attribute vec4 aWall; attribute vec2 aSpot;`, `${HOUSE_VARY} varying float vRim; ${GRAIN}`)
     sh.vertexShader = sh.vertexShader.replace('#include <begin_vertex>', `#include <begin_vertex>
       vM = aWall.xy; vTall = aWall.z; vRoof = step(0.5, normal.y); vRim = aWall.w; vRp = position.xz / ${S.K.toFixed(8)}; vId = floor(fract(sin(dot(aSpot, vec2(1271.3, 3117.7))) * 4375.5) * 1024.0) / 1024.0;
@@ -284,7 +309,7 @@ export function shapesLook(S: Shared, industry = false) {
 export function roadsLook(S: Shared) {
   const m = new THREE.MeshStandardMaterial({ roughness: 0.92, metalness: 0, envMapIntensity: 0.45, transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -3, polygonOffsetUnits: -3 })
   m.onBeforeCompile = (sh) => {
-    sh.uniforms.pic = { value: S.pic }; sh.uniforms.uDot = S.dot; sh.uniforms.uK = { value: S.K }; sh.uniforms.grain = S.grain; sh.uniforms.grainOn = S.grainOn
+    sh.uniforms.pic = { value: S.pic }; sh.uniforms.uDot = S.dot; sh.uniforms.uK = { value: S.K }; sh.uniforms.grain = S.grain; sh.uniforms.grainOn = S.grainOn; sh.uniforms.fine = S.fine
     head(sh, 'attribute vec4 aRoad; attribute vec2 aSide; varying vec3 vR; varying float vThin; varying float vHw; varying vec2 vAt; uniform float uDot; uniform float uK;',
       `varying vec3 vR; varying float vThin; varying float vHw; varying vec2 vAt; uniform sampler2D pic; ${GRAIN}`)
     // aRoad: metres along, side of the line (-1 or 1), half width in metres, kind
@@ -300,7 +325,7 @@ export function roadsLook(S: Shared) {
       vec3 tar = mix(vec3(0.30, 0.29, 0.28), vec3(0.17, 0.17, 0.18), major * (1.0 - step(3.5, k)));
       vec3 c = mix(mix(tar, seen, 0.34), seen * 1.35 + 0.04, track);
       c = mix(c, vec3(0.30, 0.27, 0.25), rail);
-      float fa = fwidth(across), near = (1.0 - smoothstep(0.35, 1.2, fa)) * vThin;
+      float fa = fwidth(across) * fine, near = (1.0 - smoothstep(0.35, 1.2, fa)) * vThin;
       vec2 onRoad = vec2(along, across); float dust = 0.0;
       if (near > 0.01) {
         c *= mix(vec3(1.0), ground1(onRoad, track > 0.5 ? 4.0 : 10.0, track > 0.5 ? 4.0 : 2.6), grainOn * near * (1.0 - rail));

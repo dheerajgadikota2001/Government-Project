@@ -23,7 +23,9 @@ const kindOf = Object.fromEntries(TREES.kinds.map((k, i) => [k.name, i])) as Rec
 export type Sheets = { leaves: { value: THREE.Texture }; leans: { value: THREE.Texture } }
 const tex = (im: ImageBitmap, srgb: boolean) => { const t = new THREE.Texture(im); t.flipY = false; t.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace; t.generateMipmaps = true; t.minFilter = THREE.LinearMipmapLinearFilter; t.anisotropy = 2; t.needsUpdate = true; return t }
 export const sheetsOf = (w: Woods): Sheets => ({ leaves: { value: tex(w.pic, true) }, leans: { value: tex(w.nor, false) } })
-export function sharpen(s: Sheets, w: Woods) { const a = s.leaves.value, b = s.leans.value; s.leaves.value = tex(w.pic, true); s.leans.value = tex(w.nor, false); a.dispose(); b.dispose() }
+/** A sharper pair of the same two sheets. */
+export const pairOf = (w: Woods): [THREE.Texture, THREE.Texture] => [tex(w.pic, true), tex(w.nor, false)]
+export function sharpen(s: Sheets, leaves: THREE.Texture, leans: THREE.Texture) { const a = s.leaves.value, b = s.leans.value; s.leaves.value = leaves; s.leans.value = leans; a.dispose(); b.dispose() }
 
 /** What the bushes and the grass ask of the land: its height, where nothing may grow, and where the reader stands. */
 export type Floor = { high: THREE.DataTexture; free: THREE.Texture; eye: { value: THREE.Vector3 }; ahead: { value: THREE.Vector3 } }
@@ -125,7 +127,9 @@ export const widthOf = (kind: number) => TREES.kinds[kind].wide
 
 const quad = () => { const g = new THREE.InstancedBufferGeometry(), q = new THREE.PlaneGeometry(1, 1); g.index = q.index; g.setAttribute('position', q.attributes.position); g.setAttribute('normal', q.attributes.normal); g.setAttribute('uv', q.attributes.uv); return g }
 
+/** Trees tile by tile. Each tile comes back with what it takes to draw fewer of them: how many there are, and how tall. */
 export function plant(root: THREE.Object3D, spots: TreeSpot[], tiles: [number, number], size: [number, number], mats: ReturnType<typeof treeMaterials>) {
+  const out: { g: THREE.InstancedBufferGeometry; n: number; at: THREE.Vector3; r: number; tall: number }[] = []
   const [TX, TY] = tiles, [UW, UD] = size, groups = Array.from({ length: TX * TY }, () => [] as TreeSpot[])
   for (const s of spots) groups[Math.min(TY - 1, Math.max(0, Math.floor((s.z / UD + 0.5) * TY))) * TX + Math.min(TX - 1, Math.max(0, Math.floor((s.x / UW + 0.5) * TX)))].push(s)
   for (const list of groups) {
@@ -135,17 +139,19 @@ export function plant(root: THREE.Object3D, spots: TreeSpot[], tiles: [number, n
     g.setAttribute('aAt', new THREE.InstancedBufferAttribute(at, 4)); g.setAttribute('aHow', new THREE.InstancedBufferAttribute(how, 4)); g.instanceCount = list.length
     g.boundingBox = box; g.boundingSphere = box.getBoundingSphere(new THREE.Sphere())
     const m = new THREE.Mesh(g, mats.face); m.customDepthMaterial = mats.depth; m.castShadow = true; m.receiveShadow = false; m.userData.noFit = true
-    root.add(m)
+    root.add(m); out.push({ g, n: list.length, at: g.boundingSphere.center, r: g.boundingSphere.radius, tall: list.reduce((a, s) => a + s.tall, 0) / list.length })
   }
+  return out
 }
 
-/** `n` seeds spread evenly over a square, one to a cell, so nothing clumps and nothing is left bald. */
-function seeds(n: number) {
-  const g = quad(), side = Math.round(Math.sqrt(n)), a = new Float32Array(side * side * 4), odd = (i: number, k: number) => { const s = Math.sin(i * 12.9898 + k * 78.233) * 43758.5453; return s - Math.floor(s) }
+/** `n` seeds spread evenly over a square, one to a cell, so nothing clumps and nothing is left bald: four numbers each. */
+function seedsOf(n: number) {
+  const side = Math.round(Math.sqrt(n)), a = new Float32Array(side * side * 4), odd = (i: number, k: number) => { const s = Math.sin(i * 12.9898 + k * 78.233) * 43758.5453; return s - Math.floor(s) }
   for (let i = 0; i < side * side; i++) a.set([((i % side) + odd(i, 1)) / side, (Math.floor(i / side) + odd(i, 2)) / side, odd(i, 3), odd(i, 4)], i * 4)
-  g.setAttribute('aSeed', new THREE.InstancedBufferAttribute(a, 4)); g.instanceCount = side * side
-  return g
+  return a
 }
+function sown(a: Float32Array) { const g = quad(); g.setAttribute('aSeed', new THREE.InstancedBufferAttribute(a, 4)); g.instanceCount = a.length / 4; return g }
+const seeds = (n: number) => sown(seedsOf(n))
 
 /** The bushes and the grass round a reader on the ground. Both are drawn only when the camera is low. */
 export function groundCover(S: Shared, sheets: Sheets, floor: Floor, grass: ImageBitmap, level: number) {
@@ -218,6 +224,49 @@ export function farWoods(S: Shared, sheets: Sheets, R: Round, F: { heights: Floa
       vec3 off = cameraPosition - at.xyz; float away = length(off); at.w *= at.w < 0.0034 * away ? 0.0 : 1.0 - smoothstep(0.08, 0.17, off.y / away);
     }`
   const mats = treeMaterials(S, sheets, { key: `far ${S.WM} ${R.A} ${o.base}`, stand, reads: { farPic: { value: R.pic }, farHigh: { value: high }, farWet: { value: R.wet } }, seen: `textureLod(farPic, spotF(spot.xz / ${K}), 1.0).rgb` })
-  const m = new THREE.Mesh(seeds(o.level >= 3 ? 44000 : o.level === 2 ? 16000 : 5000), mats.face); m.frustumCulled = false; m.userData.noFit = true
-  return m
+  // The shader puts a tree where a seed falls on dark green land outside the place. Four seeds in five never do, and the chip
+  // had to be told so in every frame. They are sorted out here once, by the same questions asked a little more kindly, so that the
+  // shader still has the last word; and the rest are kept by grove, so that those behind the reader are not asked at all.
+  const all4 = seedsOf(o.level >= 3 ? 44000 : o.level === 2 ? 16000 : 5000), wet = R.wet.image as unknown as { data: Uint8Array; width: number }, dots = readDots(R.pic.image as ImageBitmap), GROVES = 9
+  const groves = Array.from({ length: GROVES * GROVES }, () => ({ seeds: [] as number[], box: new THREE.Box3() })), v = new THREE.Vector3(), out: Wood[] = []
+  const land = (qx: number, qy: number) => { const u = Math.min(F.n - 1.001, Math.max(0, qx * (F.n - 1))), w = Math.min(F.n - 1.001, Math.max(0, qy * (F.n - 1))), i = Math.floor(w) * F.n + Math.floor(u), a = u % 1, b = w % 1; return F.heights[i] * (1 - a) * (1 - b) + F.heights[i + 1] * a * (1 - b) + F.heights[i + F.n] * (1 - a) * b + F.heights[i + F.n + 1] * a * b }
+  for (let i = 0; i < all4.length; i += 4) {
+    const qx = 0.5 + (all4[i] - 0.5) * edge * 2, qy = 0.5 + (all4[i + 1] - 0.5) * edge * 2, x = R.A * Math.sinh((qx - 0.5) * R.k * 2), y = R.A * Math.sinh((qy - 0.5) * R.k * 2)
+    if (Math.abs(x) < HW + 6 && Math.abs(y) < HH + 6) continue
+    if (around4(wet.width, wet.width, qx, qy).every((k) => wet.data[k] > 107)) continue
+    if (dots && all4[i + 2] > woodAt(dots, qx, qy) * 1.3 + 0.03) continue
+    const g = groves[Math.min(GROVES - 1, Math.floor(all4[i + 1] * GROVES)) * GROVES + Math.min(GROVES - 1, Math.floor(all4[i] * GROVES))], out1 = Math.hypot(Math.max(0, Math.abs(x) - HW), Math.max(0, Math.abs(y) - HH)), foot = (land(qx, qy) - o.base - 0.6 - (out1 * out1) / 14.8e6) * S.K
+    g.seeds.push(all4[i], all4[i + 1], all4[i + 2], all4[i + 3]); g.box.expandByPoint(v.set((x - 17) * S.K, foot, (y - 17) * S.K)); g.box.expandByPoint(v.set((x + 17) * S.K, foot + 17 * S.K, (y + 17) * S.K))
+  }
+  for (const { seeds: s, box } of groves) {
+    if (!s.length) continue
+    const g = sown(Float32Array.from(s)); g.boundingBox = box; g.boundingSphere = box.getBoundingSphere(new THREE.Sphere())
+    const m = new THREE.Mesh(g, mats.face); m.userData.noFit = true; out.push({ m, at: g.boundingSphere.center, r: g.boundingSphere.radius, top: box.max.y })
+  }
+  return out
+}
+/** A grove of the woods beyond the place. */
+export type Wood = { m: THREE.Mesh; at: THREE.Vector3; r: number; top: number }
+
+type Dots = { w: number; h: number; data: Uint8ClampedArray }
+/** The dots of a picture, or nothing where the browser will not hand them out: then every seed is kept. */
+function readDots(im: ImageBitmap): Dots | null {
+  try {
+    const c = document.createElement('canvas'); c.width = im.width; c.height = im.height
+    const g = c.getContext('2d', { willReadFrequently: true })!; g.drawImage(im, 0, 0)
+    return { w: im.width, h: im.height, data: g.getImageData(0, 0, im.width, im.height).data }
+  } catch { return null }
+}
+const LINEAR = Float32Array.from({ length: 256 }, (_, i) => { const s = i / 255; return s <= 0.04045 ? s / 12.92 : ((s + 0.055) / 1.055) ** 2.4 })
+/** The four dots of a picture that a spot is read from. */
+function around4(w: number, h: number, x: number, y: number) {
+  const u = Math.floor(x * w - 0.5), v = Math.floor(y * h - 0.5), at = (i: number, j: number) => Math.min(h - 1, Math.max(0, v + j)) * w + Math.min(w - 1, Math.max(0, u + i))
+  return [at(0, 0), at(1, 0), at(0, 1), at(1, 1)]
+}
+/** How thick a wood stands at a spot of the far picture: never less than the shader will say, which mixes the same four dots. */
+function woodAt(d: Dots, x: number, y: number) {
+  const step = (a: number, b: number, t: number) => { const u = Math.min(1, Math.max(0, (t - a) / (b - a))); return u * u * (3 - 2 * u) }
+  let light = 1, green = -1
+  for (const k of around4(d.w, d.h, x, y)) { const r = LINEAR[d.data[4 * k]], g = LINEAR[d.data[4 * k + 1]], b = LINEAR[d.data[4 * k + 2]]; light = Math.min(light, r * 0.3 + g * 0.55 + b * 0.15); green = Math.max(green, g - r) }
+  return Math.max(0.05, (1 - step(0.045, 0.13, light)) * (0.25 + 0.75 * step(-0.004, 0.022, green)))
 }

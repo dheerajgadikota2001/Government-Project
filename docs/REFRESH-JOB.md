@@ -222,9 +222,21 @@ cd web
 python scripts/make_space_views.py --newest      # only where a newer clear day exists; look at each new picture
 python scripts/make_places.py                    # every model that stands on an older picture, 5 to 8 minutes each
 npm run test:space                               # pictures, words, models and pages agree
-npx vite build --outDir dist-posters --emptyOutDir
-python scripts/make_posters.py --dist dist-posters   # the instant pictures of the 26 places
+npx vite build --mode posters --outDir dist-posters --emptyOutDir   # the one build in which the models run in the page
+python scripts/make_posters.py --dist dist-posters   # the pictures of the 26 places that the pages show
 npm run test:posters
+```
+
+After any change to the 3D code, or a new place, three checks more. The first counts what a moving picture of every place asks
+of a graphics chip, against a limit, and the second looks at the pages as a reader has them; both run anywhere. The third
+needs a computer with a graphics chip, an ordinary laptop, and is run on the preview address before the preview goes live: it
+measures how long the chip makes the rest of the browser wait, which nothing else can see.
+
+```powershell
+npm run test:3d
+python scripts/check_3d_load.py --dist dist
+python scripts/check_3d_live.py --dist dist
+python scripts/check_3d_chip.py --url https://<preview address>
 ```
 
 A new picture can change what is true. Read `src/data/space_notes.json` against it before it goes out: the words

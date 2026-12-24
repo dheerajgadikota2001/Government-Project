@@ -20,7 +20,7 @@ const within = (h: number[], x: number, z: number) => {
 const LOW = 0.12, HIGH = Math.PI * 0.462          // from almost straight above to just over the ground, never under it
 const EYE = 1.75, LIFT = 26                       // metres: a person's eyes; how far off a spot the reader stops being a bird
 
-export function createHand(el: HTMLElement, o: { pose: Pose; fov: number; bounds: [number, number, number, number, number, number]; floor: Floor | null; nearest: number; furthest: number; metre?: number; calm: boolean; move: (p: Pose, fov?: number) => void; onStand?: (on: boolean) => void }): Hand {
+export function createHand(el: HTMLElement, o: { pose: Pose; fov: number; bounds: [number, number, number, number, number, number]; floor: Floor | null; nearest: number; furthest: number; metre?: number; calm: boolean; move: (p: Pose, fov?: number) => void; onStand?: (on: boolean) => void; names?: HTMLElement | null }): Hand {
   const home = { t: [o.pose[3], o.pose[4], o.pose[5]] as V, az: 0, pol: 0, d: 0 }
   const rel: V = [o.pose[0] - o.pose[3], o.pose[1] - o.pose[4], o.pose[2] - o.pose[5]]
   home.d = Math.hypot(...rel); home.pol = Math.acos(rel[1] / home.d); home.az = Math.atan2(rel[0], rel[2])
@@ -181,7 +181,8 @@ export function createHand(el: HTMLElement, o: { pose: Pose; fov: number; bounds
   const down = new Map<number, { x: number; y: number }>()
   let moved = 0, tapAt = 0, tapX = 0, tapY = 0
   const onDown = (e: PointerEvent) => {
-    el.setPointerCapture?.(e.pointerId)
+    // A finger that comes down on a name may be tapping it or starting to turn the model. The name keeps it until it moves.
+    if (e.currentTarget === el) el.setPointerCapture?.(e.pointerId)
     down.set(e.pointerId, { x: e.clientX, y: e.clientY }); glide = null; va = vp = 0
     if (down.size === 1) moved = 0
   }
@@ -190,6 +191,7 @@ export function createHand(el: HTMLElement, o: { pose: Pose; fov: number; bounds
     if (!p) return
     const dx = e.clientX - p.x, dy = e.clientY - p.y
     moved += Math.abs(dx) + Math.abs(dy)
+    if (e.currentTarget !== el && moved > 8) el.setPointerCapture?.(e.pointerId)      // from here on it is a hand on the model, and no tap
     if (down.size === 1) {
       if (e.buttons & 2 || e.shiftKey) slide(dx, dy)
       else { const k = (Math.PI * 2 * 0.62) / Math.max(1, el.clientHeight); va = -dx * k * 0.5 + va * 0.5; vp = -dy * k * 0.5 + vp * 0.5; spin(-dx * k, -dy * k) }
@@ -205,6 +207,7 @@ export function createHand(el: HTMLElement, o: { pose: Pose; fov: number; bounds
   const onUp = (e: PointerEvent) => {
     if (!down.delete(e.pointerId)) return
     if (down.size) { va = vp = 0; return }
+    if (moved < 8 && e.currentTarget !== el) { va = vp = 0; return }
     if (moved < 8) {
       // a second tap in the same place flies down to it
       const now = performance.now()
@@ -222,8 +225,12 @@ export function createHand(el: HTMLElement, o: { pose: Pose; fov: number; bounds
     zoomAt(Math.exp(clamp(e.deltaY * (e.deltaMode ? 18 : 1), -240, 240) * 0.0016), me ? undefined : under(e.clientX, e.clientY)); send()
   }
   const noMenu = (e: Event) => e.preventDefault()
-  el.addEventListener('pointerdown', onDown); el.addEventListener('pointermove', onMove); el.addEventListener('pointerup', onUp); el.addEventListener('pointercancel', onUp)
-  el.addEventListener('wheel', onWheel, { passive: false }); el.addEventListener('contextmenu', noMenu)
+  // the names lie over the model: a hand that starts on one of them turns the model all the same
+  const both = [el, ...(o.names ? [o.names] : [])]
+  for (const x of both) {
+    x.addEventListener('pointerdown', onDown); x.addEventListener('pointermove', onMove); x.addEventListener('pointerup', onUp); x.addEventListener('pointercancel', onUp)
+    x.addEventListener('wheel', onWheel, { passive: false }); x.addEventListener('contextmenu', noMenu)
+  }
   return {
     zoom: (f) => {
       if (me) { if (f > 1) { lift(); to({ d: s.d * 1.6 }) } else { walk(9); send() } return }
@@ -255,6 +262,6 @@ export function createHand(el: HTMLElement, o: { pose: Pose; fov: number; bounds
       for (let i = 1; i < 28; i++) { const t = i / 28; if (land(e[0] + (p.x - e[0]) * t, e[2] + (p.z - e[2]) * t) > e[1] + (p.y - e[1]) * t + 1.2 * M) return false }
       return true
     },
-    end: () => { cancelAnimationFrame(raf); el.removeEventListener('pointerdown', onDown); el.removeEventListener('pointermove', onMove); el.removeEventListener('pointerup', onUp); el.removeEventListener('pointercancel', onUp); el.removeEventListener('wheel', onWheel); el.removeEventListener('contextmenu', noMenu) },
+    end: () => { cancelAnimationFrame(raf); for (const x of both) { x.removeEventListener('pointerdown', onDown); x.removeEventListener('pointermove', onMove); x.removeEventListener('pointerup', onUp); x.removeEventListener('pointercancel', onUp); x.removeEventListener('wheel', onWheel); x.removeEventListener('contextmenu', noMenu) } },
   }
 }

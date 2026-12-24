@@ -14,8 +14,8 @@ import { SPACE_OF } from '@/lib/space-sites'
 import { placeNote } from '@/lib/place-words'
 import { hasPlace, PlaceModel } from '@/components/PlaceModel'
 
-// The first screen's big works: one model at a time, chips to jump, swipe on phones.
-// Only the work on screen runs its model; the others wait until they are swiped in.
+// The first screen's big works: one at a time, chips to jump, swipe on phones. Each shows the finished picture of its real
+// place; the 3D opens from it, full screen, when the reader asks.
 
 /** The real place a work's model shows, on its newest satellite picture, when we know where the work stands. */
 const placeOf = (w: BigWork) => (hasPlace(SPACE_OF[w.id]) ? SPACE_OF[w.id] : null)
@@ -25,32 +25,27 @@ export const stillOf = (w: BigWork) => { const place = placeOf(w); return place 
 /** Which day the picture under the model is from, and which part of it is drawn. */
 const noteOf = (w: BigWork) => { const place = placeOf(w); return place ? placeNote(place, false) : null }
 
-/** A work's baked picture (or its name until the picture arrives). It never leaves its card: the live place comes and goes
- *  on top of it, so a reader who moves on from a work, or swipes to one, never sees an empty box. */
+/** A work's baked picture (or its name until the picture arrives). It never leaves its card: the names and the way
+ *  into the 3D lie on top of it, so a reader who moves on from a work, or swipes to one, never sees an empty box. */
 function WorkStill({ w, near, here }: { w: BigWork; near: boolean; here: boolean }) {
   const { lang } = useLang()
   const poster = stillOf(w), known = !!placeOf(w)
   const [ok, setOk] = React.useState(false)
-  // The other works' pictures wait for the first model: they must not delay the page's own load or
-  // compete with the first model for a slow connection and processor. A reader on data
-  // saver gets pictures only for the work in front of them.
+  // The other works' pictures wait until the page has loaded and has a quiet moment. A reader on data saver gets
+  // pictures only for the work in front of them.
   const [quiet, setQuiet] = React.useState(false)
   React.useEffect(() => {
     const saver = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData
     if (saver) return
-    // after the work in front is live (measured: decoding pictures while it builds delays it on a slow
-    // phone), or a few seconds after the page is quiet when it cannot go live
-    let t = 0
-    const go = () => setQuiet(true)
-    window.addEventListener('apfc-3d-live', go, { once: true })
-    pageQuiet().then(() => { t = window.setTimeout(go, 6000) })
-    return () => { window.removeEventListener('apfc-3d-live', go); clearTimeout(t) }
+    let here = true
+    pageQuiet().then(() => { if (here) setQuiet(true) })
+    return () => { here = false }
   }, [])
   if (!known) return <NoPlace w={w} />
   return (
     <div className="relative size-full">
       {ok || here ? null : <div className="grid size-full place-items-center text-[13px] text-muted-foreground">{lang === 'te' ? w.te : w.name}</div>}
-      {poster && (quiet || here || ok) ? <Poster base={poster} eager={near} onStatus={(s) => setOk(s === 'ok')} className={cn('absolute inset-0 size-full select-none object-cover', ok ? 'opacity-100' : 'opacity-0')} /> : null}
+      {poster && ((quiet && near) || here || ok) ? <Poster base={poster} eager onStatus={(s) => setOk(s === 'ok')} className={cn('absolute inset-0 size-full select-none object-cover', ok ? 'opacity-100' : 'opacity-0')} /> : null}
     </div>
   )
 }
@@ -69,11 +64,6 @@ function NoPlace({ w }: { w: BigWork }) {
       </p>
     </div>
   )
-}
-
-export function BigWorkModel({ w, compact }: { w: BigWork; compact?: boolean }) {
-  const place = placeOf(w)
-  return place ? <PlaceModel slug={place} compact={compact} /> : <NoPlace w={w} />
 }
 
 // Due dates in these papers are a month, not a day: print them as the paper does. The date has no time in it, so it is
@@ -170,8 +160,8 @@ export function BigWorks({ className }: { className?: string }) {
             <CarouselItem key={w.id}>
               <article data-work={w.id} data-pct={w.pct ?? 'none'} className="overflow-hidden rounded-2xl border border-border bg-card shadow-[0_24px_48px_-28px_rgba(0,0,0,.35)]" aria-roledescription="slide" aria-label={lang === 'te' ? `${bigWorks.length}లో ${i + 1}: ${w.te}` : `${i + 1} of ${bigWorks.length}: ${w.name}`}>
                 <div className="relative h-[260px] bg-[radial-gradient(120%_90%_at_50%_0%,var(--color-muted),transparent_70%)] sm:h-[320px] lg:h-[340px]">
-                  <WorkStill w={w} near={Math.abs(i - active) <= 1} here={i === active} />
-                  {i === active && placeOf(w) ? <div className="absolute inset-0"><BigWorkModel w={w} /></div> : null}
+                  <WorkStill w={w} near={Math.abs(i - active) <= 2} here={i === active} />
+                  {i === active && placeOf(w) ? <div className="absolute inset-0"><PlaceModel slug={placeOf(w)!} picture={false} /></div> : null}
                   {/* on its own plate: the model fills the frame, and grey words on a satellite picture cannot be read */}
                   {noteOf(w) ? <div className="pointer-events-none absolute bottom-2.5 left-2.5 right-[9.5rem] flex"><span className="rounded-md bg-background/92 px-2 py-1 text-[11px] leading-snug text-foreground/80 ring-1 ring-border" lang={lang === 'te' ? 'te' : undefined}>{tr(noteOf(w)!.en, noteOf(w)!.te)}</span></div> : null}
                 </div>

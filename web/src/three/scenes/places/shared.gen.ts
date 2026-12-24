@@ -1,6 +1,8 @@
 // Made by the scripts in scripts/places/shared. Do not edit by hand.
 // The photographs every real place shares (public/3d/s): sky, grain of the ground, trees. A name changes with its contents.
 export const SHARED = {
+  'lightSky': 'light-sky-109e2833.bin',
+  'lightRoom': 'light-room-6eb7856b.bin',
   'sky': 'sky-l-3130ea4a.webp',
   'skySmall': 'sky-s-f3ad7841.webp',
   'skyClose': 'sky-x-9e1ca225.webp',

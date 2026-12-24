@@ -1,4 +1,6 @@
+import type { DataTexture } from 'three'
 import { loadPicture } from '../core'
+import { lightOf } from '../light'
 import { SHARED } from './places/shared.gen'
 
 // The photographs every real place shares: the sky, the grain of the ground, and the trees. They are fetched with the
@@ -6,7 +8,7 @@ import { SHARED } from './places/shared.gen'
 
 export type Grain = { size: number; layers: number; data: Uint8Array<ArrayBuffer> }
 export type Woods = { pic: ImageBitmap; nor: ImageBitmap }
-export type Common = { sky: ImageBitmap; grain: Grain; woods: Woods }
+export type Common = { sky: ImageBitmap; grain: Grain; woods: Woods; light: DataTexture }
 
 const url = (f: string) => `/3d/s/${f}`
 const kept = new Map<string, Promise<Grain>>()
@@ -25,9 +27,12 @@ function grain(small: boolean) {
   return kept.get(f)!
 }
 
+/** The files `loadCommon` reads. */
+export const commonFiles = (small: boolean) => [SHARED.lightSky, ...(small ? [SHARED.skySmall, SHARED.groundSmall, SHARED.treesSmall, SHARED.leansSmall] : [SHARED.sky, SHARED.ground, SHARED.trees, SHARED.leans])].map(url)
+
 export async function loadCommon(small: boolean): Promise<Common> {
-  const [sky, g, pic, nor] = await Promise.all([loadPicture(url(small ? SHARED.skySmall : SHARED.sky)), grain(small), loadPicture(url(small ? SHARED.treesSmall : SHARED.trees)), loadPicture(url(small ? SHARED.leansSmall : SHARED.leans))])
-  return { sky, grain: g, woods: { pic, nor } }
+  const [light, sky, g, pic, nor] = await Promise.all([lightOf('sky'), loadPicture(url(small ? SHARED.skySmall : SHARED.sky)), grain(small), loadPicture(url(small ? SHARED.treesSmall : SHARED.trees)), loadPicture(url(small ? SHARED.leansSmall : SHARED.leans))])
+  return { light, sky, grain: g, woods: { pic, nor } }
 }
 /** For a reader who has come down to the ground: sharper photographs of the same trees and the same sky, and grass. */
 export type Close = { woods: Woods; grass: ImageBitmap; sky: ImageBitmap }

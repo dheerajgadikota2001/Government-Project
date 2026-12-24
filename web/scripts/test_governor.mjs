@@ -79,11 +79,37 @@ gov = g.createGovernor({ start: 3, floor: 0, onChange: (l) => changes.push(l) })
 run(gov, 16.7, 100); run(gov, 400, 1); run(gov, 16.7, 400)
 expect('one hitch is forgiven', changes.length === 0)
 // 10. A laptop or desktop never rests, even when a slow mark was saved; a phone keeps it.
-store['apfc-3d-level'] = JSON.stringify({ level: 0, at: Date.now(), v: 1 })
+store['apfc-3d-level'] = JSON.stringify({ level: 0, at: Date.now(), v: 2 })
 globalThis.window.matchMedia = () => ({ matches: false })
 const desktop = await import(pathToFileURL(out).href + '?desktop')
 expect('a desktop with a saved slow mark still starts at level 1', desktop.startLevel() === 1)
 globalThis.window.matchMedia = () => ({ matches: true })
 const phone = await import(pathToFileURL(out).href + '?phone')
 expect('a phone with a saved slow mark starts at rest', phone.startLevel() === 0)
+store['apfc-3d-level'] = JSON.stringify({ level: 1, at: Date.now(), v: 1 })
+const fresh = await import(pathToFileURL(out).href + '?fresh')
+expect('a mark from before the lighter drawing of December 2026 is forgotten', fresh.startLevel() === 3)
+
+// 11. Every chip starts where it can keep up. Names as browsers really give them.
+delete store['apfc-3d-level']
+let named = 0
+for (const [chip, level] of [
+  ['ANGLE (Intel, Intel(R) UHD Graphics 630 (0x00003E9B) Direct3D11 vs_5_0 ps_5_0, D3D11)', 2],
+  ['ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)', 2],
+  ['ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001638) Direct3D11 vs_5_0 ps_5_0, D3D11)', 2],
+  ['ANGLE (AMD, AMD Radeon(TM) Vega 8 Graphics Direct3D11 vs_5_0 ps_5_0, D3D11)', 2],
+  ['ANGLE (Intel, Intel(R) HD Graphics 4000 Direct3D11 vs_5_0 ps_5_0, D3D11)', 1],
+  ['ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Direct3D11 vs_5_0 ps_5_0, D3D11)', 3],
+  ['ANGLE (Intel, Intel(R) Arc(TM) A770 Graphics Direct3D11 vs_5_0 ps_5_0, D3D11)', 3],
+  ['ANGLE (Apple, ANGLE Metal Renderer: Apple M2, Unspecified Version)', 3],
+  ['Adreno (TM) 610', 1], ['Adreno (TM) 642L', 2], ['Adreno (TM) 740', 3], ['Mali-G52 MC2', 1], ['Mali-G68 MC4', 2], ['Mali-G57 MC2', 1], ['Mali-G715', 3],
+]) {
+  globalThis.document.createElement = () => ({ getContext: () => ({ getExtension: (n) => (n === 'WEBGL_debug_renderer_info' ? { UNMASKED_RENDERER_WEBGL: 1 } : { loseContext() {} }), getParameter: () => chip }) })
+  const at = (await import(pathToFileURL(out).href + '?chip' + named++)).ceilingLevel()
+  expect(`${chip.replace(/^ANGLE \([^,]*, | Direct3D.*$/g, '')}: level ${level}`, at === level)
+  if (at !== level) console.log('   it starts at', at)
+}
+// A moving frame starts with fewer dots than the finished picture has, and a stronger chip never with fewer than a weaker one.
+const m = [1, 2, 3].map((l) => g.settingsFor(l, 'explore'))
+expect('dots of a moving frame are ordered and below the picture\'s own', m[0].moving < m[1].moving && m[1].moving < m[2].moving && m.every((q) => q.moving < q.budget))
 process.exit(ok ? 0 : 1)

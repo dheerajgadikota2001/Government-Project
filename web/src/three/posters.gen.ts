@@ -1,31 +1,35 @@
 // Written by scripts/make_posters.py. Do not edit by hand.
 // Each place that has a picture: the day of the satellite picture under it, its files (public/3d/r, one for a phone and
-// one for a computer), and a fingerprint of what it was drawn from; test:posters fails when that has moved on.
-export const PLACES: Record<string, { day: string; file: string; of: string }> = {
-  'amaravati': { day: '2026-12-10', file: 'amaravati-7926b447', of: '95dba11a' },
-  'bhogapuram': { day: '2026-12-09', file: 'bhogapuram-9a730156', of: '7e321d58' },
-  'brahmam-sagar': { day: '2026-12-13', file: 'brahmam-sagar-cdd65954', of: '4882b5f4' },
-  'darsi-railway': { day: '2026-12-13', file: 'darsi-railway-b28deaae', of: '4a522e52' },
-  'gandikota': { day: '2026-12-08', file: 'gandikota-d0f26897', of: '22b9b0ec' },
-  'gorakallu': { day: '2026-12-13', file: 'gorakallu-47a2c839', of: 'd2785237' },
-  'iiser-tirupati': { day: '2026-11-20', file: 'iiser-tirupati-25b9c544', of: 'fd3b2fda' },
-  'iit-tirupati': { day: '2026-11-20', file: 'iit-tirupati-049083d4', of: '82034334' },
-  'kadapa-steel': { day: '2026-12-08', file: 'kadapa-steel-020b0ac8', of: 'b6714ab7' },
-  'kopparthy': { day: '2026-11-23', file: 'kopparthy-9d8f5e55', of: 'f1227312' },
-  'krishna-bridge': { day: '2026-12-10', file: 'krishna-bridge-5e63e75d', of: '38cb271f' },
-  'kurnool-coach': { day: '2026-12-18', file: 'kurnool-coach-eb853fc7', of: '9a117a83' },
-  'machilipatnam': { day: '2026-12-10', file: 'machilipatnam-d767c210', of: '64f26037' },
-  'mahendratanaya': { day: '2026-12-12', file: 'mahendratanaya-b19a48a4', of: '65014605' },
-  'mulapeta': { day: '2026-12-12', file: 'mulapeta-0f7cfa05', of: '90a187d1' },
-  'nellore-barrage': { day: '2026-11-20', file: 'nellore-barrage-cc02bb5c', of: 'b244220f' },
-  'odalarevu': { day: '2026-11-20', file: 'odalarevu-f9b33ba9', of: 'd19eb694' },
-  'orvakal': { day: '2026-12-18', file: 'orvakal-eb123806', of: '0b770860' },
-  'polavaram': { day: '2026-12-10', file: 'polavaram-d3f0e7ba', of: 'c9413b40' },
-  'rajahmundry-airport': { day: '2026-12-10', file: 'rajahmundry-airport-1308b64b', of: 'c912a1e4' },
-  'ramayapatnam': { day: '2026-12-10', file: 'ramayapatnam-d5fb45e5', of: '4068dc52' },
-  'sabbavaram': { day: '2026-12-10', file: 'sabbavaram-88469242', of: '3f5abdde' },
-  'vamsadhara': { day: '2026-12-12', file: 'vamsadhara-438baf86', of: '60c069e1' },
-  'veligonda': { day: '2026-12-13', file: 'veligonda-e4302517', of: '2e07b724' },
-  'vijayawada-airport': { day: '2026-12-10', file: 'vijayawada-airport-e6e12b32', of: '39b09896' },
-  'visakhapatnam': { day: '2026-12-09', file: 'visakhapatnam-3646d6e0', of: '2cf4f58c' },
+// one for a computer), a fingerprint of what it was drawn from (test:posters fails when that has moved on), and where in
+// each picture the names stand: from -1 to 1, left to right and bottom to top.
+/** Width over height of the two pictures. */
+export const SHAPES = { n: 356 / 320, w: 1086 / 460 }
+type Spots = [id: string, x: number, y: number][]
+export const PLACES: Record<string, { day: string; file: string; of: string; pins: { n: Spots; w: Spots } }> = {
+  'amaravati': { day: '2026-12-10', file: 'amaravati-9a367733', of: '6b990966', pins: {"n":[["towers",-0.7624,0.1374],["homes",-1.0112,-0.0136],["plots",0.4926,0.0315],["bridge",1.6563,0.2816]],"w":[["towers",-0.4733,0.5225],["homes",-0.6488,0.4046],["plots",0.3176,0.4312],["bridge",1.001,0.6023]]} },
+  'bhogapuram': { day: '2026-12-09', file: 'bhogapuram-a27f4dfd', of: 'bebe555a', pins: {"n":[["runway",0.629,-0.0839],["terminal",-0.3572,-0.263],["apron",0.0416,-0.255],["tower",0.4139,-0.6931],["coast",-0.6318,0.8205]],"w":[["runway",0.4994,0.4052],["terminal",-0.3198,0.2727],["apron",0.0305,0.2445],["tower",0.462,-0.2027],["coast",-0.3597,0.8959]]} },
+  'brahmam-sagar': { day: '2026-12-13', file: 'brahmam-sagar-c901be73', of: '3e4ccb82', pins: {"n":[["bank",0.3836,-0.6429],["lake",0.1545,-0.2632],["second",-0.7541,-0.6005],["rim",-0.154,0.3044]],"w":[["bank",0.3197,-0.0591],["lake",0.1239,0.2513],["second",-0.5533,-0.0199],["rim",-0.0816,0.6187]]} },
+  'darsi-railway': { day: '2026-12-13', file: 'darsi-railway-7b02999e', of: '82fddd93', pins: {"n":[["station",0.1129,-0.0824],["north",-0.3406,0.3449],["south",1.4579,-1.3187],["town",-3.0327,-2.2686]],"w":[["station",0.1169,0.4558],["north",-0.2001,0.6284],["south",2.9921,-1.1744],["town",20.4846,9.8207]]} },
+  'gandikota': { day: '2026-12-08', file: 'gandikota-8654fb65', of: '7f40738b', pins: {"n":[["dam",-0.068,-0.2103],["lake",-0.0795,-0.8668],["gorge",0.4892,0.6175]],"w":[["dam",-0.0559,0.3128],["lake",-0.0938,-0.6105],["gorge",0.3032,0.8355]]} },
+  'gorakallu': { day: '2026-12-13', file: 'gorakallu-ca35ce36', of: 'd8fb6b54', pins: {"n":[["lake",-0.5283,0.0412],["bank",-0.1053,-0.4837],["canal",1.8259,-0.1915]],"w":[["lake",-0.4165,0.5114],["bank",-0.1424,0.0964],["canal",1.4781,0.351]]} },
+  'iiser-tirupati': { day: '2026-11-20', file: 'iiser-tirupati-1e345ae6', of: 'b975f925', pins: {"n":[["academic",-0.5762,-0.2789],["track",0.4527,0.1154],["blocks",-0.1092,0.1453]],"w":[["academic",-0.5294,0.2985],["track",0.3118,0.5651],["blocks",-0.0961,0.6103]]} },
+  'iit-tirupati': { day: '2026-11-20', file: 'iit-tirupati-2fee76e4', of: '3f316f9a', pins: {"n":[["academic",0.3761,0.0947],["hostels",0.0864,0.3097],["lake",0.7337,-0.223],["homes",-0.0621,-0.2946]],"w":[["academic",0.3038,0.5446],["hostels",0.0797,0.689],["lake",0.6489,0.2688],["homes",-0.0159,0.2756]]} },
+  'kadapa-steel': { day: '2026-12-08', file: 'kadapa-steel-12491e87', of: '8ecd0a0e', pins: {"n":[["cleared",0.6997,-0.5209],["old",-0.84,-0.0059]],"w":[["cleared",0.6362,0.0768],["old",-0.6285,0.5335]]} },
+  'kopparthy': { day: '2026-11-23', file: 'kopparthy-2848fc25', of: '9ea1952f', pins: {"n":[["sheds",-0.4859,-0.007],["plant",0.0885,-0.5626],["plots",0.6203,-0.1956],["cleared",1.282,-0.1521]],"w":[["sheds",-0.3503,0.5043],["plant",0.103,0.0206],["plots",0.5083,0.351],["cleared",1.0166,0.3826]]} },
+  'krishna-bridge': { day: '2026-12-10', file: 'krishna-bridge-1125ffbe', of: '6a02fe83', pins: {"n":[["bridge",-0.0834,0.0408],["town",0.8411,0.4546],["capital",-2.6183,-1.4656]],"w":[["bridge",-0.1083,0.4713],["town",0.5059,0.7207],["capital",-5.4752,-2.3193]]} },
+  'kurnool-coach': { day: '2026-12-18', file: 'kurnool-coach-d844b7f6', of: '9ff0daeb', pins: {"n":[["shed",0.5753,0.2002],["long",-0.03,0.0243],["ground",-0.097,0.299]],"w":[["shed",0.4469,0.6269],["long",0.0217,0.5087],["ground",-0.0341,0.6191]]} },
+  'machilipatnam': { day: '2026-12-10', file: 'machilipatnam-d66a53cf', of: 'c4e72bb9', pins: {"n":[["south",0.691,-0.3773],["basin",0.0354,-0.0049],["berth",-0.5155,-0.1544]],"w":[["south",0.6379,0.165],["basin",0.0436,0.4878],["berth",-0.3966,0.3732]]} },
+  'mahendratanaya': { day: '2026-12-12', file: 'mahendratanaya-639fcbf0', of: '24ec53c5', pins: {"n":[["bank",0.0682,-0.2312],["end",-0.6574,-0.314],["dry",-0.0726,0.0341]],"w":[["bank",0.066,0.379],["end",-0.5484,0.3139],["dry",-0.0451,0.5121]]} },
+  'mulapeta': { day: '2026-12-12', file: 'mulapeta-7dd4b64c', of: 'e253bc35', pins: {"n":[["south",0.4271,-0.3936],["north",0.8655,-0.006],["berth",-0.3188,-0.0346]],"w":[["south",0.3852,0.0949],["north",0.6433,0.4398],["berth",-0.1978,0.4189]]} },
+  'nellore-barrage': { day: '2026-11-20', file: 'nellore-barrage-6b21125e', of: '6138eccb', pins: {"n":[["barrage",-0.1411,-0.0961],["lake",-0.9229,0.2298],["sand",2.6123,-1.1891]],"w":[["barrage",-0.15,0.4296],["lake",-0.6209,0.5683],["sand",3.0433,-0.7262]]} },
+  'odalarevu': { day: '2026-11-20', file: 'odalarevu-916117e9', of: 'f47d7266', pins: {"n":[["terminal",-0.2807,-0.0859],["tanks",-0.2062,0.074],["walls",0.784,-0.5243]],"w":[["terminal",-0.1989,0.3817],["tanks",-0.1412,0.4984],["walls",0.5912,-0.0381]]} },
+  'orvakal': { day: '2026-12-18', file: 'orvakal-4e7b23f1', of: '7fbc6767', pins: {"n":[["roads",-0.4279,-0.2396],["plant",0.7691,0.3657],["site",0.1006,0.005]],"w":[["roads",-0.3722,0.256],["plant",0.5221,0.776],["site",0.0708,0.4909]]} },
+  'polavaram': { day: '2026-12-10', file: 'polavaram-a067d13e', of: 'fee7de6c', pins: {"n":[["spillway",-0.7442,-0.0358],["middle",0.3017,-0.1477],["upper",0.3527,0.0564],["lower",0.1764,-0.3925]],"w":[["spillway",-0.4903,0.4445],["middle",0.2377,0.3381],["upper",0.2582,0.5121],["lower",0.1624,0.1107]]} },
+  'rajahmundry-airport': { day: '2026-12-10', file: 'rajahmundry-airport-bc9ddda7', of: 'f652edcf', pins: {"n":[["terminal",0.0047,-0.0014],["old",0.383,-0.0287],["runway",1.3022,-1.1404]],"w":[["terminal",0.0017,0.5507],["old",0.3046,0.494],["runway",2.065,-1.1682]]} },
+  'ramayapatnam': { day: '2026-12-10', file: 'ramayapatnam-cbe9d2d7', of: '7392c05f', pins: {"n":[["south",0.5501,-0.0347],["north",-0.3144,0.0118],["berth",-0.3609,-0.3773],["filled",-0.6182,-0.2999]],"w":[["south",0.363,0.4175],["north",-0.2511,0.4535],["berth",-0.3301,0.1121],["filled",-0.52,0.1841]]} },
+  'sabbavaram': { day: '2026-12-10', file: 'sabbavaram-21587d86', of: '09eeac2a', pins: {"n":[["junction",0.6102,0.4505],["nh16",-0.0896,0.2696],["raipur",0.6147,0.5865],["port",-0.3121,-0.5667]],"w":[["junction",0.3927,0.6361],["nh16",-0.0303,0.5097],["raipur",0.379,0.7207],["port",-0.2044,-0.2894]]} },
+  'vamsadhara': { day: '2026-12-12', file: 'vamsadhara-d6222960', of: 'bfebe5f5', pins: {"n":[["lake",0.1254,0.055],["bank",-0.0597,-0.4027],["barrage",1.8255,-0.0727]],"w":[["lake",0.1111,0.5136],["bank",-0.0289,0.1362],["barrage",1.4673,0.4149]]} },
+  'veligonda': { day: '2026-12-13', file: 'veligonda-5e9c3aef', of: '7a4d07b9', pins: {"n":[["lake",-0.2923,-0.0226],["dam",-0.2819,-0.2487],["dam2",0.6962,-0.0489]],"w":[["lake",-0.207,0.4613],["dam",-0.2189,0.2979],["dam2",0.564,0.4535]]} },
+  'vijayawada-airport': { day: '2026-12-10', file: 'vijayawada-airport-cf514bc8', of: 'ddb7c14f', pins: {"n":[["terminal",-0.3258,-0.0041],["apron",0.2686,-0.1442],["runway",-0.7098,-1.8542]],"w":[["terminal",-0.2818,0.5136],["apron",0.1813,0.3798],["runway",-3.0428,-5.5884]]} },
+  'visakhapatnam': { day: '2026-12-09', file: 'visakhapatnam-3fbdddad', of: '07db2c88', pins: {"n":[["road",-0.3628,0.1534],["hill",1.1903,0.1459],["beach",0.926,-0.275]],"w":[["road",-0.2676,0.6082],["hill",0.9156,0.682],["beach",0.8255,0.2393]]} },
 }

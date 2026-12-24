@@ -15,7 +15,7 @@ export type Level = 0 | 1 | 2 | 3
 type Saved = { level: Level; at: number; v: number }
 
 const KEY = 'apfc-3d-level'
-const VERSION = 1
+const VERSION = 2          // 2: marks from before 23 December 2026 were earned by a far heavier drawing, and are forgotten
 const PROBE_AFTER_MS = 14 * 24 * 3600 * 1000   // try one level higher a fortnight later: phones get updates
 
 // Graphics chips that cannot keep a shadowed, anti-aliased model smooth on a phone-sized screen.
@@ -24,37 +24,37 @@ const PROBE_AFTER_MS = 14 * 24 * 3600 * 1000   // try one level higher a fortnig
 // blindly either: the governor still steps it down if its frames run slow.
 const WEAK_GPU = /Mali-(?:[2-4]\d\d|T[6-8]\d\d|G(?:31|51|52|57))\b|Adreno \(TM\) (?:[2-5]\d\d|61\d)\b|PowerVR|SGX|GE8\d{3}|Intel.*HD Graphics [2-5]\d{3}\b|SwiftShader|llvmpipe|Software|Microsoft Basic/i
 
-let gpu: string | null = null
-/** The graphics chip's name, read once from a throwaway context. Empty when the browser hides it. */
-export function gpuName(): string {
-  if (gpu != null) return gpu
-  gpu = ''
-  try {
-    const c = document.createElement('canvas')
-    const gl = (c.getContext('webgl2') || c.getContext('webgl')) as WebGLRenderingContext | null
-    if (gl) {
-      const ext = gl.getExtension('WEBGL_debug_renderer_info')
-      gpu = String(ext ? gl.getParameter(ext.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER)) || ''
-      gl.getExtension('WEBGL_lose_context')?.loseContext()
-    }
-  } catch { /* some browsers throw on the debug extension; the name stays empty */ }
-  return gpu
-}
+// Chips built into an ordinary laptop or a middling phone. They draw everything, but not everything at once: on an Intel UHD
+// 630, the commonest of them, a full frame took 29 to 41 ms where a smooth one has 16. They start one level down.
+const MIDDLE_GPU = /Intel.*(?:HD Graphics|UHD|Iris|\(R\) Graphics)|Radeon(?:\(TM\)|™)? (?:Graphics|(?:RX )?Vega|R[2-7])|Mali-G(?:6\d|7[1-7])\b|Adreno \(TM\) (?:6[2-6]\d|7[0-2]\d)(?!\d)/i
 
-let webglOk: boolean | null = null
 /** Test machines draw with software WebGL. They set this flag so the checks see the 3D view a phone shows, not the flat backup. */
 const qaForce3d = () => { try { return localStorage.getItem('apfc-qa-3d') === '1' } catch { return false } }
-export function canUseWebGL(): boolean {
-  if (webglOk != null) return webglOk
+
+let asked: { ok: boolean; gpu: string } | null = null
+/** One throwaway context answers both questions: is there a chip worth asking, and what is it called. */
+function ask() {
+  if (asked) return asked
+  asked = { ok: false, gpu: '' }
+  const read = (gl: WebGLRenderingContext | null) => {
+    if (!gl) return
+    try {
+      const ext = gl.getExtension('WEBGL_debug_renderer_info')
+      asked!.gpu = String(ext ? gl.getParameter(ext.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER)) || ''
+    } catch { /* some browsers throw on the debug extension; the name stays empty */ }
+    gl.getExtension('WEBGL_lose_context')?.loseContext()
+  }
   try {
-    const c = document.createElement('canvas')
-    const caveat = !qaForce3d()
-    const gl = c.getContext('webgl2', { failIfMajorPerformanceCaveat: caveat }) || c.getContext('webgl', { failIfMajorPerformanceCaveat: caveat })
-    webglOk = !!gl
-    ;(gl as WebGLRenderingContext | null)?.getExtension('WEBGL_lose_context')?.loseContext()
-  } catch { webglOk = false }
-  return webglOk
+    const c = document.createElement('canvas'), caveat = { failIfMajorPerformanceCaveat: !qaForce3d() }
+    const gl = (c.getContext('webgl2', caveat) || c.getContext('webgl', caveat)) as WebGLRenderingContext | null
+    asked.ok = !!gl
+    read(gl ?? ((document.createElement('canvas').getContext('webgl2')) as unknown as WebGLRenderingContext | null))
+  } catch { /* no 3D here */ }
+  return asked
 }
+/** The graphics chip's name. Empty when the browser hides it. */
+export const gpuName = (): string => ask().gpu
+export const canUseWebGL = (): boolean => ask().ok
 
 const coarse = () => typeof window !== 'undefined' && !!window.matchMedia?.('(pointer: coarse)').matches
 /** A phone or a tablet: worked by a finger. */
@@ -67,6 +67,7 @@ export function ceilingLevel(): Level {
   if (nav.deviceMemory != null && nav.deviceMemory <= 2) return 1
   if (WEAK_GPU.test(gpuName())) return 1
   if (nav.deviceMemory != null && nav.deviceMemory <= 4 && coarse()) return 2
+  if (MIDDLE_GPU.test(gpuName())) return 2
   return 3
 }
 
@@ -103,15 +104,23 @@ export function settle(level: Level) {
   meter.update({ level })
 }
 
-/** Pixels per CSS pixel and the shadow size for each level. */
+/** Pixels per CSS pixel and the shadow size for each level; how many dots a moving frame starts with (the host then follows
+ *  what the chip really manages); and how many the picture made of them has at most (film.ts). A rest is always drawn in full. */
 export function settingsFor(level: Level, mode: 'inline' | 'explore') {
-  const budget = mode === 'explore'
-    ? [0, 1.2e6, 2.6e6, 7.2e6][level]
-    : [0, 0.6e6, 1.0e6, 1.7e6][level]
-  const cap = [1, 1, 1.5, mode === 'explore' ? 3 : 2][level]
-  const shadow = [0, 512, 1024, mode === 'explore' ? 4096 : 2048][level]
-  return { budget, cap, shadow, shadowEveryFrame: level >= 2 }
+  // the pictures on the pages are drawn once, on our own machine, and as sharp as the sharpest screen
+  if (import.meta.env?.MODE === 'posters') return { budget: 4e6, cap: 3, shadow: 4096, moving: 1.2e6, whole: Infinity, shadowEveryFrame: true }
+  const full = mode === 'explore'
+  // full screen, a rest is as sharp as the screen itself: up to 2560 x 1440 dots on a middling chip, 3840 x 2160 on a strong one
+  const budget = (full ? [0, 1.2e6, 3.7e6, 8.3e6] : [0, 0.6e6, 1.0e6, 1.7e6])[level]
+  const cap = (full ? [1, 1.5, 2, 3] : [1, 1, 1.5, 2])[level]
+  const shadow = (full ? [0, 512, 2048, 4096] : [0, 512, 1024, 2048])[level]
+  return { budget, cap, shadow, moving: [0, 0.24e6, 0.5e6, 1.2e6][level], whole: [0, 0.55e6, 1.2e6, 3.7e6][level], shadowEveryFrame: level >= 2 }
 }
+
+/** How much of a model is built. Full screen, a middling chip gets everything a strong one gets: a reader who has stopped looks at
+ *  a finished picture, and such a chip only takes a little longer over it. While the model moves it is given less, by what can
+ *  still be made out from where the reader is (scenes/place.ts). */
+export const detailFor = (level: Level, mode: 'inline' | 'explore'): Level => (mode === 'explore' && level === 2 ? 3 : level)
 
 /** Edge smoothing only where it shows: a full-level model on a screen under 2x. On sharper screens
  *  the pixels are already too small to see jagged edges, and MSAA costs the most there. */

@@ -23,6 +23,8 @@ export type Pose = [number, number, number, number, number, number]
 
 export type ToHost =
   | { t: 'open'; id: number; scene: string; params: unknown; calls: string[]; canvas: OffscreenCanvas | HTMLCanvasElement; w: number; h: number; dpr: number; level: Level; floor: Level; mode: 'inline' | 'explore'; look: Look; reduced: boolean; light: boolean }
+  /** Fetch a model's files, so that opening it finds them on the device. */
+  | { t: 'prime'; id: number; scene: string; light: boolean }
   | { t: 'size'; id: number; w: number; h: number; dpr: number }
   | { t: 'params'; id: number; params: unknown }
   /** On screen and not covered: draw. Off screen: stop, and keep the last picture. */
@@ -35,9 +37,12 @@ export type ToHost =
 
 export type FromHost =
   /** The model is on screen for the first time, framed as its maker meant it. */
-  | { t: 'up'; id: number; pose: Pose; fov: number; bounds: [number, number, number, number, number, number]; floor: Floor | null; metre: number; ms: { load: number; build: number; first: number } }
-  /** A frame was drawn: the view it was drawn from (projection times view), and where the labels' points are. */
+  | { t: 'up'; id: number; pose: Pose; fov: number; bounds: [number, number, number, number, number, number]; floor: Floor | null; metre: number; ms: { load: number; build: number; first: number }; programs: [made: number, after: number] }
+  /** (`programs`: how many were made in the background, and how many there were after the first frame. The two must agree.)
+   *  A frame was drawn: the view it was drawn from (projection times view), and where the labels' points are. */
   | { t: 'frame'; id: number; m: number[]; anchors: Anchor[] | null }
+  /** The model has come to rest: this is its finished picture, and nothing is drawn until something moves it. */
+  | { t: 'rest'; id: number }
   | { t: 'level'; id: number; level: Level }
   | { t: 'lost'; id: number; level: Level }
   | { t: 'failed'; id: number; why: string }

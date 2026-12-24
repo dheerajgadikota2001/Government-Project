@@ -55,6 +55,9 @@ export type Site = {
   frames: ((t: number) => void)[]
   /** Things too fine to see from the air: drawn only for a reader who is near the ground. */
   low: THREE.Object3D[]
+  /** The stones of sea walls, a few hundred to a heap. `forms`: the same stones with all their faces, with fewer, and with fewest;
+   *  one of them is shown, by how many dots a stone of `wide` takes up from where the reader is. */
+  heaps: { forms: THREE.InstancedMesh[]; at: THREE.Vector3; r: number; wide: number }[]
 }
 
 /** A traced line walked in even steps: its points, the metres walked, and the right hand side at each, all in picture dots. */
@@ -142,7 +145,8 @@ function layer(site: Site) {
     if (ends) for (const i of [0, r.p.length - 1]) {
       const q = all[i], o = vs.length / 3, n = r.n[i], c = r.p[i]
       for (const [a, y] of q) { vs.push(c.x + n.x * a * K, y, c.z + n.z * a * K); uv.push(a + 500, (y - q[0][1]) / up) }
-      for (let k = 1; k < q.length - 1; k++) { if (i) ix.push(o, o + k + 1, o + k); else ix.push(o, o + k, o + k + 1) }
+      // turned outwards at both ends: a wall that faces inwards is lit all the same, but looks for its shadow inside the hall
+      for (let k = 1; k < q.length - 1; k++) { if (i) ix.push(o, o + k, o + k + 1); else ix.push(o, o + k + 1, o + k) }
     }
     const g = new THREE.BufferGeometry()
     g.setAttribute('position', new THREE.Float32BufferAttribute(vs, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(ix); g.computeVertexNormals()
@@ -160,9 +164,10 @@ function boxM(w: number, h: number, d: number, K: number, T: number) {
   return g
 }
 
-/** A block of blasted rock about a metre in radius: flat broken faces, no two edges alike. `uv` is in metres on each face. */
-function rock(detail: number) {
-  const g = new THREE.IcosahedronGeometry(1, detail), p = g.attributes.position as THREE.BufferAttribute, v = new THREE.Vector3()
+/** A block of blasted rock about a metre in radius: flat broken faces, no two edges alike. `uv` is in metres on each face.
+ *  Eighty faces, twenty, or eight for a stone too far off to count them. */
+function rock(faces: 80 | 20 | 8) {
+  const g = faces === 8 ? new THREE.OctahedronGeometry(1.12, 0) : new THREE.IcosahedronGeometry(1, faces === 80 ? 1 : 0), p = g.attributes.position as THREE.BufferAttribute, v = new THREE.Vector3()
   const odd = (k: number) => { const s = Math.sin(k) * 43758.5453; return s - Math.floor(s) }
   for (let i = 0; i < p.count; i++) {
     v.fromBufferAttribute(p, i); const k = Math.round(v.x * 50) * 7.13 + Math.round(v.y * 50) * 3.71 + Math.round(v.z * 50) * 11.9
@@ -177,7 +182,7 @@ function rock(detail: number) {
 
 export function buildWorks(site: Site, list: Structure[]) {
   const { stage, root, look, K, V, T, X, Z, Y, ground, px, py, D, frames } = site
-  const rich = stage.level >= 3, mid = stage.level >= 2, { lay, sweep, outline } = layer(site)
+  const rich = stage.detail >= 3, mid = stage.detail >= 2, { lay, sweep, outline } = layer(site)
   const m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler(), sv = new THREE.Vector3(), pv = new THREE.Vector3(), col = new THREE.Color()
   const none = new THREE.Quaternion(), one = new THREE.Vector3(1, 1, 1)
   // each surface is made once, when the first work needs it
@@ -275,7 +280,7 @@ export function buildWorks(site: Site, list: Structure[]) {
       const top = Y(s.top), base = Math.min(lo, top - 6 * T) - 0.012, h = top - base, pw = bay * 0.2
       // piers: long, round nosed towards the river, square at the back
       const nose = new THREE.Shape(); nose.moveTo(-pw / 2, dep * 0.5); nose.lineTo(-pw / 2, -dep * 0.42); nose.absarc(0, -dep * 0.42, pw / 2, Math.PI, 0, false); nose.lineTo(pw / 2, dep * 0.5)
-      const pier = new THREE.ExtrudeGeometry(nose, { depth: h, bevelEnabled: false, curveSegments: 6 }); pier.rotateX(-Math.PI / 2); pier.scale(1, 1, -1)
+      const pier = new THREE.ExtrudeGeometry(nose, { depth: h, bevelEnabled: false, curveSegments: 6 }); pier.rotateX(Math.PI / 2); pier.translate(0, h, 0)      // turned, never mirrored: a mirrored shape faces inwards
       { const uv = pier.attributes.uv as THREE.BufferAttribute, p = pier.attributes.position as THREE.BufferAttribute; for (let i = 0; i < uv.count; i++) uv.setXY(i, (p.getX(i) + p.getZ(i)) / K, p.getY(i) / V); const ix = pier.index; if (ix) ix.needsUpdate = true; pier.computeVertexNormals() }
       copies(pier, smoothC(), s.n + 1, (i) => m4.makeTranslation(-L / 2 + i * bay, base, 0), g)
       // the weir under the gates: a rounded crest falling to the river bed
@@ -442,9 +447,21 @@ export function buildWorks(site: Site, list: Structure[]) {
       })
     }
   }
-  if (boulders.length) {
-    const im = copies(rock(mid ? 1 : 0), skin('stone', () => stoneLook(look)), boulders.length, (i) => { const b = boulders[i]; e.set(b.k * 6, b.k * 11, b.k * 3); q.setFromEuler(e); return m4.compose(pv.set(b.x, b.y, b.z), q, sv.set(b.r, b.r * 0.8, b.r * 1.15)) })
-    boulders.forEach((b, i) => { const v = 0.42 + b.k * 0.24; im.setColorAt(i, col.setRGB(v, v * (0.93 + 0.05 * ((b.k * 13) % 1)), v * (0.82 + 0.1 * ((b.k * 7) % 1)), THREE.SRGBColorSpace)) })
+  // A sea wall is made of thousands of stones. From the air each is two or three dots, and with all their faces those of one port
+  // were a million triangles, five times the rest of the place.
+  const HEAP = 320, shapes = boulders.length ? (mid ? [rock(80), rock(20), rock(8)] : [rock(20), rock(8)]) : []
+  for (let o = 0; o < boulders.length; o += HEAP) {
+    const part = boulders.slice(o, o + HEAP), mat = skin('stone', () => stoneLook(look))
+    const im = copies(shapes[0], mat, part.length, (i) => { const b = part[i]; e.set(b.k * 6, b.k * 11, b.k * 3); q.setFromEuler(e); return m4.compose(pv.set(b.x, b.y, b.z), q, sv.set(b.r, b.r * 0.8, b.r * 1.15)) })
+    part.forEach((b, i) => { const v = 0.42 + b.k * 0.24; im.setColorAt(i, col.setRGB(v, v * (0.93 + 0.05 * ((b.k * 13) % 1)), v * (0.82 + 0.1 * ((b.k * 7) % 1)), THREE.SRGBColorSpace)) })
+    im.computeBoundingSphere()
+    const forms = shapes.map((g, k) => {
+      if (!k) return im
+      const same = new THREE.InstancedMesh(g, mat, 0)
+      same.instanceMatrix = im.instanceMatrix; same.instanceColor = im.instanceColor; same.count = im.count; same.boundingSphere = im.boundingSphere
+      same.castShadow = same.receiveShadow = true; same.visible = false; root.add(same); return same
+    })
+    site.heaps.push({ forms, at: im.boundingSphere!.center, r: im.boundingSphere!.radius, wide: 2.3 * K })
   }
   void D
 }

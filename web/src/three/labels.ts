@@ -63,6 +63,8 @@ export function createLabelPlacer(box: HTMLElement, getOverlay: () => HTMLElemen
           if (!hits(it.bx + dx, ny, it.w, it.h)) { dy = ny - it.by; break }
         }
       }
+      // nor does a label hang out of the picture at its foot
+      if (!it.fixed && it.h && !dy && it.by + it.h > H - 4 && it.by < H) dy = H - 4 - it.h - it.by
       placed.push({ x: it.bx + dx, y: it.by + dy, w: it.w, h: it.h })
       // glide to a new row instead of jumping, unless the reader asked for less motion
       const prev = eased.get(it.el)

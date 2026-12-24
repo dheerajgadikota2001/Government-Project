@@ -322,7 +322,7 @@ function Water() {
         : <>A Lok Sabha answer of 1 August 2024 lists the water each district is to get, in <Term term="TMC" />. The nine districts it names are tinted on the map. Press one to see it.</>}>
       <div className="grid gap-6 lg:grid-cols-[1fr_1.1fr]">
         <div className="overflow-hidden rounded-xl border border-border bg-card">
-          <View3D scene="apmap" params={{ shapes: districts.map((d) => ({ name: d.name, shape: d.shape })), viewBox: mapViewBox, selected: sel, highlight: w.rows.map((r: any) => r.district), onPick: (n: string) => setSel(n), spin: false }}
+          <View3D scene="apmap" params={{ shapes: districts.map((d) => ({ name: d.name, shape: d.shape })), viewBox: mapViewBox, selected: sel, highlight: w.rows.map((r: any) => r.district), onPick: (n: string) => setSel(n) }}
             label={tr("Andhra Pradesh's districts; the nine that get Polavaram water are tinted", 'ఆంధ్రప్రదేశ్ జిల్లాలు; పోలవరం నీరు అందే తొమ్మిది జిల్లాలు రంగుతో')} className="h-[340px] sm:h-[420px]" interactive
             fallback={<div className="p-4"><Map3D selected={sel} highlight={named} onPick={(n) => setSel(n)} /></div>}>
             <Pin id="label"><span className="rounded-full bg-background/92 px-2 py-0.5 text-[12px] font-semibold shadow-sm ring-1 ring-border">{sel ? `${place(sel)} · ${num(w.rows.find((r: any) => r.district === sel)?.tmc ?? 0)} TMC` : ''}</span></Pin>

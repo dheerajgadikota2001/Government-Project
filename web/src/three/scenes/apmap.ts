@@ -17,7 +17,6 @@ export type MapParams = {
   onPick?: (name: string) => void
   onHover?: (name: string | null) => void
   compact?: boolean
-  spin?: boolean
 }
 
 const S = 1 / 66 // map units to model units
@@ -104,9 +103,12 @@ const build: Builder<MapParams> = (stage, params) => {
   const az = -0.18, el = params.compact ? 1.0 : 0.92
 
   return {
-    frame: (t, dt) => {
-      const a = az + (params.spin === false ? 0 : Math.sin((t / 30) * Math.PI * 2) * 0.12)
-      fitBox(stage, center, mapW + 0.9, 0.8, mapD + 0.9, a, el, params.compact ? 1.0 : 1.04)
+    // It is drawn when something changes, and while a district rises or sinks. It used to sway gently for as long as it was
+    // on screen, thirty drawings a second that nobody had asked for.
+    settles: 0,
+    moving: () => tiles.some((q) => Math.abs(q.target - q.lift) > 0.0015),
+    frame: (_, dt) => {
+      fitBox(stage, center, mapW + 0.9, 0.8, mapD + 0.9, az, el, params.compact ? 1.0 : 1.04)
       for (const tile of tiles) {
         tile.lift += (tile.target - tile.lift) * Math.min(1, (dt || 1) * 9)
         tile.mesh.position.y = tile.lift

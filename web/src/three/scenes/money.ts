@@ -164,9 +164,13 @@ const build: Builder<MoneyParams> = (stage, params) => {
   const az = -0.06, el = 0.2
   const roomX = params.labelRoom ? 4.2 : params.narrow ? 1.8 : 2.2
 
+  const landed = Math.max(0, ...stacks.flatMap((s) => s.bundles.map((u) => (u.userData as { delay: number }).delay))) + 0.5
+
   return {
+    // the bundles fall into place, and then nothing moves: nothing is drawn either until something changes
+    settles: landed,
     frame: (t) => {
-      fitBox(stage, center, W + roomX, H + 1.4, bd + 1.6, az + Math.sin((t / 26) * Math.PI * 2) * 0.015, el, params.compact ? 1.04 : 1.08)
+      fitBox(stage, center, W + roomX, H + 1.4, bd + 1.6, az, el, params.compact ? 1.04 : 1.08)
       // bundles fall into place once, the first time the model is seen
       for (const s of stacks) for (const u of s.bundles) {
         const { target, delay } = u.userData as { target: number; delay: number }

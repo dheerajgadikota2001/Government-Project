@@ -12,7 +12,6 @@ import { ListenButton, Te } from '@/components/kit'
 import { GridPattern } from '@/vendor/magicui/grid-pattern'
 import { FadeIn as BlurFade } from '@/components/fade-in'
 import type { CommandItem } from '@/vendor/kokonut/action-search-bar'
-import { warmEngine } from '@/three/engine'
 import { firstPosterBase, preloadFirstPoster } from '@/three/posters'
 import { Poster } from '@/three/Poster'
 import { SPACE_COUNT } from '@/lib/space-sites'
@@ -46,8 +45,8 @@ function WorksPlaceholder() {
 
 export default function Home() {
   const { d } = useDesign()
-  // The big works open the page, so their picture and their engine start arriving right after the hero paints.
-  React.useEffect(() => { preloadFirstPoster(); warmEngine() }, [])
+  // The big works open the page, so their first picture starts arriving right after the hero paints.
+  React.useEffect(() => { preloadFirstPoster() }, [])
   return (
     <div>
       {d.hero === 'ask' ? <HeroAsk /> : d.hero === 'search' ? <HeroSearch /> : <HeroRecord />}

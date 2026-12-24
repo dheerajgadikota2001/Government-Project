@@ -1,6 +1,6 @@
 import * as THREE from 'three'
-import { settingsFor, wantAntialias, type Level } from './governor'
-import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js'
+import { detailFor, settingsFor, wantAntialias, type Level } from './governor'
+import { createFilm, prepare, type Film } from './film'
 export { THREE }
 
 // One small engine for every model on the site. A real place (scenes/place.ts) fills its frame to the horizon under its own
@@ -64,6 +64,8 @@ export type Stage = {
   palette: Palette
   quality: Quality
   level: Level
+  /** How much of the model was built (governor.ts, `detailFor`). Unlike the level it never changes. */
+  detail: Level
   mode: Mode
   /** Move to another level without rebuilding the model: sharpness and shadows change in place. */
   setLevel: (level: Level) => void
@@ -79,8 +81,12 @@ export type Stage = {
   dispose: () => void
   /** One screen dot as a tangent: times a distance, it is how big a dot is out there. Read by the road shader. */
   dot: { value: number }
-  /** Run before each drawing: a model picks how much detail each part of it deserves from here. */
-  beforeRender: (() => void) | null
+  /** How much finer the finished picture is than the frame being drawn: a dot of the picture over a dot of the frame, 1 at rest.
+   *  Paint may then be as fine as the picture, not the frame: the frames before fill in what one frame is too coarse to hold. */
+  fine: { value: number }
+  /** Run before each drawing: a model picks how much detail each part of it deserves from here. `dot`: how big a dot of this
+   *  drawing is, as a tangent; 0 for a rest, which is drawn with everything there is. */
+  beforeRender: ((dot: number) => void) | null
   /** Something in the model has changed (a picture arrived, the sky is ready): draw again, and sharpen again. */
   changed: () => void
   version: number
@@ -90,9 +96,16 @@ export type Stage = {
   sunny: { value: number }
   /** One more look at the resting model for the sharp picture. Returns true while there is more to gain. */
   sharpen: () => boolean
-  /** The share of the full number of dots drawn while a hand moves the model: 1 is all of them. */
+  /** The share of the picture's dots drawn, along each side, while the model moves (film.ts makes the full picture of them). */
   pace: number
-  setPace: (to: number) => void
+  /** What a real place is drawn on; the two charts are drawn straight on the screen. */
+  film: Film | null
+  /** Pictures the model reads. They are handed to the chip one at a time before the first frame, not all inside it. */
+  pictures: THREE.Texture[]
+  /** Give the chip these pictures, one at a time, letting it finish each: all at once they would hold up the page. */
+  hand: (list: THREE.Texture[]) => Promise<void>
+  /** Have the programs of a part that joins the model later made in the background, before it is shown. */
+  prepare: (what: THREE.Object3D) => Promise<void>
 }
 
 /** `solid`: the model fills its whole frame (a real place with its sky), so nothing of the page may shine through leaf edges. */
@@ -100,7 +113,14 @@ export function createStage(canvas: HTMLCanvasElement, startLevel: Level, mode: 
   let level: Level = Math.max(1, startLevel) as Level
   // preserveDrawingBuffer stays off: keeping every frame costs memory bandwidth on phones. The still
   // picture is taken right after a render, in the same task, when the buffer is still intact.
-  const renderer = new THREE.WebGLRenderer({ canvas, antialias: wantAntialias(level, screenOf.dpr), alpha: !solid, powerPreference: 'high-performance', preserveDrawingBuffer: false })
+  // A real place is drawn on paper of its own (film.ts): the screen itself then needs no smoothing, which on a small chip was a
+  // fifth of every frame.
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: !solid && wantAntialias(level, screenOf.dpr), alpha: !solid, powerPreference: 'high-performance', preserveDrawingBuffer: false })
+  // The paper holds light as an eye meets it, far brighter than a screen. A few old phones cannot draw on such paper: there the
+  // place goes straight on the screen, and stays as it was first drawn.
+  const film = solid && (renderer.extensions.has('EXT_color_buffer_float') || renderer.extensions.has('EXT_color_buffer_half_float')) ? createFilm() : null
+  // Asking whether a program was made well waits until it is made. The checks look for that; readers do not wait for it.
+  renderer.debug.checkShaderErrors = import.meta.env.DEV
   const w0 = at?.w ?? (canvas.clientWidth || 300), h0 = at?.h ?? (canvas.clientHeight || 300)
   renderer.setPixelRatio(pixelRatioFor(w0, h0, mode, level))
   // Planes that cut a model are how the built share of a work grows and shrinks without rebuilding it.
@@ -113,15 +133,12 @@ export function createStage(canvas: HTMLCanvasElement, startLevel: Level, mode: 
   renderer.setClearColor(0x000000, 0)
 
   const scene = new THREE.Scene()
-  const pmrem = new THREE.PMREMGenerator(renderer)
-  const envTex = pmrem.fromScene(new RoomEnvironment(), 0.04).texture
-  scene.environment = envTex
-  scene.environmentIntensity = 0.42
+  scene.environmentIntensity = 0.42                                          // of the light the host reads from its file (light.ts)
 
   const camera = new THREE.PerspectiveCamera(27, 1, 0.1, 400)
 
   // A warm sun from the upper left, a cool sky fill, and a faint bounce from the ground.
-  const hemi = new THREE.HemisphereLight(0xf3f4f6, 0xb3b0aa, 0.78)
+  const hemi = new THREE.HemisphereLight(0xf3f4f6, 0xb3b0aa, 0.78), SOFT = { sky: 1.3, foot: 0.15 }
   scene.add(hemi)
   const sun = new THREE.DirectionalLight(0xfffdf9, 3.1)
   sun.position.set(-18, 26, 14)
@@ -142,7 +159,8 @@ export function createStage(canvas: HTMLCanvasElement, startLevel: Level, mode: 
   let size = { w: w0, h: h0 }
   const resize = (w: number, h: number) => {
     size = { w, h }
-    renderer.setPixelRatio(pixelRatioFor(w, h, mode, level) * stage.pace)
+    renderer.setPixelRatio(pixelRatioFor(w, h, mode, level))
+    film?.forget()
     renderer.setSize(w, h, false)
     camera.aspect = w / Math.max(1, h)
     camera.updateProjectionMatrix()
@@ -153,13 +171,22 @@ export function createStage(canvas: HTMLCanvasElement, startLevel: Level, mode: 
   // most expensive thing a phone draws after the pixels themselves.
   let frameNo = 0
   const dot = { value: 0.001 }
-  const sharp = createSharpener()
+  const dotOf = (dots: number) => (2 * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2))) / Math.max(1, dots)
   const render = () => {
-    sharp.reset()
-    stage.beforeRender?.()
-    dot.value = (2 * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2))) / Math.max(1, renderer.domElement.height)
-    if (stage.still) aimShadow(stage, stage.still.dir)
+    const tall = renderer.domElement.height
+    stage.beforeRender?.(film ? dotOf(tall * stage.pace) : 0)
+    if (stage.still) aimShadow(stage, stage.still.dir, !!film)
     else if (level < 2) renderer.shadowMap.needsUpdate = frameNo++ % 8 === 0
+    if (film) {
+      // While it moves, all of the sky is one soft light from above. At rest it is gathered piece by piece, and walls get less of
+      // it than level ground (film.ts). The one light is set to come out the same on ground, in open shade and on walls, so
+      // nothing changes its brightness when a hand lets go.
+      hemi.intensity *= SOFT.sky; hemi.groundColor.multiplyScalar(SOFT.foot)
+      film.move(stage, stage.pace, settingsFor(level, mode).whole)
+      hemi.intensity /= SOFT.sky; hemi.groundColor.multiplyScalar(1 / SOFT.foot)
+      return
+    }
+    dot.value = dotOf(tall)
     renderer.render(scene, camera)
   }
   const setLevel = (to: Level) => {
@@ -184,7 +211,7 @@ export function createStage(canvas: HTMLCanvasElement, startLevel: Level, mode: 
   renderer.shadowMap.autoUpdate = settingsFor(level, mode).shadowEveryFrame
   const dispose = () => {
     onFrame.clear()
-    sharp.dispose()
+    film?.dispose()
     scene.traverse((o) => {
       const m = o as THREE.Mesh
       if (m.geometry) m.geometry.dispose()
@@ -192,15 +219,31 @@ export function createStage(canvas: HTMLCanvasElement, startLevel: Level, mode: 
       if (Array.isArray(mat)) mat.forEach(disposeMaterial)
       else if (mat) disposeMaterial(mat)
     })
-    envTex.dispose()
     scene.environment?.dispose()
-    pmrem.dispose()
     renderer.dispose()
     renderer.forceContextLoss()
   }
-  const stage: Stage = { renderer, scene, camera, sun, palette, quality: qualityOf(level), level, mode, setLevel, locked: false, fitTarget: null, fitBounds: null, onFrame, resize, render, dispose,
-    dot, beforeRender: null, version: 0, changed: () => { stage.version++; aimed.delete(stage) }, still: null, sunny: { value: 1 }, sharpen: () => !!stage.still && sharp.step(stage, hemi, aimShadow),
-    pace: 1, setPace: (to) => { if (Math.abs(to - stage.pace) < 0.01) return; stage.pace = to; renderer.setPixelRatio(pixelRatioFor(size.w, size.h, mode, level) * to) } }
+  const stage: Stage = { renderer, scene, camera, sun, palette, quality: qualityOf(level), level, detail: detailFor(level, mode), mode, setLevel, locked: false, fitTarget: null, fitBounds: null, onFrame, resize, render, dispose,
+    dot, beforeRender: null, version: 0, changed: () => { stage.version++; aimed.delete(stage) }, still: null, sunny: { value: 1 }, fine: { value: 1 }, sharpen: () => {
+      if (!stage.still || !film) return false
+      stage.beforeRender?.(0)
+      if (film.step(stage, hemi, aimShadow)) return true
+      aimed.delete(stage)                                  // the shadow at hand is that of the last look, from a piece of the sky: the next frame draws its own
+      return false
+    },
+    pace: 1, film, pictures: [], prepare: (what) => prepare(stage, film, what),
+    hand: async (list) => {
+      const gl = renderer.getContext() as WebGL2RenderingContext
+      for (const t of list.splice(0)) {
+        if (gl.isContextLost()) return
+        renderer.initTexture(t)
+        if (typeof gl.fenceSync !== 'function') continue
+        const done = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0)!, since = performance.now()
+        gl.flush()
+        while (!gl.isContextLost() && gl.getSyncParameter(done, gl.SYNC_STATUS) !== gl.SIGNALED && performance.now() - since < 2000) await new Promise((r) => setTimeout(r, 2))
+        gl.deleteSync(done)
+      }
+    } }
   return stage
 }
 
@@ -209,8 +252,9 @@ export function createStage(canvas: HTMLCanvasElement, startLevel: Level, mode: 
 const aimed = new WeakMap<Stage, { c: THREE.Vector3; r: number; dir: THREE.Vector3 }>()
 const _ray = new THREE.Vector3(), _hit = new THREE.Vector3()
 /** Point the shadow at the land in view, and draw it again only when the view has moved on. Close up the same shadow
- *  picture covers a smaller piece of land, so a house's shadow is as sharp as the house. */
-function aimShadow(stage: Stage, dir: THREE.Vector3) {
+ *  picture covers a smaller piece of land, so a house's shadow is as sharp as the house. Drawing it costs as much as the
+ *  frame itself, so while a hand moves the model it covers half as much land again, and lasts three times as long. */
+function aimShadow(stage: Stage, dir: THREE.Vector3, moving = false) {
   const { camera: cam, sun, still } = stage
   if (!still) return
   cam.updateMatrixWorld()
@@ -226,8 +270,9 @@ function aimShadow(stage: Stage, dir: THREE.Vector3) {
   const all = want >= still.radius * 0.92
   if (all) _hit.set(0, 0, 0)
   const last = aimed.get(stage)
-  if (last && last.dir.distanceToSquared(dir) < 1e-10 && want < last.r * 1.02 && want > last.r * 0.55 && _hit.distanceTo(last.c) < last.r * 0.16) { stage.renderer.shadowMap.needsUpdate = false; return }
-  const r = all ? still.radius : Math.min(still.radius, want * 1.18), away = Math.min(still.radius * 2.5, r * 1.6 + tall)
+  // still good: from the same sun, not far too wide, and all of the land asked for lies inside it
+  if (last && last.dir.distanceToSquared(dir) < 1e-10 && want > last.r * (moving ? 0.34 : 0.55) && _hit.distanceTo(last.c) + want * 0.98 < last.r) { stage.renderer.shadowMap.needsUpdate = false; return }
+  const r = all ? still.radius : Math.min(still.radius, want * (moving ? 1.5 : 1.18)), away = Math.min(still.radius * 2.5, r * 1.6 + tall)
   const sc = sun.shadow.camera as THREE.OrthographicCamera
   sc.left = -r; sc.right = r; sc.top = r; sc.bottom = -r; sc.near = 0; sc.far = away * 2
   sc.updateProjectionMatrix()
@@ -251,97 +296,6 @@ export function sunFrom(stage: Stage, azimuth: number, up: number, radius: numbe
   stage.renderer.shadowMap.needsUpdate = true
 }
 
-// ---------------------------------------------------------------- the sharp picture
-
-// While a model turns it is drawn once per frame, plainly, so it stays quick. The moment it rests it is drawn some forty
-// times more (sixteen on a weak phone), each time from a hair to the side and with the light from a slightly different place, and the average is
-// shown. That is how a photograph gathers light: edges lose their steps, shadows get their soft rim, and corners and the
-// ground between houses go dark because the sky does not reach them. Then the model stops drawing altogether, so a page
-// at rest costs the phone nothing. No extra file is downloaded for any of it.
-
-const looksFor = (level: Level) => [16, 16, 24, 40][level], SUNNY = 4         // one look in four is lit by the sun, three by a piece of the sky
-const radical = (i: number, b: number) => { let f = 1, r = 0; while (i > 0) { f /= b; r += f * (i % b); i = Math.floor(i / b) } return r }
-
-function createSharpener() {
-  let sum: THREE.WebGLRenderTarget | null = null, one: THREE.WebGLRenderTarget | null = null, first: THREE.WebGLRenderTarget | null = null
-  let n = 0, able: boolean | null = null
-  const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2)), flat = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1), room = new THREE.Scene()
-  quad.frustumCulled = false; room.add(quad)
-  const V = 'varying vec2 vUv; void main() { vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }'
-  const add = new THREE.ShaderMaterial({
-    vertexShader: V, fragmentShader: 'varying vec2 vUv; uniform sampler2D t; void main() { gl_FragColor = min(texture2D(t, vUv), vec4(12.0)); }',
-    uniforms: { t: { value: null } }, blending: THREE.CustomBlending, blendEquation: THREE.AddEquation, blendSrc: THREE.OneFactor, blendDst: THREE.OneFactor, blendSrcAlpha: THREE.OneFactor, blendDstAlpha: THREE.OneFactor, depthTest: false, depthWrite: false, transparent: true,
-  })
-  const show = new THREE.ShaderMaterial({
-    vertexShader: V,
-    // the engine's own tone curve, applied to the average rather than to each look
-    fragmentShader: `varying vec2 vUv; uniform sampler2D t; uniform sampler2D a; uniform float n; uniform float k; uniform float ex;
-      vec3 tone(vec3 c) { c *= ex; float x = min(c.r, min(c.g, c.b)); float o = x < 0.08 ? x - 6.25 * x * x : 0.04; c -= o; float p = max(c.r, max(c.g, c.b)); if (p < 0.76) return c;
-        float d = 0.24, q = 1.0 - d * d / (p + d - 0.76); c *= q / p; return mix(c, vec3(q), 1.0 - 1.0 / (0.15 * (p - q) + 1.0)); }
-      void main() { vec4 s = mix(texture2D(a, vUv), texture2D(t, vUv) / n, k); vec3 c = clamp(tone(s.rgb), 0.0, 1.0);
-        gl_FragColor = vec4(mix(1.055 * pow(c, vec3(1.0 / 2.4)) - 0.055, c * 12.92, vec3(lessThanEqual(c, vec3(0.0031308)))), s.a); }`,
-    uniforms: { t: { value: null }, a: { value: null }, n: { value: 1 }, k: { value: 0 }, ex: { value: 1 } }, depthTest: false, depthWrite: false, blending: THREE.NoBlending, toneMapped: false,
-  })
-  const dir = new THREE.Vector3(), u = new THREE.Vector3(), v = new THREE.Vector3()
-  return {
-    reset() { n = 0 },
-    dispose() { sum?.dispose(); one?.dispose(); first?.dispose(); add.dispose(); show.dispose(); quad.geometry.dispose() },
-    step(stage: Stage, hemi: THREE.HemisphereLight, aim: (s: Stage, d: THREE.Vector3) => void): boolean {
-      const { renderer: r, camera: cam, scene, sun, still } = stage, LOOKS = looksFor(stage.level)
-      if (n >= LOOKS || !still) return false
-      able ??= !!r.getContext().getExtension('EXT_color_buffer_half_float') || !!r.getContext().getExtension('EXT_color_buffer_float')
-      if (!able) return false
-      const w = r.domElement.width, h = r.domElement.height
-      if (!sum || sum.width !== w || sum.height !== h) {
-        sum?.dispose(); one?.dispose(); first?.dispose()
-        const o = { type: THREE.HalfFloatType, format: THREE.RGBAFormat, minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter, depthBuffer: false }
-        sum = new THREE.WebGLRenderTarget(w, h, o); one = new THREE.WebGLRenderTarget(w, h, { ...o, depthBuffer: true }); first = new THREE.WebGLRenderTarget(w, h, { ...o, depthBuffer: true, samples: 0 })
-      }
-      const auto = r.autoClear, power = sun.intensity, fill = hemi.intensity
-      r.autoClear = true
-      if (n === 0) {
-        aim(stage, still.dir)
-        r.setRenderTarget(first); r.render(scene, cam)          // the plain look, to fade away from
-        r.setRenderTarget(sum); r.clear()
-      }
-      const sunny = n % SUNNY === 0, i = n + 1
-      if (sunny) {
-        // a spot on a sun a little wider than the real one, so shadows get a soft rim
-        const a = radical(i, 5) * Math.PI * 2, q = Math.sqrt(radical(i, 7)) * 0.018
-        u.set(0, 1, 0).cross(still.dir).normalize(); v.crossVectors(still.dir, u)
-        dir.copy(still.dir).addScaledVector(u, Math.cos(a) * q).addScaledVector(v, Math.sin(a) * q).normalize()
-        sun.intensity = power * SUNNY
-      } else {
-        // a piece of the sky: every piece counts the same, so where the sky is hidden the ground goes dark
-        const a = radical(i, 2) * Math.PI * 2, y = 0.12 + 0.88 * radical(i, 3), s = Math.sqrt(1 - y * y)
-        dir.set(Math.cos(a) * s, y, Math.sin(a) * s)
-        sun.intensity = (fill * 0.82 * 2 * SUNNY) / (SUNNY - 1)
-      }
-      // what the ground and the walls around throw back: on real land it reaches into every lane and porch
-      hemi.intensity = fill * (still.focus ? 0.34 : 0.18)
-      aim(stage, dir)
-      cam.setViewOffset(w, h, radical(i, 2) - 0.5, radical(i, 3) - 0.5, w, h)
-      stage.sunny.value = sunny ? 1 : 0
-      r.setRenderTarget(one); r.render(scene, cam)
-      cam.clearViewOffset()
-      stage.sunny.value = 1; sun.intensity = power; hemi.intensity = fill
-      r.autoClear = false
-      add.uniforms.t.value = one!.texture; quad.material = add
-      r.setRenderTarget(sum); r.render(room, flat)
-      n++
-      r.setRenderTarget(null)
-      if (n % SUNNY === 0) {
-        show.uniforms.t.value = sum!.texture; show.uniforms.a.value = first!.texture; show.uniforms.n.value = n; show.uniforms.ex.value = r.toneMappingExposure
-        show.uniforms.k.value = Math.min(1, Math.max(0, (n - 4) / (LOOKS * 0.55)))
-        quad.material = show; r.render(room, flat)
-      }
-      r.autoClear = auto
-      if (n >= LOOKS) { aim(stage, still.dir); return false }
-      return true
-    },
-  }
-}
-
 /** A picture for a model, unpacked away from the drawing. `flip` gives it the way three.js expects a file: foot first. */
 export async function loadPicture(url: string, flip = false): Promise<ImageBitmap> {
   const r = await fetch(url)
@@ -361,34 +315,4 @@ export function shadowFloor(size: number, opacity = 0.18) {
   m.receiveShadow = true
   m.userData.noFit = true
   return m
-}
-
-/** Light a realistic model from a real sky: the sun's position sets the colour of the light and of
- *  every reflection (water, steel, glass). The sky itself is not drawn; the page stays the backdrop. */
-export async function useSky(stage: Stage, elevationDeg = 38, azimuthDeg = 215) {
-  const { Sky } = await import('three/addons/objects/Sky.js')
-  // the model may have been put away while the sky module loaded
-  if (stage.renderer.getContext().isContextLost()) return null
-  const sky = new Sky()
-  sky.scale.setScalar(1000)
-  const u = sky.material.uniforms
-  u.turbidity.value = 6
-  u.rayleigh.value = 0.9
-  u.mieCoefficient.value = 0.004
-  u.mieDirectionalG.value = 0.82
-  const phi = THREE.MathUtils.degToRad(90 - elevationDeg), theta = THREE.MathUtils.degToRad(azimuthDeg)
-  const sunDir = new THREE.Vector3().setFromSphericalCoords(1, phi, theta)
-  u.sunPosition.value.copy(sunDir)
-  const tmp = new THREE.Scene()
-  tmp.add(sky)
-  const pmrem = new THREE.PMREMGenerator(stage.renderer)
-  let env: THREE.Texture
-  try { env = pmrem.fromScene(tmp as unknown as THREE.Scene, 0).texture } catch { pmrem.dispose(); return null } finally { /* nothing */ }
-  pmrem.dispose()
-  sky.geometry.dispose(); sky.material.dispose()
-  const old = stage.scene.environment
-  stage.scene.environment = env
-  stage.scene.environmentIntensity = 0.2
-  old?.dispose()
-  return sunDir
 }

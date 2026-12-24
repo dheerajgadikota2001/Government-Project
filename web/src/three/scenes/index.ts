@@ -18,3 +18,8 @@ export function loadScene(name: string, small: boolean): Promise<{ default: Buil
   if (!load) return Promise.reject(new Error(`no model called ${name}`))
   return load() as unknown as Promise<{ default: Builder<unknown> }>
 }
+
+/** Fetch the same files into the browser's own store, and unpack nothing. */
+export async function fetchScene(name: string, small: boolean) {
+  if (name.startsWith('place:')) await import('./places').then((m) => m.fetchPlace(name.slice(6), small))
+}

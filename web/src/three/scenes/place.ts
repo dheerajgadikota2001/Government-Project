@@ -4,13 +4,14 @@ import type { Pack } from '../pack'
 import { mergeGeometries, mesh } from '../kit'
 import { fitObject, fitTall } from './common'
 import { seaNormal } from './ripple'
-import { groundLook, homesLook, roadsLook, shapesLook, waterLook, type Shared } from './place-looks'
+import { groundLook, homesLook, homesShade, roadsLook, shapesLook, waterLook, type Shared } from './place-looks'
 import { breatheIn, makeSky } from './air'
 import { farLand } from './far-land'
 import { buildWorks, hallsOf, inside, keepClear, layPaving, type Px, type Site, type Structure, solidsOf } from './place-works'
-import { groundCover, pickKind, plant, sharpen, sheetsOf, treeMaterials, treesFor, widthOf, type Mix, type TreeSpot } from './trees'
+import { groundCover, pairOf, pickKind, plant, sharpen, sheetsOf, treeMaterials, treesFor, widthOf, type Mix, type TreeSpot, type Wood } from './trees'
 import type { Close, Common } from './shared'
-import { sunFrom, useSky } from '../core'
+import { awayFrom, choose, listsOf, missed, sparse, worth, together, type Piece } from './thrift'
+import { sunFrom } from '../core'
 
 // A work standing on its own real ground: a dam, a port, a reservoir, a city, with the real land round it to the horizon.
 //
@@ -53,6 +54,36 @@ const TX = 8, TY = 6            // the land is cut into tiles, so what is out of
 
 /** A box without an underside: nobody sees it. */
 function plainBox() { const g = new THREE.BoxGeometry(1, 1, 1); g.translate(0, 0.5, 0); const ix = Array.from(g.index!.array); ix.splice(18, 6); g.setIndex(ix); return g }
+/** The same box as the faces anyone can see at once: its roof and the two walls turned to the reader (`g`), or, for a house of a
+ *  few dots, its roof and the one wall that shows most (`small`). The surface picks those walls for each copy (place-looks.ts,
+ *  `homesLook`), so it looks like the whole box from everywhere, for little more than half the work, or a third. The sun may
+ *  stand on the other side, so the whole box follows in the same list, for the shadow. */
+function seenBox() {
+  const whole = plainBox(), p: number[] = [], n: number[] = [], a: number[] = [], h = 0.5
+  const put = (v: number[][], normal: number[], turns: number) => { const o = p.length / 3; for (const q of v) { p.push(...q); n.push(...normal); a.push(turns, 0) } return [o, o + 1, o + 2, o, o + 2, o + 3] }
+  const roof = put([[-h, 1, h], [h, 1, h], [h, 1, -h], [-h, 1, -h]], [0, 1, 0], 0), east = [[h, 0, h], [h, 0, -h], [h, 1, -h], [h, 1, h]]
+  const walls = [...put(east, [1, 0, 0], -1), ...put([[-h, 0, h], [h, 0, h], [h, 1, h], [-h, 1, h]], [0, 0, 1], -1)], most = put(east, [1, 0, 0], -2)
+  const o = p.length / 3, all = Array.from(whole.index!.array, (i) => o + i), more = whole.attributes.position.count
+  const share = { position: new THREE.Float32BufferAttribute([...p, ...whole.attributes.position.array], 3), normal: new THREE.Float32BufferAttribute([...n, ...whole.attributes.normal.array], 3), uv: new THREE.Float32BufferAttribute(new Float32Array((o + more) * 2), 2), aIn: new THREE.Float32BufferAttribute([...a, ...new Float32Array(more * 2)], 2) }
+  const shape = (seen: number[]) => {
+    const g = new THREE.BufferGeometry(); for (const [k, v] of Object.entries(share)) g.setAttribute(k, v)
+    g.setIndex([...seen, ...all]); g.setDrawRange(0, seen.length); g.userData.seen = seen.length
+    return g
+  }
+  const casts = <T extends THREE.Mesh>(m: T) => {
+    m.onBeforeShadow = () => { const g = m.geometry; g.setDrawRange(g.userData.seen, all.length) }
+    m.onAfterShadow = () => { const g = m.geometry; g.setDrawRange(0, g.userData.seen) }
+    return m
+  }
+  return { g: shape([...roof, ...walls]), small: shape([...roof, ...most]), casts }
+}
+/** A water tank as it stands on roofs here: a drum with a sloping lid. From some way off, six sides do. */
+function drum(sides: number) {
+  const body = new THREE.CylinderGeometry(0.5, 0.5, 1, sides, 1, true), lid = new THREE.CylinderGeometry(sides > 6 ? 0.2 : 0.001, 0.5, 0.18, sides, 1, true), list: THREE.BufferGeometry[] = [body, lid]
+  body.translate(0, 0.5, 0); lid.translate(0, 1.09, 0)
+  if (sides > 6) { const top = new THREE.CircleGeometry(0.2, sides); top.rotateX(-Math.PI / 2); top.translate(0, 1.18, 0); list.push(top) }
+  return mergeGeometries(list)!
+}
 /** The same box with a low wall round its roof. `aIn`: how far in from the outer face, and how far down, a point is moved;
  *  the shader turns both into metres, so the wall is as thick on a hut as on a hall. */
 function trayBox() {
@@ -69,12 +100,15 @@ function trayBox() {
   return g
 }
 
+/** A tree of fewer dots than this is one of many to the eye. */
+const FAR_TREE = 7
+
 /** How wide a road is, half of it, in metres, by its kind in the pack. */
 const HALF = [11, 5.5, 4.5, 4, 3.5, 2.5, 2.3, 2.1, 1.6, 2.6, 6]
 
 export function makePlace(G: Pack, S: Place, photo: ImageBitmap | HTMLImageElement, common: Common, farPhoto: ImageBitmap | null, closer?: () => Promise<Close>, finer?: { round: (() => Promise<ImageBitmap>) | null; ground: () => Promise<ImageBitmap> }): Builder<PlaceParams> {
   return (stage, params) => {
-    const { scene, palette: P } = stage, level = stage.level, rich = level >= 3
+    const { scene, palette: P } = stage, level = stage.detail, rich = level >= 3
     const root = new THREE.Group()
     scene.add(root)
     stage.camera.fov = 30
@@ -84,7 +118,8 @@ export function makePlace(G: Pack, S: Place, photo: ImageBitmap | HTMLImageEleme
     // The light comes from the reader's left and a little behind the model, so every shadow falls where it can be seen.
     // (The picture's own light and shade on the hills was taken out when the pack was made.)
     const sunAz = 180 - THREE.MathUtils.radToDeg(S.view.az - 1.85), sunUp = 41
-    void useSky(stage, sunUp, 180 - sunAz).then(() => { stage.scene.environmentIntensity = 0.032; stage.changed() })
+    // the clear sky's own light, turned so that its sun stands where this place's sun does
+    stage.scene.environment = common.light; stage.scene.environmentIntensity = 0.032; stage.scene.environmentRotation.y = THREE.MathUtils.degToRad(180 - sunAz)
 
     // ------------------------------------------------------------ the frame: metres and picture dots to model units
     const WM = G.width, HM = WM * 0.75, K = UW / WM, D = PW / WM                 // units in a metre; picture dots in a metre
@@ -106,6 +141,7 @@ export function makePlace(G: Pack, S: Place, photo: ImageBitmap | HTMLImageEleme
       const t = new THREE.Texture(im as HTMLImageElement)
       t.colorSpace = THREE.SRGBColorSpace; t.flipY = false; t.generateMipmaps = true; t.minFilter = THREE.LinearMipmapLinearFilter
       t.anisotropy = Math.min(rich ? 16 : 4, stage.renderer.capabilities.getMaxAnisotropy()); t.needsUpdate = true
+      stage.pictures.push(t)
       return t
     }
     const pic = picture(photo)
@@ -114,13 +150,14 @@ export function makePlace(G: Pack, S: Place, photo: ImageBitmap | HTMLImageEleme
     const grain = new THREE.DataArrayTexture(common.grain.data, common.grain.size, common.grain.size, common.grain.layers)
     grain.format = THREE.RGBAFormat; grain.wrapS = grain.wrapT = THREE.RepeatWrapping; grain.minFilter = THREE.LinearMipmapLinearFilter; grain.magFilter = THREE.LinearFilter
     grain.generateMipmaps = true; grain.anisotropy = rich ? 8 : 2; grain.needsUpdate = true
-    const look: Shared = { pic, shore, grain: { value: grain }, grainOn: { value: 1 }, sunny: stage.sunny, K, V: K, WM, dot: stage.dot }
+    stage.pictures.push(grain)
+    const look: Shared = { pic, shore, grain: { value: grain }, grainOn: { value: 1 }, sunny: stage.sunny, K, V: K, WM, dot: stage.dot, fine: stage.fine }
 
     // ------------------------------------------------------------ the air and the sky
     breatheIn(scene, K)
     const sky = makeSky(null, sunAz, P.dark)
-    const heaven = (im: ImageBitmap) => { const t = new THREE.Texture(im); t.colorSpace = THREE.SRGBColorSpace; t.flipY = false; t.wrapS = THREE.RepeatWrapping; t.minFilter = THREE.LinearMipmapLinearFilter; t.generateMipmaps = true; t.needsUpdate = true; sky.set(t) }
-    heaven(common.sky)
+    const heaven = (im: ImageBitmap) => { const t = new THREE.Texture(im); t.colorSpace = THREE.SRGBColorSpace; t.flipY = false; t.wrapS = THREE.RepeatWrapping; t.minFilter = THREE.LinearMipmapLinearFilter; t.generateMipmaps = true; t.needsUpdate = true; return t }
+    { const t = heaven(common.sky); stage.pictures.push(t); sky.set(t) }
     root.add(sky.dome)
 
     // ------------------------------------------------------------ the land, in tiles
@@ -135,6 +172,7 @@ export function makePlace(G: Pack, S: Place, photo: ImageBitmap | HTMLImageEleme
       const dx = ((q - l) * K) / ((UW / (nx - 1)) * (gx && gx < nx - 1 ? 2 : 1)), dz = ((s - n) * K) / ((UD / (ny - 1)) * (gy && gy < ny - 1 ? 2 : 1)), k = 1 / Math.hypot(dx, dz, 1)
       ln[3 * i] = -dx * k; ln[3 * i + 1] = k; ln[3 * i + 2] = -dz * k
     }
+    const tops = new Float32Array(count); for (let i = 0; i < count; i++) tops[i] = lp[3 * i + 1]
     const posA = new THREE.BufferAttribute(lp, 3), norA = new THREE.BufferAttribute(ln, 3), uvA = new THREE.BufferAttribute(lu, 2)
     const landMat = groundLook(look)
     const wetAt = (u: number, v: number) => G.wet[Math.min(G.wetSize[1] - 1, Math.max(0, Math.floor(v * G.wetSize[1]))) * G.wetSize[0] + Math.min(G.wetSize[0] - 1, Math.max(0, Math.floor(u * G.wetSize[0])))]
@@ -142,26 +180,57 @@ export function makePlace(G: Pack, S: Place, photo: ImageBitmap | HTMLImageEleme
     const sea = G.base <= 1 && S.structures.some((s) => s.kind === 'slab'), tint = new THREE.Color('#456C74')
     const waterMat = waterLook(look, ripple, tint, sea)
     const land = new THREE.Group(), water = new THREE.Group()
+    /** The pieces of the land and of its roads that have shorter lists for when the model moves (thrift.ts). */
+    const pieces: Piece[] = []
+    // Which squares of the land hold water, or touch some. The water map is finer than the land's grid, so every one of its
+    // dots is asked. Water is laid over these only: over dry land its surface was worked out for each dot and thrown away.
+    const damp = new Uint8Array(cols * rows), [ww, wh] = G.wetSize
+    for (let y = 0, i = 0; y < wh; y++) for (let x = 0; x < ww; x++, i++) if (G.wet[i] > 96) {
+      const c = ((x + 0.5) / ww) * cols, r = ((y + 0.5) / wh) * rows
+      for (let q = Math.max(0, Math.floor(r - 0.25)); q <= Math.min(rows - 1, Math.floor(r + 0.25)); q++) for (let p = Math.max(0, Math.floor(c - 0.25)); p <= Math.min(cols - 1, Math.floor(c + 0.25)); p++) damp[q * cols + p] = 1
+    }
+    // Points of the land that no shorter list may move by as much as a dot: those round water, and those under a traced work.
+    const exact = new Uint8Array(count), hold = (c: number, r: number) => { if (c >= 0 && r >= 0 && c <= cols && r <= rows) exact[r * (cols + 1) + c] = 1 }
+    for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) if (damp[r * cols + c]) for (const [p, q] of [[0, 0], [1, 0], [0, 1], [1, 1]]) hold(c + p, r + q)
+    for (const s of S.structures) {
+      const line: Px[] = s.kind === 'gates' || s.kind === 'runway' ? [s.a, s.b] : 'items' in s ? s.items.map((q) => [q[0], q[1]] as Px) : s.kind === 'tower' ? [s.at] : s.at
+      for (let i = 0; i < line.length; i++) {
+        const [ax, ay] = line[i], [bx, by] = line[Math.min(line.length - 1, i + 1)], n = Math.max(1, Math.ceil(Math.hypot(bx - ax, by - ay) / 4))
+        for (let k = 0; k <= n; k++) { const c = Math.round(((ax + ((bx - ax) * k) / n) / PW) * cols), r = Math.round(((ay + ((by - ay) * k) / n) / PH) * rows); for (let q = -2; q <= 2; q++) for (let p = -2; p <= 2; p++) hold(c + p, r + q) }
+      }
+    }
     for (let ty = 0; ty < TY; ty++) for (let tx = 0; tx < TX; tx++) {
       const c0 = Math.round((cols * tx) / TX), c1 = Math.round((cols * (tx + 1)) / TX), r0 = Math.round((rows * ty) / TY), r1 = Math.round((rows * (ty + 1)) / TY)
-      const ix = new Uint32Array((c1 - c0) * (r1 - r0) * 6), box = new THREE.Box3(), v = new THREE.Vector3()
-      let k = 0, wet = false
-      for (let r = r0; r < r1; r++) for (let c = c0; c < c1; c++) {
+      const ix = new Uint32Array((c1 - c0) * (r1 - r0) * 6), wx: number[] = [], box = new THREE.Box3(), v = new THREE.Vector3()
+      let k = 0
+      // in strips a dozen squares wide, not row by row: a chip remembers the last few corners it worked out, and in a narrow
+      // strip the row above is still among them, so each corner is worked out once instead of twice
+      for (let s0 = c0; s0 < c1; s0 += 12) for (let r = r0; r < r1; r++) for (let c = s0; c < Math.min(c1, s0 + 12); c++) {
         const a = r * (cols + 1) + c, b = a + 1, e = a + cols + 1, f = e + 1
         ix[k++] = a; ix[k++] = e; ix[k++] = b; ix[k++] = b; ix[k++] = e; ix[k++] = f
         box.expandByPoint(v.fromArray(lp, a * 3)); box.expandByPoint(v.fromArray(lp, f * 3))
-        wet ||= wetAt(lu[2 * a], lu[2 * a + 1]) > 110 || wetAt(lu[2 * f], lu[2 * f + 1]) > 110
+        if (damp[r * cols + c]) wx.push(a, e, b, b, e, f)
       }
-      const g = new THREE.BufferGeometry()
-      g.setAttribute('position', posA); g.setAttribute('normal', norA); g.setAttribute('uv', uvA); g.setIndex(new THREE.BufferAttribute(ix, 1))
-      g.boundingBox = box; g.boundingSphere = box.getBoundingSphere(new THREE.Sphere())
-      land.add(mesh(g, landMat, true, true))
-      if (wet) { const w = new THREE.Mesh(g, waterMat); w.position.y = 0.4 * K; w.receiveShadow = true; w.renderOrder = 1; water.add(w) }
+      const share = { position: posA, normal: norA, uv: uvA }, lists = listsOf(share, [ix, sparse(cols + 1, c0, c1, r0, r1, 2), sparse(cols + 1, c0, c1, r0, r1, 4)], box), m = mesh(lists.geo, landMat, true, true)
+      // the water of a tile leaves out the same points as the land under it, so the two stay as they lie
+      const wetIn = (c: number, e: number, r: number, b: number) => { for (let y = r; y < b; y++) for (let x = c; x < e; x++) if (damp[y * cols + x]) return true; return false }
+      const pool = wx.length ? listsOf(share, [wx, sparse(cols + 1, c0, c1, r0, r1, 2, wetIn), sparse(cols + 1, c0, c1, r0, r1, 4, wetIn)], box) : null
+      const piece: Piece = { lists: together(lists, pool), away: (eye) => awayFrom(box, eye), fault: [0, missed(tops, cols + 1, c0, c1, r0, r1, 2, exact), missed(tops, cols + 1, c0, c1, r0, r1, 4, exact)], now: 0 }
+      pieces.push(piece)
+      // Its shadow is always that of the whole land. It is kept over many frames, and on the way down a reader would carry along the
+      // shadow of a rougher hill than the one he sees.
+      m.onBeforeShadow = () => lists.show(0); m.onAfterShadow = () => lists.show(piece.now)
+      // What stands on the land is drawn before it: the ground is the dearest thing here to colour in, and where a house hides it
+      // the chip then need not.
+      m.renderOrder = 3; land.add(m)
+      if (pool) { const w = new THREE.Mesh(pool.geo, waterMat); w.position.y = 0.4 * K; w.receiveShadow = true; w.renderOrder = 1; water.add(w) }
     }
     root.add(land, water)
     frames.push((t) => { ripple.offset.set(t * 0.006, t * 0.0087) })
     const sheets = sheetsOf(common.woods)
+    stage.pictures.push(sheets.leaves.value, sheets.leans.value)
     const round = G.round && farPhoto ? picture(farPhoto) : null
+    let farTrees: Wood[] = []
     if (round) {
       // the rim of the land just laid, in order round it: the far land starts on these very points
       const edge: [number, number, number][] = [], rim = (c: number, r: number) => { const i = r * (cols + 1) + c; edge.push([lp[3 * i], lp[3 * i + 1], lp[3 * i + 2]]) }
@@ -169,7 +238,8 @@ export function makePlace(G: Pack, S: Place, photo: ImageBitmap | HTMLImageEleme
       for (let r = 0; r < rows; r++) rim(cols, r)
       for (let c = cols; c > 0; c--) rim(c, rows)
       for (let r = rows; r >= 0; r--) rim(0, r)
-      root.add(farLand(G, { look, pic: round, ripple, tint, sea, K, V: K, base: G.base, edge, rings: rich ? 48 : 30, level, sheets, mix: S.trees ?? { broad: 5, airy: 2, old: 2 } }))
+      const beyond = farLand(G, { look, pic: round, ripple, tint, sea, K, V: K, base: G.base, edge, rings: rich ? 48 : 30, level, sheets, mix: S.trees ?? { broad: 5, airy: 2, old: 2 } })
+      root.add(beyond.out); farTrees = beyond.woods; pieces.push(...beyond.pieces)
     }
 
     // On a phone the full screen opens at once, with the pictures its card already has. Then the full ones take their
@@ -179,7 +249,7 @@ export function makePlace(G: Pack, S: Place, photo: ImageBitmap | HTMLImageEleme
         if (!t || !get) continue
         const im = await get(), old = t.image as unknown as ImageBitmap
         if (stage.renderer.getContext().isContextLost()) { im.close(); return }
-        t.dispose(); t.image = im as unknown as HTMLImageElement; t.needsUpdate = true; old.close?.()        // the same texture with a finer picture in it
+        t.dispose(); t.image = im as unknown as HTMLImageElement; t.needsUpdate = true; await stage.hand([t]); old.close?.()        // the same texture with a finer picture in it
         stage.changed()
       }
     })().catch(() => { /* the small ones stay */ })
@@ -201,8 +271,12 @@ export function makePlace(G: Pack, S: Place, photo: ImageBitmap | HTMLImageEleme
       }
       return !halls.some((h) => inside(h, x * D, y * D)) && !paved.some((p) => x > p.box[0] && y > p.box[1] && x < p.box[2] && y < p.box[3] && inside(p.at, x, y))
     }
+    /** Tiles with a full and a plain shape of the same copies: beyond `NEAR` metres the plain one is drawn, with a quarter of the
+     *  triangles. From there a wall round a roof is far thinner than a dot. In a moving frame, with its fewer dots, that is much sooner. */
+    const pairs: { full: THREE.Object3D | null; plain: THREE.InstancedMesh; at: THREE.Vector3; r: number }[] = [], NEAR = { rest: 1300, moving: 300 }
     /** Many copies of one shape, sorted into tiles. `put` writes where copy i stands and how big it is. */
-    const scatter = (n: number, geo: THREE.BufferGeometry, mat: THREE.Material, spot: (i: number) => [number, number], put: (i: number, out: Float32Array, o: number) => void) => {
+    const seen = seenBox(), rimmed = homesShade(look)
+    const scatter = (n: number, full: THREE.BufferGeometry | null, mat: THREE.Material, spot: (i: number) => [number, number], put: (i: number, out: Float32Array, o: number) => void) => {
       const tile = new Int16Array(n), size = new Int32Array(TX * TY)
       for (let i = 0; i < n; i++) {
         const [x, y] = spot(i)
@@ -211,11 +285,18 @@ export function makePlace(G: Pack, S: Place, photo: ImageBitmap | HTMLImageEleme
       }
       for (let t = 0; t < TX * TY; t++) {
         if (!size[t]) continue
-        const im = new THREE.InstancedMesh(geo, mat, size[t]), a = im.instanceMatrix.array as Float32Array
+        const im = new THREE.InstancedMesh(full ?? seen.g, mat, size[t]), a = im.instanceMatrix.array as Float32Array
         let o = 0
         for (let i = 0; i < n; i++) if (tile[i] === t) { put(i, a, o); o += 16 }
         im.castShadow = im.receiveShadow = true
+        im.computeBoundingSphere()
         root.add(im)
+        if (!full) { seen.casts(im); pairs.push({ full: null, plain: im, at: im.boundingSphere!.center, r: im.boundingSphere!.radius }); continue }
+        im.customDepthMaterial = rimmed
+        const far = seen.casts(new THREE.InstancedMesh(seen.g, mat, 0))
+        far.instanceMatrix = im.instanceMatrix; far.count = im.count; far.boundingSphere = im.boundingSphere
+        far.castShadow = far.receiveShadow = true; far.visible = false
+        root.add(far); pairs.push({ full: im, plain: far, at: im.boundingSphere!.center, r: im.boundingSphere!.radius })
       }
     }
     const write = (a: Float32Array, o: number, x: number, y: number, z: number, sx: number, sy: number, sz: number, turn: number) => {
@@ -229,29 +310,30 @@ export function makePlace(G: Pack, S: Place, photo: ImageBitmap | HTMLImageEleme
     {
       const T = G.trees, n = treesFor(T, level), copies = G.far > 6 && level >= 2 ? Math.min(rich ? 4 : 2, Math.round((G.far / 8.5) ** 2)) : 1, mix = S.trees ?? { broad: 5, airy: 2, old: 2 }
       const odd = (i: number, k: number) => { const s = Math.sin(i * 12.9898 + k * 78.233) * 43758.5453; return s - Math.floor(s) }
-      for (let i = 0; i < n; i++) for (let c = 0; c < copies; c++) {
+      // in the order they may be left out again: every beginning of the list is an even sample of the whole
+      for (let c = 0; c < copies; c++) for (let i = 0; i < n; i++) {
         const a = odd(i, c + 3) * 6.283, off = c ? G.far * 0.55 * Math.sqrt(odd(i, c + 9)) : 0, x = T.x[i] + Math.cos(a) * off, y = T.y[i] + Math.sin(a) * off
         if (x < 1 || y < 1 || x > WM - 1 || y > HM - 1 || !clear(x, y) || (c && wetAt(x / WM, y / HM) > 112)) continue
         const tall = Math.max(1.6, T.h[i] * (c ? 0.78 + 0.35 * odd(i, c + 5) : 1)), k = odd(i, c + 1), kind = pickKind(tall, k, mix), crown = 2 * (tall * 0.22 + 1.1) * 1.25
         spots.push({ x: mx(x), y: my(x, y) - 0.15 * K, z: mz(y), tall: tall * K, wide: Math.min(1.25, Math.max(0.62, crown / tall / widthOf(kind))), kind, turn: odd(i, c + 2), odd: k })
       }
     }
-    plant(root, spots, [TX, TY], [UW, UD], treeMaterials(look, sheets))
+    const trees = plant(root, spots, [TX, TY], [UW, UD], treeMaterials(look, sheets))
 
     // buildings: at their real place, size and turn; those with a shape of their own keep it
-    const roofs: { m: THREE.Object3D; at: THREE.Vector3; r: number }[] = []
+    const roofs: { m: THREE.Object3D; near: THREE.Object3D; far: THREE.Object3D; at: THREE.Vector3; r: number }[] = []
     {
-      const B = G.homes, n = level >= 2 ? B.n : B.big, tray = rich || (level === 2 && stage.mode === 'explore'), geo = tray ? trayBox() : plainBox(), lipOf = (i: number) => (tray ? Math.min(0.85, B.h[i] * 0.2) : 0)
-      if (n) scatter(n, geo, homesLook(look, S.industry), (i) => [B.x[i], B.y[i]], (i, a, o) => write(a, o, mx(B.x[i]), my(B.x[i], B.y[i]) - 0.6 * K, mz(B.y[i]), B.w[i] * K, (B.h[i] + 0.6 + lipOf(i)) * K, B.d[i] * K, B.turn[i]))
-      // on the larger flat roofs stand a stair room and a water tank, as they do on nearly every house here
+      const B = G.homes, n = level >= 2 ? B.n : B.big, tray = rich || (level === 2 && stage.mode === 'explore'), lipOf = (i: number) => (tray ? Math.min(0.85, B.h[i] * 0.2) : 0)
+      if (n) scatter(n, tray ? trayBox() : null, homesLook(look, S.industry), (i) => [B.x[i], B.y[i]], (i, a, o) => write(a, o, mx(B.x[i]), my(B.x[i], B.y[i]) - 0.6 * K, mz(B.y[i]), B.w[i] * K, (B.h[i] + 0.6 + lipOf(i)) * K, B.d[i] * K, B.turn[i]))
+      // On the larger flat roofs stand a stair room and a water tank, as they do on nearly every house here. They are small and
+      // many, so their tiles are a quarter of the size: only those close by are drawn, and only the closest with round tanks.
       if (level >= 2) {
-        const room = plainBox(), tank = new THREE.CylinderGeometry(0.5, 0.5, 1, 12), ring = new THREE.CylinderGeometry(0.2, 0.5, 0.18, 12); tank.translate(0, 0.5, 0); ring.translate(0, 1.09, 0)
-        const drum = mergeGeometries([tank, ring])!, lists = Array.from({ length: TX * TY }, () => [] as number[])
-        for (let i = 0; i < n; i++) if (B.w[i] * B.d[i] > 58 && B.w[i] > 5 && B.d[i] > 5 && B.h[i] > 2.8 && B.w[i] * B.d[i] < 900 && clear(B.x[i], B.y[i])) lists[Math.min(TY - 1, Math.floor((B.y[i] / HM) * TY)) * TX + Math.min(TX - 1, Math.floor((B.x[i] / WM) * TX))].push(i)
+        const RX = TX * 2, RY = TY * 2, near = drum(12), far = drum(6), lists = Array.from({ length: RX * RY }, () => [] as number[])
+        for (let i = 0; i < n; i++) if (B.w[i] * B.d[i] > 58 && B.w[i] > 5 && B.d[i] > 5 && B.h[i] > 2.8 && B.w[i] * B.d[i] < 900 && clear(B.x[i], B.y[i])) lists[Math.min(RY - 1, Math.floor((B.y[i] / HM) * RY)) * RX + Math.min(RX - 1, Math.floor((B.x[i] / WM) * RX))].push(i)
         const rooms = homesLook(look), tanks = new THREE.MeshStandardMaterial({ color: '#FFFFFF', roughness: 0.55, envMapIntensity: 0.6 }), shade = new THREE.Color()
         for (const list of lists) {
           if (!list.length) continue
-          const g = new THREE.Group(), a = new THREE.InstancedMesh(room, rooms, list.length), t = new THREE.InstancedMesh(drum, tanks, list.length), pa = a.instanceMatrix.array as Float32Array, pt = t.instanceMatrix.array as Float32Array, box = new THREE.Box3()
+          const g = new THREE.Group(), a = seen.casts(new THREE.InstancedMesh(seen.g, rooms, list.length)), t = new THREE.InstancedMesh(near, tanks, list.length), u = new THREE.InstancedMesh(far, tanks, 0), pa = a.instanceMatrix.array as Float32Array, pt = t.instanceMatrix.array as Float32Array, box = new THREE.Box3()
           list.forEach((i, k) => {
             const s = Math.sin(i * 12.9898) * 43758.5453, d = s - Math.floor(s), q = Math.floor(d * 4), sx = q & 1 ? 1 : -1, sz = q & 2 ? 1 : -1, c = Math.cos(B.turn[i]), sn = Math.sin(B.turn[i]), y = my(B.x[i], B.y[i]) + B.h[i] * K
             const at = (u: number, v: number) => [mx(B.x[i] + u * c - v * sn), mz(B.y[i] + u * sn + v * c)] as const
@@ -259,8 +341,9 @@ export function makePlace(G: Pack, S: Place, photo: ImageBitmap | HTMLImageEleme
             write(pa, k * 16, rx, y - 0.6 * K, rz, 2.6 * K, 2.95 * K, 3.1 * K, B.turn[i]); const w = (1.0 + d * 0.5) * K; write(pt, k * 16, tx, y + 0.35 * K, tz, w, w * 1.15, w, 0)
             t.setColorAt(k, d < 0.55 ? shade.setRGB(0.022, 0.022, 0.026) : d < 0.8 ? shade.setRGB(0.55, 0.55, 0.52) : shade.setRGB(0.05, 0.10, 0.24)); box.expandByPoint(new THREE.Vector3(rx, y, rz))
           })
-          for (const m of [a, t]) { m.castShadow = m.receiveShadow = true; g.add(m) }
-          root.add(g); const b = box.getBoundingSphere(new THREE.Sphere()); roofs.push({ m: g, at: b.center, r: b.radius })
+          u.instanceMatrix = t.instanceMatrix; u.instanceColor = t.instanceColor; u.count = t.count; u.visible = false
+          for (const m of [a, t, u]) { m.castShadow = m.receiveShadow = true; g.add(m) }
+          root.add(g); const b = box.getBoundingSphere(new THREE.Sphere()); roofs.push({ m: g, near: t, far: u, at: b.center, r: b.radius })
         }
       }
       const vp: number[] = [], vn: number[] = [], wall: number[] = [], spot: number[] = [], tri: number[] = []
@@ -293,34 +376,58 @@ export function makePlace(G: Pack, S: Place, photo: ImageBitmap | HTMLImageEleme
 
     // roads: ribbons that follow the land, minor ones first so a main road lies over its lanes
     {
-      const step = Math.max(9, WM / 420), vp: number[] = [], road: number[] = [], side: number[] = [], tri: number[] = []
+      const step = Math.max(9, WM / 420), vp: number[] = [], road: number[] = [], side: number[] = []
+      // Close by a road keeps every point without which it would leave its true course by a hand's breadth, from afar those
+      // that hold it to a metre and a half: a lane over level fields is two points, not one every nine metres.
+      const ALL = 0.2, FEW = 1.5, parts = Array.from({ length: TX * TY }, () => ({ all: [] as number[], few: [] as number[], box: new THREE.Box3() })), v = new THREE.Vector3()
+      const tileAt = (x: number, y: number) => Math.min(TY - 1, Math.floor((y / HM) * TY)) * TX + Math.min(TX - 1, Math.floor((x / WM) * TX))
+      type Point = { x: number; y: number; h: number; far: number; sx: number; sy: number }
+      const lay = (run: Point[], kind: number, tile: number) => {
+        if (run.length < 2) return
+        const line = run.map((p) => [p.x, p.y, p.h] as [number, number, number]), keep = worth(line, ALL), o = vp.length / 3, P = parts[tile]
+        for (const i of keep) {
+          const p = run[i], y = Y(p.h) + (0.12 + Math.max(0, 9 - kind) * 0.02) * K
+          for (const s of [-1, 1]) { vp.push(mx(p.x), y, mz(p.y)); road.push(p.far, s, HALF[kind], kind); side.push(p.sx, p.sy) }
+          P.box.expandByPoint(v.set(mx(p.x), y, mz(p.y)))
+        }
+        const join = (out: number[], a: number, b: number) => { out.push(o + 2 * a, o + 2 * a + 1, o + 2 * b, o + 2 * b, o + 2 * a + 1, o + 2 * b + 1) }
+        for (let k = 1; k < keep.length; k++) join(P.all, k - 1, k)
+        const few = worth(keep.map((i) => line[i]), FEW); for (let k = 1; k < few.length; k++) join(P.few, few[k - 1], few[k])
+      }
       for (const r of G.roads) {
         if (level < 2 && (r.kind === 7 || r.kind === 8)) continue
         const n = r.at.length / 2, line: Px[] = []
         for (let i = 0; i < n - 1; i++) { const ax = r.at[2 * i], ay = r.at[2 * i + 1], dx = r.at[2 * i + 2] - ax, dy = r.at[2 * i + 3] - ay, c = Math.max(1, Math.ceil(Math.hypot(dx, dy) / step)); for (let k = 0; k < c; k++) line.push([ax + (dx * k) / c, ay + (dy * k) / c]) }
         line.push([r.at[2 * n - 2], r.at[2 * n - 1]])
-        let far = 0, open = false
+        let far = 0, run: Point[] = [], tile = -1
         for (let i = 0; i < line.length; i++) {
           const [x, y] = line[i], a = line[Math.max(0, i - 1)], b = line[Math.min(line.length - 1, i + 1)], l = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1
           if (i) far += Math.hypot(x - a[0], y - a[1])
           // a road does not run under water or along a bridge we have traced: the bridge carries it
-          if (wetAt(x / WM, y / HM) > 138 || !clear(x, y)) { open = false; continue }
-          const o = vp.length / 3, h = my(x, y) + (0.12 + Math.max(0, 9 - r.kind) * 0.02) * K
-          for (const s of [-1, 1]) { vp.push(mx(x), h, mz(y)); road.push(far, s, HALF[r.kind], r.kind); side.push(-(b[1] - a[1]) / l, (b[0] - a[0]) / l) }
-          if (open) tri.push(o - 2, o - 1, o, o, o - 1, o + 1)
-          open = true
+          if (wetAt(x / WM, y / HM) > 138 || !clear(x, y)) { lay(run, r.kind, tile); run = []; continue }
+          const p: Point = { x, y, h: ground(x * D, y * D), far, sx: -(b[1] - a[1]) / l, sy: (b[0] - a[0]) / l }
+          if (run.length) {
+            // every stretch belongs to the tile its middle lies in, and a road is cut where it passes from one to the next
+            const q = run[run.length - 1], here = tileAt((q.x + x) / 2, (q.y + y) / 2)
+            if (run.length > 1 && here !== tile) { lay(run, r.kind, tile); run = [q] }
+            tile = here
+          }
+          run.push(p)
         }
+        lay(run, r.kind, tile)
       }
-      if (tri.length) {
-        const g = new THREE.BufferGeometry()
-        g.setAttribute('position', new THREE.Float32BufferAttribute(vp, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(vp.map((_, i) => (i % 3 === 1 ? 1 : 0)), 3))
-        g.setAttribute('aRoad', new THREE.Float32BufferAttribute(road, 4)); g.setAttribute('aSide', new THREE.Float32BufferAttribute(side, 2)); g.setIndex(tri)
-        const mt = roadsLook(look); mt.side = THREE.DoubleSide
-        const m = new THREE.Mesh(g, mt); m.receiveShadow = true; m.renderOrder = 2; root.add(m)
+      const mt = roadsLook(look), wide = Math.max(...HALF) * K
+      mt.side = THREE.DoubleSide; mt.forceSinglePass = true                    // a ribbon has nothing behind it: once is enough
+      const share = { position: new THREE.Float32BufferAttribute(vp, 3), normal: new THREE.Float32BufferAttribute(vp.map((_, i) => (i % 3 === 1 ? 1 : 0)), 3), aRoad: new THREE.Float32BufferAttribute(road, 4), aSide: new THREE.Float32BufferAttribute(side, 2) }
+      for (const P of parts) {
+        if (!P.all.length) continue
+        const box = P.box.expandByScalar(wide), lists = listsOf(share, [P.all, P.few], box), m = new THREE.Mesh(lists.geo, mt)
+        pieces.push({ lists, away: (eye) => awayFrom(box, eye), fault: [0, FEW * K], now: 0 })
+        m.receiveShadow = true; m.renderOrder = 2; root.add(m)
       }
     }
 
-    const site: Site = { stage, root, look, K, V: K, T: K, X, Z, Y, ground, wetAt, px, py, D, frames, low: [] }
+    const site: Site = { stage, root, look, K, V: K, T: K, X, Z, Y, ground, wetAt, px, py, D, frames, low: [], heaps: [] }
     layPaving(site, areas, WM)
     buildWorks(site, S.structures)
 
@@ -328,12 +435,13 @@ export function makePlace(G: Pack, S: Place, photo: ImageBitmap | HTMLImageEleme
     const [x0, y0, x1, y1] = S.view.box
     let lo = Infinity; for (const [a, b] of [[x0, y0], [x1, y0], [x0, y1], [x1, y1], [(x0 + x1) / 2, (y0 + y1) / 2]]) lo = Math.min(lo, Y(ground(a, b)))
     const box = new THREE.Box3(new THREE.Vector3(X(x0), lo, Z(y0)), new THREE.Vector3(X(x1), Math.max(lo + 0.05, Y(S.view.top)), Z(y1)))
-    // where shadows are looked at: all of the land from high up, only the ground ahead for a reader standing on it
+    // Where shadows are looked at: all of the land from high up, only the ground ahead for a reader standing on it. For him they reach
+    // some 330 metres: beyond that there are none, and a dam that stood half inside and half outside showed the border.
     const ahead = new THREE.Vector3(), aim = new THREE.Vector3(), most = heights.reduce((a, h) => Math.max(a, h), -Infinity) - G.base
     sunFrom(stage, sunAz, sunUp, Math.hypot(UW, UD) / 2, () => {
       const c = stage.camera, floorAt = Y(ground(Math.min(PW, Math.max(0, px(c.position.x))), Math.min(PH, Math.max(0, py(c.position.z))))), over = Math.max(1.5 * K, c.position.y - floorAt)
       ahead.set(0, 0, -1).transformDirection(c.matrixWorld)
-      const hit = ahead.y < -0.015 ? over / -ahead.y : 1e9, reach = Math.min(hit * 1.7, over * 13 + 75 * K), flat = Math.hypot(ahead.x, ahead.z) || 1
+      const hit = ahead.y < -0.015 ? over / -ahead.y : 1e9, reach = Math.min(hit * 1.7, over * 13 + 190 * K), flat = Math.hypot(ahead.x, ahead.z) || 1
       const go = Math.min(hit * flat, reach * 0.55); aim.set(c.position.x + (ahead.x / flat) * go, floorAt, c.position.z + (ahead.z / flat) * go)
       return { at: aim, r: reach * 0.8 + 12 * K, tall: Math.min(most, 260) * K + 60 * K }
     })
@@ -393,13 +501,33 @@ export function makePlace(G: Pack, S: Place, photo: ImageBitmap | HTMLImageEleme
     /** Before each drawing: what the reader is near to decides what is worth drawing. */
     let asked = false, cover: ReturnType<typeof groundCover> | null = null
     const eye = { value: new THREE.Vector3() }, front = { value: new THREE.Vector3() }
-    stage.beforeRender = () => {
+    stage.beforeRender = (dot) => {
       const c = stage.camera, over = Math.max(1.2 * K, c.position.y - Y(ground(Math.min(PW, Math.max(0, px(c.position.x))), Math.min(PH, Math.max(0, py(c.position.z))))))
       // the closest thing the eye can hold moves with the height of the camera: near things stay whole, far ones do not flicker
       const nearest = Math.min(0.5, Math.max(0.22 * K, over * 0.14))
       if (Math.abs(nearest / c.near - 1) > 0.04) { c.near = nearest; c.updateProjectionMatrix() }
-      for (const r of roofs) r.m.visible = c.position.distanceTo(r.at) - r.r < 620 * K
+      const near = (dot ? NEAR.moving : NEAR.rest) * K
+      // a stair room is three metres across: it is drawn for as long as it is more than a few dots
+      const rooms = Math.min(1300, dot ? 0.85 / dot : 1300) * K
+      for (const p of pairs) {
+        const away = c.position.distanceTo(p.at) - p.r, close = !!p.full && away < near
+        if (p.full) { p.full.visible = close; p.plain.visible = !close }
+        // most houses are some ten metres across: from here on that is three dots
+        p.plain.geometry = away * dot > 3.3 * K ? seen.small : seen.g
+      }
+      for (const r of roofs) { const away = c.position.distanceTo(r.at) - r.r; r.m.visible = away < rooms; r.near.visible = away < (dot ? 60 : 420) * K; r.far.visible = !r.near.visible }
+      choose(pieces, c.position, dot)
       for (const m of site.low) m.visible = over < 260 * K
+      // a stone of a few dots shows no more than its light and its dark side
+      const still = (2 * Math.tan(THREE.MathUtils.degToRad(c.fov / 2))) / stage.renderer.domElement.height
+      for (const h of site.heaps) {
+        const dots = h.wide / (Math.max(1e-4, c.position.distanceTo(h.at) - h.r) * (dot || still)), form = Math.max(0, (dots > (dot ? 7 : 5) ? 0 : dots > (dot ? 3 : 2) ? 1 : 2) + h.forms.length - 3)
+        h.forms.forEach((m, i) => { m.visible = i === form })
+      }
+      // While it moves, a wood far off makes do with half its trees: each is a few dots there, and the ground under them is as dark as they are.
+      for (const t of trees) t.g.instanceCount = dot && Math.max(0, c.position.distanceTo(t.at) - t.r) * dot * FAR_TREE > t.tall ? Math.ceil(t.n / 2) : t.n
+      // the woods beyond the place hide a tree that is too small or seen from too high (trees.ts, farWoods): whole groves of them are not even asked
+      for (const t of farTrees) { const d = c.position.distanceTo(t.at); t.m.visible = d - t.r < 4900 * K && (d + t.r) * 0.17 > c.position.y - t.top }
       eye.value.copy(c.position)
       // the wide ring of bushes lies where the reader looks, no further off than he can make one out
       ahead.set(0, 0, -1).transformDirection(c.matrixWorld)
@@ -409,12 +537,22 @@ export function makePlace(G: Pack, S: Place, photo: ImageBitmap | HTMLImageEleme
       if (closer && !asked && over < 620 * K) {
         // the reader is coming down: sharper trees, a sharper sky, bushes and grass are worth fetching now
         asked = true
-        void closer().then((q) => {
-          if (stage.renderer.getContext().isContextLost()) return
-          sharpen(sheets, q.woods)
-          if (stage.renderer.capabilities.maxTextureSize >= q.sky.width) heaven(q.sky)
+        void closer().then(async (q) => {
+          const gone = () => stage.renderer.getContext().isContextLost()
+          if (gone()) return
+          // Each new picture is with the chip, and each new program made, before anything is drawn with it: the reader is
+          // on the way down, and a pause here would be felt more than anywhere else.
+          const [pic2, nor2] = pairOf(q.woods), sky2 = stage.renderer.capabilities.maxTextureSize >= q.sky.width ? heaven(q.sky) : null
+          await stage.hand([pic2, nor2, ...(sky2 ? [sky2] : [])])
+          if (gone()) return
+          sharpen(sheets, pic2, nor2)
+          if (sky2) sky.set(sky2)
+          stage.changed()
           const high = new THREE.DataTexture(Float32Array.from(heights, (m) => Y(m)), nx, ny, THREE.RedFormat, THREE.FloatType); high.needsUpdate = true
-          cover = groundCover(look, sheets, { high, free: barren(), eye, ahead: front }, q.grass, level); root.add(cover.out); stage.changed()
+          const grown = groundCover(look, sheets, { high, free: barren(), eye, ahead: front }, q.grass, level)
+          await stage.prepare(grown.out)
+          if (gone()) return
+          cover = grown; root.add(cover.out); stage.changed()
         }).catch(() => { asked = false })
       }
     }

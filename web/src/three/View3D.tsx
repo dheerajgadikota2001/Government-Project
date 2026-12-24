@@ -1,5 +1,4 @@
 import * as React from 'react'
-import { lazyRetry } from '@/components/safe'
 import { cn } from '@/lib/utils'
 import { useThemeTick } from '@/lib/design'
 import { useLang } from '@/lib/i18n'
@@ -7,14 +6,14 @@ import { Rotate3d } from 'lucide-react'
 import { createLabelPlacer, type Place } from './labels'
 import { exploring, LayerDepth } from './explore-state'
 import { canUseWebGL, pageQuiet, PHONE, settle, startLevel, type Level } from './governor'
-import { afterLoad, holdEarlyLoad, loadEngine, openModel, plain, readLook, type Model } from './engine'
+import { afterLoad, loadEngine, openModel, plain, readLook, sparing, type Model } from './engine'
 import type { SceneName } from './scenes'
 import type { Anchor, Floor } from './messages'
 import { Poster } from './Poster'
 
-const Explore3D = React.lazy(lazyRetry(() => import('./Explore3D')))
-
-// The one React door into the 3D models.
+// The door for a model that lives in the page: the two charts (money on Claims, the district map on Polavaram). The real places
+// show a finished picture and open full screen instead (components/PlaceModel.tsx says why); only the build that draws those
+// pictures runs them here.
 //  - A baked picture of the model (`poster`) fills the place at once, so there is never an empty box.
 //  - The model is fetched, built and drawn in a thread of its own (engine.ts, host.ts). This file only makes room for it,
 //    tells it when it is on screen, and moves the labels. The page never waits for it.
@@ -22,7 +21,8 @@ const Explore3D = React.lazy(lazyRetry(() => import('./Explore3D')))
 //    level, waits for a quiet moment before it downloads anything.
 //  - A governor (governor.ts) watches how long each frame really takes and steps the model down when a phone struggles:
 //    fewer pixels, cheaper shadows, then a still picture with "Tap to see in 3D".
-//  - A model animates only while it is on screen, and never when the reader has asked for less motion.
+//  - A model moves only as it arrives, only on screen, and never when the reader has asked for less motion. Then it rests,
+//    and costs nothing.
 //  - Phones keep at most two live models; a model that leaves keeps a still picture of itself.
 //  - With no WebGL, or before the library arrives, the reader sees the flat version (`fallback`).
 // Labels are ordinary HTML laid over the model, so they stay sharp, readable and translatable.
@@ -33,6 +33,8 @@ export type SceneHandle = {
   frame?: (t: number, dt: number) => void
   /** A model that comes to rest says after how many seconds: from then on it is only drawn when something changes. */
   settles?: number
+  /** True while a part of a resting model is still on its way to its place. */
+  moving?: () => boolean
   /** The shape of the land, for a hand that zooms down to it. */
   floor?: Floor
   /** How many model units are one metre, for a hand that may come down to a person's height. */
@@ -57,7 +59,7 @@ let nextId = 1
 
 type ViewState = 'idle' | 'loading' | 'live' | 'still' | 'flat' | 'resting'
 
-export function View3D<P extends object>({ scene, params, className, style, fallback, label, children, interactive, onReady, aspect, explorable, paused, poster }: {
+export function View3D<P extends object>({ scene, params, className, style, fallback, label, children, interactive, onReady, aspect, paused, poster }: {
   /** Which model, by name (scenes/index.ts). */
   scene: SceneName
   params: P
@@ -72,15 +74,12 @@ export function View3D<P extends object>({ scene, params, className, style, fall
   interactive?: boolean
   onReady?: () => void
   aspect?: number
-  /** Offer "Explore in 3D": the model opens full screen for the reader to turn and zoom. */
-  explorable?: boolean
   /** Hold the model still without letting it go (for example while another picture covers it). */
   paused?: boolean
   /** Base of the baked picture files (see posters.ts); omit when none matches the data. */
   poster?: string
 }) {
   const { tr } = useLang()
-  const [open, setOpen] = React.useState(false)
   const wrap = React.useRef<HTMLDivElement>(null)
   const host = React.useRef<HTMLDivElement>(null)
   const overlay = React.useRef<HTMLDivElement>(null)
@@ -154,7 +153,7 @@ export function View3D<P extends object>({ scene, params, className, style, fall
       // flat drawing and let the reader ask for the model, instead of making the page stutter.
       if (start === 0 && !askedRef.current) { setState('resting'); return }
       setState((s) => (s === 'live' ? s : 'loading'))
-      if (!holdEarlyLoad()) await afterLoad().then(() => { void loadEngine() })
+      if (!sparing() && start > 1) await afterLoad().then(() => { void loadEngine() })
       else await pageQuiet()
       if (cancelled) return
       if (!canUseWebGL()) { setState('flat'); return }
@@ -208,7 +207,14 @@ export function View3D<P extends object>({ scene, params, className, style, fall
       }, (m) => {
         if (m.t === 'still') { finish?.(m.blob); return }
         if (over) return
-        if (m.t === 'frame') { view = m.m; if (m.anchors) anchors = m.anchors; labels() }
+        if (m.t === 'frame') {
+          view = m.m; if (m.anchors) anchors = m.anchors; labels()
+          // for scripts/make_posters.py: where each name's spot lies in the picture
+          if (import.meta.env.MODE === 'posters') delete box.dataset.rest
+          if (import.meta.env.MODE === 'posters' && anchors) { const q = view; box.dataset.points = JSON.stringify(anchors.map((p) => { const w = q[3] * p.x + q[7] * p.y + q[11] * p.z + q[15]; return [p.id, (q[0] * p.x + q[4] * p.y + q[8] * p.z + q[12]) / w, (q[1] * p.x + q[5] * p.y + q[9] * p.z + q[13]) / w].map((v) => (typeof v === 'number' ? Math.round(v * 1e4) / 1e4 : v)) })) }
+        }
+        // the same script takes its picture when the model says it is finished; to guess it from equal looks took some too early
+        else if (m.t === 'rest') { if (import.meta.env.MODE === 'posters') box.dataset.rest = '1' }
         else if (m.t === 'up') {
           up = true
           try { performance.measure('3d:load', { start: performance.now() - m.ms.first - m.ms.build - m.ms.load, duration: m.ms.load }); performance.measure('3d:build', { start: performance.now() - m.ms.first - m.ms.build, duration: m.ms.build }); performance.measure('3d:first', { start: performance.now() - m.ms.first, duration: m.ms.first }) } catch { /* old browsers */ }
@@ -218,7 +224,6 @@ export function View3D<P extends object>({ scene, params, className, style, fall
             setState('live')
             setStill((old) => { if (old) URL.revokeObjectURL(old); return null })
             labels(); onReady?.()
-            window.dispatchEvent(new Event('apfc-3d-live'))
           }))
         } else if (m.t === 'call') (paramsRef.current as Record<string, (...a: unknown[]) => void>)[m.name]?.(...m.args)
         else if (m.t === 'level') { settle(m.level); if (m.level === 0) release(true, 'resting') }
@@ -251,12 +256,9 @@ export function View3D<P extends object>({ scene, params, className, style, fall
   const resting = state === 'resting'
   const showFlat = !posterOk && (state === 'flat' || (resting && !still))
   const showWait = !showFlat && !resting && state !== 'live' && !still && !posterOk
-  const canExplore = explorable && state !== 'flat'
   return (
-    <>
-    <div ref={wrap} className={cn('relative isolate overflow-hidden', canExplore && !interactive && 'cursor-zoom-in', className)} style={{ ...(aspect ? { aspectRatio: String(aspect) } : {}), ...style }}
+    <div ref={wrap} className={cn('relative isolate overflow-hidden', className)} style={{ ...(aspect ? { aspectRatio: String(aspect) } : {}), ...style }}
       role="img" aria-label={label}
-      onClick={canExplore && !interactive ? () => setOpen(true) : undefined}
       onPointerUp={interactive ? (e) => onPointer(e, 'pick') : undefined}
       onPointerMove={interactive ? (e) => onPointer(e, 'hover') : undefined}>
       {showFlat ? <div className="absolute inset-0">{fallback}</div> : null}
@@ -284,21 +286,7 @@ export function View3D<P extends object>({ scene, params, className, style, fall
           <Rotate3d className="size-4" aria-hidden />{tr('Tap to see in 3D', '3Dలో చూడటానికి నొక్కండి')}
         </button>
       ) : null}
-      {canExplore ? (
-        <button type="button" onClick={(e) => { e.stopPropagation(); setOpen(true) }}
-          className="absolute bottom-2.5 right-2.5 z-[2] inline-flex items-center gap-1.5 rounded-full border border-border bg-background/90 px-3 py-1.5 text-[12.5px] font-semibold shadow-sm backdrop-blur hover:bg-accent">
-          <Rotate3d className="size-4" aria-hidden />{tr('Explore in 3D', '3Dలో చూడండి')}
-        </button>
-      ) : null}
     </div>
-    {/* Outside the box on purpose. React hands a portal's clicks up the tree it was rendered in, so inside
-        the box the close button's click reached the box's own "open" and the viewer opened again at once. */}
-    {open ? (
-      <React.Suspense fallback={null}>
-        <Explore3D scene={scene} params={params} label={label} poster={poster} onClose={() => setOpen(false)}>{children}</Explore3D>
-      </React.Suspense>
-    ) : null}
-    </>
   )
 }
 

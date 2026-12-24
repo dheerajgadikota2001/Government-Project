@@ -23,7 +23,7 @@ export type Pack = {
   round: { half: number; A: number; k: number; n: number; heights: Float32Array; wn: number; wet: Uint8Array } | null
 }
 
-async function unzip(res: Response): Promise<ArrayBuffer> {
+export async function unzip(res: Response): Promise<ArrayBuffer> {
   if (typeof DecompressionStream !== 'undefined' && res.body) {
     return new Response(res.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()
   }

@@ -72,6 +72,6 @@ export function makeSky(photo: THREE.Texture | null, sunAz: number, dark: boolea
   m.uniforms.turn.value = 213.4 / 360 - sunAz / 360
   void dark
   const dome = new THREE.Mesh(new THREE.SphereGeometry(1, 48, 24), m)
-  dome.frustumCulled = false; dome.renderOrder = -5; dome.userData.noFit = true; dome.castShadow = dome.receiveShadow = false
+  dome.frustumCulled = false; dome.renderOrder = 5; dome.userData.noFit = true; dome.castShadow = dome.receiveShadow = false
   return { dome, set: (t: THREE.Texture) => { m.uniforms.sky.value?.dispose(); m.uniforms.sky.value = t; m.uniforms.on.value = 1 } }
 }

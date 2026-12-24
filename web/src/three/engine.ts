@@ -1,4 +1,4 @@
-import { ceilingLevel, perfMeter, type Level } from './governor'
+import { perfMeter, PHONE, startLevel, type Level } from './governor'
 import type { FromHost, Look, ToHost } from './messages'
 
 // The page's side of the 3D engine. The models are built and drawn in a thread of their own (host.ts says how); the page
@@ -67,16 +67,8 @@ export function readLook(): Look {
   return { dark: document.documentElement.classList.contains('dark'), accent: g('--chart-1', '#2563EB'), accent2: g('--chart-2', '#D2457F') }
 }
 
-/** True where fetching a model ahead of need would cost the reader: data saver is on, the line is slow, or the device
- *  already says it can only run the lightest level. */
-export function holdEarlyLoad(): boolean {
-  const c = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection
-  return !!c?.saveData || /(^|-)2g$/.test(c?.effectiveType ?? '') || ceilingLevel() <= 1
-}
-
-/** Resolves when the page's own files have arrived (the load event). Measured on a throttled phone, an
- *  engine fetched before this point competes with the page for the connection and brings the live model
- *  up later, not sooner. */
+/** Resolves when the page's own files have arrived (the load event): a chart's engine fetched before that competes with
+ *  the page for the connection. */
 let loaded: Promise<void> | null = null
 export function afterLoad(): Promise<void> {
   return (loaded ??= new Promise<void>((resolve) => {
@@ -85,8 +77,16 @@ export function afterLoad(): Promise<void> {
   }))
 }
 
-/** Start the engine as soon as the page has loaded, before any model asks for it. Safe to call often. */
-export function warmEngine() {
-  if (port || typeof window === 'undefined') return
-  afterLoad().then(() => { if (!holdEarlyLoad()) loadEngine().catch(() => { port = null }) })
+/** True where fetching a model ahead of need would cost the reader: data saver is on, or the line is slow. */
+export function sparing(): boolean {
+  const c = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection
+  return !!c?.saveData || /(^|-)2g$/.test(c?.effectiveType ?? '')
+}
+
+/** Start the engine and fetch a model's files into the browser's own store, without drawing anything. Asked for when a
+ *  reader's pointer is on the way to "Explore in 3D". Safe to call often. */
+export async function prime(scene: string) {
+  if (sparing()) return
+  const p = await loadEngine()
+  p.send({ t: 'prime', id: 0, scene, light: PHONE || startLevel() < 3 })
 }
