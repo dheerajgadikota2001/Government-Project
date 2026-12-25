@@ -86,15 +86,17 @@ export function createHost(post: (m: FromHost, transfer?: Transferable[]) => voi
   }
   /** While a hand moves a place, only as many dots are drawn as the chip can manage well inside one frame of the screen; the
    *  film makes the full picture of them. If even the fewest are too many, the model itself goes one level down, and the
-   *  device remembers it. */
-  const FEWEST = 0.36, ROOM = 11.5
-  const start = (L: Live) => { const c = L.stage.renderer.domElement; L.stage.pace = Math.min(1, Math.max(FEWEST, Math.sqrt(settingsFor(L.stage.level, L.mode).moving / Math.max(1, c.width * c.height)))) }
+   *  device remembers it. The weakest have nowhere to go: theirs may be fewer still, and if that is not enough the moving picture
+   *  itself is made smaller. A coarse frame is better than a late one, and the rest is as sharp as before. */
+  const fewest = (L: Live) => (L.stage.level > 1 ? 0.5 : 0.36), ROOM = 12.5
+  const start = (L: Live) => { const c = L.stage.renderer.domElement; L.stage.pace = Math.min(1, Math.max(fewest(L), Math.sqrt(settingsFor(L.stage.level, L.mode).moving / Math.max(1, c.width * c.height)))) }
   const keepPace = (L: Live, now: number) => {
     if (!L.stage.film) return
     const wait = now - L.pacedAt
     if (L.cost > ROOM * 1.2 && wait > 160) {
-      if (L.stage.pace > FEWEST) { L.stage.pace = Math.max(FEWEST, L.stage.pace * Math.max(0.78, Math.sqrt(ROOM / L.cost))); L.pacedAt = now; L.heavy = 0 }
-      else if (L.cost > 45 && ++L.heavy > 6 && L.stage.level > 1) { L.heavy = 0; L.pacedAt = now; const to = (L.stage.level - 1) as Level; L.stage.setLevel(to); start(L); post({ t: 'level', id: L.id, level: to }) }
+      if (L.stage.pace > fewest(L)) { L.stage.pace = Math.max(fewest(L), L.stage.pace * Math.max(0.78, Math.sqrt(ROOM / L.cost))); L.pacedAt = now; L.heavy = 0 }
+      else if (L.stage.level < 2) { if (L.cost > 30 && L.stage.ease === 1 && ++L.heavy > 6) { L.heavy = 0; L.pacedAt = now; L.stage.ease = 0.55 } }
+      else if (L.cost > 45 && ++L.heavy > 6) { L.heavy = 0; L.pacedAt = now; const to = (L.stage.level - 1) as Level; L.stage.setLevel(to); start(L); post({ t: 'level', id: L.id, level: to }) }
     } else if (L.cost < ROOM * 0.72 && L.stage.pace < 1 && wait > 500) { L.stage.pace = Math.min(1, L.stage.pace * 1.1); L.pacedAt = now }
   }
   const wake = (L: Live) => { if (!L.raf && L.on && !L.lost) { L.last = 0; L.raf = raf((n) => tick(L, n)) } }

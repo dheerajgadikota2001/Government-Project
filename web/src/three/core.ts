@@ -98,6 +98,8 @@ export type Stage = {
   sharpen: () => boolean
   /** The share of the picture's dots drawn, along each side, while the model moves (film.ts makes the full picture of them). */
   pace: number
+  /** How much of its full size a moving picture is made in, as a share of its dots. Less than 1 only on the weakest phones (host.ts). */
+  ease: number
   /** What a real place is drawn on; the two charts are drawn straight on the screen. */
   film: Film | null
   /** Pictures the model reads. They are handed to the chip one at a time before the first frame, not all inside it. */
@@ -170,6 +172,7 @@ export function createStage(canvas: HTMLCanvasElement, startLevel: Level, mode: 
   // slowly, so a shadow a quarter of a second old is invisible, and the shadow pass is the second
   // most expensive thing a phone draws after the pixels themselves.
   let frameNo = 0
+  const soften = (draw: () => void) => { hemi.intensity *= SOFT.sky; hemi.groundColor.multiplyScalar(SOFT.foot); draw(); hemi.intensity /= SOFT.sky; hemi.groundColor.multiplyScalar(1 / SOFT.foot) }
   const dot = { value: 0.001 }
   const dotOf = (dots: number) => (2 * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2))) / Math.max(1, dots)
   const render = () => {
@@ -181,9 +184,7 @@ export function createStage(canvas: HTMLCanvasElement, startLevel: Level, mode: 
       // While it moves, all of the sky is one soft light from above. At rest it is gathered piece by piece, and walls get less of
       // it than level ground (film.ts). The one light is set to come out the same on ground, in open shade and on walls, so
       // nothing changes its brightness when a hand lets go.
-      hemi.intensity *= SOFT.sky; hemi.groundColor.multiplyScalar(SOFT.foot)
-      film.move(stage, stage.pace, settingsFor(level, mode).whole)
-      hemi.intensity /= SOFT.sky; hemi.groundColor.multiplyScalar(1 / SOFT.foot)
+      soften(() => film.move(stage, stage.pace, settingsFor(level, mode).whole * stage.ease))
       return
     }
     dot.value = dotOf(tall)
@@ -227,11 +228,12 @@ export function createStage(canvas: HTMLCanvasElement, startLevel: Level, mode: 
     dot, beforeRender: null, version: 0, changed: () => { stage.version++; aimed.delete(stage) }, still: null, sunny: { value: 1 }, fine: { value: 1 }, sharpen: () => {
       if (!stage.still || !film) return false
       stage.beforeRender?.(0)
+      if (film.dull()) { aimShadow(stage, stage.still.dir); soften(() => film.glance(stage)) }
       if (film.step(stage, hemi, aimShadow)) return true
       aimed.delete(stage)                                  // the shadow at hand is that of the last look, from a piece of the sky: the next frame draws its own
       return false
     },
-    pace: 1, film, pictures: [], prepare: (what) => prepare(stage, film, what),
+    pace: 1, ease: 1, film, pictures: [], prepare: (what) => prepare(stage, film, what),
     hand: async (list) => {
       const gl = renderer.getContext() as WebGL2RenderingContext
       for (const t of list.splice(0)) {

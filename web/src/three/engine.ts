@@ -88,5 +88,5 @@ export function sparing(): boolean {
 export async function prime(scene: string) {
   if (sparing()) return
   const p = await loadEngine()
-  p.send({ t: 'prime', id: 0, scene, light: PHONE || startLevel() < 3 })
+  p.send({ t: 'prime', id: 0, scene, light: PHONE || startLevel() < 2 })
 }

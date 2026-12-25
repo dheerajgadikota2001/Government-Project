@@ -30,7 +30,8 @@ from playwright.sync_api import sync_playwright
 # level, the chip that starts there, the most triangles a moving frame may ask for
 KINDS = [
     ("ordinary laptop", "ANGLE (Intel, Intel(R) UHD Graphics 630 (0x00003E9B) Direct3D11 vs_5_0 ps_5_0, D3D11)", 250_000),
-    ("weak phone", "Mali-G57", 120_000),
+    # half the land's points and a quarter of the trees, but all houses and works: with less of them such a phone showed bare hills and gates without steel. Not yet measured on a real one.
+    ("weak phone", "Mali-G57", 200_000),
 ]
 GOOD = "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Direct3D11 vs_5_0 ps_5_0)"
 STILL = ("visakhapatnam", "polavaram", "nellore-barrage", "veligonda", "mahendratanaya")                            # the places compared at rest

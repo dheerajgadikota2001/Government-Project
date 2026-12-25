@@ -46,18 +46,19 @@ export const together = (a: Pick<Lists, 'show'>, b: Pick<Lists, 'show'> | null):
 
 /** One tile of a grid of points, `w` to a row, with only every `s`-th point inside it. Along its rim every point stays, so it
  *  always meets its neighbours, however few of their points they are showing. `want` leaves out whole squares: from column c to e,
- *  from row r to b. */
-export function sparse(w: number, c0: number, c1: number, r0: number, r1: number, s: number, want?: (c: number, e: number, r: number, b: number) => boolean): number[] {
+ *  from row r to b; or it says 'each', and the square keeps all its points, less the small ones that `own` does not want. */
+export function sparse(w: number, c0: number, c1: number, r0: number, r1: number, s: number, want?: (c: number, e: number, r: number, b: number) => boolean | 'each', own: (x: number, y: number) => boolean = () => true): number[] {
   const out: number[] = [], at = (x: number, y: number) => y * w + x
   for (let r = r0; r < r1; r += s) for (let c = c0; c < c1; c += s) {
     const e = Math.min(c1, c + s), b = Math.min(r1, r + s)
-    if (want && !want(c, e, r, b)) continue
+    const how = want ? want(c, e, r, b) : true
+    if (!how) continue
     // sides of this square that lie on the rim and have points of their own between the corners: left, foot, right, top
     const rim = [c === c0 && b - r > 1, b === r1 && e - c > 1, e === c1 && b - r > 1, r === r0 && e - c > 1]
     // the square is a fan of triangles opened from a corner that no such side touches
     const from = [0, 1, 2, 3].find((k) => !rim[k] && !rim[(k + 3) % 4])
-    if (from == null) {                                    // a sliver of a tile, one square wide: it keeps all its points
-      for (let y = r; y < b; y++) for (let x = c; x < e; x++) out.push(at(x, y), at(x, y + 1), at(x + 1, y), at(x + 1, y), at(x, y + 1), at(x + 1, y + 1))
+    if (from == null || how === 'each') {                  // a sliver of a tile, one square wide, keeps all its points as well
+      for (let y = r; y < b; y++) for (let x = c; x < e; x++) if (own(x, y)) out.push(at(x, y), at(x, y + 1), at(x + 1, y), at(x + 1, y), at(x, y + 1), at(x + 1, y + 1))
       continue
     }
     const ring: number[] = [], corner: number[] = []

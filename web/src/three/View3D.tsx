@@ -203,7 +203,7 @@ export function View3D<P extends object>({ scene, params, className, style, fall
       cleanup = () => release(!leaving.current && up)
       model = await openModel({
         scene, params: paramsRef.current, canvas, ...size, level: Math.max(1, start) as Level, floor: (askedRef.current || !PHONE ? 1 : 0) as Level, mode: 'inline', look: readLook(), reduced: !!REDUCED,
-        light: PHONE || start < 3,
+        light: PHONE || start < 2,
       }, (m) => {
         if (m.t === 'still') { finish?.(m.blob); return }
         if (over) return

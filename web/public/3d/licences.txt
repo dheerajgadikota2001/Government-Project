@@ -1,5 +1,5 @@
 AP Fact Check: the real places in 3D and the pictures from space
-What they are made from, and the terms of each source. Checked on 22 December 2026.
+What they are made from, and the terms of each source. Checked on 24 December 2026.
 
 GROUND PICTURES (/space and the ground of every model)
   Copernicus Sentinel-2, European Union and ESA. Contains modified Copernicus Sentinel data 2016 to 2026.
@@ -26,5 +26,18 @@ TREES
 DAMS, GATES, BRIDGES, QUAYS, HALLS, RAILS
   Traced by AP Fact Check from the satellite pictures named above.
 
-THE GRAIN OF SOIL, ROCK AND CONCRETE, THE SKY, SCANNED TREES AND GRASS
+WHICH KIND OF LAND LIES WHERE
+  Worked out from the same Sentinel-2 pictures, the tree heights and ESA WorldCover 10 m 2021 v200.
+  © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. CC BY 4.0.
+  https://esa-worldcover.org
+
+THE CLOSE LOOK OF FIELDS, SCRUB, SOIL AND CRUSHED STONE
+  Open drone photographs from OpenAerialMap, https://openaerialmap.org. CC BY 4.0. They show like land elsewhere, not these places.
+    Kadiri_Grid_1_6 (January 2023) and parigi_plantation (June 2025), by Gudala Laxmi Prasanna
+    sadanand (June 2025), by Hareesh Mulleti
+    solar-panels- (February 2021), by Lakshmi Priya
+    D10-Raichur-Karnataka-2024-11 and RAICHUR_D10_2025_09-M1, by WELL Labs
+  Changed by us: cut into pieces and joined anew into squares, evened out in light and colour, and cleared of things that lay on the land.
+
+THE GRAIN OF SOIL, ROCK AND CONCRETE, THE SKY, SCANNED TREES, STONES AND GRASS
   Poly Haven, https://polyhaven.com. CC0. They are not pictures of these places. The coconut palm is our own.

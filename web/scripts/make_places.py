@@ -15,7 +15,7 @@ A NEW PLACE
 
 WHERE EVERYTHING COMES FROM is said at the top of src/three/scenes/place.ts and in places/__init__.py. All of it is free
 and open: Copernicus Sentinel-2 and DEM, OpenStreetMap, Google Open Buildings and Microsoft through Overture Maps, and the
-tree heights of Meta and the World Resources Institute. Nothing is learned or invented by a model.
+tree heights of Meta and the World Resources Institute, and ESA WorldCover. Nothing is learned or invented by a model.
 
 It takes five to eight minutes a place, nearly all of it reading. Needs: pip install -r scripts/places/requirements.txt
 """
@@ -63,7 +63,7 @@ def main():
     if not todo:
         print('Every model stands on its newest picture.')
         return
-    from places import far, ground, maps, publish
+    from places import far, ground, look, maps, publish
     for s in todo:
         if s not in maps.SITES:
             sys.exit(f'{s} is not in data-inputs/space_sites.json')
@@ -71,6 +71,7 @@ def main():
         maps.layers(s, a.map)
         ground.make(s, wanted().get(s))
         far.make(s)
+        look.make(s)
         publish.publish([s])
     print('Now: npm run test:space, then make_posters.py --only ' + ','.join(todo))
 

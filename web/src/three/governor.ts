@@ -60,11 +60,15 @@ const coarse = () => typeof window !== 'undefined' && !!window.matchMedia?.('(po
 /** A phone or a tablet: worked by a finger. */
 export const PHONE = coarse()
 
+type Told = Navigator & { deviceMemory?: number; connection?: { saveData?: boolean } }
+export const savesData = () => !!(navigator as Told).connection?.saveData
+/** A reader who asked to save data, or a phone with 3 GB of memory or less (it says 2): it gets the small pictures and the light model. */
+const sparing = () => { const m = (navigator as Told).deviceMemory; return savesData() || (m != null && m <= 2) }
+
 /** The best level this device could ever reach, from what it says about itself. */
 export function ceilingLevel(): Level {
-  const nav = navigator as Navigator & { deviceMemory?: number; connection?: { saveData?: boolean } }
-  if (nav.connection?.saveData) return 1
-  if (nav.deviceMemory != null && nav.deviceMemory <= 2) return 1
+  const nav = navigator as Told
+  if (sparing()) return 1
   if (WEAK_GPU.test(gpuName())) return 1
   if (nav.deviceMemory != null && nav.deviceMemory <= 4 && coarse()) return 2
   if (MIDDLE_GPU.test(gpuName())) return 2
@@ -110,17 +114,18 @@ export function settingsFor(level: Level, mode: 'inline' | 'explore') {
   // the pictures on the pages are drawn once, on our own machine, and as sharp as the sharpest screen
   if (import.meta.env?.MODE === 'posters') return { budget: 4e6, cap: 3, shadow: 4096, moving: 1.2e6, whole: Infinity, shadowEveryFrame: true }
   const full = mode === 'explore'
-  // full screen, a rest is as sharp as the screen itself: up to 2560 x 1440 dots on a middling chip, 3840 x 2160 on a strong one
+  // full screen, a rest is as sharp as the screen itself: up to 720 x 1600 dots on a weak chip, 2560 x 1440 on a middling one, 3840 x 2160 on a strong one
   const budget = (full ? [0, 1.2e6, 3.7e6, 8.3e6] : [0, 0.6e6, 1.0e6, 1.7e6])[level]
-  const cap = (full ? [1, 1.5, 2, 3] : [1, 1, 1.5, 2])[level]
-  const shadow = (full ? [0, 512, 2048, 4096] : [0, 512, 1024, 2048])[level]
-  return { budget, cap, shadow, moving: [0, 0.24e6, 0.5e6, 1.2e6][level], whole: [0, 0.55e6, 1.2e6, 3.7e6][level], shadowEveryFrame: level >= 2 }
+  const cap = (full ? [1, 2, 2, 3] : [1, 1, 1.5, 2])[level]
+  const shadow = (full ? [0, 1024, 2048, 4096] : [0, 512, 1024, 2048])[level]
+  return { budget, cap, shadow, moving: [0, 0.3e6, 0.9e6, 2.4e6][level], whole: (full ? [0, 1.2e6, 3.7e6, 8.3e6] : [0, 0.55e6, 1.2e6, 3.7e6])[level], shadowEveryFrame: level >= 2 }
 }
 
 /** How much of a model is built. Full screen, a middling chip gets everything a strong one gets: a reader who has stopped looks at
- *  a finished picture, and such a chip only takes a little longer over it. While the model moves it is given less, by what can
- *  still be made out from where the reader is (scenes/place.ts). */
-export const detailFor = (level: Level, mode: 'inline' | 'explore'): Level => (mode === 'explore' && level === 2 ? 3 : level)
+ *  a finished picture, and such a chip only takes a little longer over it. A weak chip gets the full pictures of the ground, every
+ *  house and half the trees, as long as its phone has the memory and its reader the data. While the model moves it is given less,
+ *  by what can still be made out from where the reader is (scenes/place.ts). */
+export const detailFor = (level: Level, mode: 'inline' | 'explore'): Level => (mode !== 'explore' ? level : level === 2 ? 3 : level === 1 && !sparing() ? 2 : level)
 
 /** Edge smoothing only where it shows: a full-level model on a screen under 2x. On sharper screens
  *  the pixels are already too small to see jagged edges, and MSAA costs the most there. */

@@ -18,7 +18,23 @@ export const SHARED = {
   'leansClose': 'trees-x-n-354847e2.webp',
   'leansCloseSmall': 'trees-m-n-6e41c671.webp',
   'grass': 'grass-l-324bcad4.webp',
-  'grassSmall': 'grass-s-a5959e4c.webp'
+  'grassSmall': 'grass-s-a5959e4c.webp',
+  'land': 'land-1d76278d.webp',
+  'landSmall': 'land-s-8188c955.webp',
+  'near': 'near-l-98f365e3.webp',
+  'nearSmall': 'near-s-ff3ec033.webp',
+  'crowns': 'crowns-de975b1e.bin',
+  'crownLeaves': 'crowns-l-0409eee7.webp',
+  'crownLeans': 'crowns-l-n-0fb887a5.webp',
+  'bark': 'bark-l-237b3d5c.webp',
+  'stones': 'stones-l-54066654.webp',
+  'stoneLeans': 'stones-l-n-f08a36ab.webp',
+  'stoneFar': 'stones-r-9be20970.png',
+  'crownLeavesSmall': 'crowns-s-64b41be7.webp',
+  'crownLeansSmall': 'crowns-s-n-5c344c54.webp',
+  'barkSmall': 'bark-s-88c30714.webp',
+  'stonesSmall': 'stones-s-507bf6b5.webp',
+  'stoneLeansSmall': 'stones-s-n-acb3b29c.webp'
 }
 
 /** Each kind of tree: how broad it is for its height, and for each of the three heights it was photographed from, half its

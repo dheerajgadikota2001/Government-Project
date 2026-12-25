@@ -171,15 +171,21 @@ def full_screen(browser, base, project, shape, name):
     # a name that nothing else lies over, and room beside it to pull
     on = page.evaluate("(() => { for (const d of document.querySelectorAll('[role=dialog] [data-anchor] > div')) { const r = d.getBoundingClientRect(), x = r.x + r.width / 2, y = r.y + r.height / 2; if (r.width && x > 0 && x < innerWidth && y > 0 && y < innerHeight && d.contains(document.elementFromPoint(x, y))) return [x, y] } return null })()")
     if on:
-        at, way = counts(page)["frames"], 1 if on[0] < w / 2 else -1
+        # the names stand on the model: where they are says how far it has turned, however few frames this machine draws
+        spots = "[...document.querySelectorAll('[role=dialog] [data-anchor] > div')].map((d) => { const r = d.getBoundingClientRect(); return r.width ? [r.x + r.width / 2, r.y + r.height / 2] : null })"
+        was, way, went = page.evaluate(spots), 1 if on[0] < w / 2 else -1, 0.0
         page.mouse.move(*on)
         page.mouse.down()
         for k in range(1, 15):
             page.mouse.move(on[0] + way * k * 7, on[1])
             page.wait_for_timeout(90)
         page.mouse.up()
-        page.wait_for_timeout(1500)
-        expect("a drag that starts on a name turns the model, and goes nowhere", counts(page)["frames"] > at + 3 and page.locator("text=You are standing there").count() == 0, (on, counts(page)["frames"] - at))
+        for _ in range(20):
+            page.wait_for_timeout(500)
+            went = max([((p[0] - q[0]) ** 2 + (p[1] - q[1]) ** 2) ** 0.5 for p, q in zip(was, page.evaluate(spots)) if p and q] or [0.0])
+            if went > 20:
+                break
+        expect(f"a drag that starts on a name turns the model ({went:.0f} dots), and goes nowhere", went > 20 and page.locator("text=You are standing there").count() == 0, (on, went))
     else:
         print("   (no name was free to pull on)")
     before = counts(page)["frames"]

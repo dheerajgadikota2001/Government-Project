@@ -3,7 +3,7 @@ import type { Pack } from '../pack'
 import { mesh } from '../kit'
 import { groundLook, waterLook, type Round, type Shared } from './place-looks'
 import { belt, listsOf, together, type Piece } from './thrift'
-import { farWoods, type Mix, type Sheets } from './trees'
+import { farWoods, rimWoods, type Mix, type Sheets } from './trees'
 
 // The land round a place, out to the horizon: real hills, rivers and towns, 70 to 90 km from side to side.
 //
@@ -15,8 +15,13 @@ import { farWoods, type Mix, type Sheets } from './trees'
 /** How far off the truth the shorter lists may be, as an angle: a dot of a moving picture is about a thousandth. */
 const FAULT = [0, 0.35e-3, 0.7e-3, 1.05e-3]
 
-export function farLand(G: Pack, o: { look: Shared; pic: THREE.Texture; ripple: THREE.Texture; tint: THREE.Color; sea: boolean; K: number; V: number; base: number; edge: [x: number, y: number, z: number][]; rings: number; level: number; sheets: Sheets; mix: Mix }) {
+export function farLand(G: Pack, o: { look: Shared; pic: THREE.Texture; ripple: THREE.Texture; tint: THREE.Color; sea: boolean; K: number; V: number; base: number; edge: [x: number, y: number, z: number, water: number][]; rings: number; level: number; sheets: Sheets; mix: Mix }) {
   const F = G.round!, { K, V, edge } = o, M = edge.length - 1, half = (G.width / 2) * K, S = (F.half / (G.width / 2)) * 0.995
+  // Inside the place its own finer map of water counts. At the very rim both are asked, and must not differ, or a strip of bare bed runs along it.
+  for (let y = 0; y < F.wn; y++) for (let x = 0; x < F.wn; x++) {
+    const m = (i: number) => F.A * Math.sinh(((2 * (i + 0.5)) / F.wn - 1) * F.k), u = m(x) / G.width + 0.5, v = m(y) / (G.width * 0.75) + 0.5
+    if (u > 0 && v > 0 && u < 1 && v < 1) F.wet[y * F.wn + x] = G.wet[Math.floor(v * G.wetSize[1]) * G.wetSize[0] + Math.floor(u * G.wetSize[0])]
+  }
   const wet = new THREE.DataTexture(F.wet, F.wn, F.wn, THREE.RedFormat); wet.minFilter = wet.magFilter = THREE.LinearFilter; wet.unpackAlignment = 1; wet.needsUpdate = true
   const R: Round = { pic: o.pic, wet, A: F.A, k: F.k }
   const height = (x: number, z: number) => {
@@ -28,11 +33,14 @@ export function farLand(G: Pack, o: { look: Shared; pic: THREE.Texture; ripple: 
   const few: number[] = []
   for (let k = 0; k <= M; k++) { const p = edge[k], a = edge[Math.max(0, k - 1)], b = edge[Math.min(M, k + 1)], corner = k === 0 || k === M || (Math.abs(b[0] - a[0]) > 1e-6 && Math.abs(b[2] - a[2]) > 1e-6); if (corner || (k % 3 === 0 && p)) few.push(k) }
   const N = few.length, pos = new Float32Array((rows + 1) * W * 3)
+  // how far the place's own finer heights differ from this map along the rim. Only that difference fades out, over a fifth of the way: the hills themselves stand
+  // where they are from the first step, and the trees on them.
+  const step = edge.map(([x, y, z]) => y - (height(x, z) - o.base) * V)
   for (let j = 0; j <= rows; j++) for (let k = 0; k <= M; k++) {
     const i = j * W + k, s = Math.exp((Math.log(S) * j) / rows), t = Math.min(1, Math.max(0, (s - 1) / 0.2)), mix = t * t * (3 - 2 * t), x = edge[k][0] * s, z = edge[k][2] * s, far = Math.max(0, Math.hypot(x, z) - half) / K
     pos[3 * i] = x; pos[3 * i + 2] = z
     // the earth is round: land 30 km off lies some sixty metres lower than a flat map says
-    pos[3 * i + 1] = edge[k][1] * (1 - mix) + (height(x, z) - o.base) * V * mix - ((far * far) / 14.8e6) * K
+    pos[3 * i + 1] = (height(x, z) - o.base) * V + step[k] * (1 - mix) - ((far * far) / 14.8e6) * K
   }
   // is there water in this square, or right beside it? Asked of every dot of the water map it could touch.
   const at = (m: number) => (Math.asinh(m / F.A) / F.k / 2 + 0.5) * F.wn, wetIn = (ks: number[]) => {
@@ -53,7 +61,7 @@ export function farLand(G: Pack, o: { look: Shared; pic: THREE.Texture; ripple: 
   }
   const g = new THREE.BufferGeometry()
   g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setIndex(belt(W, rows, few, 0, Q, () => true)); g.computeVertexNormals()
-  const share = { position: g.attributes.position as THREE.BufferAttribute, normal: g.attributes.normal as THREE.BufferAttribute }, out = new THREE.Group(), v = new THREE.Vector3()
+  const share = { position: g.attributes.position as THREE.BufferAttribute, normal: g.attributes.normal as THREE.BufferAttribute }, face = () => { const p = pos.slice(); for (let i = 0; i < p.length / 3; i++) p[3 * i + 1] = i < W ? edge[i][3] : p[3 * i + 1] + 0.4 * K; return { position: new THREE.BufferAttribute(p, 3), normal: share.normal } }, over = damp.includes(1) ? face() : null, out = new THREE.Group(), v = new THREE.Vector3()
   const earth = groundLook(o.look, R), sea = damp.includes(1) ? waterLook(o.look, o.ripple, o.tint, o.sea, R) : null, pieces: Piece[] = []
   for (let c = 0; c < CUTS; c++) {
     // everything; then lists that are nowhere further off the truth than FAULT. The innermost ring is the rim of the place and keeps every point.
@@ -62,12 +70,22 @@ export function farLand(G: Pack, o: { look: Shared; pic: THREE.Texture; ripple: 
     const earthLists = listsOf(share, land, box), m = mesh(earthLists.geo, earth, false, true)
     // the last of all solid things to be drawn, but for the sky: most of it is hidden by what stands before it
     m.renderOrder = 4; m.userData.noFit = true; out.add(m)
-    const pool = sea && wetSquares[c].length ? listsOf(share, [wetSquares[c], ...lists((j, q) => !!damp[j * Q + q]).slice(1)], box) : null
+    // its water lies as far above its land as in the place itself, so the two seas meet at one height
+    const pool = sea && over && wetSquares[c].length ? listsOf(over, [wetSquares[c], ...lists((j, q) => !!damp[j * Q + q]).slice(1)], box) : null
     pieces.push({ lists: together(earthLists, pool), away: () => 1, fault: FAULT, now: 0 })
     if (!pool) continue
-    const w = new THREE.Mesh(pool.geo, sea!); w.position.y = 0.0025; w.renderOrder = 1; w.userData.noFit = true; out.add(w)
+    const w = new THREE.Mesh(pool.geo, sea!); w.renderOrder = 1; w.userData.noFit = true; out.add(w)
   }
-  const woods = farWoods(o.look, o.sheets, R, F, { base: o.base, mix: o.mix, level: o.level })
+  // A tree stands on the land as it is drawn, not as it was measured: between two rings a ridge is cut a little short, and trees set at its true height would hang over it.
+  const hx = Math.max(...edge.map((e) => Math.abs(e[0]))), hz = Math.max(...edge.map((e) => Math.abs(e[2]))), turnOf = (x: number, z: number) => Math.atan2(z, x), first = turnOf(edge[0][0], edge[0][2]), way = Math.sign(edge[0][0] * edge[1][2] - edge[0][2] * edge[1][0]) || 1
+  const from = (x: number, z: number) => { let a = (turnOf(x, z) - first) * way; while (a < 0) a += Math.PI * 2; return a % (Math.PI * 2) }, turns = edge.map((e, k) => (k === M ? Math.PI * 2 : from(e[0], e[2])))
+  const foot = (x: number, z: number) => {
+    const s = Math.max(1, Math.abs(x) / hx, Math.abs(z) / hz), a = from(x, z), j = Math.min(rows - 1, Math.floor((Math.log(s) / Math.log(S)) * rows)), s0 = Math.exp((Math.log(S) * j) / rows), s1 = Math.exp((Math.log(S) * (j + 1)) / rows), t = Math.min(1, (s - s0) / (s1 - s0))
+    let lo = 0, hi = M; while (hi - lo > 1) { const mid = (lo + hi) >> 1; if (turns[mid] <= a) lo = mid; else hi = mid }
+    const p = edge[lo], q = edge[lo + 1], u = Math.min(1, Math.hypot(x / s - p[0], z / s - p[2]) / (Math.hypot(q[0] - p[0], q[2] - p[2]) || 1)), y = (b: number, c: number) => pos[3 * ((j + b) * W + lo + c) + 1]
+    return u + t <= 1 ? y(0, 0) + u * (y(0, 1) - y(0, 0)) + t * (y(1, 0) - y(0, 0)) : y(1, 1) + (1 - u) * (y(1, 0) - y(1, 1)) + (1 - t) * (y(0, 1) - y(1, 1))
+  }
+  const woods = farWoods(o.look, o.sheets, R, { foot, mix: o.mix, level: o.level })
   for (const w of woods) out.add(w.m)
-  return { out, woods, pieces }
+  return { out, woods, pieces, rim: (talls: number[]) => rimWoods(out, o.look, o.sheets, R, { foot, mix: o.mix, level: o.level, talls }) }
 }

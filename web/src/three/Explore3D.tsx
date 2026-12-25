@@ -88,7 +88,7 @@ export default function Explore3D({ scene, params, label, poster, children, onCl
       scene, params, canvas, ...at(), level: Math.max(1, startLevel()) as Level, floor: 1, mode: 'explore', look: readLook(), reduced: !!REDUCED,
       // a phone asks for the same small files its card already has, so the full screen opens at once; the full pictures
       // take their place while it is open (scenes/place.ts)
-      light: PHONE || startLevel() < 3,
+      light: PHONE || startLevel() < 2,
     }, (m) => {
       if (over) return
       if (m.t === 'frame') { view = m.m; if (m.anchors) anchorsRef.current = anchors = m.anchors; if (view) placer(anchors, view, api.current?.standing() ? api.current.sees : undefined) }

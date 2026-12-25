@@ -33,6 +33,17 @@ expect('every second point leaves about a quarter of the triangles', sparse(W, 0
 const pool = (c, e, r) => c < 20 && r < 20, wetOnly = sparse(W, 0, 50, 0, 50, 4, pool), bed = new Set(); { const ix = sparse(W, 0, 50, 0, 50, 4); for (let k = 0; k < ix.length; k += 3) bed.add(`${ix[k]} ${ix[k + 1]} ${ix[k + 2]}`) }
 expect('water that leaves out the points its bed leaves out is made of the very same triangles', wetOnly.length > 0 && wetOnly.length < 2 * 25 * 3 * 4 && wetOnly.every((_, k) => k % 3 || bed.has(`${wetOnly[k]} ${wetOnly[k + 1]} ${wetOnly[k + 2]}`)), wetOnly.length)
 
+// Where two waters meet, a few small squares are laid by hand. The larger square round them must give up only those: left out whole, it was a hole with the green bed in it.
+for (const s of [2, 4]) {
+  const theirs = new Set(['9 9', '10 9', '21 30']), own = (x, y) => !theirs.has(`${x} ${y}`), ix = sparse(W, 0, 50, 0, 50, s, (c, e, r, b) => { for (let y = r; y < b; y++) for (let x = c; x < e; x++) if (!own(x, y)) return 'each'; return true }, own), over = new Map()
+  for (let k = 0; k < ix.length; k += 3) {                                  // which small squares does each triangle lie over, and by how much
+    const [A, B, C] = [ix[k], ix[k + 1], ix[k + 2]].map(at), x0 = Math.min(A[0], B[0], C[0]), x1 = Math.max(A[0], B[0], C[0]), y0 = Math.min(A[1], B[1], C[1]), y1 = Math.max(A[1], B[1], C[1]), side = (P, Q, x, y) => (Q[0] - P[0]) * (y - P[1]) - (Q[1] - P[1]) * (x - P[0])
+    for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) for (const [u, v] of [[0.21, 0.37], [0.79, 0.63]]) { const q = [side(A, B, x + u, y + v), side(B, C, x + u, y + v), side(C, A, x + u, y + v)]; if (q.every((n) => n < 0) || q.every((n) => n > 0)) over.set(`${x} ${y}`, (over.get(`${x} ${y}`) ?? 0) + 1) }
+  }
+  let holes = 0, twice = 0; for (let y = 0; y < 50; y++) for (let x = 0; x < 50; x++) { const n = over.get(`${x} ${y}`) ?? 0; if (n < (own(x, y) ? 2 : 0)) holes++; if (n > (own(x, y) ? 2 : 0)) twice++ }
+  expect(`water round three squares laid by hand, every ${s === 2 ? 'second' : 'fourth'} point: only those three are left out`, !holes && !twice, { holes, twice })
+}
+
 // 1b. The rings round a place: whatever stretches keep their points, they cover the belt exactly once and no seam opens.
 const few = []; for (let k = 0; k <= 60; k++) if (k % 3 === 0 || k === 31) few.push(k)
 let dice = 7; const throwIt = () => (dice = (dice * 16807) % 2147483647) / 2147483647

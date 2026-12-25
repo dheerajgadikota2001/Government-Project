@@ -1,5 +1,5 @@
 import type { Place, Px } from '../place'
-import type { Six } from '../place-works'
+import type { Six, Structure } from '../place-works'
 
 // What stands on each real place, traced by hand from the newest satellite picture (public/3d/p).
 //
@@ -10,6 +10,8 @@ import type { Six } from '../place-works'
 // where they print it (Polavaram: 48); elsewhere the gates are drawn evenly and no number is given in words.
 
 /** The trees usual in each part of the state. */
+/** At Polavaram (six metres to a picture dot): a concrete wall five metres thick that stands in the river, from one spot to another. */
+const divide = ([[ax, ay], [bx, by]]: [Px, Px]): Structure => { const l = Math.hypot(bx - ax, by - ay), sx = (-(by - ay) / l) * 0.42, sy = ((bx - ax) / l) * 0.42; return { kind: 'slab', at: [[ax + sx, ay + sy], [bx + sx, by + sy], [bx - sx, by - sy], [ax - sx, ay - sy]], top: 32 } }
 const DELTA = { broad: 5, palm: 2.4, airy: 2, old: 1 }, COAST = { palm: 4, airy: 3, broad: 3 }, NORTH = { broad: 5, palm: 1.6, airy: 2, old: 1 }, DRY = { airy: 5, broad: 3, old: 1.5, palm: 0.25 }
 
 const row = (x0: number, y0: number, dx: number, dy: number, nx: number, ny: number) => Array.from({ length: nx * ny }, (_, i) => [x0 + (i % nx) * dx, y0 + Math.floor(i / nx) * dy] as Px)
@@ -23,7 +25,14 @@ export const PLACES: Record<string, Place> = {
     view: { az: -0.32, el: 0.44, box: [200, 240, 900, 700], top: 60 },
     trees: DELTA,
     structures: [
-      { kind: 'gates', a: [262, 291], b: [447, 341], n: 48, top: 55, depth: 46 },
+      // on 10 December six of the gates were open: the picture shows the white water below them
+      { kind: 'gates', a: [262, 291], b: [447, 341], n: 48, top: 55, depth: 46, open: [{ bays: [8], wide: 24, long: 42 }, { bays: [20], wide: 24, long: 42 }, { bays: [36, 37], wide: 54, long: 95 }, { bays: [41, 42], wide: 42, long: 125 }] },
+      // the walls that divide the river below the gates, each some ninety metres long; their shadows make them some eighteen metres high above the water
+      ...([[[299.9, 309], [296.1, 324.5]], [[326.6, 315.5], [324.6, 330.5]], [[359, 324.5], [356.4, 340]], [[383.6, 330], [380.6, 346.5]]] as [Px, Px][]).map(divide),
+      // two islets of soil, and a low bund that reaches into the river
+      { kind: 'bank', at: [[321.8, 342.5], [326, 343.5], [330.6, 344.7]], crest: 3, top: 16.2, slope: 3.6, look: 'earth', smooth: true, fall: [26, 26], islet: true },
+      { kind: 'bank', at: [[306.6, 369], [310.2, 369.8]], crest: 3, top: 15.8, slope: 3.6, look: 'earth', smooth: true, fall: [11, 11], islet: true },
+      { kind: 'bank', at: [[558, 889.5], [580, 889], [600, 887.6], [606, 887.3], [611, 890.5]], crest: 8, top: 15.6, slope: 2.6, look: 'earth', smooth: true, fall: [14, 20], islet: true },
       // the upper outer bank, the wide bank across the gap, the lower outer bank
       { kind: 'bank', at: [[492, 400], [600, 387], [700, 379], [800, 372], [846, 372], [900, 404]], crest: 16, top: 44, slope: 2.2, look: 'earth', road: true, berm: true },
       { kind: 'bank', at: [[518, 452], [600, 470], [690, 490], [752, 499], [812, 492], [872, 474]], crest: 70, top: 34, slope: 2, look: 'earth', berm: true },
@@ -52,7 +61,8 @@ export const PLACES: Record<string, Place> = {
     trees: COAST,
     structures: [
       { kind: 'bank', at: [[690, 458], [720, 468], [756, 465], [800, 445], [850, 412], [900, 372], [950, 325], [1000, 277]], crest: 14, top: 9, slope: 1.7, look: 'rock', road: true, smooth: true, head: true },
-      { kind: 'bank', at: [[888, 99], [925, 127]], crest: 9, top: 8, slope: 1.6, look: 'rock', smooth: true, head: true },
+      { kind: 'bank', at: [[888, 99], [925, 127]], crest: 14, top: 8, slope: 1.6, look: 'rock', smooth: true, head: true },
+      { kind: 'bank', at: [[920.5, 123.2], [929.5, 130]], crest: 46, top: 7.4, slope: 1.6, look: 'rock', smooth: true },      // it ends in a broad round head of pale stones, some ninety metres across
       { kind: 'bank', at: [[566, 372], [610, 388], [654, 411]], crest: 10, top: 6, slope: 1.6, look: 'earth', road: true },
       { kind: 'slab', at: [[571, 376], [582, 380], [534, 488], [523, 484]], top: 6 },
       { kind: 'slab', at: [[640, 411], [652, 415], [604, 503], [592, 499]], top: 6 },
@@ -123,7 +133,7 @@ export const PLACES: Record<string, Place> = {
       { kind: 'tanks', items: [[634, 361, 26, 17], [647, 355, 24, 17], [627, 373, 16, 13], [611, 376, 18, 14], [600, 388, 18, 14], [609, 384, 18, 14], [674, 344, 17, 12], [681, 340, 18, 12], [689, 335, 18, 12], [702, 337, 14, 10], [677, 322, 15, 10], [713, 319, 10, 9], [718, 327, 12, 9],
         [731, 321, 11, 8], [739, 325, 11, 8], [727, 372, 13, 9], [735, 367, 13, 9], [552, 456, 22, 15], [568, 452, 16, 12], [573, 460, 17, 12], [558, 467, 20, 14], [526, 491, 17, 12], [530, 499, 17, 12], [487, 426, 13, 9], [502, 418, 13, 9], [530, 419, 13, 9], [634, 417, 13, 9]] },
       { kind: 'blocks', look: 'shed', items: [[702, 416, 82, 18, 10, 24], [628, 464, 18, 96, 11, 28], [521, 474, 82, 36, 12, 22], [592, 358, 62, 20, 10, 24], [650, 371, 70, 14, 9, 24], [500, 567, 56, 14, 7, 12], [513, 594, 44, 16, 7, 22], [560, 440, 60, 18, 10, 24], [506, 446, 74, 34, 11, 24], [541, 432, 60, 20, 10, 30]] },
-      ...([[[440, 804], [452, 836]], [[529, 751], [545, 788]], [[604, 704], [618, 741]], [[754, 634], [767, 664]], [[852, 596], [867, 627]], [[942, 541], [958, 578]], [[1037, 499], [1052, 526]]] as Px[][]).map((at) => ({ kind: 'bank' as const, at, crest: 5, top: 3.5, slope: 1.3, look: 'rock' as const })),
+      ...([[[433, 792], [440, 807], [452, 836]], [[525, 741], [531, 756], [545, 788]], [[600, 695], [607, 709], [618, 740]], [[752, 627], [757, 641], [768, 664]], [[846, 584], [852, 597], [867, 626]], [[937, 532], [943, 545], [958, 578]], [[1034, 489], [1038, 500], [1052, 526]]] as Px[][]).map((at) => ({ kind: 'bank' as const, at, crest: 5, top: 3.5, slope: 1.3, look: 'rock' as const })),
     ],
     pins: [{ id: 'terminal', at: [600, 430], up: 34, off: 170 }, { id: 'tanks', at: [640, 357], up: 30, off: 140 }, { id: 'walls', at: [761, 649], up: 7, from: [738, 638] }],
   },
@@ -139,7 +149,7 @@ export const PLACES: Record<string, Place> = {
   'krishna-bridge': {
     view: { az: -0.55, el: 0.34, box: [420, 200, 720, 700], top: 40 },
     trees: DELTA,
-    structures: [{ kind: 'bridge', at: [[716, 250], [686, 300.5], [640, 379], [606, 438], [560, 518], [510, 605], [470, 668], [440, 712], [412, 762]], width: 35, top: 31, step: 50, ramp: [260, 260], twin: true }],
+    structures: [{ kind: 'bridge', at: [[716, 250], [686, 300.5], [640, 379], [606, 438], [560, 518], [510, 605], [470, 668], [442, 712], [415.5, 762]], width: 35, top: 31, step: 50, ramp: [260, 260], twin: true }],
     pins: [{ id: 'bridge', at: [606, 438], up: 20, off: 190, face: -70 }, { id: 'town', at: [1000, 330], up: 24, from: [884, 356] }, { id: 'capital', at: [150, 640], up: 12, off: 200 }],
   },
   // Both ends of the runway, the stands and the control tower are where the Airports Authority of India surveyed them

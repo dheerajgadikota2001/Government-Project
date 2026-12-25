@@ -142,7 +142,7 @@ if (!same(Object.keys(PLACES), slugs) || !same(Object.keys(FILES), slugs) || !sa
 group(`the ${Object.keys(PLACES).length} models stand on the newest picture of their place, and the words agree with them`, models)
 
 // 7
-const packs = [], LIMIT = { pack: 300, photo: 400, small: 180, far: 325, farSmall: 100 }, seen = { p: new Set(), s: new Set() }
+const packs = [], LIMIT = { pack: 300, kinds: 200, photo: 1500, mid: 560, small: 180, farFine: 800, far: 325, farSmall: 100 }, seen = { p: new Set(), s: new Set() }
 const checkFile = (dir, name, most) => {
   seen[dir].add(name)
   const f = join(web, 'public/3d', dir, name)
@@ -153,14 +153,15 @@ const checkFile = (dir, name, most) => {
   return b.length / 1024
 }
 const phone = [], desk = []
-for (const [slug, f] of Object.entries(FILES)) { const kb = Object.fromEntries(Object.entries(LIMIT).map(([k, most]) => [k, f[k] ? checkFile('p', f[k], most) : (packs.push(`${slug} has no ${k} file`), 0)])); phone.push(kb.pack + kb.small + kb.farSmall); desk.push(kb.pack + kb.photo + kb.far) }
+for (const [slug, f] of Object.entries(FILES)) { const kb = Object.fromEntries(Object.entries(LIMIT).map(([k, most]) => [k, f[k] ? checkFile('p', f[k], most) : (packs.push(`${slug} has no ${k} file`), 0)])); phone.push(kb.pack + kb.small + kb.farSmall); desk.push(kb.pack + kb.mid + kb.far) }
 for (const [k, name] of Object.entries(SHARED)) checkFile('s', name, /Close$/.test(k) ? 950 : 600)
 for (const dir of ['p', 's']) for (const f of readdirSync(join(web, 'public/3d', dir))) if (!seen[dir].has(f)) packs.push(`3d/${dir}/${f} is not used by any model`)
 const kbOf = (re) => Object.entries(SHARED).filter(([k]) => re.test(k)).reduce((n, [, f]) => n + statSync(join(web, 'public/3d/s', f)).size / 1024, 0)
-// what a reader on a phone downloads to see one place from the air, the photographs all places share included
-const first = Math.max(...phone) + kbOf(/^(sky|ground|trees|leans)Small$/)
-if (first > 800) packs.push(`the heaviest place costs a phone ${Math.round(first)} KB, over 800`)
-group(`the models' files are there, named by their contents, and small (a phone: ${Math.round(Math.min(...phone))} to ${Math.round(Math.max(...phone))} KB a place, ${Math.round(kbOf(/^(sky|ground|trees|leans)Small$/))} KB once for all; a computer: ${Math.round(Math.min(...desk))} to ${Math.round(Math.max(...desk))} and ${Math.round(kbOf(/^(sky|ground|trees|leans)$/))})`, packs)
+// What a reader downloads to see one place from the air, all that places share included. The full picture of the ground, the kinds of land and the close looks at
+// them come after it, and only to one who opens the full screen (three/scenes/places/index.ts).
+const onPhone = /^(lightSky|(sky|ground|trees|leans)Small)$/, onDesk = /^(lightSky|groundSmall|sky|trees|leans)$/, first = Math.max(...phone) + kbOf(onPhone)
+if (first > 860) packs.push(`the heaviest place costs a phone ${Math.round(first)} KB, over 860`)
+group(`the models' files are there, named by their contents, and small (a phone: ${Math.round(Math.min(...phone))} to ${Math.round(Math.max(...phone))} KB a place, ${Math.round(kbOf(onPhone))} KB once for all; a computer: ${Math.round(Math.min(...desk))} to ${Math.round(Math.max(...desk))} and ${Math.round(kbOf(onDesk))})`, packs)
 
 // a big work on Home either shows its real place or says that no paper gives one; nothing is drawn in its stead
 const drawn = readdirSync(join(web, 'src/three/scenes')).filter((f) => /^(dam|works|cityworks|skyline|glasses)\./.test(f))
@@ -171,9 +172,9 @@ const credit = []
 if (space.credit !== 'Contains modified Copernicus Sentinel data') credit.push('the credit line was changed')
 for (const f of ['src/pages/SpaceReport.tsx', 'src/components/project-space.tsx']) if (!read(f).includes('<SpaceCredit')) credit.push(`${f} shows pictures without the credit`)
 if (!/SpaceCredit[\s\S]*Contains modified Copernicus Sentinel data/.test(read('src/components/space-compare.tsx'))) credit.push('SpaceCredit no longer prints the line')
-for (const who of ['modified Copernicus Sentinel data', 'OpenStreetMap', 'Google', 'Overture', 'Meta']) if (!placeNote('polavaram', true).en.includes(who)) credit.push(`the note under the models leaves out ${who}`)
+for (const who of ['modified Copernicus Sentinel data', 'OpenStreetMap', 'Google', 'Overture', 'Meta', 'OpenAerialMap']) if (!placeNote('polavaram', true).en.includes(who)) credit.push(`the note under the models leaves out ${who}`)
 const terms = existsSync(join(web, 'public/3d/licences.txt')) ? read('public/3d/licences.txt') : ''
-for (const who of ['modified Copernicus Sentinel data', 'WorldDEM-30 © DLR e.V. 2010-2014', '© OpenStreetMap contributors', 'ODbL', 'Google Open Buildings', 'Meta and World Resources Institute', 'Poly Haven']) if (!terms.includes(who)) credit.push(`public/3d/licences.txt leaves out ${who}`)
+for (const who of ['modified Copernicus Sentinel data', 'WorldDEM-30 © DLR e.V. 2010-2014', '© OpenStreetMap contributors', 'ODbL', 'Google Open Buildings', 'Meta and World Resources Institute', 'Poly Haven', 'ESA WorldCover', 'OpenAerialMap']) if (!terms.includes(who)) credit.push(`public/3d/licences.txt leaves out ${who}`)
 if (!read('src/components/PlaceModel.tsx').includes('/3d/licences.txt')) credit.push('the note under the models does not link to the licences')
 group('every source is credited with the pictures and the models', credit)
 

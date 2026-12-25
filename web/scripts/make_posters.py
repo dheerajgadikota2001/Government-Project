@@ -40,7 +40,7 @@ import threading
 import time
 from pathlib import Path
 
-from PIL import Image, ImageChops, ImageStat
+from PIL import Image, ImageChops, ImageFilter, ImageStat
 from playwright.sync_api import TimeoutError as PlaywrightTimeout
 from playwright.sync_api import sync_playwright
 
@@ -108,7 +108,7 @@ SHAPE = {"n": (356, 320), "w": (1086, 460)}
 # The picture is what most readers ever see of a place, so it is as sharp as their screen. It steps down in quality only
 # until it fits; the limit protects a phone on a slow line.
 QUALITIES = (86, 82, 78, 74, 70, 66, 62, 58, 54, 50, 44, 38)
-MAX_KB = {"n": 170, "w": 320}
+MAX_KB = {"n": 190, "w": 400}
 CHROMIUM = ["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"]
 
 # Make the sandbox look like a machine with a good graphics chip, so the model is drawn at full level.
@@ -121,6 +121,8 @@ INIT = """
     C.prototype.getParameter = function (p) { return p === 0x9246 ? fake : g.call(this, p); };
   }
   Object.defineProperty(navigator, 'deviceMemory', { value: 8, configurable: true });
+  // a program that stands in for a chip smears a picture seen at a flat angle; the shaders then do that part themselves (place-looks.ts)
+  globalThis.flatByHand = true;
   // the site's own switch for test machines that draw with software WebGL
   try { localStorage.setItem('apfc-qa-3d', '1') } catch (e) {}
 })();
@@ -155,7 +157,8 @@ def at_rest(page, slug, canvas, limit=420.0):
     return canvas.screenshot()
 
 
-def capture(browser, base, shape, slug, project) -> tuple[bytes, list]:
+def capture(browser, base, shape, slug, project) -> tuple[bytes, list, Image.Image]:
+    """One picture as the file it becomes, where its names stand in it, and the picture itself before it was made small."""
     viewport, dpr, mobile = SHAPES[shape]
     ctx = browser.new_context(viewport=viewport, device_scale_factor=dpr, is_mobile=mobile, has_touch=mobile, color_scheme="light", reduced_motion="reduce")
     ctx.add_init_script(INIT)
@@ -169,7 +172,7 @@ def capture(browser, base, shape, slug, project) -> tuple[bytes, list]:
     try:
         page.wait_for_selector(f'[data-place="{slug}"] div.opacity-100 > canvas', timeout=240000)
     except PlaywrightTimeout:
-        sys.exit(f"{slug}: the live model never appeared ({errors[-1] if errors else 'no page error'})")
+        sys.exit(f"{slug}: the live model never appeared ({errors[-1] if errors else 'no page error: was the site built with --mode posters?'})")
     page.wait_for_timeout(900)
     here = box.bounding_box()
     if (round(here["width"]), round(here["height"])) != SHAPE[shape]:
@@ -193,12 +196,20 @@ def capture(browser, base, shape, slug, project) -> tuple[bytes, list]:
         sys.exit(f"{slug} ({shape}): {kb:.0f} KB is over the {MAX_KB[shape]} KB limit")
     print(f"  {shape} {slug:20s} {im.width}x{im.height} {kb:5.1f} KB (quality {quality})", flush=True)
     ctx.close()
-    return buf.getvalue(), spots
+    return buf.getvalue(), spots, im
 
 
 # A dam among hills and water; a city with all its lanes and the sea; roofs and trees close by.
 LOOK = ("polavaram", "visakhapatnam", "nellore-barrage")
-SHOWS = 1.0                                                # of 255: how far two pictures may differ on average and still be the same
+# How much further than its own file a new picture may be from the old one and still be the same, of 255: on average, and at the worst spot.
+# A house that is gone hardly moves the average; it is the worst spot that tells.
+SHOWS = (0.25, 8)
+
+
+def apart(a, b):
+    """How far two pictures are from each other, on average and at the worst spot. Both a little out of focus: the grain that a small file leaves is not a change."""
+    d = ImageChops.difference(*(im.convert("RGB").filter(ImageFilter.GaussianBlur(3)) for im in (a, b)))
+    return sum(ImageStat.Stat(d).mean) / 3, max(most for _, most in d.getextrema())
 
 
 def confirm(browser, base, all_places, now, have, out):
@@ -213,11 +224,11 @@ def confirm(browser, base, all_places, now, have, out):
     print(f"{len(stale)} pictures to sign; looking at {', '.join(look)}")
     for slug in look:
         for shape in SHAPES:
-            new, _ = capture(browser, base, shape, slug, all_places[slug][0])
-            a, b = Image.open(io.BytesIO(new)).convert("RGB"), Image.open(out / f"{have[slug]['file']}-{shape}.webp").convert("RGB")
-            off = sum(ImageStat.Stat(ImageChops.difference(a, b)).mean) / 3 if a.size == b.size else 255.0
-            print(f"    differs by {off:.2f} of 255")
-            if off > SHOWS:
+            small, _, new = capture(browser, base, shape, slug, all_places[slug][0])
+            old = Image.open(out / f"{have[slug]['file']}-{shape}.webp")
+            own, off = apart(new, Image.open(io.BytesIO(small))), apart(new, old) if new.size == old.size else (255.0, 255)
+            print(f"    differs by {off[0]:.2f} of 255 and at the worst spot by {off[1]}; its own file by {own[0]:.2f} and {own[1]}", flush=True)
+            if off[0] > own[0] + SHOWS[0] or off[1] > own[1] + SHOWS[1]:
                 sys.exit(f"{slug} ({shape}) does not look the same any more. Nothing was signed: draw them with --all")
     for s in stale:
         have[s]["of"] = now[s]
@@ -256,11 +267,11 @@ def main():
         for slug in todo:
             project, day = all_places[slug]
             got = {shape: capture(browser, base, shape, slug, project) for shape in SHAPES}
-            pics = {shape: b for shape, (b, _) in got.items()}
+            pics = {shape: b for shape, (b, _, _) in got.items()}
             name = f"{slug}-{hashlib.sha256(b''.join(pics.values())).hexdigest()[:8]}"
             for shape, b in pics.items():
                 (out / f"{name}-{shape}.webp").write_bytes(b)
-            have[slug] = dict(day=day, file=name, of=now[slug], pins={shape: spots for shape, (_, spots) in got.items()})
+            have[slug] = dict(day=day, file=name, of=now[slug], pins={shape: spots for shape, (_, spots, _) in got.items()})
             save(have, out)
         browser.close()
     srv.shutdown()

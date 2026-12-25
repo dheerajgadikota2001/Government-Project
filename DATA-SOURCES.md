@@ -104,7 +104,9 @@ Papers the state does not write itself. They answer when a department's own page
 | Overture Maps | https://overturemaps.org | Every road, runway, house and hall that has been mapped, joined from OpenStreetMap (ODbL), Google Open Buildings and Microsoft. A new release every month; the site uses 2026-12-16 | 🌍 ✅ `make_places.py` |
 | Google Open Buildings 2.5D | https://sites.research.google/gr/open-buildings/temporal/ | How tall each building is, 2023 (CC BY 4.0) | 🌍 ✅ `make_places.py` |
 | Tree heights, Meta and WRI | https://registry.opendata.aws/dataforgood-fb-forestsv2/ | The height of every tree, about a metre to a dot (CC BY 4.0) | 🌍 ✅ `make_places.py` |
-| Poly Haven | https://polyhaven.com | Photographs of soil, rock, concrete and sky, and scanned trees, that give the models their grain close up (CC0). Not of these places, and the page says so | 🌍 ✅ `web/scripts/places/shared` |
+| ESA WorldCover 2021 | https://esa-worldcover.org | What covers each ten metres of land: field, tree, grass, bare soil (CC BY 4.0). Tells the models which close look of land belongs where | 🌍 ✅ `make_places.py` |
+| OpenAerialMap | https://openaerialmap.org | Open drone photographs (CC BY 4.0). Six of them, of land in and near the state, give fields, scrub and soil their close look. Not of these places, and the page says so; the names are in `web/public/3d/licences.txt` | 🌍 ✅ `web/scripts/places/shared` |
+| Poly Haven | https://polyhaven.com | Photographs of soil, rock, concrete and sky, and scanned trees and stones, that give the models their grain close up (CC0). Not of these places, and the page says so | 🌍 ✅ `web/scripts/places/shared` |
 | Lok Sabha question lists | https://sansad.in/ls/questions | Ministry answers, on the day they are given | 🌍 ✅ `read_lok_sabha_days.py` |
 | CAG State Finances | https://saiindia.gov.in | The auditor's yearly report on the state's money | drops connections from the cloud |
 | ADB projects | https://www.adb.org/projects | Loans for the industrial corridor and Amaravati | refuses programs |

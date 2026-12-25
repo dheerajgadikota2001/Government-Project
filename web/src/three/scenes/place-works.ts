@@ -3,7 +3,9 @@ import type { Stage } from '../core'
 import type { Pack } from '../pack'
 import { mergeGeometries, mesh, rand } from '../kit'
 import { homesLook, type Shared } from './place-looks'
-import { ballastLook, bankLook, concreteLook, deckLook, glassLook, pavedLook, plateLook, platformLook, runwayLook, sheetLook, stoneLook, trackLook } from './work-looks'
+import { gateBack, lamp, leafBack, Parts, partsLook, pipeRail, pumpRoom, ram, ship, tankParts, vent, winch } from './work-parts'
+import { spillLook, ballastLook, bankLook, concreteLook, deckLook, glassLook, pavedLook, plateLook, platformLook, runwayLook, scannedLook, shedLook, sheetLook, stoneLook, trackLook } from './work-looks'
+import type { Rock } from './trees'
 
 // What was built, standing on the ground that place.ts lays.
 //
@@ -15,13 +17,13 @@ export type Px = [number, number]
 export type Six = [x: number, y: number, w: number, d: number, h: number, turn: number]
 export type Structure =
   /** A long bank: `crest` metres wide on top, its top at `top` metres above the sea. `slope`: metres out for each metre down.
-   *  `fall`: over how many metres it comes down to the ground at its two ends, where it does not run into a hill. */
-  | { kind: 'bank'; at: Px[]; crest: number; top: number; slope: number; look: 'rock' | 'earth'; road?: boolean; smooth?: boolean; berm?: boolean; head?: boolean; fall?: [number, number] }
+   *  `fall`: over how many metres it comes down to the ground at its two ends, where it does not run into a hill. `islet`: it stands alone in the water. */
+  | { kind: 'bank'; at: Px[]; crest: number; top: number; slope: number; look: 'rock' | 'earth'; road?: boolean; smooth?: boolean; berm?: boolean; head?: boolean; fall?: [number, number]; islet?: boolean }
   /** A concrete dam wall. The lake is on the left hand of someone walking along `at`, or on the right with `lake: 'right'`. */
   | { kind: 'wall'; at: Px[]; crest: number; top: number; slope: number; lake?: 'left' | 'right'; block?: number }
   | { kind: 'slab'; at: Px[]; top: number }
-  /** A gated spillway or barrage from `a` to `b`. */
-  | { kind: 'gates'; a: Px; b: Px; n: number; top: number; depth: number; low?: boolean }
+  /** A gated spillway or barrage from `a` to `b`. `open`: the gates (from nought, counted from `a`) below which the picture shows white water that day, and how wide and long that water is, in metres. */
+  | { kind: 'gates'; a: Px; b: Px; n: number; top: number; depth: number; low?: boolean; open?: { bays: number[]; wide: number; long: number }[] }
   /** A road bridge; the deck climbs from the ground over `ramp` metres at each end that has one. */
   | { kind: 'bridge'; at: Px[]; width: number; top: number; step: number; ramp?: [number, number]; twin?: boolean }
   /** Buildings the map does not have. `tower` and `plain`: walls with windows, tall and low. `shed`: ribbed sheet metal. */
@@ -49,15 +51,19 @@ export type Site = {
   /** The land's height in metres at a picture dot. */
   ground: (px: number, py: number) => number
   wetAt: (u: number, v: number) => number
+  /** The height of the place's largest water, in model units. */
+  sea: number
   px: (x: number) => number; py: (z: number) => number
   /** Picture dots in a metre. */
   D: number
   frames: ((t: number) => void)[]
   /** Things too fine to see from the air: drawn only for a reader who is near the ground. */
   low: THREE.Object3D[]
+  /** Parts that show their true form only from close by. Within `to` metres `o` is drawn, beyond it `far`, if there is one. */
+  close: { o: THREE.Object3D; far?: THREE.Object3D; at: THREE.Vector3; r: number; to: number }[]
   /** The stones of sea walls, a few hundred to a heap. `forms`: the same stones with all their faces, with fewer, and with fewest;
    *  one of them is shown, by how many dots a stone of `wide` takes up from where the reader is. */
-  heaps: { forms: THREE.InstancedMesh[]; at: THREE.Vector3; r: number; wide: number }[]
+  heaps: { tide: number; forms: THREE.InstancedMesh[]; at: THREE.Vector3; r: number; wide: number }[]
 }
 
 /** A traced line walked in even steps: its points, the metres walked, and the right hand side at each, all in picture dots. */
@@ -76,13 +82,46 @@ function railBed(at: Px[], rise: number, D: number, ground: (x: number, y: numbe
   return { ...w, top: g.map((_, i) => { let sum = 0, n = 0; for (let k = Math.max(0, i - wide); k <= Math.min(g.length - 1, i + wide); k++) { const f = 1 + wide - Math.abs(k - i); sum += g[k] * f; n += f } return Math.max(sum / n, g[i] - rise * 0.5) + rise }) }
 }
 
-/** Where nothing else may stand: within `near` metres of a line. */
-export const keepClear = (list: Structure[], D: number) => list.flatMap((s): { at: Px[]; near: number }[] =>
-  s.kind === 'bank' || s.kind === 'wall' ? [{ at: s.at, near: s.crest / 2 + (s.kind === 'bank' ? 42 : 30) }]
-    : s.kind === 'bridge' ? [{ at: s.at, near: s.width / 2 + 8 }]
+/** Where nothing else may stand: within `near` metres of a line. `tight`: what a road may not cross; it may run along the foot of a bank, or in under it. */
+export const keepClear = (list: Structure[], D: number, tight = false) => list.flatMap((s): { at: Px[]; near: number; open?: boolean }[] =>
+  s.kind === 'bank' || s.kind === 'wall' ? [{ at: s.at, near: s.crest / 2 + (s.kind === 'bank' ? (tight ? 0 : 42) : 30) }]
+    : s.kind === 'bridge' ? [{ at: s.at, near: s.width / 2 + 8, open: tight }]      // `open`: a road may come right up to its two ends
       : s.kind === 'runway' ? [{ at: [s.a, s.b], near: s.width / 2 + 4 }]
         : s.kind === 'rail' ? [{ at: s.at, near: 15 }, ...(s.platforms ?? []).map(([from, to, off, wide]) => ({ at: beside(s.at, D, from, to, off), near: wide / 2 + 4 }))]
           : s.kind === 'road' ? [{ at: s.at, near: s.width / 2 + 2 }] : s.kind === 'canal' ? [{ at: s.at, near: s.bed / 2 + 20 }] : s.kind === 'gates' ? [{ at: [s.a, s.b], near: s.depth / 2 + 24 }] : [])
+/** The height model knows a bank as a rounded hump, and here and there that hump comes out through the bank we draw. Under a bank the land is laid a little lower than
+ *  the bank's own face; `heights` are metres on a grid of `nx` by `ny` over a picture of `W` by `H` dots.
+ *  And a runway is as level as a table, but the heights are older than it: it ran up and down over the fields that were there before. The land under it follows one smooth line
+ *  from end to end, and goes over into the land as it was. `water`: where there is some, nothing is moved. */
+export function layUnder(list: Structure[], heights: Float32Array, nx: number, ny: number, W: number, H: number, D: number, ground: (x: number, y: number) => number, water: Float32Array) {
+  for (const s of list) {
+    if (s.kind === 'runway') {
+      const [ax, ay] = s.a, dx = s.b[0] - ax, dy = s.b[1] - ay, l = Math.hypot(dx, dy), n = 90, bend = [0, 0, 0], of = (t: number) => [1, t, (3 * t * t - 1) / 2]
+      for (let k = 0; k < n; k++) { const u = (k + 0.5) / n, h = ground(ax + dx * u, ay + dy * u); of(2 * u - 1).forEach((v, i) => { bend[i] += (h * v * (2 * i + 1)) / n }) }
+      const FLAT = 150, OVER = 230, far = FLAT + OVER, to = heights.slice()
+      for (let r = 0; r < ny; r++) for (let c = 0; c < nx; c++) {
+        const i = r * nx + c, x = (c / (nx - 1)) * W - ax, y = (r / (ny - 1)) * H - ay, u = Math.min(1 + (90 * D) / l, Math.max((-90 * D) / l, (x * dx + y * dy) / (l * l))), d = Math.hypot(x - dx * u, y - dy * u) / D
+        if (d >= far || !Number.isNaN(water[i])) continue
+        const e = Math.min(1, Math.max(0, (far - d) / OVER)), w = e * e * (3 - 2 * e); to[i] = heights[i] + (of(2 * u - 1).reduce((a, v, k) => a + v * bend[k], 0) - heights[i]) * w
+      }
+      heights.set(to); continue
+    }
+    if (s.kind !== 'bank') continue
+    const reach = (s.crest / 2 + 90) * D, xs = s.at.map((p) => p[0]), ys = s.at.map((p) => p[1]), low: [number, number][] = []
+    const c0 = Math.max(0, Math.floor(((Math.min(...xs) - reach) / W) * (nx - 1))), c1 = Math.min(nx - 1, Math.ceil(((Math.max(...xs) + reach) / W) * (nx - 1))), r0 = Math.max(0, Math.floor(((Math.min(...ys) - reach) / H) * (ny - 1))), r1 = Math.min(ny - 1, Math.ceil(((Math.max(...ys) + reach) / H) * (ny - 1)))
+    for (let r = r0; r <= r1; r++) for (let c = c0; c <= c1; c++) {
+      const x = (c / (nx - 1)) * W, y = (r / (ny - 1)) * H; let near = Infinity, fx = 0, fy = 0
+      for (let i = 0; i + 1 < s.at.length; i++) { const [ax, ay] = s.at[i], dx = s.at[i + 1][0] - ax, dy = s.at[i + 1][1] - ay, u = Math.min(1, Math.max(0, ((x - ax) * dx + (y - ay) * dy) / (dx * dx + dy * dy || 1))), d = Math.hypot(x - ax - dx * u, y - ay - dy * u); if (d < near) { near = d; fx = ax + dx * u; fy = ay + dy * u } }
+      const d = near / D, face = (m: number) => s.top - Math.max(0, m - s.crest / 2) / s.slope, i = r * nx + c
+      if (near > reach || heights[i] < face(d) - 1.2) continue
+      // it lies under the bank if further out the bank still stands above the land
+      const ux = near > 0.01 ? (x - fx) / near : 0, uy = near > 0.01 ? (y - fy) / near : 0; let inside = d < s.crest / 2
+      for (let o = 6; o <= 48 && !inside; o += 6) if (face(d + o) > ground(x + ux * o * D, y + uy * o * D) + 0.4) inside = true
+      if (inside) low.push([i, face(d) - 1.2])
+    }
+    for (const [i, y] of low) heights[i] = Math.min(heights[i], y)
+  }
+}
 /** What a reader on foot walks over: the top line of each bank and wall, and how its sides fall away. Model units. */
 export type Solid = { at: number[]; half: number; top: number; run: number; shelf?: [from: number, wide: number]; flat?: boolean }
 export const solidsOf = (list: Structure[], f: { X: (x: number) => number; Z: (y: number) => number; Y: (m: number) => number; K: number; ground: (x: number, y: number) => number; D: number }): Solid[] => list.flatMap((s) => {
@@ -102,8 +141,11 @@ export const solidsOf = (list: Structure[], f: { X: (x: number) => number; Z: (y
 })
 /** How high a platform's paving stands over the railway's bed, in metres: the ballast, the rail, and the step up to a train. */
 const PLATFORM = 1.4
-/** Halls we draw ourselves: the map's own outline of the same building is left out. */
-export const hallsOf = (list: Structure[]) => list.flatMap((s) => (s.kind === 'hall' ? [s.at] : []))
+/** How far a dam of masonry reaches into the hill at either end, in metres. */
+export const KEY = 30
+/** Buildings we draw ourselves: the map's own outline of the same building is left out. */
+export const hallsOf = (list: Structure[], D: number): Px[][] => list.flatMap((s) => s.kind === 'hall' ? [s.at] : s.kind === 'blocks' ? s.items.map(([x, y, w, d, , turn]) => { const a = THREE.MathUtils.degToRad(turn), c = Math.cos(a) * D, n = Math.sin(a) * D; return ([[1, 1], [-1, 1], [-1, -1], [1, -1]] as const).map(([p, q]): Px => [x + (p * w * c + q * d * n) / 2, y + (q * d * c - p * w * n) / 2]) })
+  : s.kind === 'tanks' ? s.items.map(([x, y, r]) => Array.from({ length: 12 }, (_, i): Px => [x + Math.cos((i / 6) * Math.PI) * (r + 2) * D, y + Math.sin((i / 6) * Math.PI) * (r + 2) * D])) : [])
 export const inside = (at: Px[], x: number, y: number) => {
   let odd = false
   for (let i = 0, j = at.length - 1; i < at.length; j = i++) if (at[i][1] > y !== at[j][1] > y && x < ((at[j][0] - at[i][0]) * (y - at[i][1])) / (at[j][1] - at[i][1]) + at[i][0]) odd = !odd
@@ -182,7 +224,7 @@ function rock(faces: 80 | 20 | 8) {
 
 export function buildWorks(site: Site, list: Structure[]) {
   const { stage, root, look, K, V, T, X, Z, Y, ground, px, py, D, frames } = site
-  const rich = stage.detail >= 3, mid = stage.detail >= 2, { lay, sweep, outline } = layer(site)
+  const rich = stage.detail >= 3, mid = stage.detail >= 2, fineParts = mid, { lay, sweep, outline } = layer(site)
   const m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler(), sv = new THREE.Vector3(), pv = new THREE.Vector3(), col = new THREE.Color()
   const none = new THREE.Quaternion(), one = new THREE.Vector3(1, 1, 1)
   // each surface is made once, when the first work needs it
@@ -198,6 +240,18 @@ export function buildWorks(site: Site, list: Structure[]) {
     const im = new THREE.InstancedMesh(g, m, n); for (let i = 0; i < n; i++) im.setMatrixAt(i, put(i))
     im.castShadow = im.receiveShadow = true; into.add(im); return im
   }
+  const parts = () => skin('parts', () => partsLook(look))
+  /** Small parts, copied along a work in groups of neighbours, each group shown for as long as the reader is near it. */
+  const fineCopies = (p: Parts, n: number, put: (i: number) => THREE.Matrix4, into: THREE.Object3D, to: number, group: number, far?: (from: number, n: number) => THREE.Object3D) => {
+    const g = p.shape(K); g.computeBoundingSphere()
+    for (let from = 0; from < n; from += group) {
+      const k = Math.min(group, n - from), im = new THREE.InstancedMesh(g, parts(), k); for (let i = 0; i < k; i++) im.setMatrixAt(i, put(from + i))
+      im.castShadow = im.receiveShadow = true; im.computeBoundingSphere(); into.add(im); into.updateMatrixWorld()
+      const b = im.boundingSphere!.clone().applyMatrix4(im.matrixWorld); site.close.push({ o: im, far: far?.(from, k), at: b.center, r: b.radius, to })
+    }
+  }
+  // where the sea stands at the foot of a sea wall; works inland have no such line
+  const tide = list.some((s) => s.kind === 'bank' && s.look === 'rock' && s.top < 16) ? site.sea : -1e6
   const boulders: { x: number; y: number; z: number; r: number; k: number }[] = []
 
   for (const s of list) {
@@ -205,7 +259,7 @@ export function buildWorks(site: Site, list: Structure[]) {
       const r = lay(s.at, mid ? 12 : 24, s.smooth), top = Y(s.top), half = s.crest / 2
       // the slopes run out in true metres; each side comes down to the ground on its own side, and what the survey saw of
       // an older, half built bank is smoothed away so the foot runs true
-      const mat = skin(s.look, () => bankLook(look, s.look)), ledge = s.berm ? 9 : 0
+      const mat = skin(s.look, () => bankLook(look, s.look, tide)), ledge = s.berm ? 9 : 0
       const feet = [-1, 1].map((side) => {
         const f = r.p.map((c, i) => { let out = half + 20; for (let k = 0; k < 2; k++) { const g = ground(px(c.x + r.n[i].x * side * out * K), py(c.z + r.n[i].z * side * out * K)); out = half + ledge + Math.max(2, s.top - g) * s.slope } return ground(px(c.x + r.n[i].x * side * out * K), py(c.z + r.n[i].z * side * out * K)) })
         const wide = Math.max(2, Math.round(70 / (r.s[1] || 12)))
@@ -217,9 +271,11 @@ export function buildWorks(site: Site, list: Structure[]) {
       add(sweep(r, (i) => {
         const up = stands(i), topM = s.top - Math.max(rise[0][i], rise[1][i]) * (1 - up), top = Y(topM)
         const [wl, wr] = [(rise[0][i] - (s.top - topM)) * s.slope, (rise[1][i] - (s.top - topM)) * s.slope], [fl, fr] = [lo[0][i], lo[1][i]], ml = (top + fl) / 2, mr = (top + fr) / 2, ledge = (s.berm ? 9 : 0) * up
+        // both slopes go on for some metres into the ground, so that no hollow at the foot shows an edge
+        const deep = 7 * V, on = 7 * s.slope
         return s.berm
-          ? [[-(half + wl + ledge), fl], [-(half + wl * 0.5 + ledge), ml], [-(half + wl * 0.5), ml], [-half, top], [half, top], [half + wr * 0.5, mr], [half + wr * 0.5 + ledge, mr], [half + wr + ledge, fr]]
-          : [[-(half + wl), fl], [-half, top], [half, top], [half + wr, fr]]
+          ? [[-(half + wl + ledge + on), fl - deep], [-(half + wl * 0.5 + ledge), ml], [-(half + wl * 0.5), ml], [-half, top], [half, top], [half + wr * 0.5, mr], [half + wr * 0.5 + ledge, mr], [half + wr + ledge + on, fr - deep]]
+          : [[-(half + wl + on), fl - deep], [-half, top], [half, top], [half + wr + on, fr - deep]]
       }), mat)
       if (s.road) { const h = Math.min(3.6, half * 0.62); add(sweep(r, () => [[-h, top + 0.0012], [h, top + 0.0012]], V, false), skin(`track${h}`, () => trackLook(look, h)), false) }
       if (s.look === 'rock') {
@@ -236,19 +292,23 @@ export function buildWorks(site: Site, list: Structure[]) {
         const l = r.p.length - 1, c = r.p[l], deep = Math.max(rise[0][l], rise[1][l]), h = deep * V, r0 = half * 1.9 * K, r1 = r0 + deep * s.slope * K
         const cone = new THREE.CylinderGeometry(r0, r1, h, 40, 1), uv = cone.attributes.uv as THREE.BufferAttribute
         for (let i = 0; i < uv.count; i++) uv.setXY(i, (uv.getX(i) * 2 * Math.PI * r1) / K, (uv.getY(i) * h) / V)
-        add(cone, skin('rock', () => bankLook(look, 'rock'))).position.set(c.x, top - h / 2, c.z)
+        add(cone, skin('rock', () => bankLook(look, 'rock', tide))).position.set(c.x, top - h / 2, c.z)
         for (let k = 0; k < (rich ? 520 : 130); k++) { const a = rand(k, 41) * Math.PI * 2, f = rand(k, 43), rr = r0 + (r1 - r0) * f; boulders.push({ x: c.x + Math.cos(a) * rr, y: top - h * f, z: c.z + Math.sin(a) * rr, r: (0.8 + rand(k, 45) * 0.95) * K, k: rand(k, 47) }) }
         const light = add(new THREE.CylinderGeometry(1.4 * K, 2.2 * K, 16 * T, 12), white()); light.position.set(c.x, top + 8 * T, c.z)
         const lamp = add(new THREE.CylinderGeometry(1.7 * K, 1.7 * K, 3 * T, 12), skin('red', () => new THREE.MeshStandardMaterial({ color: '#B4452F', roughness: 0.6 }))); lamp.position.set(c.x, top + 17.5 * T, c.z)
       }
     } else if (s.kind === 'wall') {
       // a gravity dam: upright towards the lake, leaning on its own weight on the other side, a road between two parapets
-      const r = lay(s.at, 9), top = Y(s.top), half = s.crest / 2, side = s.lake === 'right' ? -1 : 1
+      const on = (a: Px, b: Px): Px => { const l = Math.hypot(a[0] - b[0], a[1] - b[1]) || 1, t = (KEY * site.D) / l; return [a[0] + (a[0] - b[0]) * t, a[1] + (a[1] - b[1]) * t] }, n0 = s.at.length
+      const r = lay([on(s.at[0], s.at[1]), ...s.at.slice(1, -1), on(s.at[n0 - 1], s.at[n0 - 2])], 9), top = Y(s.top), half = s.crest / 2, side = s.lake === 'right' ? -1 : 1
       const foot = r.p.map((c, i) => Math.min(top - 0.01, Math.min(Y(at0(c)), Y(ground(px(c.x + r.n[i].x * side * 60 * K), py(c.z + r.n[i].z * side * 60 * K)))) - 0.02))
+      // Where a wall runs into a steep hill the land under it falls and rises by tens of metres from step to step. Its foot is laid as low as the lowest near by,
+      // and evenly from there: what is too deep is in the ground, where nobody sees it.
+      const low = foot.map((_, i) => Math.min(...foot.slice(Math.max(0, i - 6), i + 7))), even = low.map((_, i) => { const q = low.slice(Math.max(0, i - 4), i + 5); return Math.min(foot[i], q.reduce((a, v) => a + v, 0) / q.length) })
       const neck = 5 * V
       add(sweep(r, (i) => {
-        const h = (top - foot[i]) / V, out = half + Math.max(0, h - 5) * s.slope
-        const e: Edge[] = [[-half, foot[i]], [-half, top], [half, top], [half, top - Math.min(neck, top - foot[i])], [out, foot[i]]]
+        const h = (top - even[i]) / V, out = half + Math.max(0, h - 5) * s.slope
+        const e: Edge[] = [[-half, even[i]], [-half, top], [half, top], [half, top - Math.min(neck, top - even[i])], [out, even[i]]]
         return side > 0 ? e : e.map(([o, y]) => [-o, y] as Edge).reverse()
       }), concrete())
       const wall = 1.1 * T, ledge = half + 1.1
@@ -289,9 +349,24 @@ export function buildWorks(site: Site, list: Structure[]) {
       for (let i = 0; i <= 10; i++) { const f = i / 10; curve.push([-half * 0.6 + half * 1.9 * f, sill - (sill - base) * 0.96 * f ** 1.7]) }
       curve.push([half * 1.7, base + (sill - base) * 0.02], [half * 1.7, base - 0.01])
       g.add(mesh(sweep(run, () => curve, V), concrete(), true, true))
+      // where a gate was open, water comes down that face
+      for (const i of (s.open ?? []).flatMap((o) => o.bays)) {
+        const at: number[] = [], uv: number[] = [], ix: number[] = [], w = bay * 0.4, x = -L / 2 + (i + 0.5) * bay
+        for (let k = 0, run = 0, last: Edge | null = null; k <= 16; k++) {
+          const f = 0.13 + (0.87 * k) / 16, p: Edge = [-half * 0.6 + half * 1.9 * f, sill - (sill - base) * 0.96 * f ** 1.7 + 0.45 * V]
+          if (last) run += Math.hypot(p[0] - last[0], (p[1] - last[1]) / V); last = p
+          for (const o of [-1, 1]) { at.push(x + o * w, p[1], p[0] * K); uv.push((o * w) / K, run) }
+          if (k) { const o = 2 * k; ix.push(o - 2, o, o - 1, o - 1, o, o + 1) }
+        }
+        const sheet = new THREE.BufferGeometry(); sheet.setAttribute('position', new THREE.Float32BufferAttribute(at, 3)); sheet.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); sheet.setIndex(ix); sheet.computeVertexNormals()
+        const m = mesh(sheet, skin('spill', () => spillLook(look, w / K)), false, true); m.renderOrder = 0.5; g.add(m)      // before the river, which covers its foot
+      }
       // the gates themselves: a radial gate, or a flat leaf on a low barrage
       const steel = skin('steel', () => plateLook(look, '#A2A6A5', [3, 2.2], 0.06)), gw = bay * 0.8, gh = (top - sill) * (s.low ? 0.72 : 0.7)
-      if (s.low) copies(boxM(gw, gh, 0.9 * K, K, V), steel, s.n, (i) => m4.makeTranslation(-L / 2 + (i + 0.5) * bay, sill + gh / 2, -dep * 0.1), g)
+      if (s.low) {
+        copies(boxM(gw, gh, 0.9 * K, K, V), steel, s.n, (i) => m4.makeTranslation(-L / 2 + (i + 0.5) * bay, sill + gh / 2, -dep * 0.1), g)
+        if (mid) fineCopies(leafBack(gw / K, gh / K), s.n, (i) => m4.makeTranslation(-L / 2 + (i + 0.5) * bay, sill, -dep * 0.1 + 0.45 * K), g, 500, 8)
+      }
       else {
         // It stands on the crest, bulging towards the lake, and turns about a pin in each pier: every part of the skin is as
         // far from that pin as its arms are long. Seen from below the dam: arms in pairs, two girders, and the rams that lift it.
@@ -300,11 +375,21 @@ export function buildWorks(site: Site, list: Structure[]) {
         const skinG = new THREE.CylinderGeometry(rad, rad, gw, 14, 1, true, Math.PI - lean, 2 * lean); skinG.rotateZ(Math.PI / 2); skinG.translate(0, mid, pin)
         { const uv = skinG.attributes.uv as THREE.BufferAttribute; for (let i = 0; i < uv.count; i++) uv.setXY(i, (uv.getY(i) * gw) / K, (uv.getX(i) * tall) / V) }
         copies(skinG, steel, s.n, (i) => m4.makeTranslation(bayAt(i), 0, 0), g)
-        copies(boxM(gw * 0.98, 1.3 * T, 1.3 * K, K, T), steel, s.n * 2, (i) => { const f = i % 2 ? 0.3 : -0.3; return m4.makeTranslation(bayAt(i >> 1), mid + f * tall, back(f) + 0.8 * K) }, g)
-        copies(boxM(0.95 * K, 0.95 * T, rad * 0.98, K, T), steel, s.n * 4, (i) => { const f = i & 1 ? 0.3 : -0.3, turnUp = Math.asin((f * tall) / rad); m4.makeRotationX(turnUp); return m4.setPosition(bayAt(i >> 2) + (i & 2 ? 0.34 : -0.34) * gw, mid + (f * tall) / 2, pin - (rad / 2) * Math.cos(turnUp)) }, g)
-        copies(boxM(2.2 * K, 3 * T, 3.4 * K, K, T), smoothC(), s.n * 2, (i) => m4.makeTranslation(bayAt(i >> 1) + (i % 2 ? 0.46 : -0.46) * gw, mid, pin), g)
+        // from afar two girders and four arms to a gate; from near by every rib, arm and brace of it
         const hung = { y: top - 0.8 * T, z: pin - rad * 0.34 }, held = { y: mid - 0.22 * tall, z: back(-0.22) + 0.7 * K }, long = Math.hypot(hung.y - held.y, hung.z - held.z)
-        copies(new THREE.CylinderGeometry(0.42 * K, 0.42 * K, long, 8), white(), s.n * 2, (i) => { m4.makeRotationX(Math.atan2(hung.z - held.z, hung.y - held.y)); return m4.setPosition(bayAt(i >> 1) + (i % 2 ? 0.44 : -0.44) * gw, (hung.y + held.y) / 2, (hung.z + held.z) / 2) }, g)
+        const beam = boxM(gw * 0.98, 1.3 * T, 1.3 * K, K, T), arm = boxM(0.95 * K, 0.95 * T, rad * 0.98, K, T), rod = new THREE.CylinderGeometry(0.42 * K, 0.42 * K, long, 8)
+        const plainly = (from: number, n: number) => {
+        const plain = new THREE.Group(); g.add(plain)
+        copies(beam, steel, n * 2, (i) => { const f = i % 2 ? 0.3 : -0.3; return m4.makeTranslation(bayAt(from + (i >> 1)), mid + f * tall, back(f) + 0.8 * K) }, plain)
+        copies(arm, steel, n * 4, (i) => { const f = i & 1 ? 0.3 : -0.3, turnUp = Math.asin((f * tall) / rad); m4.makeRotationX(turnUp); return m4.setPosition(bayAt(from + (i >> 2)) + (i & 2 ? 0.34 : -0.34) * gw, mid + (f * tall) / 2, pin - (rad / 2) * Math.cos(turnUp)) }, plain)
+        copies(rod, white(), n * 2, (i) => { m4.makeRotationX(Math.atan2(hung.z - held.z, hung.y - held.y)); return m4.setPosition(bayAt(from + (i >> 1)) + (i % 2 ? 0.44 : -0.44) * gw, (hung.y + held.y) / 2, (hung.z + held.z) / 2) }, plain)
+        return plain
+        }
+        copies(boxM(2.2 * K, 3 * T, 3.4 * K, K, T), smoothC(), s.n * 2, (i) => m4.makeTranslation(bayAt(i >> 1) + (i % 2 ? 0.46 : -0.46) * gw, mid, pin), g)
+        if (fineParts) {
+          fineCopies(gateBack(gw / K, tall / K, rad / K, 0), s.n, (i) => m4.makeTranslation(bayAt(i), foot2, pin), g, 700, 8, plainly)
+          fineCopies(ram([0, (hung.y - held.y) / K, (hung.z - held.z) / K], [0, 0, 0]), s.n * 2, (i) => m4.makeTranslation(bayAt(i >> 1) + (i % 2 ? 0.44 : -0.44) * gw, held.y, held.z), g, 700, 16)
+        } else plainly(0, s.n)
       }
       // on top: the road, and the narrow walk that carries the hoists
       const road = s.low ? 9 : 10, rz = s.depth * (s.low ? 0.26 : 0.3), hoist = top + (s.low ? 5.5 : 2.2) * T
@@ -314,22 +399,49 @@ export function buildWorks(site: Site, list: Structure[]) {
       for (const o of [-1, 1]) g.add(mesh(sweep(run, () => strip(rz + o * (road / 2 - 0.25), 0.4, top + 1.7 * T, 1.1), T), smoothC(), true, true))
       g.add(mesh(sweep(run, () => strip(-s.depth * 0.16, 3.4, hoist, 0.8), T), smoothC(), true, true))
       copies(boxM(1.1 * K, hoist - top, 2.6 * K, K, T), smoothC(), s.n + 1, (i) => m4.makeTranslation(-L / 2 + i * bay, (top + hoist) / 2, -dep * 0.16), g)
-      copies(boxM(bay * 0.26, 2.4 * T, 2.4 * K, K, T), white(), s.n, (i) => m4.makeTranslation(-L / 2 + (i + 0.5) * bay, hoist + 1.2 * T, -dep * 0.16), g)
+      const box = s.low ? boxM(bay * 0.5, 1.3 * T, 1.3 * K, K, T) : boxM(4.6 * K, 3.1 * T, 3.0 * K, K, T), block = (from: number, n: number) => copies(box, smoothC(), n, (i) => m4.makeTranslation(-L / 2 + (from + i + 0.5) * bay, hoist + (s.low ? 0.65 : 1.55) * T, -dep * 0.16), g)
+      if (!mid) block(0, s.n)
+      else {
+        if (s.low) fineCopies(winch(gw / K, (hoist - sill - gh) / T), s.n, (i) => m4.makeTranslation(-L / 2 + (i + 0.5) * bay, hoist, -dep * 0.1), g, 600, 8, block)
+        else fineCopies(pumpRoom(4.6, 2.9, 3.0), s.n, (i) => m4.makeTranslation(-L / 2 + (i + 0.5) * bay, hoist, -dep * 0.16), g, 900, 8, block)
+        for (const o of [-1, 1]) fineCopies(pipeRail(bay / K), s.n, (i) => m4.makeTranslation(-L / 2 + (i + 0.5) * bay, hoist, -dep * 0.16 + o * 1.62 * K), g, 260, 8)
+        // under the road: the beams that carry it from pier to pier, and the pads they rest on
+        const under = new Parts().of('#BDB7A9'); for (const z of [-0.36, -0.12, 0.12, 0.36]) under.steel([-bay / K / 2 + 0.35, -1.55, z * road], [bay / K / 2 - 0.35, -1.55, z * road], 0.85, 1.5, [0, 0, 1])
+        fineCopies(under, s.n, (i) => m4.makeTranslation(-L / 2 + (i + 0.5) * bay, top + 0.6 * T - 0.9 * T, rz * K), g, 420, 8)
+        const every = Math.max(1, Math.round(28 / (bay / K))), posts = Math.floor(s.n / every)
+        fineCopies(lamp(), posts, (i) => { const side = i % 2 ? 1 : -1; m4.makeRotationY(side > 0 ? Math.PI : 0); return m4.setPosition(-L / 2 + (i * every + 0.5 * every) * bay, top + 0.6 * T, (rz + side * (road / 2 - 0.25)) * K) }, g, 1100, 12)
+      }
     } else if (s.kind === 'bridge') {
       const r = lay(s.at, 6), far = r.s[r.s.length - 1], top = Y(s.top), [r0, r1] = s.ramp ?? [0, 0], ease = (f: number) => f * f * (3 - 2 * f)
-      const deck = r.p.map((c, i) => { const g = Y(at0(c)) + 1.2 * T, f = Math.min(r0 ? Math.min(1, r.s[i] / r0) : 1, r1 ? Math.min(1, (far - r.s[i]) / r1) : 1); return g + (Math.max(top, g) - g) * ease(f) })
+      // where a ramp begins the road lies on the ground
+      const deck = r.p.map((c, i) => { const g = Y(at0(c)) + (0.22 + 0.98 * Math.min(1, r0 ? r.s[i] / 60 : 1, r1 ? (far - r.s[i]) / 60 : 1)) * T, f = Math.min(r0 ? Math.min(1, r.s[i] / r0) : 1, r1 ? Math.min(1, (far - r.s[i]) / r1) : 1); return g + (Math.max(top, g) - g) * ease(f) })
       const w = s.twin ? (s.width - 1.6) / 2 : s.width, mids = s.twin ? [-(w / 2 + 0.8), w / 2 + 0.8] : [0], lanes = Math.max(2, Math.round((w - 1.4) / 3.6)), thick = 2.6 * T
       const piers: { c: THREE.Vector3; n: THREE.Vector3; y: number; lo: number; o: number; wet: boolean }[] = []
+      // While it is still low a ramp is a bank of earth between two upright walls of concrete panels; piers begin where a man could no longer reach the deck from below.
+      const clear = r.p.map((c, i) => (deck[i] - thick - Y(at0(c))) / T), last = r.p.length - 1; let from = 0, to = last
+      if (r0) while (from < last && clear[from] < 4.2) from++
+      if (r1) while (to > from && clear[to] < 4.2) to--
+      const banks = ([[0, from], [to, last]] as const).filter(([a, b]) => b - a > 1)
       for (const o of mids) {
+        for (const [a, b] of banks) {
+          const part: Run = { p: r.p.slice(a, b + 1), s: r.s.slice(a, b + 1), n: r.n.slice(a, b + 1) }, foot = part.p.map((c, i) => Math.min(...[-1, 1].map((k) => Y(at0(new THREE.Vector3().copy(c).addScaledVector(part.n[i], (o + (k * w) / 2) * K))))) - 0.8 * T)
+          add(sweep(part, (i) => { const y = deck[a + i] - 0.35 * T, lo = Math.min(foot[i], y - 0.1 * T); return [[o - w / 2 + 0.22, lo], [o - w / 2 + 0.22, y], [o + w / 2 - 0.22, y], [o + w / 2 - 0.22, lo]] }, T), skin('panels', () => concreteLook(look, { block: 1.9, lift: 1.5, tint: '#CFC9BC' })))
+        }
         // a hollow girder, narrow below and broad above, with a low wall on each side of the road
         add(sweep(r, (i) => [[o - w * 0.27, deck[i] - thick], [o - w * 0.32, deck[i] - 0.5 * T], [o - w / 2, deck[i] - 0.3 * T], [o - w / 2, deck[i] + 0.0006], [o + w / 2, deck[i] + 0.0006], [o + w / 2, deck[i] - 0.3 * T], [o + w * 0.32, deck[i] - 0.5 * T], [o + w * 0.27, deck[i] - thick], [o - w * 0.27, deck[i] - thick]], T), smoothC())
         add(sweep(r, (i) => [[o - w / 2 + 0.6, deck[i] + 0.0016], [o + w / 2 - 0.6, deck[i] + 0.0016]], T, false), skin(`bd${w}-${s.step}`, () => deckLook(look, w / 2 - 0.6, lanes, s.step)), false)
         for (const k of [-1, 1]) { const at = o + k * (w / 2 - 0.3); add(sweep(r, (i) => [[at - 0.25, deck[i]], [at - 0.18, deck[i] + 1.1 * T], [at + 0.18, deck[i] + 1.1 * T], [at + 0.25, deck[i]]], T), smoothC()) }
         for (let m = s.step / 2; m < far; m += s.step) {
+          if (banks.some(([a, b]) => m > r.s[a] - 4 && m < r.s[b] + 4)) continue
           let i = 1; while (i < r.s.length - 1 && r.s[i] < m) i++
           const f = (m - r.s[i - 1]) / (r.s[i] - r.s[i - 1] || 1), c = r.p[i - 1].clone().lerp(r.p[i], f), y = deck[i - 1] + (deck[i] - deck[i - 1]) * f - thick, lo = Y(at0(c)) - 0.01
           if (y - lo > 2.2 * T) piers.push({ c, n: r.n[i], y, lo, o, wet: site.wetAt(px(c.x) / 1200, py(c.z) / 900) > 128 })
         }
+      }
+      if (mid && far > 60) {
+        // lamps on both sides in turn, every thirty metres
+        const at = (m: number) => { let i = 1; while (i < r.s.length - 1 && r.s[i] < m) i++; const f = (m - r.s[i - 1]) / (r.s[i] - r.s[i - 1] || 1); return { c: r.p[i - 1].clone().lerp(r.p[i], f), n: r.n[i], y: deck[i - 1] + (deck[i] - deck[i - 1]) * f } }, posts = Math.floor(far / 30)
+        fineCopies(lamp(9, 2.2), posts, (i) => { const a = at((i + 0.5) * 30), side = i % 2 ? 1 : -1; m4.makeRotationY(Math.atan2(-side * a.n.x, -side * a.n.z)); return m4.setPosition(a.c.x + a.n.x * side * (s.width / 2 - 0.3) * K, a.y + 1.0 * T, a.c.z + a.n.z * side * (s.width / 2 - 0.3) * K) }, root, 1100, 16)
       }
       if (piers.length) {
         const cap = boxM(w * 0.62 * K, 1.8 * T, 2.6 * K, K, T), leg = new THREE.CylinderGeometry(1.35 * K, 1.35 * K, 1, 14), foot = new THREE.CylinderGeometry(1, 1, 1, 20)
@@ -420,7 +532,12 @@ export function buildWorks(site: Site, list: Structure[]) {
           const g = sweep(run, () => [[-wide / 2, 0], [-wide / 2, eave * T], [0, ridge * T], [wide / 2, eave * T], [wide / 2, 0]], T)
           g.rotateY(THREE.MathUtils.degToRad(turn) + (d > w ? Math.PI / 2 : 0)); g.translate(X(x), y0, Z(y)); parts.push(g)
         }
-        add(mergeGeometries(parts)!, skin('sheet', () => sheetLook(look)))
+        add(mergeGeometries(parts)!, skin('shed', () => shedLook(look)))
+        if (mid) {
+          // along each ridge the round vents that the wind turns
+          const vents = s.items.flatMap(([x, y, w, d, h, turn]) => { const long = Math.max(w, d), wide = Math.min(w, d), a = THREE.MathUtils.degToRad(turn) + (d > w ? Math.PI / 2 : 0), n = Math.floor(long / 11); return Array.from({ length: n }, (_, i) => { const o = ((i + 0.5) / n - 0.5) * long * K; return new THREE.Vector3(X(x) + Math.cos(a) * o, Y(ground(x, y)) + (h * 1.05 + wide * 0.09 - 0.55) * T, Z(y) - Math.sin(a) * o) }) })
+          if (vents.length) fineCopies(vent(), vents.length, (i) => m4.makeTranslation(vents[i].x, vents[i].y, vents[i].z), root, 700, 24)
+        }
       }
     } else if (s.kind === 'tanks') {
       const drum = new THREE.CylinderGeometry(1, 1, 1, 40, 1, true), lid = new THREE.ConeGeometry(1.01, 0.07, 40, 1); drum.translate(0, 0.5, 0); lid.translate(0, 1.035, 0)
@@ -428,21 +545,18 @@ export function buildWorks(site: Site, list: Structure[]) {
       const ul = lid.attributes.uv as THREE.BufferAttribute; for (let i = 0; i < ul.count; i++) ul.setXY(i, ul.getX(i) * 100, ul.getY(i) * 16)
       const skinT = skin('tank', () => plateLook(look, '#EDEDE8', [9, 2.4], 0.08))
       for (const g of [drum, lid]) copies(g, skinT, s.items.length, (i) => { const [x, y, r, h] = s.items[i]; return m4.compose(pv.set(X(x), Y(ground(x, y)) - 0.004, Z(y)), none, sv.set(r * K, h * V, r * K)) })
-      const rail = new THREE.TorusGeometry(1.0, 0.012, 5, 48); rail.rotateX(Math.PI / 2)
+      const rail = new THREE.TorusGeometry(1.0, 0.0035, 5, 48); rail.rotateX(Math.PI / 2)
       if (mid) copies(rail, white(), s.items.length, (i) => { const [x, y, r, h] = s.items[i]; return m4.compose(pv.set(X(x), Y(ground(x, y)) - 0.004 + (h + 1) * V, Z(y)), none, sv.set(r * K, r * K, r * K)) })
+      // stairs, rails and pipes, made once for each size of tank
+      if (mid) { const sizes = new Map<string, [number, number, number, number][]>(); for (const t of s.items) { const k = `${t[2]} ${t[3]}`; sizes.set(k, [...(sizes.get(k) ?? []), t]) }
+        for (const same of sizes.values()) fineCopies(tankParts(same[0][2], same[0][3]), same.length, (i) => { const [x, y] = same[i]; return new THREE.Matrix4().makeRotationY(x * 1.7 + y).setPosition(X(x), Y(ground(x, y)) - 0.004, Z(y)) }, root, 420, 1) }
     } else if (s.kind === 'boats') {
+      const PAINT = ['#22343F', '#4C2420', '#1D2A33', '#2F4A45', '#3A3F46']
       s.items.forEach(([x, y, len, turn], i) => {
-        const g = new THREE.Group(), L = len * 1.25, w = L * 0.17, base = Y(ground(x, y)), hullH = Math.max(3, L * 0.07)
-        // the plan of a ship: square at the back, drawn to a point in front
-        const plan = [[-0.5, -0.42], [0.22, -0.5], [0.4, -0.3], [0.5, 0], [0.4, 0.3], [0.22, 0.5], [-0.5, 0.42]].map(([a, b]) => new THREE.Vector2(a * L * K, b * w * K))
-        const ex = (h: number, y0: number, m: THREE.Material, k = 1) => { const b = new THREE.ExtrudeGeometry(new THREE.Shape(plan.map((p) => p.clone().multiplyScalar(k))), { depth: h * T, bevelEnabled: false }); b.rotateX(-Math.PI / 2); b.translate(0, y0 * T, 0); g.add(mesh(b, m, true, true)) }
-        const red = skin('red', () => new THREE.MeshStandardMaterial({ color: '#B4452F', roughness: 0.6 })), hull = skin('hull', () => new THREE.MeshStandardMaterial({ color: '#2E4250', roughness: 0.5, envMapIntensity: 0.8 })), deckC = skin('shipdeck', () => new THREE.MeshStandardMaterial({ color: '#8E5F4B', roughness: 0.85 }))
-        ex(hullH * 0.45, -0.6, red); ex(hullH * 0.6, hullH * 0.45 - 0.6, hull); ex(0.25, hullH * 1.05 - 0.6, deckC, 0.965)
-        const d0 = hullH * 1.05 - 0.4, put = (sx: number, h: number, sz: number, at: number, y0: number, m: THREE.Material) => { const b = mesh(new THREE.BoxGeometry(sx * K, h * T, sz * K), m, true, true); b.position.set(at * L * K, (y0 + h / 2) * T, 0); g.add(b) }
-        put(L * 0.13, L * 0.075 + 2, w * 0.8, -0.38, d0, white()); put(L * 0.07, 2.2, w * 0.95, -0.36, d0 + L * 0.075 + 2, white()); put(L * 0.035, L * 0.04 + 1, w * 0.25, -0.435, d0 + L * 0.075 + 2, red)
-        for (const a of [-0.17, 0.01, 0.19]) put(L * 0.13, 1.2, w * 0.62, a, d0, skin('hatch', () => new THREE.MeshStandardMaterial({ color: '#C9C2B2', roughness: 0.8 })))
-        const mast = mesh(new THREE.CylinderGeometry(0.25 * K, 0.35 * K, L * 0.13 * T, 6), white(), true, false); mast.position.set(0.36 * L * K, (d0 + L * 0.065) * T, 0); g.add(mast)
-        g.position.set(X(x), base, Z(y)); g.rotation.y = -THREE.MathUtils.degToRad(turn); root.add(g)
+        const g = new THREE.Group(), L = len * 1.25, base = site.sea > -1e5 ? site.sea : Y(ground(x, y))
+        g.position.set(X(x), base, Z(y)); g.rotation.y = -THREE.MathUtils.degToRad(turn); root.add(g); g.updateMatrixWorld()
+        const plain = mesh(ship(L, PAINT[i % PAINT.length], false).shape(K), parts(), true, true); g.add(plain)
+        if (mid) { const fine = mesh(ship(L, PAINT[i % PAINT.length], true).shape(K), parts(), true, true); g.add(fine); site.close.push({ o: fine, far: plain, at: g.position.clone(), r: L * 0.6 * K, to: 800 }) }
         frames.push((t) => { g.position.y = base + Math.sin(t * 0.9 + i * 2) * 0.12 * T; g.rotation.x = Math.sin(t * 0.7 + i) * 0.012 })
       })
     }
@@ -451,9 +565,9 @@ export function buildWorks(site: Site, list: Structure[]) {
   // were a million triangles, five times the rest of the place.
   const HEAP = 320, shapes = boulders.length ? (mid ? [rock(80), rock(20), rock(8)] : [rock(20), rock(8)]) : []
   for (let o = 0; o < boulders.length; o += HEAP) {
-    const part = boulders.slice(o, o + HEAP), mat = skin('stone', () => stoneLook(look))
+    const part = boulders.slice(o, o + HEAP), mat = skin('stone', () => stoneLook(look, tide))
     const im = copies(shapes[0], mat, part.length, (i) => { const b = part[i]; e.set(b.k * 6, b.k * 11, b.k * 3); q.setFromEuler(e); return m4.compose(pv.set(b.x, b.y, b.z), q, sv.set(b.r, b.r * 0.8, b.r * 1.15)) })
-    part.forEach((b, i) => { const v = 0.42 + b.k * 0.24; im.setColorAt(i, col.setRGB(v, v * (0.93 + 0.05 * ((b.k * 13) % 1)), v * (0.82 + 0.1 * ((b.k * 7) % 1)), THREE.SRGBColorSpace)) })
+    part.forEach((b, i) => { const v = 0.40 + b.k * 0.20; im.setColorAt(i, col.setRGB(v, v * (0.955 + 0.03 * ((b.k * 13) % 1)), v * (0.86 + 0.12 * ((b.k * 7) % 1)), THREE.SRGBColorSpace)) })
     im.computeBoundingSphere()
     const forms = shapes.map((g, k) => {
       if (!k) return im
@@ -461,7 +575,7 @@ export function buildWorks(site: Site, list: Structure[]) {
       same.instanceMatrix = im.instanceMatrix; same.instanceColor = im.instanceColor; same.count = im.count; same.boundingSphere = im.boundingSphere
       same.castShadow = same.receiveShadow = true; same.visible = false; root.add(same); return same
     })
-    site.heaps.push({ forms, at: im.boundingSphere!.center, r: im.boundingSphere!.radius, wide: 2.3 * K })
+    site.heaps.push({ tide, forms, at: im.boundingSphere!.center, r: im.boundingSphere!.radius, wide: 2.3 * K })
   }
   void D
 }
@@ -498,4 +612,13 @@ export function layPaving(site: Site, areas: Pack['areas'], WM: number) {
     const m = mesh(g, pavedLook(look, kind), false, true); m.renderOrder = kind === 1 ? 2 : 1; root.add(m)
   }
   void K
+}
+
+/** The blocks of the sea walls, once the scans have come: near by they are real stones, further off the plain ones stay. */
+export function scanned(site: Site, rock: Rock) {
+  if (!site.heaps.length) return null
+  const { face, depth } = scannedLook(site.look, rock, site.heaps[0].tide), g = [2, 1].map((n) => new THREE.IcosahedronGeometry(1, n))
+  // one of them, for the chip to make its programs by before any is shown
+  const one = new THREE.InstancedMesh(g[0], face, 1); one.customDepthMaterial = depth; one.castShadow = one.receiveShadow = true; one.setMatrixAt(0, new THREE.Matrix4()); one.setColorAt(0, new THREE.Color('#ffffff'))
+  return { one, put: () => { for (const h of site.heaps) h.forms.slice(0, -1).forEach((m, i) => { m.geometry = g[i]; m.material = face; m.customDepthMaterial = depth }) } }
 }

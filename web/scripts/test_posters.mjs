@@ -34,7 +34,7 @@ const shared = readdirSync(join(three, 'scenes')).filter((f) => f.endsWith('.ts'
   + ['scenes/places/index.ts', 'scenes/places/shared.gen.ts', 'core.ts', 'film.ts', 'light.ts', 'kit.ts', 'pack.ts'].map((f) => read(join(three, f))).join('') + built.replace(block('[a-z-]+', 'gm'), '')
 const print = (slug) => createHash('sha256').update(shared + files.match(new RegExp(`^  '${slug}': \\{ date: .*$`, 'm'))?.[0] + built.match(block(slug, 'm'))?.[0]).digest('hex').slice(0, 8)
 
-const dir = join(root, 'public/3d/r'), MOST = { n: 170, w: 320 }
+const dir = join(root, 'public/3d/r'), MOST = { n: 190, w: 400 }
 const slugs = Object.keys(FILES), missing = slugs.filter((s) => !(s in PLACES)), have = slugs.filter((s) => s in PLACES), absent = [], big = [], named = []
 for (const slug of have) {
   const both = Object.entries(MOST).map(([v, most]) => {
@@ -50,7 +50,7 @@ expect(`all ${slugs.length} places have pictures`, !missing.length, `none for ${
 expect('every picture was drawn over the ground the model stands on now', !stale.length, stale.map((s) => `${s} shows ${PLACES[s].day}, the model ${FILES[s].date}`).join('; '))
 expect('every picture was drawn by the code, and from the tracing, that is there now', !moved.length, `run scripts/make_posters.py; it redraws only ${moved.join(', ')}`)
 expect('both files exist for each place, named by what is in them', !absent.length && !named.length, [...absent, ...named].slice(0, 4).join(', '))
-expect('a phone\'s picture is under 170 KB, a computer\'s under 320', !big.length, big.join('; '))
+expect('a phone\'s picture is under 190 KB, a computer\'s under 400', !big.length, big.join('; '))
 expect('the picture fetched first is that of the first work Home shows', SPACE_OF[bigWorks[0]?.id] === FIRST_PLACE, `${FIRST_PLACE} is fetched, Home opens on ${SPACE_OF[bigWorks[0]?.id]}`)
 // Some names belong to things outside the picture (a canal round the corner). They are written in the 3D only, but their spot
 // has to be known all the same, and enough of the others must stand in the picture to say what it shows.

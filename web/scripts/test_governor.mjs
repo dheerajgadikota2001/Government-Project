@@ -109,6 +109,16 @@ for (const [chip, level] of [
   expect(`${chip.replace(/^ANGLE \([^,]*, | Direct3D.*$/g, '')}: level ${level}`, at === level)
   if (at !== level) console.log('   it starts at', at)
 }
+// 12. Full screen, a weak chip builds the fuller model, as long as its phone has the memory and its reader the data.
+const nav = (told) => Object.defineProperty(globalThis, 'navigator', { value: told, configurable: true })
+const full = (told) => { nav(told); return [1, 2, 3].map((l) => g.detailFor(l, 'explore')).join(' ') }
+expect('a phone with memory: a weak chip gets the fuller model, the others everything', full({ deviceMemory: 4 }) === '2 3 3' && full({}) === '2 3 3')
+expect('3 GB of memory or less, or data saver: the light model', full({ deviceMemory: 2 }) === '1 3 3' && full({ deviceMemory: 8, connection: { saveData: true } }) === '1 3 3')
+expect('a small model on a page is built as its level says', [1, 2, 3].map((l) => g.detailFor(l, 'inline')).join(' ') === '1 2 3')
+nav({ deviceMemory: 8, connection: { saveData: true } }); const saves = g.savesData(); nav({ deviceMemory: 8 })
+expect('who saves data is asked for by name', saves && !g.savesData())
+// 720 x 1600, the commonest cheap screen: a rest has a dot for each of its own
+const cheap = g.settingsFor(1, 'explore'); expect('a rest on a cheap phone is as sharp as its screen', Math.min(cheap.cap, Math.sqrt(cheap.budget / (360 * 800))) === 2)
 // A moving frame starts with fewer dots than the finished picture has, and a stronger chip never with fewer than a weaker one.
 const m = [1, 2, 3].map((l) => g.settingsFor(l, 'explore'))
 expect('dots of a moving frame are ordered and below the picture\'s own', m[0].moving < m[1].moving && m[1].moving < m[2].moving && m.every((q) => q.moving < q.budget))
